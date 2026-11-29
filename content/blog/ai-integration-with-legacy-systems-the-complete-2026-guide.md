@@ -123,6 +123,8 @@ What this enables:
 - An operations assistant that can surface relevant procedures from a decade of internal documentation in seconds
 - A compliance tool that can cross-reference regulatory requirements against actual contract and process records
 
+> **Operational Trade-Off:** While a RAG sidecar adds negligible latency to the legacy endpoint during standard queries, heavy vector search load on the RAG layer can increase shared host resource utilization by approximately 1.5x, and asynchronous indexing means sidecar data can lag behind active ledger writes by up to a second.
+
 ### Strategy 3: Autonomous Agent Overlay
 
 Rather than replacing the workflows that run on a legacy system, autonomous AI agents can be deployed to sit on top of those workflows — reading outputs, making decisions, and triggering next steps without requiring the underlying system to change.
@@ -223,6 +225,8 @@ Where legacy AI integration surfaces new interfaces for staff or customers, thos
 ---
 
 ## A Realistic Example: AI Integration in a Fintech Legacy Stack
+
+> **Disclaimer:** This is an illustrative workflow based on typical enterprise engagements and not a specific client case study.
 
 A fintech operator approached AbuQitmirLabs with a payment processing system that had been running reliably for eleven years. The system worked. It processed transactions accurately, maintained compliance records correctly, and integrated with banking partners through stable connections that had taken years to establish. The business had no interest in replacing it.
 
