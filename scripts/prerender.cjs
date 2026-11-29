@@ -156,7 +156,7 @@ try {
 console.log('✓ [SSG] Private routes (/login, /admin) configured for noindex, nofollow SPA shell');
 
 const TITLE_OVERRIDES = {
-  '/': 'Custom Software, AI & SEO Engineering | AbuQitmirLabs',
+  '/': 'Custom Software, AI Agents & Technical SEO | AbuQitmirLabs',
   '/growth-engineering': 'Growth Engineering & Revenue Agency | AbuQitmirLabs',
   '/custom-software': 'Custom Software Development Pakistan | AbuQitmirLabs',
   '/mobile-app-development': 'Mobile App Development Services Pakistan | AbuQitmirLabs',
@@ -177,6 +177,9 @@ const TITLE_OVERRIDES = {
   '/solutions/ai-automation': 'AI Workflow Automation for Business Operations | AbuQitmirLabs',
   '/solutions/e-commerce': 'Custom E-Commerce Development Pakistan | AbuQitmirLabs',
   '/solutions/edtech': 'LMS Development Company Pakistan | AbuQitmirLabs',
+  '/solutions/ecommerce/custom-software': 'E-commerce Custom Software Development | AbuQitmirLabs',
+  '/solutions/ai-automation/enterprise-engineering': 'Enterprise AI Automation & Engineering Services | AbuQitmirLabs',
+  '/blog/what-are-healthcare-ai-agents-complete-guide-2026': 'Healthcare AI Agents: Uses, RAG, EHRs & Costs | AbuQitmirLabs',
   '/blog/best-ai-tools-for-software-development-in-2026':
     '23 AI Tools Developers Actually Ship Code With (2026)',
   '/blog/ai-integration-with-legacy-systems-the-complete-2026-guide':

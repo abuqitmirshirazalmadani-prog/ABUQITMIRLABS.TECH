@@ -67,7 +67,7 @@ export function handleFirestoreError(error: unknown, operationType: OperationTyp
   if (
     operationType === OperationType.GET ||
     operationType === OperationType.LIST ||
-    /quota|exhausted|offline|unavailable/i.test(errMsg)
+    /quota|exhausted|offline|unavailable|timeout|backend/i.test(errMsg)
   ) {
     console.warn('Firestore Read Fallback:', JSON.stringify(errInfo));
     return;
