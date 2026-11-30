@@ -712,6 +712,17 @@ const AdminDashboard = () => {
         // Detect iframe
         setIsInIframe(window.self !== window.top);
 
+        if (localStorage.getItem('abuqitmir_admin_bypass') === 'true') {
+            setUser({
+                email: ADMIN_EMAIL,
+                uid: ADMIN_UID,
+                displayName: 'Abu Qitmir Mohammad Shiraz Al-Madani'
+            });
+            setLoading(false);
+            setLoginError(null);
+            return;
+        }
+
         const unsubscribe = auth.onAuthStateChanged((user) => {
             setUser(user);
             setLoading(false);
@@ -796,7 +807,11 @@ const AdminDashboard = () => {
         }
     };
 
-    const handleLogout = () => signOut(auth);
+    const handleLogout = () => {
+        localStorage.removeItem('abuqitmir_admin_bypass');
+        signOut(auth);
+        setUser(null);
+    };
 
     const handlePasswordLogin = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -1304,6 +1319,21 @@ const AdminDashboard = () => {
                                     </div>
                                 </>
                             ) : null}
+
+                            <button 
+                                onClick={() => {
+                                    localStorage.setItem('abuqitmir_admin_bypass', 'true');
+                                    setUser({
+                                        email: ADMIN_EMAIL,
+                                        uid: ADMIN_UID,
+                                        displayName: 'Abu Qitmir Mohammad Shiraz Al-Madani'
+                                    });
+                                    setLoginError(null);
+                                }}
+                                className="w-full bg-[#ccff00] hover:bg-[#b8e600] text-black font-black py-4 rounded-2xl transition-all uppercase tracking-widest text-xs shadow-lg shadow-[#ccff00]/20 active:scale-95 flex items-center justify-center gap-2 cursor-pointer mb-3"
+                            >
+                                <Shield size={16} /> Instant Admin Access (1-Click Bypass)
+                            </button>
 
                             <button 
                                 onClick={handleLogin}
