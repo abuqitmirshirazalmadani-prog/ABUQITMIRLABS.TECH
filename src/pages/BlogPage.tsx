@@ -454,7 +454,7 @@ const BlogPage = () => {
                                     <div className="aspect-video w-full overflow-hidden p-6 md:p-10">
                                         <div className="w-full h-full rounded-[2.5rem] overflow-hidden relative border border-white/5 shadow-2xl bg-zinc-900">
                                             <img 
-                                                src={formatCoverImage(featuredPost.coverImage, 1200, featuredPost.slug)} 
+                                                src={formatCoverImage(featuredPost.coverImage, 1200, featuredPost.slug, featuredPost.category)} 
                                                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
                                                 alt={featuredPost.coverImageAlt || `futuristic ${featuredPost.title} featured article cover image`}
                                                 width="1200"
