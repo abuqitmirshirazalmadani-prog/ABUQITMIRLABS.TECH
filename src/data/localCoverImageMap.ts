@@ -253,7 +253,8 @@ export const SLUG_TO_REMOTE_COVER_MAP: Record<string, string> = {
   "kuwait-digital-transformation": "https://i.postimg.cc/qqsFC1CD/Kuwait-Cybersecurity-Partner-Evaluation.png",
   "lead-generation-content-strategy-google-meta": "https://i.postimg.cc/vBhWpH0q/Lead-Generation-Content-Strategy-That-Works.jpg",
   "build-brand-on-social-media": "https://i.postimg.cc/sXy5NLHN/Gemini-Generated-Image-wwjsrzwwjsrzwwjs.jpg",
-  "custom-software-development-qatar": "https://i.postimg.cc/L5RsMkbN/Qatar-Custom-Software-Development-Guide.png"
+  "custom-software-development-qatar": "https://i.postimg.cc/L5RsMkbN/Qatar-Custom-Software-Development-Guide.png",
+  "usp-vs-brand-positioning": "https://i.postimg.cc/R0CbFJyZ/USP-vs-Positioning-Small-Business-Branding.png"
 };
 
 export function getRemoteCoverFallback(url?: string, slug?: string): string {
