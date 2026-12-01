@@ -94,17 +94,40 @@ export const DEFAULT_BRAND_COVER = 'data:image/svg+xml;charset=utf-8,' + encodeU
 </svg>
 `);
 
-const formatCoverImage = (url?: string, width = 800, slug?: string) => {
+const getVibrantPhotoFallback = (category?: string, slug?: string) => {
+    const text = ((category || '') + ' ' + (slug || '')).toLowerCase();
+    if (text.includes('ai') || text.includes('rag') || text.includes('agent') || text.includes('chatbot') || text.includes('llm')) {
+        return 'https://images.unsplash.com/photo-1677442136019-21780efad99a?w=1200&fm=webp&q=80';
+    }
+    if (text.includes('software') || text.includes('development') || text.includes('react') || text.includes('nextjs') || text.includes('code') || text.includes('spa') || text.includes('jamstack')) {
+        return 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200&fm=webp&q=80';
+    }
+    if (text.includes('business') || text.includes('saas') || text.includes('cost') || text.includes('roi') || text.includes('pricing') || text.includes('enterprise')) {
+        return 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&fm=webp&q=80';
+    }
+    if (text.includes('brand') || text.includes('design') || text.includes('logo') || text.includes('ux') || text.includes('rebrand') || text.includes('identity')) {
+        return 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&fm=webp&q=80';
+    }
+    if (text.includes('seo') || text.includes('marketing') || text.includes('audit') || text.includes('traffic') || text.includes('ranking')) {
+        return 'https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=1200&fm=webp&q=80';
+    }
+    if (text.includes('app') || text.includes('mobile') || text.includes('flutter') || text.includes('ios') || text.includes('android')) {
+        return 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&fm=webp&q=80';
+    }
+    return 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&fm=webp&q=80';
+};
+
+const formatCoverImage = (url?: string, width = 800, slug?: string, category?: string) => {
     const resolved = resolveOptimizedCoverImage(url, slug);
-    if (!resolved || typeof resolved !== 'string' || resolved.trim() === '' || resolved.includes('logo.png')) {
-        return DEFAULT_BRAND_COVER;
+    if (!resolved || typeof resolved !== 'string' || resolved.trim() === '' || resolved.includes('logo.png') || resolved.startsWith('data:image/svg+xml')) {
+        return getVibrantPhotoFallback(category, slug);
     }
     const cleanUrl = resolved.trim();
     if (cleanUrl.startsWith('https://www.abuqitmirlabs.tech/')) {
         return cleanUrl.replace('https://www.abuqitmirlabs.tech', '');
     }
     if (cleanUrl.includes('unsplash.com')) {
-        return `${cleanUrl}&w=${width}&fm=webp`;
+        return `${cleanUrl.split('&')[0]}&w=${width}&fm=webp&q=80`;
     }
     return cleanUrl;
 };
@@ -374,7 +397,7 @@ const BlogPage = () => {
                 twitterTitle="Software, AI & SEO Engineering Playbooks | AbuQitmirLabs"
                 twitterDescription="140+ production engineering guides on AI agents, Next.js architecture, SaaS costs, and GEO/SEO systems. Written by senior architects. Full library inside."
                 twitterImage="https://www.abuqitmirlabs.tech/logo.png"
-                preloadImage={featuredPost ? formatCoverImage(featuredPost.coverImage, 1200, featuredPost.slug) : undefined}
+                preloadImage={featuredPost ? formatCoverImage(featuredPost.coverImage, 1200, featuredPost.slug, featuredPost.category) : undefined}
             />
             <Header />
             <Breadcrumbs />
