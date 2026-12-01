@@ -27,7 +27,7 @@
   ],
   "publishedAt": "2026-10-03",
   "syncedAt": "2026-10-03T19:47:50.916Z",
-  "coverImage": "/images/blog-covers/fix-url-fragmentation-in-headless-spas-abuqitmirlabs-c11c02b3.webp"
+  "coverImage": "https://i.postimg.cc/0j4Xt7GP/Fix-URL-Fragmentation-in-Headless-SPAs.jpg"
 }
 ---
 

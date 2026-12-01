@@ -236,6 +236,8 @@ export const SLUG_TO_LOCAL_COVER_MAP: Record<string, string> = {
 export const SLUG_TO_REMOTE_COVER_MAP: Record<string, string> = {
   "ai-coding-agents-secure-agentic-software-development": "https://i.postimg.cc/nc6WzMjj/AI-Coding-Agents-and-Secure-Agentic-Software-Development.jpg",
   "whatsapp-business-branding-pakistan": "https://i.postimg.cc/FFYJByXS/Brand-Your-Whats-App-Business-in-Pakistan.jpg",
+  "fix-url-fragmentation-in-headless-spas-abuqitmirlabs": "https://i.postimg.cc/0j4Xt7GP/Fix-URL-Fragmentation-in-Headless-SPAs.jpg",
+  "technical-seo-audit-pakistan": "https://i.postimg.cc/XJVPXj7Y/Technical-SEO-Audit-for-Pakistani-B2B-Sites.jpg",
   "content-audit-pakistan-smes": "https://i.postimg.cc/s2SBxvM0/blogcontent-audit-pakistan.jpg",
   "inventory-management-software-saudi-arabia": "https://i.postimg.cc/tTrRrvX1/Saudi-businesses-Inventory-management.png",
   "website-visibility-right-audience": "https://i.postimg.cc/25VjzWft/Problem-Solution-Action.png",
