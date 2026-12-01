@@ -195,7 +195,7 @@ Do not sign a website contract without these protective legal terms.
 
   const canonicalUrl = "https://www.abuqitmirlabs.tech/web-development";
   const pageTitle = "Web Development Services Pakistan | AbuQitmirLabs";
-  const pageDescription = "Next.js web development for US, UK, and GCC B2B teams. Sub-second load, 100% IP ownership, senior-led delivery from Karachi. Book a consultation.";
+  const pageDescription = "Next.js websites that load under 1.2 seconds. Full source code ownership, no lock-in. Senior team in Karachi for US, UK & GCC startups. From $500 USD.";
   const ogImageUrl = "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp";
 
   const webDevSchemaGraph = [

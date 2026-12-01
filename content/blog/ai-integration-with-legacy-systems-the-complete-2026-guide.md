@@ -1,10 +1,10 @@
 ---
 {
   "title": "AI Integration with Legacy Systems: The Complete 2026 Guide",
-  "seoTitle": "AI Integration with Legacy Systems: 2026 Enterprise Guide",
+  "seoTitle": "AI Integration with Legacy Systems: Complete 2026 Guide",
   "slug": "ai-integration-with-legacy-systems-the-complete-2026-guide",
-  "excerpt": "Connect LLM agents to your ERP, CRM, or SQL database without downtime. 7 middleware strategies tested across real enterprise integrations in 2026.",
-  "metaDescription": "Connect LLM agents to your ERP, CRM, or SQL database without downtime. 7 middleware strategies tested across real enterprise integrations in 2026.",
+  "excerpt": "How to connect LLM agents to your ERP, CRM, or SQL database without rebuilding. 7 middleware strategies tested in real enterprise deployments.",
+  "metaDescription": "How to connect LLM agents to your ERP, CRM, or SQL database without rebuilding. 7 middleware strategies tested in real enterprise deployments.",
   "coverImage": "/images/blog-covers/ai-integration-with-legacy-systems-the-complete-2026-guide-da6c37be.webp",
   "coverImageAlt": "AI Integration with Legacy Systems: The Complete 2026 Guide",
   "category": "AI",

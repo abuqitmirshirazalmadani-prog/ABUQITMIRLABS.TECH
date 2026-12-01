@@ -1,9 +1,9 @@
 ---
 {
-  "title": "Common Software Development Mistakes Businesses Make",
+  "seoTitle": "7 Software Development Mistakes That Kill Startups (2026)",
   "slug": "common-software-development-mistakes-businesses-make-2026-guide",
-  "excerpt": "Complete guide to common software development mistakes including startup software problems, project failures, weak scalability, UX issues, and how businesses can build better software systems.",
-  "metaDescription": "Complete guide to common software development mistakes including startup software problems, project failures, weak scalability, UX issues, and how businesses can build better software systems.",
+  "excerpt": "Most startups waste $20,000+ on avoidable software mistakes. Here are 7 that kill products before launch — and exactly how to avoid each one.",
+  "metaDescription": "Most startups waste $20,000+ on avoidable software mistakes. Here are 7 that kill products before launch — and exactly how to avoid each one.",
   "coverImage": "/images/blog-covers/common-software-development-mistakes-businesses-make-2026-gu-ee006a50.webp",
   "coverImageAlt": "Common Software Development Mistakes Businesses Make (2026 Guide) by AbuQitmirLabs",
   "category": "Software",

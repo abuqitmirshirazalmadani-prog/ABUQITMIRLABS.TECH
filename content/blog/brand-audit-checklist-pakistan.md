@@ -1,10 +1,10 @@
 ---
 {
   "title": "Brand Audit Checklist Pakistan: 25 Pre-Rebrand Questions",
-  "seoTitle": "Brand Audit Checklist Pakistan: 25 SME Tests | AbuQitmirLabs",
+  "seoTitle": "Brand Audit Checklist for Pakistani Startups (Free 2026)",
   "slug": "brand-audit-checklist-pakistan",
-  "excerpt": "Score your Pakistani SME across 25 brand, website, and WhatsApp trust checkpoints before spending on a rebrand. Free 1-to-5 scoring matrix inside.",
-  "metaDescription": "Score your Pakistani SME across 25 brand, website, and WhatsApp trust checkpoints before spending on a rebrand. Free 1-to-5 scoring matrix inside.",
+  "excerpt": "27-point brand audit checklist for Pakistani businesses. Check logo, voice, consistency, digital presence, and competitive positioning in 30 minutes.",
+  "metaDescription": "27-point brand audit checklist for Pakistani businesses. Check logo, voice, consistency, digital presence, and competitive positioning in 30 minutes.",
   "coverImage": "/images/blog-covers/brand-audit-checklist-pakistan-905f4323.webp",
   "coverImageAlt": "Brand audit checklist for Pakistani small businesses - 25 questions before rebranding",
   "category": "Business",

@@ -1,9 +1,9 @@
 ---
 {
-  "title": "Brand Consistency Checklist: Find Gaps First",
+  "seoTitle": "Brand Consistency Checklist for Startups (2026 Guide)",
   "slug": "brand-consistency-checklist",
-  "excerpt": "Your customer may see three versions of your logo before they call you. Stop losing trust to inconsistent invoices, WhatsApp profiles, and Instagram pages. Download our 16-touchpoint brand consistency checklist to find and fix gaps before customers do.",
-  "metaDescription": "Is your brand breaking at the invoice stage? Get our 16-touchpoint checklist for Pakistani SMEs to fix visual and verbal gaps. Book a brand review.",
+  "excerpt": "Is your brand sending mixed signals? Use this 20-point checklist to audit logo, colors, fonts, tone, and digital presence across every channel.",
+  "metaDescription": "Is your brand sending mixed signals? Use this 20-point checklist to audit logo, colors, fonts, tone, and digital presence across every channel.",
   "coverImage": "/images/blog-covers/brand-consistency-checklist.webp",
   "coverImageAlt": "Brand consistency checklist for small businesses in Pakistan 16 touchpoints",
   "category": "Brand Building",

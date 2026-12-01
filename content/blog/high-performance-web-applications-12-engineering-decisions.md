@@ -1,10 +1,10 @@
 ---
 {
   "title": "High-Performance Web Apps: 12 Engineering Decisions",
-  "seoTitle": "High-Performance Web Apps: 12 Engineering Rules | AbuQitmirLabs",
+  "seoTitle": "12 Engineering Decisions That Make Web Apps Fast (2026)",
   "slug": "high-performance-web-applications-12-engineering-decisions",
-  "excerpt": "A 100ms delay cuts conversions by 7%. Learn the 12 architecture decisions for sub-second LCP, edge caching, and database scaling. Full guide inside.",
-  "metaDescription": "A 100ms delay cuts conversions by 7%. Learn the 12 architecture decisions for sub-second LCP, edge caching, and database scaling. Full guide inside.",
+  "excerpt": "The 12 architecture choices that separate slow web apps from sub-second ones. Real decisions from production Next.js projects at AbuQitmirLabs.",
+  "metaDescription": "The 12 architecture choices that separate slow web apps from sub-second ones. Real decisions from production Next.js projects at AbuQitmirLabs.",
   "coverImage": "/images/blog-covers/high-performance-web-applications-12-engineering-decisions-7f75ceb8.webp",
   "coverImageAlt": "High-performance web applications guide by AbuQitmirLabs featuring 12 engineering decisions, with a laptop showing a 99/100 performance score and Core Web Vitals metrics, highlighting faster load times, higher conversions, better user experience, scalable architecture, rendering strategy, edge computing, database optimization, caching, and monitoring.",
   "category": "Development",
