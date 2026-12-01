@@ -118,18 +118,19 @@ const getVibrantPhotoFallback = (category?: string, slug?: string) => {
 };
 
 const formatCoverImage = (url?: string, width = 800, slug?: string, category?: string) => {
+    const fallback = getVibrantPhotoFallback(category, slug);
     const resolved = resolveOptimizedCoverImage(url, slug);
-    if (!resolved || typeof resolved !== 'string' || resolved.trim() === '' || resolved.includes('logo.png') || resolved.startsWith('data:image/svg+xml')) {
-        return getVibrantPhotoFallback(category, slug);
+    if (!resolved || typeof resolved !== 'string' || resolved.trim() === '' || resolved.includes('logo.png') || resolved.startsWith('data:image/svg+xml') || resolved.startsWith('/images/')) {
+        return fallback;
     }
     const cleanUrl = resolved.trim();
-    if (cleanUrl.startsWith('https://www.abuqitmirlabs.tech/')) {
-        return cleanUrl.replace('https://www.abuqitmirlabs.tech', '');
-    }
-    if (cleanUrl.includes('unsplash.com')) {
+    if (cleanUrl.includes('unsplash.com') || cleanUrl.includes('images.unsplash.com')) {
         return `${cleanUrl.split('&')[0]}&w=${width}&fm=webp&q=80`;
     }
-    return cleanUrl;
+    if (cleanUrl.startsWith('https://')) {
+        return cleanUrl;
+    }
+    return fallback;
 };
 
 const KNOWN_CANONICAL_SLUG_MAP: Record<string, string> = BLOG_SLUG_REDIRECTS;
