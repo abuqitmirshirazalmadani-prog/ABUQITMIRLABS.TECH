@@ -829,6 +829,26 @@
       "source": "/graphics-design",
       "destination": "/graphic-design",
       "permanent": true
+    },
+    {
+      "source": "/blog/ai-integration-with-legacy-systems",
+      "destination": "/blog/ai-integration-with-legacy-systems-the-complete-2026-guide",
+      "permanent": true
+    },
+    {
+      "source": "/ai-integration-with-legacy-systems",
+      "destination": "/blog/ai-integration-with-legacy-systems-the-complete-2026-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-integration-pakistan-sme-existing-software",
+      "destination": "/blog/ai-integration-with-legacy-systems-the-complete-2026-guide",
+      "permanent": true
+    },
+    {
+      "source": "/ai-integration-pakistan-sme-existing-software",
+      "destination": "/blog/ai-integration-with-legacy-systems-the-complete-2026-guide",
+      "permanent": true
     }
   ]
 }
