@@ -118,18 +118,21 @@ const getVibrantPhotoFallback = (category?: string, slug?: string) => {
 };
 
 const formatCoverImage = (url?: string, width = 800, slug?: string, category?: string) => {
+    if (url && typeof url === 'string' && url.trim() !== '' && !url.includes('logo.png') && !url.startsWith('data:image/svg+xml')) {
+        const cleanUrl = url.trim();
+        if (cleanUrl.startsWith('https://www.abuqitmirlabs.tech/')) {
+            return cleanUrl.replace('https://www.abuqitmirlabs.tech', '');
+        }
+        if (cleanUrl.includes('unsplash.com') || cleanUrl.includes('images.unsplash.com')) {
+            return `${cleanUrl.split('&')[0]}&w=${width}&fm=webp&q=80`;
+        }
+        return cleanUrl;
+    }
     const resolved = resolveOptimizedCoverImage(url, slug);
-    if (!resolved || typeof resolved !== 'string' || resolved.trim() === '' || resolved.includes('logo.png') || resolved.startsWith('data:image/svg+xml')) {
-        return getVibrantPhotoFallback(category, slug);
+    if (resolved && typeof resolved === 'string' && resolved.trim() !== '' && !resolved.includes('logo.png')) {
+        return resolved;
     }
-    const cleanUrl = resolved.trim();
-    if (cleanUrl.startsWith('https://www.abuqitmirlabs.tech/')) {
-        return cleanUrl.replace('https://www.abuqitmirlabs.tech', '');
-    }
-    if (cleanUrl.includes('unsplash.com') || cleanUrl.includes('images.unsplash.com')) {
-        return `${cleanUrl.split('&')[0]}&w=${width}&fm=webp&q=80`;
-    }
-    return cleanUrl;
+    return getVibrantPhotoFallback(category, slug);
 };
 
 const KNOWN_CANONICAL_SLUG_MAP: Record<string, string> = BLOG_SLUG_REDIRECTS;
