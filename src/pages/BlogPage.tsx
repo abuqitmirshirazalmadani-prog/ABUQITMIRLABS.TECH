@@ -232,16 +232,14 @@ const BlogPage = () => {
                             : (data.content || '');
                         const bestTitle = (isFreshCmsEdit ? data.title : staticMatch?.title || data.title) || 'Untitled Article';
 
-                        const staticCover =
-                            staticMatch?.coverImage && !staticMatch.coverImage.includes('logo.png')
-                                ? staticMatch.coverImage
-                                : undefined;
-                        const resolvedCover = resolveOptimizedCoverImage(
-                            isFreshCmsEdit
-                                ? (data.coverImage || staticCover)
-                                : (staticCover || data.coverImage || data.featuredImage || data.imageUrl || data.image),
-                            cleanSlug
-                        );
+                        const definitiveCover = staticMatch?.coverImage
+                            ? resolveOptimizedCoverImage(staticMatch.coverImage, cleanSlug)
+                            : resolveOptimizedCoverImage(
+                                isFreshCmsEdit
+                                    ? (data.coverImage || staticMatch?.coverImage)
+                                    : (data.coverImage || data.featuredImage || data.imageUrl || data.image),
+                                cleanSlug
+                              );
 
                         return {
                             id: doc.id,
@@ -249,7 +247,7 @@ const BlogPage = () => {
                             title: bestTitle,
                             excerpt: (isFreshCmsEdit ? excerpt : staticMatch?.excerpt) || excerpt,
                             content: bestContent,
-                            coverImage: resolvedCover || staticCover || data.coverImage || data.featuredImage || data.imageUrl || data.image || 'https://www.abuqitmirlabs.tech/logo.png',
+                            coverImage: definitiveCover || 'https://www.abuqitmirlabs.tech/logo.png',
                             coverImageAlt: (isFreshCmsEdit ? data.coverImageAlt : staticMatch?.coverImageAlt) || data.coverImageAlt || `${bestTitle} | AbuQitmirLabs`,
                             category: (isFreshCmsEdit ? data.category : staticMatch?.category) || data.category || 'AI',
                             createdAt: staticMatch?.createdAt || data.createdAt || data.date || new Date().toISOString(),
@@ -286,12 +284,10 @@ const BlogPage = () => {
                         if (!seenSlugs.has(normSlug) && (!normTitle || !seenTitles.has(normTitle))) {
                             seenSlugs.add(normSlug);
                             if (normTitle) seenTitles.add(normTitle);
-                            const fetchedMatch = fetchedBySlug.get(normSlug);
-                            const candidateCover =
-                                p.coverImage && !p.coverImage.includes('logo.png')
-                                    ? p.coverImage
-                                    : fetchedMatch?.coverImage || p.coverImage;
-                            const finalCover = resolveOptimizedCoverImage(candidateCover, canonSlug) || candidateCover;
+                            const staticMatchPost = staticInitialPosts.find(sp => sp.slug === canonSlug);
+                            const finalCover = staticMatchPost?.coverImage
+                                ? resolveOptimizedCoverImage(staticMatchPost.coverImage, canonSlug)
+                                : resolveOptimizedCoverImage(p.coverImage, canonSlug) || p.coverImage;
                             combined.push({ ...p, slug: canonSlug, coverImage: finalCover });
                         }
                     }
