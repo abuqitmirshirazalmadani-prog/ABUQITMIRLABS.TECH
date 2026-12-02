@@ -5,6 +5,7 @@
  */
 
 export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "https://i.postimg.cc/zBSBr4nC/SME-ERP-Pakistan-One-System-Greater-Growth.png": "/images/blog-covers/sme-erp-software-pakistan-zbsbr4nc.webp",
   "https://i.postimg.cc/hjLzDQHK/abuqitmir222.png": "/images/blog-covers/author-abuqitmir-shiraz-d52b64bc.webp",
   "https://i.postimg.cc/9Q2XXHMf/SEO-Thought-Leadership.jpg": "/images/blog-covers/seo-content-vs-thought-leadership-a066fe07.webp",
   "https://i.postimg.cc/FFjdpXPB/Abu-Qitmir-Labs-Design-Brief-Blueprint.png": "/images/blog-covers/how-to-brief-graphic-designer-88ed316b.webp",
@@ -38,6 +39,7 @@ export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
 };
 
 export const SLUG_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "sme-erp-software-pakistan": "/images/blog-covers/sme-erp-software-pakistan-zbsbr4nc.webp",
   "ai-integration-pakistan-sme-existing-software": "/images/blog-covers/ai-integration-pakistan-sme-existing-software.webp",
   "ai-coding-agents-secure-agentic-software-development": "/images/blog-covers/ai-coding-agents-secure-agentic-software-development.webp",
   "whatsapp-business-branding-pakistan": "/images/blog-covers/whatsapp-business-branding-pakistan.webp",
@@ -234,6 +236,7 @@ export const SLUG_TO_LOCAL_COVER_MAP: Record<string, string> = {
 };
 
 export const SLUG_TO_REMOTE_COVER_MAP: Record<string, string> = {
+  "sme-erp-software-pakistan": "https://i.postimg.cc/zBSBr4nC/SME-ERP-Pakistan-One-System-Greater-Growth.png",
   "ai-coding-agents-secure-agentic-software-development": "https://i.postimg.cc/nc6WzMjj/AI-Coding-Agents-and-Secure-Agentic-Software-Development.jpg",
   "whatsapp-business-branding-pakistan": "https://i.postimg.cc/FFYJByXS/Brand-Your-Whats-App-Business-in-Pakistan.jpg",
   "fix-url-fragmentation-in-headless-spas-abuqitmirlabs": "https://i.postimg.cc/0j4Xt7GP/Fix-URL-Fragmentation-in-Headless-SPAs.jpg",
