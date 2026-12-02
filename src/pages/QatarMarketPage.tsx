@@ -79,13 +79,13 @@ const QatarMarketPage: React.FC = () => {
         <meta property="og:description" content="Premier AI consulting in Qatar & AI agency Doha. We engineer conversational chatbots, custom web development & mobile apps for QNV 2030." />
         <meta property="og:url" content="https://www.abuqitmirlabs.tech/qatar-market" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta property="og:image" content="https://i.postimg.cc/7LDdqC1V/Qatar-Market.png" />
 
         {/* Twitter Tags */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="AI Consulting Qatar & AI Agency Doha | AbuQitmirLabs" />
         <meta name="twitter:description" content="Premier AI consulting in Qatar & AI agency Doha. We engineer conversational chatbots, custom web development & mobile apps for QNV 2030." />
-        <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta name="twitter:image" content="https://i.postimg.cc/7LDdqC1V/Qatar-Market.png" />
         
         {/* Schema Markup */}
         <script 
@@ -188,9 +188,9 @@ const QatarMarketPage: React.FC = () => {
               transition={{ delay: 0.15 }}
               className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.95] text-white uppercase mb-8 animate-enter-delay-1"
             >
-              AI Consulting Qatar &amp; AI Agency Doha | <br />
+              AI Consulting and AI Agency in Doha <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#f43f5e] via-[#fb7185] to-[#fecdd3]">
-                Custom Web &amp; Mobile App Development
+                Custom Web &amp; Mobile App Development in Qatar
               </span>
             </motion.h1>
 

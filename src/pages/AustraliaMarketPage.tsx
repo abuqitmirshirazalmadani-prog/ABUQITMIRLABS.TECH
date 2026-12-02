@@ -68,13 +68,13 @@ const AustraliaMarketPage = () => {
         <meta property="og:description" content="Australia-focused software development — APP-compliant apps, high-speed web, mobile apps, and AI agents. Built for Australian businesses with AEST-aligned delivery. Start your audit today." />
         <meta property="og:url" content="https://www.abuqitmirlabs.tech/australia-market" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta property="og:image" content="https://i.postimg.cc/T1GJDmwF/Australia-Market.png" />
 
         {/* Twitter Tags */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Software Development for Australia | AbuQitmirLabs" />
         <meta name="twitter:description" content="Australia-focused software development — APP-compliant apps, high-speed web, mobile apps, and AI agents. Built for Australian businesses with AEST-aligned delivery. Start your audit today." />
-        <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta name="twitter:image" content="https://i.postimg.cc/T1GJDmwF/Australia-Market.png" />
         
         {/* Schema Markup */}
         <script 

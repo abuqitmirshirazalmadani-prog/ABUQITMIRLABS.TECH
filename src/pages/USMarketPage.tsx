@@ -80,13 +80,13 @@ const USMarketPage = () => {
         <meta property="og:description" content="US-focused software development for startups — mobile apps, AI agents, and local SEO. CCPA & HIPAA compliant, built at startup speed. Scale your US presence with offshore expertise." />
         <meta property="og:url" content="https://www.abuqitmirlabs.tech/us-market" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta property="og:image" content="https://i.postimg.cc/4yBN1kJS/US-Market.jpg" />
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Software Development for US Startups | AbuQitmirLabs" />
         <meta name="twitter:description" content="US-focused software development for startups — mobile apps, AI agents, and local SEO. CCPA & HIPAA compliant, built at startup speed. Scale your US presence with offshore expertise." />
-        <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta name="twitter:image" content="https://i.postimg.cc/4yBN1kJS/US-Market.jpg" />
         
         {/* Schema Markup */}
         <script 
@@ -170,7 +170,7 @@ const USMarketPage = () => {
               className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.9] text-white uppercase mb-12 animate-enter animate-enter-delay-1"
             >
               Software Development <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff5b36] to-[#ff9d85]">for US Startups | OffShore</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff5b36] to-[#ff9d85]">for US Startups & Enterprises</span>
             </motion.h1>
 
             <motion.p 

@@ -69,13 +69,13 @@ const UKMarketPage = () => {
         <meta property="og:description" content="UK-focused software development and local SEO for British businesses and London startups. GDPR-compliant Jamstack web apps, mobile apps, and AI agents with GMT overlap." />
         <meta property="og:url" content="https://www.abuqitmirlabs.tech/uk-market" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta property="og:image" content="https://i.postimg.cc/YC3KGfSS/UK-Market.png" />
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="UK Software Development &amp; Local SEO | AbuQitmirLabs" />
         <meta name="twitter:description" content="UK-focused software development and local SEO for British businesses and London startups. GDPR-compliant Jamstack web apps, mobile apps, and AI agents with GMT overlap." />
-        <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta name="twitter:image" content="https://i.postimg.cc/YC3KGfSS/UK-Market.png" />
         
         {/* Schema Markup */}
         <script 

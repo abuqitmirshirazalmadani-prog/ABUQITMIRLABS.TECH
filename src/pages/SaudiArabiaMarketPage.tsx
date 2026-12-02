@@ -74,13 +74,13 @@ const SaudiArabiaMarketPage: React.FC = () => {
         <meta property="og:description" content="Custom software, AI agents & local SEO for Saudi businesses. PDPL-compliant, Arabic-first, Riyadh & Jeddah coverage. Book a consultation." />
         <meta property="og:url" content="https://www.abuqitmirlabs.tech/saudi-arabia-market" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta property="og:image" content="https://i.postimg.cc/v83QkyyD/Saudi-Arabia-Market.png" />
 
         {/* Twitter Tags */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Software Development Saudi Arabia | AbuQitmirLabs" />
         <meta name="twitter:description" content="Custom software, AI agents & local SEO for Saudi businesses. PDPL-compliant, Arabic-first, Riyadh & Jeddah coverage. Book a consultation." />
-        <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta name="twitter:image" content="https://i.postimg.cc/v83QkyyD/Saudi-Arabia-Market.png" />
         
         {/* Schema Markup */}
         <script 
@@ -183,7 +183,7 @@ const SaudiArabiaMarketPage: React.FC = () => {
               className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.9] text-white uppercase mb-8 animate-enter-delay-1"
             >
               Software Development <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#10b981] via-[#34d399] to-[#a7f3d0]">for Saudi Arabia | PDPL Ready</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#10b981] via-[#34d399] to-[#a7f3d0]">for Saudi Arabia & PDPL Compliant Solutions</span>
             </motion.h1>
 
             {/* Quick Takeaways Box */}

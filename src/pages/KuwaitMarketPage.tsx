@@ -72,13 +72,13 @@ const KuwaitMarketPage: React.FC = () => {
         <meta property="og:description" content="Bilingual Arabic/English SEO, custom software & AI agents for Kuwait businesses. CITRA-compliant, Salmiya & Kuwait City coverage. Get a quote." />
         <meta property="og:url" content="https://www.abuqitmirlabs.tech/kuwait-market" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta property="og:image" content="https://i.postimg.cc/6Q9jDktX/Kuwait-Market.png" />
 
         {/* Twitter Tags */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Software Development Kuwait | AbuQitmirLabs" />
         <meta name="twitter:description" content="Bilingual Arabic/English SEO, custom software & AI agents for Kuwait businesses. CITRA-compliant, Salmiya & Kuwait City coverage. Get a quote." />
-        <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta name="twitter:image" content="https://i.postimg.cc/6Q9jDktX/Kuwait-Market.png" />
         
         {/* Schema Markup */}
         <script 

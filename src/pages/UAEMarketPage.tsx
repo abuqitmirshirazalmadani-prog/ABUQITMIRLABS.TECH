@@ -71,13 +71,13 @@ const UAEMarketPage: React.FC = () => {
         <meta property="og:description" content="Custom software, AI agents & local SEO for UAE businesses. Arabic-first, NESA-compliant, Dubai & Abu Dhabi coverage. Get a free consultation." />
         <meta property="og:url" content="https://www.abuqitmirlabs.tech/uae-market" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta property="og:image" content="https://i.postimg.cc/YCgBrK52/UAE-Market.png" />
 
         {/* Twitter Tags */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Software Development UAE | AbuQitmirLabs" />
         <meta name="twitter:description" content="Custom software, AI agents & local SEO for UAE businesses. Arabic-first, NESA-compliant, Dubai & Abu Dhabi coverage. Get a free consultation." />
-        <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta name="twitter:image" content="https://i.postimg.cc/YCgBrK52/UAE-Market.png" />
         
         {/* Schema Markup */}
         <script 
@@ -180,7 +180,7 @@ const UAEMarketPage: React.FC = () => {
               className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.9] text-white uppercase mb-8 animate-enter animate-enter-delay-1"
             >
               Software Development <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#38bdf8] via-[#60a5fa] to-[#93c5fd]">for UAE | Arabic-First Apps</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#38bdf8] via-[#60a5fa] to-[#93c5fd]">for UAE Businesses & Arabic-First Apps</span>
             </motion.h1>
 
             {/* Quick Takeaways Box */}

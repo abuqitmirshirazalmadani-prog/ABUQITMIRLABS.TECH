@@ -124,13 +124,13 @@ const PakistanMarketPage = () => {
         <meta property="og:description" content="Karachi-based engineering studio delivering custom software, mobile apps, local SEO, and AI agents for Pakistani enterprises and SMEs. Transparent PKR pricing & local payment gateway expertise." />
         <meta property="og:url" content="https://www.abuqitmirlabs.tech/pakistan-market" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta property="og:image" content="https://i.postimg.cc/YC8ZqrXh/Pakistan-Market.png" />
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Software Development &amp; Local SEO Agency in | AbuQitmirLabs" />
+        <meta name="twitter:title" content="Software Development &amp; Local SEO Agency in Pakistan | AbuQitmirLabs" />
         <meta name="twitter:description" content="Karachi-based engineering studio delivering custom software, mobile apps, local SEO, and AI agents for Pakistani enterprises and SMEs. Transparent PKR pricing & local payment gateway expertise." />
-        <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta name="twitter:image" content="https://i.postimg.cc/YC8ZqrXh/Pakistan-Market.png" />
         
         {/* Schema Markup */}
         <script 

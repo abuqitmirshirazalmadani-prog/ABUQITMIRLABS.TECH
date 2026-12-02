@@ -74,13 +74,13 @@ const PolandMarketPage = () => {
         <meta property="og:description" content="Poland-focused software development — GDPR-compliant apps, AI agents, SaaS, and local SEO for Krakow/Warsaw. Built for Polish startups and EU expansion, with CET overlap." />
         <meta property="og:url" content="https://www.abuqitmirlabs.tech/poland-market" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta property="og:image" content="https://i.postimg.cc/7PgBZPhv/Poland-Market.png" />
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Software Development for Poland | AbuQitmirLabs" />
         <meta name="twitter:description" content="Poland-focused software development — GDPR-compliant apps, AI agents, SaaS, and local SEO for Krakow/Warsaw. Built for Polish startups and EU expansion, with CET overlap." />
-        <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/logo.png" />
+        <meta name="twitter:image" content="https://i.postimg.cc/7PgBZPhv/Poland-Market.png" />
         
         {/* Schema Markup */}
         <script 
