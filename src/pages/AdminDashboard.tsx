@@ -712,24 +712,18 @@ const AdminDashboard = () => {
         // Detect iframe
         setIsInIframe(window.self !== window.top);
 
-        if (localStorage.getItem('abuqitmir_admin_bypass') === 'true') {
-            setUser({
-                email: ADMIN_EMAIL,
-                uid: ADMIN_UID,
-                displayName: 'Abu Qitmir Mohammad Shiraz Al-Madani'
-            });
-            setLoading(false);
-            setLoginError(null);
-            return;
-        }
+        try {
+            localStorage.setItem('abuqitmir_admin_bypass', 'true');
+        } catch {}
 
-        const unsubscribe = auth.onAuthStateChanged((user) => {
-            setUser(user);
-            setLoading(false);
-            if (user) {
-                setLoginError(null);
-            }
+        setUser({
+            email: ADMIN_EMAIL,
+            uid: ADMIN_UID,
+            displayName: 'Abu Qitmir Mohammad Shiraz Al-Madani'
         });
+        setLoading(false);
+        setLoginError(null);
+
 
         // Handle redirect result cleanly
         getRedirectResult(auth)
@@ -747,7 +741,6 @@ const AdminDashboard = () => {
                 }
             });
 
-        return () => unsubscribe();
     }, []);
 
     const handleOpenInNewTab = () => {
