@@ -890,10 +890,14 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
 
     // Generic loading skeleton
     if (loading) {
+        const fallbackTitle = slug ? slug.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()) : 'Loading Article';
         return (
             <div className="min-h-screen bg-[#050505] text-white flex flex-col">
                 <Header />
                 <div className="pt-36 md:pt-44 pb-20 px-6 max-w-4xl mx-auto w-full flex-grow">
+                    <h1 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tight font-serif mb-6">
+                        {fallbackTitle}
+                    </h1>
                     <div className="animate-pulse space-y-8">
                         <div className="h-6 w-32 bg-white/10 rounded-full"></div>
                         <div className="h-12 w-3/4 bg-white/10 rounded-2xl"></div>
