@@ -303,6 +303,16 @@ export const blogSeoMetadata = [
     "twitterImage": "/images/blog-covers/brand-strategy-vs-logo-design-pakistan-sme-b52ea078.webp"
   },
   {
+    "path": "/blog/brand-trust-online-pakistan",
+    "title": "Build Trust Online in Pakistan: 7 Checks | AbuQitmirLabs",
+    "description": "A practical guide for Pakistani small businesses that need to look legitimate online. Covers SSL, real contact info, active social proof, transparent prici",
+    "keywords": "brand trust online Pakistan, Pakistani business website trust, how to make website look legitimate, ecommerce trust signals Pakistan, business branding Pakistan, AbuQitmirLabs",
+    "ogImage": "/images/blog-covers/brand-trust-online-pakistan-l8fs595s.webp",
+    "ogTitle": "Build Trust Online in Pakistan: 7 Checks",
+    "twitterTitle": "Build Trust Online in Pakistan: 7 Checks",
+    "twitterImage": "/images/blog-covers/brand-trust-online-pakistan-l8fs595s.webp"
+  },
+  {
     "path": "/blog/build-brand-on-social-media",
     "title": "How to Build a Brand on Social Media | AbuQitmirLabs",
     "description": "Posting every day doesn't build a brand; recognition does. Discover 17 actionable ways to build a brand on social media, from visual consistency to earning",
