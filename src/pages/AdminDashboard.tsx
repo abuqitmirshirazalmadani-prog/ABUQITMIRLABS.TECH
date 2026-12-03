@@ -17,6 +17,7 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import { Link } from 'react-router-dom';
 import { setCachedPost } from '../utils/blogCache';
+import { getStaticBlogList } from '../data/staticBlogPosts';
 import { syncPostToGitHubAndDeploy, testGitHubConnection } from '../utils/githubPublisher';
 import { autoFixArticle } from '../../lib/auto-fix-article';
 import { AdminSeoFixPage } from '../../app/admin/seo/page';
@@ -227,38 +228,55 @@ const AdminDashboard = () => {
     const fetchPosts = async () => {
         setFetchingPosts(true);
         try {
-            const querySnapshot = await getDocs(collection(db, 'posts'));
-            const p = querySnapshot.docs.map(docSnap => {
-                const rawData: any = docSnap.data();
-                const rawTitle = String(rawData.title || '').trim();
-                const restoredTitle =
-                    rawTitle.length > 0 && rawTitle.length <= 44 && !/Abu\s*Qitmir\s*Labs/i.test(rawTitle)
-                        ? `${rawTitle} | AbuQitmirLabs`
-                        : rawTitle;
-                if (restoredTitle !== rawTitle && isUserAdmin(auth.currentUser)) {
-                    updateDoc(doc(db, 'posts', docSnap.id), { title: restoredTitle }).catch(() => {});
-                }
-                return { id: docSnap.id, ...rawData, title: restoredTitle || rawData.title };
-            });
-            setPosts(p);
+            const timeoutPromise = new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 3000));
+            const querySnapshot = await Promise.race([getDocs(collection(db, 'posts')), timeoutPromise]) as any;
+            if (querySnapshot && !querySnapshot.empty) {
+                const p = querySnapshot.docs.map((docSnap: any) => {
+                    const rawData: any = docSnap.data();
+                    const rawTitle = String(rawData.title || '').trim();
+                    const restoredTitle =
+                        rawTitle.length > 0 && rawTitle.length <= 44 && !/Abu\s*Qitmir\s*Labs/i.test(rawTitle)
+                            ? `${rawTitle} | AbuQitmirLabs`
+                            : rawTitle;
+                    if (restoredTitle !== rawTitle && isUserAdmin(auth.currentUser)) {
+                        updateDoc(doc(db, 'posts', docSnap.id), { title: restoredTitle }).catch(() => {});
+                    }
+                    return { id: docSnap.id, ...rawData, title: restoredTitle || rawData.title };
+                });
+                setPosts(p);
+                return;
+            }
         } catch (error) {
-            console.error("Fetch Posts Error:", error);
+            console.warn("Fetch Posts timeout/error, using static fallback:", error);
         } finally {
             setFetchingPosts(false);
         }
+        const staticList = getStaticBlogList().map((p, i) => ({
+            id: `static-${i}`,
+            ...p,
+            published: true
+        }));
+        setPosts(staticList);
+        setFetchingPosts(false);
     };
 
     const fetchNewsItems = async () => {
         setFetchingNews(true);
         try {
-            const querySnapshot = await getDocs(collection(db, 'news_items'));
-            const n = querySnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
-            setNewsItems(n);
+            const timeoutPromise = new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 3000));
+            const querySnapshot = await Promise.race([getDocs(collection(db, 'news_items')), timeoutPromise]) as any;
+            if (querySnapshot && !querySnapshot.empty) {
+                const n = querySnapshot.docs.map((doc: any) => ({ id: doc.id, ...doc.data() }));
+                setNewsItems(n);
+                return;
+            }
         } catch (error) {
-            console.error("Fetch News Error:", error);
+            console.warn("Fetch News timeout/error, using default fallback:", error);
         } finally {
             setFetchingNews(false);
         }
+        setNewsItems(DEFAULT_NEWS_SEED);
+        setFetchingNews(false);
     };
 
     useEffect(() => {
