@@ -305,8 +305,8 @@ export const blogSeoMetadata = [
   {
     "path": "/blog/brand-trust-online-pakistan",
     "title": "Build Trust Online in Pakistan: 7 Checks | AbuQitmirLabs",
-    "description": "A practical guide for Pakistani small businesses that need to look legitimate online. Covers SSL, real contact info, active social proof, transparent prici",
-    "keywords": "brand trust online Pakistan, Pakistani business website trust, how to make website look legitimate, ecommerce trust signals Pakistan, business branding Pakistan, AbuQitmirLabs",
+    "description": "A practical guide for Pakistani small businesses that need to look legitimate online. Covers SSL, security headers, real contact info, NTN vs STRN, Raast Q",
+    "keywords": "brand trust online Pakistan, Pakistani business website trust, Raast QR trust signal Pakistan, JazzCash Easypaisa verified badge, NTN vs STRN Pakistan business, ecommerce trust signals Pakistan, business branding Pakistan, AbuQitmirLabs",
     "ogImage": "/images/blog-covers/brand-trust-online-pakistan-l8fs595s.webp",
     "ogTitle": "Build Trust Online in Pakistan: 7 Checks",
     "twitterTitle": "Build Trust Online in Pakistan: 7 Checks",
@@ -961,6 +961,16 @@ export const blogSeoMetadata = [
     "ogTitle": "Mobile App Development Before Monetization Guide 2026",
     "twitterTitle": "Mobile App Development Before Monetization Guide 2026",
     "twitterImage": "/images/blog-covers/mobile-app-development-before-monetization-guide-2026-a9494a2c.webp"
+  },
+  {
+    "path": "/blog/mobile-app-development-company-pakistan",
+    "title": "Mobile App Development Pakistan Cost | AbuQitmirLabs",
+    "description": "A practical guide for Pakistani founders comparing mobile app development teams with Western agency models. Learn what drives cost, how to assess quality, ",
+    "keywords": "mobile app development Pakistan, app development cost, Pakistan software company, Flutter, React Native, app QA, software procurement, startup MVP, Abuqitmirlabs",
+    "ogImage": "/images/blog-covers/mobile-app-development-company-pakistan.webp",
+    "ogTitle": "Mobile App Development Pakistan Cost",
+    "twitterTitle": "Mobile App Development Pakistan Cost",
+    "twitterImage": "/images/blog-covers/mobile-app-development-company-pakistan.webp"
   },
   {
     "path": "/blog/mobile-app-development-company-what-to-actually-look-for-in-2026",

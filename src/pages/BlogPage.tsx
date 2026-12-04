@@ -118,6 +118,10 @@ const getVibrantPhotoFallback = (category?: string, slug?: string) => {
 };
 
 const formatCoverImage = (url?: string, width = 800, slug?: string, category?: string) => {
+    const resolved = resolveOptimizedCoverImage(url, slug);
+    if (resolved && typeof resolved === 'string' && resolved.trim() !== '' && !resolved.includes('logo.png')) {
+        return resolved;
+    }
     if (url && typeof url === 'string' && url.trim() !== '' && !url.includes('logo.png') && !url.startsWith('data:image/svg+xml')) {
         const cleanUrl = url.trim();
         if (cleanUrl.startsWith('https://www.abuqitmirlabs.tech/')) {
@@ -127,10 +131,6 @@ const formatCoverImage = (url?: string, width = 800, slug?: string, category?: s
             return `${cleanUrl.split('&')[0]}&w=${width}&fm=webp&q=80`;
         }
         return cleanUrl;
-    }
-    const resolved = resolveOptimizedCoverImage(url, slug);
-    if (resolved && typeof resolved === 'string' && resolved.trim() !== '' && !resolved.includes('logo.png')) {
-        return resolved;
     }
     return getVibrantPhotoFallback(category, slug);
 };

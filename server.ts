@@ -1,4 +1,4 @@
-var __defProp=Object.defineProperty;var __name=(target,value)=>__defProp(target,"name",{value,configurable:true});import express from"express";import compression from"compression";import path from"path";import{fileURLToPath,pathToFileURL}from"url";import{createServer as createViteServer}from"vite";import{initializeApp}from"firebase/app";import{getFirestore,collection,getDocs,query,where}from"firebase/firestore";import fs from"fs";import{GoogleGenAI}from"@google/genai";import{generateAlgorithmicEstimate,COUNTRY_DATA}from"./src/utils/estimatorLogic.js";import{performWebsiteAudit}from"./src/utils/serverAudit.js";import{checkAnonymousRateLimit,SsrfBlockedError}from"./src/utils/ssrfGuard.js";import{generateAlgorithmicChecklist}from"./src/utils/seoChecklistGenerator.js";import{calculateScores,getReadinessLevel,getFallbackResult}from"./src/utils/aiReadinessEngine.js";import{getFallbackRecommendation}from"./src/utils/techStackEngine.js";import{normalizeDomain,calculateOverallScore,getAuthorityLevel,getPercentile,getIndustryRank,generateSummary,generateFallbackAI,generateFallbackReport}from"./src/utils/authorityAnalyzerEngine.js";import{runAutoFixAndPersistOnSave,applyOneClickFix,readFixQueue,appendWarningsToFixQueue,readSeoReportSummary}from"./lib/seo-fix-engine.ts";import{getCanonicalSlug}from"./src/data/canonicalRedirects.ts";import{verifyAdminRequest,isSafeAdminSlug}from"./lib/server-admin-auth.ts";import{invalidateSsrCache,writeBlogPostStaticHtml,renderBlogPostSsrHtml,renderBlogIndexSsrHtml,renderNewsIndexSsrHtml,renderNewsArticleSsrHtml,buildDynamicSitemapXml,replaceRootElement}from"./lib/live-ssr.ts";const __filename=fileURLToPath(import.meta.url);const __dirname=path.dirname(__filename);let firebaseConfig: any = {};try{let configPath=path.join(process.cwd(),"firebase-applet-config.json");if(!fs.existsSync(configPath)){configPath=path.join(__dirname,"firebase-applet-config.json")}if(!fs.existsSync(configPath)){configPath=path.join(__dirname,"..","firebase-applet-config.json")}if(fs.existsSync(configPath)){firebaseConfig=JSON.parse(fs.readFileSync(configPath,"utf-8"));console.log("Successfully loaded Firebase configuration in server.ts")}else{console.warn("Firebase config file not found in potential locations")}}catch(e){console.warn("Firebase config not found, sitemap will be limited:",e)}let firebaseApp=null;let db=null;if(firebaseConfig.apiKey){try{firebaseApp=initializeApp(firebaseConfig);db=getFirestore(firebaseApp,firebaseConfig.firestoreDatabaseId);console.log("Firebase initialized in server for sitemap")}catch(e){console.error("Firebase server-side init error:",e)}}async function startServer(){const app=express();const PORT=3e3;app.use((req,res,next)=>{const host=req.headers.host||"";const cleanHost=host.split(":")[0].toLowerCase();const isHttp=req.headers["x-forwarded-proto"]==="http";if(cleanHost==="abuqitmirlabs.tech"){return res.redirect(301,`https://www.abuqitmirlabs.tech${req.originalUrl}`)}if(cleanHost==="www.abuqitmirlabs.tech"&&isHttp){return res.redirect(301,`https://www.abuqitmirlabs.tech${req.originalUrl}`)}next()});app.use(compression({threshold:512,level:6}));app.use((req,res,next)=>{res.setHeader("Alt-Svc",'h3=":443"; ma=86400');res.setHeader("X-Content-Type-Options","nosniff");res.setHeader("X-Frame-Options","SAMEORIGIN");res.setHeader("Referrer-Policy","strict-origin-when-cross-origin");res.setHeader("Permissions-Policy","camera=(), microphone=(), geolocation=()");res.setHeader("Cross-Origin-Opener-Policy","same-origin-allow-popups");res.setHeader("Content-Security-Policy","default-src 'self'; script-src 'self' 'unsafe-inline' https://apis.google.com https://*.firebaseapp.com https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.youtube.com https://s.ytimg.com https://*.google.com https://*.google.com.pk; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://images.unsplash.com https://i.postimg.cc https://i.ytimg.com https://img.youtube.com https://pixeldrain.com https://tmpfiles.org https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.google.com https://*.google.com.pk https://*.googleadservices.com https://*.doubleclick.net https://googleads.g.doubleclick.net https://grainy-gradients.vercel.app https://www.facebook.com https://www.abuqitmirlabs.tech; frame-src 'self' https://*.firebaseapp.com https://accounts.google.com https://*.google.com https://content.googleapis.com https://www.youtube.com https://www.youtube-nocookie.com; media-src 'self' https://*.youtube.com; connect-src 'self' https://api.github.com https://*.github.com https://api.vercel.com https://*.vercel.com https://api.indexnow.org https://*.googleapis.com https://*.firebaseio.com https://*.firebase.com https://*.firebaseapp.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://stats.g.doubleclick.net https://*.google.com https://*.google.com.pk https://*.googleadservices.com https://connect.facebook.net https://www.facebook.com https://pixeldrain.com https://tmpfiles.org; object-src 'none'; base-uri 'self'; form-action 'self' https://mail.google.com;");next()});app.use(express.json({limit:"50mb"}));app.use(express.urlencoded({extended:true,limit:"50mb"}));app.get("/api/health",(req,res)=>{res.json({status:"ok",time:new Date().toISOString(),env:process.env.NODE_ENV,port:PORT,firebaseEnabled:!!db})});let geminiClient=null;let isGeminiConfigured=true;let lastGeminiFailure=0;const handleGeminiError=__name(err=>{const errStr=String(err?.message||err||"");if(errStr.includes("API_KEY_INVALID")||errStr.includes("API key not valid")||err?.status===400||err?.code===400){isGeminiConfigured=false;lastGeminiFailure=Date.now();console.log("[Gemini SDK] API key is currently unconfigured or invalid; seamlessly falling back to high-precision algorithmic engines.")}},"handleGeminiError");const getGeminiClient=__name(()=>{const key=process.env.GEMINI_API_KEY;if(!key||key==="MY_GEMINI_API_KEY"||key.trim()===""){return null}if(!isGeminiConfigured&&Date.now()-lastGeminiFailure<3e5){return null}if(!geminiClient){try{geminiClient=new GoogleGenAI({apiKey:key,httpOptions:{headers:{"User-Agent":"aistudio-build"}}})}catch{return null}}return geminiClient},"getGeminiClient");app.post("/api/estimate",async(req,res)=>{try{const{idea,country="PK",projectType="auto",budget="not specified"}=req.body;if(!idea||typeof idea!=="string"||!idea.trim()){return res.status(400).json({error:"Please provide a valid project idea to generate an estimate."})}const countryMeta=COUNTRY_DATA[country]||COUNTRY_DATA["PK"];const algorithmicBaseline=generateAlgorithmicEstimate(idea,country,projectType,budget);const ai=getGeminiClient();if(ai){try{const prompt=`
+var __defProp=Object.defineProperty;var __name=(target,value)=>__defProp(target,"name",{value,configurable:true});import express from"express";import http from"http";import compression from"compression";import path from"path";import{fileURLToPath,pathToFileURL}from"url";import{createServer as createViteServer}from"vite";import{initializeApp}from"firebase/app";import{getFirestore,collection,getDocs,query,where}from"firebase/firestore";import fs from"fs";import{GoogleGenAI}from"@google/genai";import{generateAlgorithmicEstimate,COUNTRY_DATA}from"./src/utils/estimatorLogic.js";import{performWebsiteAudit}from"./src/utils/serverAudit.js";import{checkAnonymousRateLimit,SsrfBlockedError}from"./src/utils/ssrfGuard.js";import{generateAlgorithmicChecklist}from"./src/utils/seoChecklistGenerator.js";import{calculateScores,getReadinessLevel,getFallbackResult}from"./src/utils/aiReadinessEngine.js";import{getFallbackRecommendation}from"./src/utils/techStackEngine.js";import{normalizeDomain,calculateOverallScore,getAuthorityLevel,getPercentile,getIndustryRank,generateSummary,generateFallbackAI,generateFallbackReport}from"./src/utils/authorityAnalyzerEngine.js";import{runAutoFixAndPersistOnSave,applyOneClickFix,readFixQueue,appendWarningsToFixQueue,readSeoReportSummary}from"./lib/seo-fix-engine.ts";import{getCanonicalSlug}from"./src/data/canonicalRedirects.ts";import{verifyAdminRequest,isSafeAdminSlug}from"./lib/server-admin-auth.ts";import{invalidateSsrCache,writeBlogPostStaticHtml,renderBlogPostSsrHtml,renderBlogIndexSsrHtml,renderNewsIndexSsrHtml,renderNewsArticleSsrHtml,buildDynamicSitemapXml,replaceRootElement}from"./lib/live-ssr.ts";const __filename=fileURLToPath(import.meta.url);const __dirname=path.dirname(__filename);let firebaseConfig: any = {};try{let configPath=path.join(process.cwd(),"firebase-applet-config.json");if(!fs.existsSync(configPath)){configPath=path.join(__dirname,"firebase-applet-config.json")}if(!fs.existsSync(configPath)){configPath=path.join(__dirname,"..","firebase-applet-config.json")}if(fs.existsSync(configPath)){firebaseConfig=JSON.parse(fs.readFileSync(configPath,"utf-8"));console.log("Successfully loaded Firebase configuration in server.ts")}else{console.warn("Firebase config file not found in potential locations")}}catch(e){console.warn("Firebase config not found, sitemap will be limited:",e)}let firebaseApp=null;let db=null;if(firebaseConfig.apiKey){try{firebaseApp=initializeApp(firebaseConfig);db=getFirestore(firebaseApp,firebaseConfig.firestoreDatabaseId);console.log("Firebase initialized in server for sitemap")}catch(e){console.error("Firebase server-side init error:",e)}}async function startServer(){const app=express();const PORT=3e3;app.use((req,res,next)=>{const host=req.headers.host||"";const cleanHost=host.split(":")[0].toLowerCase();const isHttp=req.headers["x-forwarded-proto"]==="http";if(cleanHost==="abuqitmirlabs.tech"){return res.redirect(301,`https://www.abuqitmirlabs.tech${req.originalUrl}`)}if(cleanHost==="www.abuqitmirlabs.tech"&&isHttp){return res.redirect(301,`https://www.abuqitmirlabs.tech${req.originalUrl}`)}next()});app.use(compression({threshold:512,level:6}));app.use((req,res,next)=>{res.setHeader("Alt-Svc",'h3=":443"; ma=86400');res.setHeader("X-Content-Type-Options","nosniff");res.setHeader("X-Frame-Options","SAMEORIGIN");res.setHeader("Referrer-Policy","strict-origin-when-cross-origin");res.setHeader("Permissions-Policy","camera=(), microphone=(), geolocation=()");res.setHeader("Cross-Origin-Opener-Policy","same-origin-allow-popups");res.setHeader("Content-Security-Policy","default-src 'self'; script-src 'self' 'unsafe-inline' https://apis.google.com https://*.firebaseapp.com https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.youtube.com https://s.ytimg.com https://*.google.com https://*.google.com.pk; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://images.unsplash.com https://i.postimg.cc https://i.ytimg.com https://img.youtube.com https://pixeldrain.com https://tmpfiles.org https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.google.com https://*.google.com.pk https://*.googleadservices.com https://*.doubleclick.net https://googleads.g.doubleclick.net https://grainy-gradients.vercel.app https://www.facebook.com https://www.abuqitmirlabs.tech; frame-src 'self' https://*.firebaseapp.com https://accounts.google.com https://*.google.com https://content.googleapis.com https://www.youtube.com https://www.youtube-nocookie.com; media-src 'self' https://*.youtube.com; connect-src 'self' https://api.github.com https://*.github.com https://api.vercel.com https://*.vercel.com https://api.indexnow.org https://*.googleapis.com https://*.firebaseio.com https://*.firebase.com https://*.firebaseapp.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://stats.g.doubleclick.net https://*.google.com https://*.google.com.pk https://*.googleadservices.com https://connect.facebook.net https://www.facebook.com https://pixeldrain.com https://tmpfiles.org; object-src 'none'; base-uri 'self'; form-action 'self' https://mail.google.com;");next()});app.use(express.json({limit:"50mb"}));app.use(express.urlencoded({extended:true,limit:"50mb"}));app.get("/api/health",(req,res)=>{res.json({status:"ok",time:new Date().toISOString(),env:process.env.NODE_ENV,port:PORT,firebaseEnabled:!!db})});let geminiClient=null;let isGeminiConfigured=true;let lastGeminiFailure=0;const handleGeminiError=__name(err=>{const errStr=String(err?.message||err||"");if(errStr.includes("API_KEY_INVALID")||errStr.includes("API key not valid")||err?.status===400||err?.code===400){isGeminiConfigured=false;lastGeminiFailure=Date.now();console.log("[Gemini SDK] API key is currently unconfigured or invalid; seamlessly falling back to high-precision algorithmic engines.")}},"handleGeminiError");const getGeminiClient=__name(()=>{const key=process.env.GEMINI_API_KEY;if(!key||key==="MY_GEMINI_API_KEY"||key.trim()===""){return null}if(!isGeminiConfigured&&Date.now()-lastGeminiFailure<3e5){return null}if(!geminiClient){try{geminiClient=new GoogleGenAI({apiKey:key,httpOptions:{headers:{"User-Agent":"aistudio-build"}}})}catch{return null}}return geminiClient},"getGeminiClient");app.post("/api/estimate",async(req,res)=>{try{const{idea,country="PK",projectType="auto",budget="not specified"}=req.body;if(!idea||typeof idea!=="string"||!idea.trim()){return res.status(400).json({error:"Please provide a valid project idea to generate an estimate."})}const countryMeta=COUNTRY_DATA[country]||COUNTRY_DATA["PK"];const algorithmicBaseline=generateAlgorithmicEstimate(idea,country,projectType,budget);const ai=getGeminiClient();if(ai){try{const prompt=`
 You are a senior software engineering architect and commercial cost estimator at AbuQitmirLabs (https://www.abuqitmirlabs.tech).
 
 USER REQUEST:
@@ -1219,133 +1219,40 @@ app.use((req, res, next) => {
 
 if (process.env.NODE_ENV !== "production") {
   let viteInst: any = null;
-  let viteMiddleware: any = null;
-  let vitePromise: Promise<any> | null = null;
-  const ensureVite = () => {
-    if (!vitePromise) {
-      vitePromise = createViteServer({ server: { middlewareMode: true }, appType: "spa" })
-        .then((vite) => {
-          viteInst = vite;
-          viteMiddleware = vite.middlewares;
-          return vite;
-        })
-        .catch((err) => {
-          console.error("Vite dev server init error:", err);
-        });
+  const ensureVite = async () => {
+    if (!viteInst) {
+      viteInst = await createViteServer({
+        server: { middlewareMode: true },
+        appType: "spa",
+      });
     }
-    return vitePromise;
+    return viteInst;
   };
-  app.use("/assets", express.static(path.join(distPath, "assets"), { fallthrough: true }));
+
   app.use(async (req, res, next) => {
-    const rawP = req.path;
-    if (
-      (req.method === "GET" || req.method === "HEAD") &&
-      !rawP.startsWith("/@") &&
-      !rawP.startsWith("/src/") &&
-      !rawP.startsWith("/node_modules/") &&
-      !rawP.startsWith("/api/") &&
-      !path.extname(rawP)
-    ) {
-      const cleanP = rawP.length > 1 && rawP.endsWith("/") ? rawP.slice(0, -1) : rawP || "/";
-      const devShell = fs.readFileSync(path.resolve(__dirname, "index.html"), "utf-8");
-      if (isPrivateNoIndexRoute(cleanP)) {
-        try {
-          if (!viteInst) await ensureVite();
-          let adminHtml = devShell
-            .replace(/<div id="root">[\s\S]*?<\/div>\s*(?=<script type="module" src="\/src\/main\.tsx"><\/script>)/i, '<div id="root"></div>\n    ')
-            .replace(/<link\b[^>]*rel=["']canonical["'][^>]*\/?>/gi, "")
-            .replace(/<meta\b[^>]*name=["']robots["'][^>]*\/?>/gi, "")
-            .replace("</head>", '  <meta name="robots" content="noindex, nofollow" />\n  </head>');
-          const distIdxPath = path.join(distPath, "index.html");
-          if (fs.existsSync(distIdxPath)) {
-            const distIdxRaw = fs.readFileSync(distIdxPath, "utf-8");
-            const cssMatch = distIdxRaw.match(/<link\b[^>]*rel=["']stylesheet["'][^>]*href=["'](\/assets\/[^"']+\.css)["'][^>]*>/i);
-            if (cssMatch && !adminHtml.includes(cssMatch[1])) {
-              adminHtml = adminHtml.replace("</head>", `  ${cssMatch[0]}\n  </head>`);
-            }
-          }
-          const transformed = viteInst ? await viteInst.transformIndexHtml(req.originalUrl, adminHtml) : adminHtml;
-          return res
-            .status(200)
-            .set({
-              "Content-Type": "text/html; charset=utf-8",
-              "X-Robots-Tag": "noindex, nofollow",
-              "Cache-Control": "no-store, no-cache, must-revalidate, private",
-            })
-            .send(transformed);
-        } catch {}
-      } else {
-        try {
-          if (!viteInst) await ensureVite();
-          const handledDynamic = await tryServeDynamicContentSsr({
-            cleanPath: cleanP,
-            req,
-            res,
-            shellHtml: devShell,
-            isDev: true,
-            viteInst,
-          });
-          if (handledDynamic) return;
-
-          if (viteInst && typeof viteInst.ssrLoadModule === "function") {
-            try {
-              const ssrMod = await viteInst.ssrLoadModule("/src/ssr-entry.tsx");
-              if (ssrMod && typeof ssrMod.renderFullApp === "function") {
-                const ssrResult = ssrMod.renderFullApp(cleanP);
-                const bodyHtml = String(ssrResult?.bodyHtml || ssrResult?.rawHtml || "");
-                const headTags = String(ssrResult?.headTags || "");
-                const is404 =
-                  bodyHtml.includes("HTTP 404 — Resource Not Found") ||
-                  headTags.includes("404 Page Not Found");
-                const fullHtml = injectFullAppSsrIntoShell(devShell, ssrResult);
-                const transformed = await viteInst.transformIndexHtml(req.originalUrl, fullHtml);
-                const hdrs: Record<string, string> = { "Content-Type": "text/html; charset=utf-8" };
-                if (is404) {
-                  hdrs["X-Robots-Tag"] = "noindex, follow";
-                  hdrs["Cache-Control"] = "no-store, max-age=0";
-                }
-                return res.status(is404 ? 404 : 200).set(hdrs).send(transformed);
-              }
-            } catch (liveViteSsrErr) {
-              console.warn("[Dev Live SSR] Falling back to pre-rendered snapshot if available:", (liveViteSsrErr as any)?.message || liveViteSsrErr);
-            }
-          }
-
-          const prerenderedIdx =
-            cleanP === "/" || cleanP === ""
-              ? path.join(distPath, "index.html")
-              : path.join(distPath, cleanP.replace(/^\//, ""), "index.html");
-          const pubBlogIdx = cleanP.startsWith("/blog/")
-            ? path.join(process.cwd(), "public", cleanP.replace(/^\//, ""), "index.html")
-            : "";
-          const candidateIdx = fs.existsSync(prerenderedIdx)
-            ? prerenderedIdx
-            : pubBlogIdx && fs.existsSync(pubBlogIdx)
-            ? pubBlogIdx
-            : "";
-          if (candidateIdx) {
-            let rawHtml = fs.readFileSync(candidateIdx, "utf-8");
-            if (!rawHtml.includes("HTTP 404 — Resource Not Found") && !rawHtml.includes(">Page Not Found<")) {
-              rawHtml = rawHtml.replace(/<script\b[^>]*src=["']\/assets\/[^"']+\.js["'][^>]*><\/script>/gi, "");
-              if (!rawHtml.includes('/src/main.tsx')) {
-                rawHtml = rawHtml.replace("</body>", '  <script type="module" src="/src/main.tsx"></script>\n  </body>');
-              }
-              const transformed = viteInst ? await viteInst.transformIndexHtml(req.originalUrl, rawHtml) : rawHtml;
-              return res.status(200).set({ "Content-Type": "text/html; charset=utf-8" }).send(transformed);
-            }
-          }
-        } catch (ssrDevErr) {}
+    try {
+      const vite = await ensureVite();
+      if (vite) {
+        return vite.middlewares(req, res, next);
       }
+    } catch (e) {
+      console.error("Vite middleware error:", e);
     }
-    if (!viteMiddleware) await ensureVite();
-    if (viteMiddleware) return viteMiddleware(req, res, next);
     next();
   });
-  app.listen(PORT, "0.0.0.0", () => {
+
+  const httpServer = http.createServer(app);
+
+  httpServer.on("upgrade", (req, socket, head) => {
+    if (viteInst && viteInst.ws) {
+      viteInst.ws.handleUpgrade(req, socket, head);
+    } else {
+      socket.destroy();
+    }
+  });
+
+  httpServer.listen(PORT, "0.0.0.0", () => {
     console.log(`Server running on http://localhost:${PORT}`);
-    setTimeout(() => {
-      ensureVite();
-    }, 50);
   });
 } else {
   app.use(

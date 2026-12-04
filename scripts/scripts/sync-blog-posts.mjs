@@ -42,11 +42,14 @@ for (const file of files) {
       slug: meta.slug || file.replace(/\.md$/, ''),
       title: meta.title || 'Untitled Article',
       excerpt: meta.excerpt || '',
+      metaDescription: meta.metaDescription || (meta.excerpt || '').substring(0, 155),
       category: meta.category || 'Development',
       author: meta.author || 'AbuQitmirLabs',
       tags: meta.tags || [],
       publishedAt: meta.publishedAt || meta.createdAt || new Date().toISOString().split('T')[0],
       createdAt: meta.publishedAt || meta.createdAt || new Date().toISOString().split('T')[0],
+      cmsUpdatedAt: meta.cmsUpdatedAt || meta.syncedAt || meta.publishedAt || meta.createdAt,
+      syncedAt: meta.syncedAt || meta.cmsUpdatedAt,
       coverImage: meta.coverImage || 'https://www.abuqitmirlabs.tech/logo.png',
       coverImageAlt: meta.coverImageAlt || meta.title || 'AbuQitmirLabs Article',
       content: bodyContent
@@ -72,6 +75,8 @@ export interface BlogPost {
   tags?: string[];
   publishedAt?: string;
   createdAt?: string;
+  cmsUpdatedAt?: string;
+  syncedAt?: string;
   coverImage?: string;
   coverImageAlt?: string;
   content: string;

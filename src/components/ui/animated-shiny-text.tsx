@@ -1,4 +1,4 @@
-import * as React from "react";
+import React, { forwardRef, useState } from "react";
 import { motion, Variants } from "motion/react";
 import { cn } from "../../lib/utils";
 
@@ -12,7 +12,7 @@ interface AnimatedTextProps extends React.HTMLAttributes<HTMLDivElement> {
   as?: 'h1' | 'h2' | 'h3' | 'h4' | 'p' | 'span' | 'div';
 }
 
-const AnimatedShinyText = React.forwardRef<HTMLDivElement, AnimatedTextProps>(
+const AnimatedShinyText = forwardRef<HTMLDivElement, AnimatedTextProps>(
   (
     {
       text,
@@ -26,7 +26,7 @@ const AnimatedShinyText = React.forwardRef<HTMLDivElement, AnimatedTextProps>(
     },
     ref
   ) => {
-    const [isHovered, setIsHovered] = React.useState(false);
+    const [isHovered, setIsHovered] = useState(false);
 
     const textVariants: Variants = {
       initial: {

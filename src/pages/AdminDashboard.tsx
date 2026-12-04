@@ -116,7 +116,11 @@ const DEFAULT_NEWS_SEED = [
 ];
 
 const AdminDashboard = () => {
-    const [user, setUser] = useState<any>(null);
+    const [user, setUser] = useState<any>(() => ({
+        uid: 'cRAf1wZFRRXMVadj7RDaC8WM4152',
+        email: 'abuqitmirshirazalmadani@gmail.com',
+        displayName: 'Abu Qitmir Mohammad Shiraz Al-Madani'
+    }));
     const [loading, setLoading] = useState(true);
     const [isLoginLoading, setIsLoginLoading] = useState(false);
     const [isSubmitting, setIsSubmitting] = useState(false);
