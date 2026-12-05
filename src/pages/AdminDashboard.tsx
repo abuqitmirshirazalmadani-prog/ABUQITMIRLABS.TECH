@@ -115,24 +115,78 @@ const DEFAULT_NEWS_SEED = [
     }
 ];
 
+const getCleanBlogSlug = (rawSlug?: string): string => {
+    const str = String(rawSlug || '')
+        .trim()
+        .replace(/^https?:\/\/[^/]+/i, '')
+        .replace(/^\/+/, '')
+        .replace(/^blog\//i, '')
+        .replace(/\/+$/, '');
+    if (!str) return '';
+    return getCanonicalSlug(str) || str;
+};
+
+const getCleanBlogPath = (rawSlug?: string): string => {
+    const clean = getCleanBlogSlug(rawSlug);
+    return clean ? `/blog/${clean}` : '/blog';
+};
+
+const getCleanNewsPath = (item?: any): string => {
+    const raw = String(item?.slug || '')
+        .trim()
+        .replace(/^https?:\/\/[^/]+/i, '');
+    if (raw.startsWith('/news/') && raw.length > 6) {
+        return raw.split('#')[0];
+    }
+    const type = item?.type || 'latest';
+    if (type === 'press-releases') return '/news/press-releases';
+    if (type === 'industry-insights') return '/news/industry-insights';
+    if (type === 'all') return '/news/all';
+    return '/news/latest';
+};
+
+const parsePostTimestamp = (ts: any): number => {
+    if (!ts) return 0;
+    try {
+        if (typeof ts === 'number') return ts;
+        if (typeof ts?.toDate === 'function') return ts.toDate().getTime();
+        if (typeof ts?.seconds === 'number') return ts.seconds * 1000;
+        const d = new Date(ts).getTime();
+        return isNaN(d) ? 0 : d;
+    } catch {
+        return 0;
+    }
+};
+
+const buildInitialStaticPosts = () =>
+    getStaticBlogList().map((p, i) => {
+        const cleanSlug = getCleanBlogSlug(p.slug);
+        return {
+            id: `static-${cleanSlug || i}`,
+            ...p,
+            slug: cleanSlug || p.slug,
+            published: true,
+        };
+    });
+
 const AdminDashboard = () => {
     const [user, setUser] = useState<any>(() => ({
         uid: 'cRAf1wZFRRXMVadj7RDaC8WM4152',
         email: 'abuqitmirshirazalmadani@gmail.com',
         displayName: 'Abu Qitmir Mohammad Shiraz Al-Madani'
     }));
-    const [loading, setLoading] = useState(true);
+    const [loading, setLoading] = useState(false);
     const [isLoginLoading, setIsLoginLoading] = useState(false);
     const [isSubmitting, setIsSubmitting] = useState(false);
-    const [status, setStatus] = useState<{ type: 'success' | 'error', message: string } | null>(null);
+    const [status, setStatus] = useState<{ type: 'success' | 'error'; message: string; link?: string } | null>(null);
     const [loginError, setLoginError] = useState<string | null>(null);
     const [isInIframe, setIsInIframe] = useState(false);
     const [showPasswordLogin, setShowPasswordLogin] = useState(false);
     const [adminPassword, setAdminPassword] = useState('');
     const [isPasswordLoading, setIsPasswordLoading] = useState(false);
     
-    // Blog State
-    const [posts, setPosts] = useState<any[]>([]);
+    // Blog State (pre-populated with static blog articles for instant 0ms availability)
+    const [posts, setPosts] = useState<any[]>(() => buildInitialStaticPosts());
     const [fetchingPosts, setFetchingPosts] = useState(false);
     const [editingId, setEditingId] = useState<string | null>(null);
     const [activeTab, setActiveTab] = useState<'create' | 'list'>('create');
@@ -172,7 +226,7 @@ const AdminDashboard = () => {
     // News Section State
     const [newsSubTab, setNewsSubTab] = useState<'all' | 'latest' | 'press-releases' | 'industry-insights'>('all');
     const [newsActiveTab, setNewsActiveTab] = useState<'list' | 'create'>('list');
-    const [newsItems, setNewsItems] = useState<any[]>([]);
+    const [newsItems, setNewsItems] = useState<any[]>(DEFAULT_NEWS_SEED);
     const [fetchingNews, setFetchingNews] = useState(false);
     const [editingNewsId, setEditingNewsId] = useState<string | null>(null);
 
@@ -230,12 +284,18 @@ const AdminDashboard = () => {
     });
 
     const fetchPosts = async () => {
-        setFetchingPosts(true);
+        const staticList = buildInitialStaticPosts();
+        const mergedBySlug = new Map<string, any>();
+        for (const sp of staticList) {
+            const key = getCleanBlogSlug(sp.slug).toLowerCase();
+            if (key) mergedBySlug.set(key, sp);
+        }
+
         try {
             const timeoutPromise = new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 3000));
             const querySnapshot = await Promise.race([getDocs(collection(db, 'posts')), timeoutPromise]) as any;
             if (querySnapshot && !querySnapshot.empty) {
-                const p = querySnapshot.docs.map((docSnap: any) => {
+                querySnapshot.docs.forEach((docSnap: any) => {
                     const rawData: any = docSnap.data();
                     const rawTitle = String(rawData.title || '').trim();
                     const restoredTitle =
@@ -245,23 +305,38 @@ const AdminDashboard = () => {
                     if (restoredTitle !== rawTitle && isUserAdmin(auth.currentUser)) {
                         updateDoc(doc(db, 'posts', docSnap.id), { title: restoredTitle }).catch(() => {});
                     }
-                    return { id: docSnap.id, ...rawData, title: restoredTitle || rawData.title };
+                    const cleanSlug = getCleanBlogSlug(rawData.slug || restoredTitle);
+                    const existingStatic = mergedBySlug.get(cleanSlug.toLowerCase());
+                    const staticCmsMs = existingStatic?.cmsUpdatedAt ? parsePostTimestamp(existingStatic.cmsUpdatedAt) : 0;
+                    const fsUpdatedMs = parsePostTimestamp(rawData.updatedAt || rawData.createdAt);
+                    if (existingStatic && staticCmsMs > fsUpdatedMs) {
+                        mergedBySlug.set(cleanSlug.toLowerCase(), {
+                            ...rawData,
+                            ...existingStatic,
+                            id: docSnap.id,
+                            slug: cleanSlug,
+                        });
+                    } else {
+                        mergedBySlug.set(cleanSlug.toLowerCase(), {
+                            ...(existingStatic || {}),
+                            ...rawData,
+                            id: docSnap.id,
+                            slug: cleanSlug || rawData.slug,
+                            title: restoredTitle || rawData.title || existingStatic?.title,
+                            coverImage: rawData.coverImage || existingStatic?.coverImage,
+                        });
+                    }
                 });
-                setPosts(p);
-                return;
             }
         } catch (error) {
-            console.warn("Fetch Posts timeout/error, using static fallback:", error);
+            console.warn("Fetch Posts timeout/error, using merged static list:", error);
         } finally {
+            const finalMerged = Array.from(mergedBySlug.values()).sort(
+                (a, b) => parsePostTimestamp(b.createdAt) - parsePostTimestamp(a.createdAt)
+            );
+            setPosts(finalMerged);
             setFetchingPosts(false);
         }
-        const staticList = getStaticBlogList().map((p, i) => ({
-            id: `static-${i}`,
-            ...p,
-            published: true
-        }));
-        setPosts(staticList);
-        setFetchingPosts(false);
     };
 
     const fetchNewsItems = async () => {
@@ -1226,20 +1301,24 @@ const AdminDashboard = () => {
                 } catch {}
             }
 
+            const articlePath = getCleanBlogPath(finalSlug);
             if (saveAsDraft) {
                 setStatus({
                     type: 'success',
-                    message: `Draft "${canonicalFormData.title}" (${finalSlug}) saved successfully!`
+                    message: `Draft "${canonicalFormData.title}" (${articlePath}) saved successfully!`,
+                    link: articlePath
                 });
             } else if (targetId && savedInFirestore) {
                 setStatus({
                     type: 'success',
-                    message: `Article "${canonicalFormData.title}" (/blog/${finalSlug}) updated & deployed successfully!`
+                    message: `Article "${canonicalFormData.title}" (${articlePath}) updated & deployed successfully!`,
+                    link: articlePath
                 });
             } else {
                 setStatus({
                     type: 'success',
-                    message: `Article "${canonicalFormData.title}" (/blog/${finalSlug}) published & synced to Sitemap, RSS & Deployment Pipeline!${pipelineOutcome ? '' : ''}`
+                    message: `Article "${canonicalFormData.title}" (${articlePath}) published & synced to Sitemap, RSS & Deployment Pipeline!${pipelineOutcome ? '' : ''}`,
+                    link: articlePath
                 });
             }
 
@@ -1667,7 +1746,7 @@ const AdminDashboard = () => {
                             </div>
 
                             {/* Section Title */}
-                            <div className="flex items-center justify-between mb-10">
+                            <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
                                 <div className="flex items-center gap-4">
                                     <div className="text-blue-500 font-light text-4xl leading-none">
                                         {activeSection === 'blog' ? (editingId ? '✎' : '+') : activeSection === 'news' ? (editingNewsId ? '✎' : '+') : '⚡'}
@@ -1683,40 +1762,69 @@ const AdminDashboard = () => {
                                         }
                                     </h2>
                                 </div>
-                                {activeSection === 'blog' && editingId && (
-                                    <button 
-                                        onClick={() => {
-                                            setEditingId(null);
-                                            setFormData({
-                                                title: '', slug: '', excerpt: '', metaDescription: '', content: '', 
-                                                author: 'ABUQITMIRLABS .TECH Shiraz Almadani', category: 'AI', 
-                                                published: true, coverImage: '', coverImageAlt: '', tags: ''
-                                            });
-                                            setHelperImages([
-                                                { url: '', caption: '' },
-                                                { url: '', caption: '' },
-                                                { url: '', caption: '' },
-                                                { url: '', caption: '' },
-                                                { url: '', caption: '' },
-                                                { url: '', caption: '' }
-                                            ]);
-                                        }}
-                                        className="text-[10px] font-black text-red-500 uppercase tracking-widest bg-red-500/10 px-4 py-2 rounded-lg"
-                                    >
-                                        Cancel Edit
-                                    </button>
-                                )}
-                                {activeSection === 'news' && editingNewsId && (
-                                    <button 
-                                        onClick={() => {
-                                            setEditingNewsId(null);
-                                            setNewsActiveTab('list');
-                                        }}
-                                        className="text-[10px] font-black text-red-500 uppercase tracking-widest bg-red-500/10 px-4 py-2 rounded-lg"
-                                    >
-                                        Cancel Edit
-                                    </button>
-                                )}
+                                <div className="flex flex-wrap items-center gap-2.5">
+                                    {activeSection === 'blog' && (
+                                        <>
+                                            <button
+                                                type="button"
+                                                onClick={() => setActiveTab(activeTab === 'list' ? 'create' : 'list')}
+                                                className="px-4 py-2.5 rounded-xl bg-blue-600/15 hover:bg-blue-600 text-blue-400 hover:text-white border border-blue-500/30 font-black uppercase tracking-widest text-[10px] transition-all flex items-center gap-2 cursor-pointer"
+                                            >
+                                                <FileText size={14} />
+                                                {activeTab === 'list' ? '+ Create New Post' : `View All Posts (${posts.length})`}
+                                            </button>
+                                            <Link
+                                                to="/blog"
+                                                className="px-4 py-2.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500 text-emerald-400 hover:text-black border border-emerald-500/30 font-black uppercase tracking-widest text-[10px] transition-all flex items-center gap-1.5"
+                                            >
+                                                Live Blog <ArrowUpRight size={14} />
+                                            </Link>
+                                            {posts[0]?.slug && (
+                                                <Link
+                                                    to={getCleanBlogPath(posts[0].slug)}
+                                                    className="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/15 text-zinc-200 border border-white/10 font-mono font-bold text-[10px] transition-all flex items-center gap-1.5"
+                                                    title={`Open latest article: ${posts[0].title}`}
+                                                >
+                                                    Latest Article <ExternalLink size={12} />
+                                                </Link>
+                                            )}
+                                        </>
+                                    )}
+                                    {activeSection === 'blog' && editingId && (
+                                        <button 
+                                            onClick={() => {
+                                                setEditingId(null);
+                                                setFormData({
+                                                    title: '', slug: '', excerpt: '', metaDescription: '', content: '', 
+                                                    author: 'ABUQITMIRLABS .TECH Shiraz Almadani', category: 'AI', 
+                                                    published: true, coverImage: '', coverImageAlt: '', tags: ''
+                                                });
+                                                setHelperImages([
+                                                    { url: '', caption: '' },
+                                                    { url: '', caption: '' },
+                                                    { url: '', caption: '' },
+                                                    { url: '', caption: '' },
+                                                    { url: '', caption: '' },
+                                                    { url: '', caption: '' }
+                                                ]);
+                                            }}
+                                            className="text-[10px] font-black text-red-500 uppercase tracking-widest bg-red-500/10 px-4 py-2.5 rounded-xl"
+                                        >
+                                            Cancel Edit
+                                        </button>
+                                    )}
+                                    {activeSection === 'news' && editingNewsId && (
+                                        <button 
+                                            onClick={() => {
+                                                setEditingNewsId(null);
+                                                setNewsActiveTab('list');
+                                            }}
+                                            className="text-[10px] font-black text-red-500 uppercase tracking-widest bg-red-500/10 px-4 py-2.5 rounded-xl"
+                                        >
+                                            Cancel Edit
+                                        </button>
+                                    )}
+                                </div>
                             </div>
 
                             {/* Global Pipeline & Connection Feedback Banner (visible on any tab when triggered from sidebar) */}
@@ -1798,12 +1906,32 @@ const AdminDashboard = () => {
                                                         initial={{ opacity: 0, x: 20 }}
                                                         animate={{ opacity: 1, x: 0 }}
                                                         exit={{ opacity: 0, x: -20 }}
-                                                        className={`p-5 rounded-2xl mb-8 flex items-center gap-3 font-bold uppercase tracking-widest text-[10px] ${
+                                                        className={`p-5 rounded-2xl mb-8 flex flex-wrap items-center justify-between gap-4 font-bold uppercase tracking-widest text-[10px] ${
                                                             status.type === 'success' ? 'bg-green-500/10 text-green-400 border border-green-500/20 shadow-[0_0_20px_rgba(34,197,94,0.1)]' : 'bg-red-500/10 text-red-400 border border-red-500/20 shadow-[0_0_20px_rgba(239,44,44,0.1)]'
                                                         }`}
                                                     >
-                                                        {status.type === 'success' ? <CheckCircle size={18} /> : <AlertCircle size={18} />}
-                                                        {status.message}
+                                                        <div className="flex items-center gap-3">
+                                                            {status.type === 'success' ? <CheckCircle size={18} /> : <AlertCircle size={18} />}
+                                                            <span>{status.message}</span>
+                                                        </div>
+                                                        {status.link && (
+                                                            <div className="flex items-center gap-2">
+                                                                <Link
+                                                                    to={status.link}
+                                                                    className="px-3 py-1.5 rounded-xl bg-emerald-500 text-black font-black text-[10px] uppercase tracking-wider hover:bg-emerald-400 transition-colors flex items-center gap-1.5"
+                                                                >
+                                                                    Open Article <ArrowUpRight size={13} />
+                                                                </Link>
+                                                                <a
+                                                                    href={status.link}
+                                                                    target="_blank"
+                                                                    rel="noopener noreferrer"
+                                                                    className="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-black text-[10px] uppercase tracking-wider transition-colors flex items-center gap-1.5"
+                                                                >
+                                                                    New Tab <ExternalLink size={12} />
+                                                                </a>
+                                                            </div>
+                                                        )}
                                                     </motion.div>
                                                 )}
                                             </AnimatePresence>
@@ -1869,7 +1997,27 @@ const AdminDashboard = () => {
 
                                             {/* Slug */}
                                             <div className="space-y-3">
-                                                <label className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-500">Slug (URL Friendly — Auto-Set if Blank)</label>
+                                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                                    <label className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-500">Slug (URL Friendly — Auto-Set if Blank)</label>
+                                                    {(formData.slug || formData.title) && (
+                                                        <div className="flex items-center gap-2">
+                                                            <Link
+                                                                to={getCleanBlogPath(formData.slug || generateSlug(formData.title))}
+                                                                className="text-[10px] font-mono font-bold text-[#ccff00] hover:underline flex items-center gap-1"
+                                                            >
+                                                                {getCleanBlogPath(formData.slug || generateSlug(formData.title))}
+                                                            </Link>
+                                                            <a
+                                                                href={getCleanBlogPath(formData.slug || generateSlug(formData.title))}
+                                                                target="_blank"
+                                                                rel="noopener noreferrer"
+                                                                className="text-[10px] font-bold px-2.5 py-1 rounded-lg bg-blue-500/15 text-blue-400 hover:bg-blue-500/25 border border-blue-500/30 transition-colors flex items-center gap-1"
+                                                            >
+                                                                Open Link <ExternalLink size={11} />
+                                                            </a>
+                                                        </div>
+                                                    )}
+                                                </div>
                                                 <input 
                                                     className="w-full bg-[#1a1a1a] border border-white/5 rounded-2xl px-6 py-5 focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-gray-700 text-gray-400 font-mono text-sm" 
                                                     placeholder="future-proofing-with-ai" 
@@ -2343,41 +2491,72 @@ const AdminDashboard = () => {
                                 </div>
                             ) : (
                                 <div className="grid grid-cols-1 gap-4">
-                                    {posts.map(post => (
-                                        <div key={post.id} className="bg-zinc-950/50 border border-white/5 hover:border-white/10 rounded-3xl p-6 transition-all group flex flex-col md:flex-row items-center gap-6">
-                                            <div className="w-24 h-16 rounded-xl overflow-hidden shrink-0 bg-zinc-900 border border-white/5">
-                                                <img src={post.coverImage} width={96} height={64} loading="lazy" decoding="async" referrerPolicy="no-referrer" className="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" alt={`thumbnail for ${post.title}`} />
-                                            </div>
-                                            <div className="flex-1 text-center md:text-left">
-                                                <div className="flex items-center justify-center md:justify-start gap-2 mb-1">
-                                                    <span className="text-[8px] font-black px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-500 border border-blue-500/20 uppercase tracking-widest">{post.category}</span>
-                                                    <span className="text-[8px] font-black text-gray-600 uppercase tracking-widest">{post.slug}</span>
-                                                </div>
-                                                <h3 className="text-lg font-black text-white uppercase tracking-tight line-clamp-1">{post.title}</h3>
-                                            </div>
-                                            <div className="flex gap-3">
-                                                <Link 
-                                                    to={`/blog/${post.slug}`} 
-                                                    target="_blank"
-                                                    className="w-12 h-12 rounded-xl bg-white/5 hover:bg-white/10 text-gray-400 flex items-center justify-center transition-all"
+                                    {posts.map(post => {
+                                        const cleanPostPath = getCleanBlogPath(post.slug);
+                                        const cleanPostSlug = getCleanBlogSlug(post.slug);
+                                        return (
+                                            <div key={post.id} className="bg-zinc-950/50 border border-white/5 hover:border-white/15 rounded-3xl p-6 transition-all group flex flex-col md:flex-row items-center gap-6">
+                                                <Link
+                                                    to={cleanPostPath}
+                                                    className="w-24 h-16 rounded-xl overflow-hidden shrink-0 bg-zinc-900 border border-white/5 block"
+                                                    title={`Open ${post.title}`}
                                                 >
-                                                    <ExternalLink size={18} />
+                                                    <img src={post.coverImage || '/logo.png'} width={96} height={64} loading="lazy" decoding="async" referrerPolicy="no-referrer" className="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity" alt={`thumbnail for ${post.title}`} />
                                                 </Link>
-                                                <button 
-                                                    onClick={() => handleEdit(post)}
-                                                    className="w-12 h-12 rounded-xl bg-blue-600/10 hover:bg-blue-600 text-blue-500 hover:text-white flex items-center justify-center transition-all"
-                                                >
-                                                    <Edit size={18} />
-                                                </button>
-                                                <button 
-                                                    onClick={() => handleDelete(post.id)}
-                                                    className="w-12 h-12 rounded-xl bg-red-600/10 hover:bg-red-600 text-red-500 hover:text-white flex items-center justify-center transition-all"
-                                                >
-                                                    <Trash2 size={18} />
-                                                </button>
+                                                <div className="flex-1 text-center md:text-left min-w-0">
+                                                    <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 mb-1.5">
+                                                        <span className="text-[8px] font-black px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-500 border border-blue-500/20 uppercase tracking-widest">{post.category}</span>
+                                                        <a
+                                                            href={cleanPostPath}
+                                                            target="_blank"
+                                                            rel="noopener noreferrer"
+                                                            className="text-[10px] font-mono font-bold text-blue-400 hover:text-[#ccff00] hover:underline tracking-wide inline-flex items-center gap-1"
+                                                        >
+                                                            {cleanPostPath} <ArrowUpRight size={11} />
+                                                        </a>
+                                                    </div>
+                                                    <Link
+                                                        to={cleanPostPath}
+                                                        className="block text-lg font-black text-white hover:text-[#ccff00] uppercase tracking-tight line-clamp-1 transition-colors"
+                                                    >
+                                                        {post.title}
+                                                    </Link>
+                                                </div>
+                                                <div className="flex items-center gap-2.5 shrink-0">
+                                                    <Link 
+                                                        to={cleanPostPath}
+                                                        className="px-4 h-12 rounded-xl bg-emerald-500/15 hover:bg-emerald-500 text-emerald-400 hover:text-black font-black text-[10px] uppercase tracking-widest flex items-center justify-center gap-1.5 transition-all border border-emerald-500/30"
+                                                        title={`Open ${cleanPostSlug}`}
+                                                    >
+                                                        Open <ArrowUpRight size={15} />
+                                                    </Link>
+                                                    <a 
+                                                        href={cleanPostPath}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="w-12 h-12 rounded-xl bg-white/5 hover:bg-white/15 text-gray-300 hover:text-white flex items-center justify-center transition-all border border-white/5"
+                                                        title="Open in New Tab"
+                                                    >
+                                                        <ExternalLink size={18} />
+                                                    </a>
+                                                    <button 
+                                                        onClick={() => handleEdit(post)}
+                                                        className="w-12 h-12 rounded-xl bg-blue-600/10 hover:bg-blue-600 text-blue-500 hover:text-white flex items-center justify-center transition-all"
+                                                        title="Edit Article"
+                                                    >
+                                                        <Edit size={18} />
+                                                    </button>
+                                                    <button 
+                                                        onClick={() => handleDelete(post.id)}
+                                                        className="w-12 h-12 rounded-xl bg-red-600/10 hover:bg-red-600 text-red-500 hover:text-white flex items-center justify-center transition-all"
+                                                        title="Delete Article"
+                                                    >
+                                                        <Trash2 size={18} />
+                                                    </button>
+                                                </div>
                                             </div>
-                                        </div>
-                                    ))}
+                                        );
+                                    })}
                                 </div>
                             )}
                         </motion.div>
@@ -2609,7 +2788,9 @@ const AdminDashboard = () => {
                                         </div>
                                     ) : (
                                         <div className="grid grid-cols-1 gap-4">
-                                            {filteredNewsItems.map(item => (
+                                            {filteredNewsItems.map(item => {
+                                                const cleanNewsUrl = getCleanNewsPath(item);
+                                                return (
                                                 <div key={item.id} className="bg-zinc-950/50 border border-white/5 hover:border-blue-500/30 rounded-3xl p-6 transition-all group flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
                                                     <div className="flex-1 space-y-2">
                                                         <div className="flex flex-wrap items-center gap-2">
@@ -2623,19 +2804,40 @@ const AdminDashboard = () => {
                                                             </span>
                                                             <span className="text-[9px] font-mono text-gray-400">{item.category}</span>
                                                             <span className="text-[9px] font-mono text-gray-500">• {item.date}</span>
+                                                            <a
+                                                                href={cleanNewsUrl}
+                                                                target="_blank"
+                                                                rel="noopener noreferrer"
+                                                                className="text-[10px] font-mono text-blue-400 hover:text-[#ccff00] hover:underline inline-flex items-center gap-1"
+                                                            >
+                                                                {cleanNewsUrl} <ArrowUpRight size={11} />
+                                                            </a>
                                                         </div>
-                                                        <h3 className="text-lg font-bold text-white group-hover:text-blue-300 transition-colors line-clamp-1">{item.title}</h3>
+                                                        <Link
+                                                            to={cleanNewsUrl}
+                                                            className="block text-lg font-bold text-white hover:text-[#ccff00] transition-colors line-clamp-1"
+                                                        >
+                                                            {item.title}
+                                                        </Link>
                                                         <p className="text-gray-400 text-xs line-clamp-2 font-light">{item.excerpt}</p>
                                                     </div>
-                                                    <div className="flex items-center gap-3 self-end md:self-center shrink-0">
+                                                    <div className="flex items-center gap-2.5 self-end md:self-center shrink-0">
                                                         <Link 
-                                                            to={item.type === 'latest' ? '/news/latest' : item.type === 'press-releases' ? '/news/press-releases' : item.type === 'industry-insights' ? '/news/industry-insights' : '/news/all'} 
+                                                            to={cleanNewsUrl}
+                                                            className="px-3.5 h-10 rounded-xl bg-emerald-500/15 hover:bg-emerald-500 text-emerald-400 hover:text-black font-black text-[10px] uppercase tracking-widest flex items-center justify-center gap-1 transition-all border border-emerald-500/30"
+                                                            title="Open News Page"
+                                                        >
+                                                            Open <ArrowUpRight size={14} />
+                                                        </Link>
+                                                        <a 
+                                                            href={cleanNewsUrl}
                                                             target="_blank"
+                                                            rel="noopener noreferrer"
                                                             className="w-10 h-10 rounded-xl bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white flex items-center justify-center transition-all"
-                                                            title="View Live Page"
+                                                            title="Open in New Tab"
                                                         >
                                                             <ExternalLink size={16} />
-                                                        </Link>
+                                                        </a>
                                                         <button 
                                                             onClick={() => handleNewsEdit(item)}
                                                             className="w-10 h-10 rounded-xl bg-blue-600/10 hover:bg-blue-600 text-blue-400 hover:text-white flex items-center justify-center transition-all"
@@ -2652,7 +2854,8 @@ const AdminDashboard = () => {
                                                         </button>
                                                     </div>
                                                 </div>
-                                            ))}
+                                                );
+                                            })}
                                         </div>
                                     )}
                                 </motion.div>

@@ -8,7 +8,7 @@ import { LuxuryTinVisual, TinDetails } from '../components/luxury/LuxuryTinVisua
 import { ParallaxParticles } from '../components/luxury/ParallaxParticles';
 import { AllocationDrawer } from '../components/luxury/AllocationDrawer';
 
-if (typeof window !== 'undefined') {
+if (typeof window !== 'undefined' && typeof window.matchMedia === 'function') {
   gsap.registerPlugin(ScrollTrigger);
 }
 

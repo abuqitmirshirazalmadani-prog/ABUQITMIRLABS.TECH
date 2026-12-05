@@ -91,6 +91,7 @@ export default defineConfig(({ mode }) => {
             console.log('⚡ [SEO Generator] Skipping heavy in-bundler route cloning to prevent container OOM (use FULL_SEO_PRERENDER=true or npm run prerender when needed).');
             return;
           }
+          const dynImport = (rel: string) => import(path.resolve(process.cwd(), rel));
           const [
             { aiAgentSchema, aiAgentInitialHtml },
             { graphicsDesignSchema, graphicsDesignInitialHtml },
@@ -112,25 +113,25 @@ export default defineConfig(({ mode }) => {
             { resolveOptimizedCoverImage, REMOTE_TO_LOCAL_COVER_MAP, SLUG_TO_REMOTE_COVER_MAP },
             { programmaticSEOPages }
           ] = await Promise.all([
-            import('./src/utils/aiAgentStaticHtml'),
-            import('./src/utils/graphicsDesignStaticHtml'),
-            import('./src/utils/fintechStaticHtml'),
-            import('./src/utils/healthcareStaticHtml'),
-            import('./src/utils/aiAutomationStaticHtml'),
-            import('./src/utils/eCommerceStaticHtml'),
-            import('./src/utils/edTechStaticHtml'),
-            import('./src/utils/customSoftwareStaticHtml'),
-            import('./src/utils/mobileAppStaticHtml'),
-            import('./src/utils/customWebDevBlogStaticHtml'),
-            import('./src/utils/localSEOSmallBusinessStaticHtml'),
-            import('./src/utils/homeStaticHtml'),
-            import('./src/utils/growthEngineeringStaticHtml'),
-            import('./src/utils/sharedStaticHeader'),
-            import('./src/data/seoRoutesMetadata'),
-            import('./src/data/canonicalRedirects'),
-            import('./src/data/staticBlogPosts'),
-            import('./src/data/localCoverImageMap'),
-            import('./src/data/programmatic-seo')
+            dynImport('src/utils/aiAgentStaticHtml.ts'),
+            dynImport('src/utils/graphicsDesignStaticHtml.ts'),
+            dynImport('src/utils/fintechStaticHtml.ts'),
+            dynImport('src/utils/healthcareStaticHtml.ts'),
+            dynImport('src/utils/aiAutomationStaticHtml.ts'),
+            dynImport('src/utils/eCommerceStaticHtml.ts'),
+            dynImport('src/utils/edTechStaticHtml.ts'),
+            dynImport('src/utils/customSoftwareStaticHtml.ts'),
+            dynImport('src/utils/mobileAppStaticHtml.ts'),
+            dynImport('src/utils/customWebDevBlogStaticHtml.ts'),
+            dynImport('src/utils/localSEOSmallBusinessStaticHtml.ts'),
+            dynImport('src/utils/homeStaticHtml.ts'),
+            dynImport('src/utils/growthEngineeringStaticHtml.ts'),
+            dynImport('src/utils/sharedStaticHeader.ts'),
+            dynImport('src/data/seoRoutesMetadata.ts'),
+            dynImport('src/data/canonicalRedirects.ts'),
+            dynImport('src/data/staticBlogPosts.ts'),
+            dynImport('src/data/localCoverImageMap.ts'),
+            dynImport('src/data/programmatic-seo.ts')
           ]);
           const hostname = 'https://www.abuqitmirlabs.tech';
           const baseRoutes = [
@@ -1678,6 +1679,14 @@ export default defineConfig(({ mode }) => {
           
           console.log('✅ SEO Assets and RSS dynamic feed generated successfully!');
         }
+      },
+      {
+        name: 'strip-dev-inline-sourcemaps',
+        apply: 'serve',
+        enforce: 'post',
+        transform(code) {
+          return { code, map: { mappings: '' } as any };
+        },
       }
     ],
     define: {
@@ -1706,8 +1715,14 @@ export default defineConfig(({ mode }) => {
       cssCodeSplit: true,
       chunkSizeWarningLimit: 2000,
     },
+    optimizeDeps: {
+      entries: ['index.html'],
+    },
     server: {
-      hmr: process.env.DISABLE_HMR !== 'true',
+      hmr: false,
+      watch: {
+        ignored: ['**/dist/**', '**/public/**', '**/content/**', '**/.git/**'],
+      },
     },
   };
 });
