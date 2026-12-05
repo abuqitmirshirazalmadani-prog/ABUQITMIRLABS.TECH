@@ -1,6 +1,6 @@
 ---
 {
-  "seoTitle": "7 Software Development Mistakes That Kill Startups (2026)",
+  "title": "Common Software Development Mistakes Businesses Make (2026 Guide)",
   "slug": "common-software-development-mistakes-businesses-make-2026-guide",
   "excerpt": "Most startups waste $20,000+ on avoidable software mistakes. Here are 7 that kill products before launch — and exactly how to avoid each one.",
   "metaDescription": "Most startups waste $20,000+ on avoidable software mistakes. Here are 7 that kill products before launch — and exactly how to avoid each one.",

@@ -11,7 +11,7 @@ import CountryMarquee from '../components/CountryMarquee';
 import { getStaticBlogList } from '../data/staticBlogPosts';
 import { BLOG_SLUG_REDIRECTS, getCanonicalSlug } from '../data/canonicalRedirects';
 import { resolveOptimizedCoverImage, getRemoteCoverFallback } from '../data/localCoverImageMap';
-import { setCachedPosts } from '../utils/blogCache';
+import { setCachedPosts, getCustomPublishedPosts } from '../utils/blogCache';
 
 interface Post {
   id: string;
@@ -165,9 +165,16 @@ const BlogPage = () => {
         ...p,
         coverImage: resolveOptimizedCoverImage(p.coverImage, p.slug) || p.coverImage
     }));
+    const customBrowserPosts = (getCustomPublishedPosts() as unknown as Post[]).map(p => ({
+        ...p,
+        id: p.id || `local-${p.slug}`,
+        excerpt: p.excerpt || '',
+        createdAt: p.createdAt || (p as any).publishedAt || new Date().toISOString(),
+        coverImage: resolveOptimizedCoverImage(p.coverImage, p.slug) || p.coverImage
+    }));
     const [posts, setPosts] = useState<Post[]>(() => {
         const map = new Map<string, Post>();
-        for (const p of [...ssrList, ...staticInitialPosts]) {
+        for (const p of [...customBrowserPosts, ...ssrList, ...staticInitialPosts]) {
             const k = (KNOWN_CANONICAL_SLUG_MAP[p.slug] || getCanonicalSlug(p.slug) || p.slug).toLowerCase().trim();
             if (!map.has(k)) map.set(k, p);
         }
@@ -188,6 +195,34 @@ const BlogPage = () => {
             try {
                 setLoading(true);
                 let rawDocs: any[] = [];
+                let localApiPosts: Post[] = [];
+
+                try {
+                    const localRes = await fetch('/api/local-blog-posts');
+                    if (localRes.ok) {
+                        const localJson = await localRes.json();
+                        if (Array.isArray(localJson?.posts)) {
+                            localApiPosts = localJson.posts
+                                .filter((lp: any) => lp && lp.published !== false)
+                                .map((lp: any) => ({
+                                    id: `local-${lp.slug}`,
+                                    slug: lp.slug,
+                                    title: lp.title || lp.slug,
+                                    excerpt: lp.excerpt || lp.metaDescription || '',
+                                    content: lp.content || '',
+                                    coverImage: resolveOptimizedCoverImage(lp.coverImage, lp.slug) || lp.coverImage,
+                                    coverImageAlt: lp.coverImageAlt || `${lp.title} | AbuQitmirLabs`,
+                                    category: lp.category || 'AI',
+                                    createdAt: lp.cmsUpdatedAtMs > 0 ? new Date(lp.cmsUpdatedAtMs).toISOString() : (lp.createdAt || new Date().toISOString()),
+                                    author: lp.author || 'AbuQitmirLabs',
+                                    tags: Array.isArray(lp.tags) ? lp.tags : [],
+                                    published: lp.published
+                                }));
+                        }
+                    }
+                } catch {
+                    // non-blocking
+                }
 
                 // Strategy: Fetch all posts from collection without published filter so newly added articles appear instantly
                 try {
@@ -200,7 +235,7 @@ const BlogPage = () => {
                     console.warn('[BlogPage] Posts query notice:', queryErr);
                 }
 
-                if (rawDocs.length > 0 && isMounted) {
+                if (isMounted) {
                     const fetchedPosts = rawDocs.map(doc => {
                         const data = doc.data();
                         let excerpt = data.excerpt || '';
@@ -250,7 +285,9 @@ const BlogPage = () => {
                             coverImage: definitiveCover || 'https://www.abuqitmirlabs.tech/logo.png',
                             coverImageAlt: (isFreshCmsEdit ? data.coverImageAlt : staticMatch?.coverImageAlt) || data.coverImageAlt || `${bestTitle} | AbuQitmirLabs`,
                             category: (isFreshCmsEdit ? data.category : staticMatch?.category) || data.category || 'AI',
-                            createdAt: staticMatch?.createdAt || data.createdAt || data.date || new Date().toISOString(),
+                            createdAt: isFreshCmsEdit
+                                ? (data.cmsUpdatedAt || data.createdAt || staticMatch?.createdAt || new Date().toISOString())
+                                : (staticMatch?.createdAt || data.createdAt || data.date || new Date().toISOString()),
                             author: staticMatch?.author || data.author || 'AbuQitmirLabs',
                             tags: Array.isArray(data.tags) ? data.tags : (typeof data.tags === 'string' ? data.tags.split(',').map((t: string) => t.trim()).filter(Boolean) : []),
                             published: data.published
@@ -265,19 +302,21 @@ const BlogPage = () => {
                             .replace(/[^a-z0-9]/g, '');
                     };
 
+                    const latestCustomPosts = (getCustomPublishedPosts() as unknown as Post[]).map(p => ({
+                        ...p,
+                        id: p.id || `local-${p.slug}`,
+                        excerpt: p.excerpt || '',
+                        createdAt: p.createdAt || (p as any).publishedAt || new Date().toISOString(),
+                        coverImage: resolveOptimizedCoverImage(p.coverImage, p.slug) || p.coverImage
+                    }));
                     const baselinePosts = [...ssrList, ...staticInitialPosts];
-                    const fetchedBySlug = new Map<string, Post>();
-                    for (const fp of fetchedPosts) {
-                        const cs = (KNOWN_CANONICAL_SLUG_MAP[fp.slug] || getCanonicalSlug(fp.slug) || fp.slug).toLowerCase().trim();
-                        if (!fetchedBySlug.has(cs)) fetchedBySlug.set(cs, fp);
-                    }
 
-                    // Merge curated static/SSR posts with Firestore posts (preferring newer Firestore edits or brand-new posts)
+                    // Merge custom localStorage posts, server local markdown posts, Firestore posts, and curated static/SSR posts
                     const seenSlugs = new Set<string>();
                     const seenTitles = new Set<string>();
                     const combined: Post[] = [];
 
-                    for (const p of [...fetchedPosts, ...baselinePosts]) {
+                    for (const p of [...latestCustomPosts, ...localApiPosts, ...fetchedPosts, ...baselinePosts]) {
                         const canonSlug = KNOWN_CANONICAL_SLUG_MAP[p.slug] || getCanonicalSlug(p.slug) || p.slug;
                         const normSlug = canonSlug.toLowerCase().trim();
                         const normTitle = normalizeExact(p.title);
@@ -295,19 +334,14 @@ const BlogPage = () => {
                     combined.sort((a, b) => parseDateToMillis(b.createdAt) - parseDateToMillis(a.createdAt));
                     setPosts(combined);
                     setCachedPosts(combined as any);
-                } else if (isMounted) {
-                    const staticPosts = [...staticInitialPosts];
-                    staticPosts.sort((a, b) => parseDateToMillis(b.createdAt) - parseDateToMillis(a.createdAt));
-                    setPosts(staticPosts);
-                    setCachedPosts(staticPosts as any);
                 }
             } catch (error) {
                 console.warn('[BlogPage] Using static fallback articles:', error);
                 if (isMounted) {
-                    const staticPosts = [...staticInitialPosts];
-                    staticPosts.sort((a, b) => parseDateToMillis(b.createdAt) - parseDateToMillis(a.createdAt));
-                    setPosts(staticPosts);
-                    setCachedPosts(staticPosts as any);
+                    const fallbackPosts = [...customBrowserPosts, ...ssrList, ...staticInitialPosts];
+                    fallbackPosts.sort((a, b) => parseDateToMillis(b.createdAt) - parseDateToMillis(a.createdAt));
+                    setPosts(fallbackPosts);
+                    setCachedPosts(fallbackPosts as any);
                 }
             } finally {
                 if (isMounted) {

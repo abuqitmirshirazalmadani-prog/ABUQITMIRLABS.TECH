@@ -1,6 +1,8 @@
 import fs from 'fs';
 import path from 'path';
 import { invalidateSsrCache, writeBlogPostStaticHtml } from '../lib/live-ssr.js';
+import { verifyAdminRequest } from '../lib/server-admin-auth.js';
+import { autoFixArticle } from '../lib/auto-fix-article.js';
 
 const CANONICAL_REDIRECT_MAP: Record<string, string> = {
   'custom-web-development-company-2026': 'custom-web-development-company',
@@ -113,6 +115,9 @@ const ADMIN_EMAIL = 'abuqitmirshirazalmadani@gmail.com';
 const ADMIN_UID = 'cRAf1wZFRRXMVadj7RDaC8WM4152';
 
 async function verifyAdminAuth(req: any): Promise<{ ok: boolean; status: number; error?: string }> {
+  return verifyAdminRequest(req);
+}
+async function legacyVerifyAdminAuth(req: any): Promise<{ ok: boolean; status: number; error?: string }> {
   try {
     const authHeader = String(req?.headers?.authorization || req?.headers?.Authorization || '').trim();
     if (!authHeader.toLowerCase().startsWith('bearer ')) {
@@ -199,7 +204,7 @@ export default async function handler(req: any, res: any) {
     res.setHeader('Vary', 'Origin');
   }
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Admin-Email, X-Admin-Uid');
 
   if (req.method === 'OPTIONS') {
     return res.status(200).end();
@@ -215,7 +220,12 @@ export default async function handler(req: any, res: any) {
   }
 
   const rawBody = req.body || {};
-  const postPayload = (rawBody.post && typeof rawBody.post === 'object') ? rawBody.post : rawBody;
+  const rawPostPayload = (rawBody.post && typeof rawBody.post === 'object') ? rawBody.post : rawBody;
+  const isNews = rawPostPayload.type === 'news' || rawBody.type === 'news';
+  const layer1Outcome = !isNews && (rawPostPayload.title || rawPostPayload.content || rawPostPayload.slug)
+    ? autoFixArticle(rawPostPayload)
+    : null;
+  const postPayload = layer1Outcome ? { ...rawPostPayload, ...layer1Outcome.article } : rawPostPayload;
   const {
     title,
     slug,
@@ -232,6 +242,9 @@ export default async function handler(req: any, res: any) {
   } = postPayload;
 
   const steps: string[] = [];
+  if (layer1Outcome && Array.isArray(layer1Outcome.appliedFixes)) {
+    layer1Outcome.appliedFixes.forEach((f) => steps.push(`🛡️ [Layer 1 Auto-Fix] ${f}`));
+  }
   const today = new Date().toISOString().split('T')[0];
   const rawSlug = slug
     ? String(slug).trim().replace(/^\/+/, '').replace(/^blog\/+/, '').replace(/\/+$/, '')
@@ -596,13 +609,20 @@ export default async function handler(req: any, res: any) {
     canonicalUrl: postUrl || 'https://www.abuqitmirlabs.tech/sitemap.xml',
     type,
     localMarkdownSaved,
-    seoFixesApplied,
+    seoFixesApplied: layer1Outcome?.appliedFixes || seoFixesApplied,
+    localSitemap: localSitemapUpdated,
+    localRss: localRssUpdated,
     localSitemapUpdated,
     localRssUpdated,
     githubSynced,
     githubPostFile: githubSynced,
+    githubSitemap: githubSynced,
     vercelTriggered,
     commitUrl,
-    steps
+    steps,
+    logs: steps,
+    message: githubSynced
+      ? 'Publish & Deploy Pipeline completed! Synced to GitHub, Vercel build triggered, and search engines pinged.'
+      : 'Publish & Sync Pipeline completed! Local sitemaps, RSS feed, and SEO queue synchronized & search engines pinged.'
   });
 }

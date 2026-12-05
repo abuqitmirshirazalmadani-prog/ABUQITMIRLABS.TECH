@@ -4,7 +4,7 @@
   "slug": "technical-seo-audit-pakistan",
   "excerpt": "A Pakistani B2B website can look polished and still lose qualified enquiries. The usual causes are easy to miss: important pages are not indexable, JavaScript hides useful content, duplicate URLs split signals, mobile pages load slowly, or the site explains services without giving a buyer a clear next step. This guide gives founders and marketing teams a simple order of work: make the site accessible, make important pages understandable, remove duplication, improve the experience, then connect search traffic to a real sales path.",
   "metaDescription": "Use this practical technical SEO audit checklist to find crawl, index, speed, schema, and conversion problems on a Pakistani B2B website.",
-  "coverImage": "https://i.postimg.cc/XJVPXj7Y/Technical-SEO-Audit-for-Pakistani-B2B-Sites.jpg",
+  "coverImage": "/images/blog-covers/technical-seo-audit-pakistan.webp",
   "coverImageAlt": "A technical SEO audit dashboard showing crawl errors, Core Web Vitals scores and indexability status for a Pakistani B2B website.",
   "category": "SEO",
   "author": "Abu Qitmir Mohammad Shiraz Al-Madani",

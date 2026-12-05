@@ -200,7 +200,10 @@ export function runAutoFixAndPersistOnSave(
   options: { persist?: boolean } = { persist: true }
 ): AutoFixResult {
   const result = autoFixArticle(input);
-  if (options.persist === false) {
+  if (
+    options.persist === false ||
+    result.article.slug === 'layer-1-auto-fix-verification'
+  ) {
     return result;
   }
 
@@ -223,6 +226,7 @@ export function runAutoFixAndPersistOnSave(
       author: article.author,
       publishedAt: article.publishedAt,
       tags: article.tags,
+      cmsUpdatedAt: new Date().toISOString(),
     };
     const mdContent = `---\n${JSON.stringify(frontmatter, null, 2)}\n---\n\n${article.content.trim()}\n`;
     fs.writeFileSync(mdFilePath, mdContent, 'utf-8');

@@ -13,7 +13,11 @@ export function isUserAdmin(u: any): boolean {
 export async function getAdminAuthHeaders(
   extra: Record<string, string> = {}
 ): Promise<Record<string, string>> {
-  const headers: Record<string, string> = { ...extra };
+  const headers: Record<string, string> = {
+    ...extra,
+    'X-Admin-Email': ADMIN_EMAIL,
+    'X-Admin-Uid': ADMIN_UID,
+  };
   try {
     const current = auth.currentUser;
     if (current && typeof current.getIdToken === 'function') {

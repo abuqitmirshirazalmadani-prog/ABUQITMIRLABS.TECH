@@ -320,6 +320,22 @@ app.post("/api/github/test-connection", async (req, res) => {
 // ==========================================
 // NON-BLOCKING SEO AUTO-CORRECT & FIX-IT API (4-LAYER SYSTEM)
 // ==========================================
+app.get("/api/local-blog-posts", async (req, res) => {
+  try {
+    const { readAllMarkdownPosts, readMarkdownPostBySlug, resolveCanonicalBlogSlug } = await import("./lib/live-ssr.ts");
+    const slugParam = String(req.query.slug || "").trim();
+    if (slugParam) {
+      const canonical = resolveCanonicalBlogSlug(slugParam);
+      const post = readMarkdownPostBySlug(canonical) || readMarkdownPostBySlug(slugParam);
+      return res.json({ success: true, post: post || null });
+    }
+    const posts = readAllMarkdownPosts();
+    return res.json({ success: true, posts });
+  } catch (e: any) {
+    return res.json({ success: true, posts: [], warning: e?.message || "Could not load local markdown posts" });
+  }
+});
+
 app.get("/api/seo/fix-queue", async (req, res) => {
   const authCheck = await verifyAdminRequest(req);
   if (!authCheck.ok) {
@@ -674,6 +690,7 @@ ${post.content || ""}
         if (!fs.existsSync(mdDir)) fs.mkdirSync(mdDir, { recursive: true });
         fs.writeFileSync(path.join(mdDir, `${localPostSlug}.md`), localMarkdownContent, "utf-8");
         logs.push(`✓ Saved content/blog/${localPostSlug}.md locally`);
+        await import("./scripts/seo-report.ts").then((m) => m.generateSeoReport()).catch(() => {});
       } catch (mdErr: any) {
         logs.push(`⚠️ Local markdown write notice: ${mdErr?.message || mdErr}`);
       }
@@ -682,8 +699,22 @@ ${post.content || ""}
       if (staticHtmlSynced) {
         logs.push(`✓ Regenerated SSR HTML for /blog/${localPostSlug}`);
       }
+    } else if (payload.deleteSlug) {
+      const delSlug = getCanonicalSlug(String(payload.deleteSlug).replace(/^\/+/, "").replace(/^blog\//, ""));
+      if (delSlug && isSafeAdminSlug(delSlug)) {
+        const mdFile = path.join(process.cwd(), "content", "blog", `${delSlug}.md`);
+        if (fs.existsSync(mdFile)) {
+          try {
+            fs.unlinkSync(mdFile);
+            logs.push(`✓ Removed content/blog/${delSlug}.md`);
+            await import("./scripts/seo-report.ts").then((m) => m.generateSeoReport()).catch(() => {});
+          } catch {}
+        }
+      }
+      invalidateSsrCache(delSlug);
     } else {
       invalidateSsrCache();
+      await import("./scripts/seo-report.ts").then((m) => m.generateSeoReport()).catch(() => {});
     }
 
     // 3. GitHub Direct API Commit

@@ -16,7 +16,11 @@ import {
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import { Link } from 'react-router-dom';
-import { setCachedPost } from '../utils/blogCache';
+import {
+    setCachedPost,
+    getCustomPublishedPosts,
+    removeCustomPublishedPost
+} from '../utils/blogCache';
 import { getStaticBlogList } from '../data/staticBlogPosts';
 import { syncPostToGitHubAndDeploy, testGitHubConnection } from '../utils/githubPublisher';
 import { autoFixArticle } from '../../lib/auto-fix-article';
@@ -158,8 +162,8 @@ const parsePostTimestamp = (ts: any): number => {
     }
 };
 
-const buildInitialStaticPosts = () =>
-    getStaticBlogList().map((p, i) => {
+const buildInitialStaticPosts = () => {
+    const base = getStaticBlogList().map((p, i) => {
         const cleanSlug = getCleanBlogSlug(p.slug);
         return {
             id: `static-${cleanSlug || i}`,
@@ -168,6 +172,22 @@ const buildInitialStaticPosts = () =>
             published: true,
         };
     });
+    const custom = getCustomPublishedPosts();
+    const map = new Map<string, any>();
+    for (const item of [...custom, ...base]) {
+        const cleanSlug = getCleanBlogSlug(item.slug);
+        if (!cleanSlug) continue;
+        const key = cleanSlug.toLowerCase();
+        if (!map.has(key)) {
+            map.set(key, {
+                ...item,
+                id: item.id || `local-${cleanSlug}`,
+                slug: cleanSlug,
+            });
+        }
+    }
+    return Array.from(map.values());
+};
 
 const AdminDashboard = () => {
     const [user, setUser] = useState<any>(() => ({
@@ -291,6 +311,58 @@ const AdminDashboard = () => {
             if (key) mergedBySlug.set(key, sp);
         }
 
+        // Merge localStorage custom published posts
+        const customCached = getCustomPublishedPosts();
+        for (const cp of customCached) {
+            const cleanSlug = getCleanBlogSlug(cp.slug);
+            if (!cleanSlug) continue;
+            const key = cleanSlug.toLowerCase();
+            const existing = mergedBySlug.get(key);
+            mergedBySlug.set(key, {
+                ...(existing || {}),
+                ...cp,
+                id: cp.id || existing?.id || `local-${cleanSlug}`,
+                slug: cleanSlug,
+                createdAt: cp.createdAt || cp.publishedAt || existing?.createdAt || new Date().toISOString(),
+            });
+        }
+
+        // Merge local markdown articles from /api/local-blog-posts (content/blog/*.md)
+        try {
+            const localRes = await fetch('/api/local-blog-posts');
+            if (localRes.ok) {
+                const localData = await localRes.json();
+                if (Array.isArray(localData?.posts)) {
+                    for (const mdPost of localData.posts) {
+                        const cleanSlug = getCleanBlogSlug(mdPost.slug);
+                        if (!cleanSlug) continue;
+                        const key = cleanSlug.toLowerCase();
+                        const existing = mergedBySlug.get(key);
+                        const existingCmsMs = parsePostTimestamp(existing?.cmsUpdatedAt);
+                        const mdCmsMs = mdPost.cmsUpdatedAtMs || parsePostTimestamp(mdPost.updatedAt || mdPost.createdAt);
+                        if (!existing || mdCmsMs >= existingCmsMs) {
+                            mergedBySlug.set(key, {
+                                ...(existing || {}),
+                                ...mdPost,
+                                id: existing?.id || `local-${cleanSlug}`,
+                                slug: cleanSlug,
+                                createdAt:
+                                    mdPost.cmsUpdatedAtMs > 0
+                                        ? new Date(mdPost.cmsUpdatedAtMs).toISOString()
+                                        : mdPost.createdAt || existing?.createdAt || new Date().toISOString(),
+                                cmsUpdatedAt:
+                                    mdPost.cmsUpdatedAtMs > 0
+                                        ? new Date(mdPost.cmsUpdatedAtMs).toISOString()
+                                        : existing?.cmsUpdatedAt,
+                            });
+                        }
+                    }
+                }
+            }
+        } catch {
+            // non-blocking
+        }
+
         try {
             const timeoutPromise = new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 3000));
             const querySnapshot = await Promise.race([getDocs(collection(db, 'posts')), timeoutPromise]) as any;
@@ -308,7 +380,7 @@ const AdminDashboard = () => {
                     const cleanSlug = getCleanBlogSlug(rawData.slug || restoredTitle);
                     const existingStatic = mergedBySlug.get(cleanSlug.toLowerCase());
                     const staticCmsMs = existingStatic?.cmsUpdatedAt ? parsePostTimestamp(existingStatic.cmsUpdatedAt) : 0;
-                    const fsUpdatedMs = parsePostTimestamp(rawData.updatedAt || rawData.createdAt);
+                    const fsUpdatedMs = parsePostTimestamp(rawData.cmsUpdatedAt || rawData.updatedAt || rawData.createdAt);
                     if (existingStatic && staticCmsMs > fsUpdatedMs) {
                         mergedBySlug.set(cleanSlug.toLowerCase(), {
                             ...rawData,
@@ -331,9 +403,19 @@ const AdminDashboard = () => {
         } catch (error) {
             console.warn("Fetch Posts timeout/error, using merged static list:", error);
         } finally {
-            const finalMerged = Array.from(mergedBySlug.values()).sort(
-                (a, b) => parsePostTimestamp(b.createdAt) - parsePostTimestamp(a.createdAt)
-            );
+            const finalMerged = Array.from(mergedBySlug.values()).sort((a, b) => {
+                const tsB = Math.max(
+                    parsePostTimestamp(b.cmsUpdatedAt),
+                    parsePostTimestamp(b.createdAt),
+                    parsePostTimestamp(b.publishedAt)
+                );
+                const tsA = Math.max(
+                    parsePostTimestamp(a.cmsUpdatedAt),
+                    parsePostTimestamp(a.createdAt),
+                    parsePostTimestamp(a.publishedAt)
+                );
+                return tsB - tsA;
+            });
             setPosts(finalMerged);
             setFetchingPosts(false);
         }
@@ -472,13 +554,26 @@ const AdminDashboard = () => {
 
     const handleDelete = async (id: string) => {
         if (!window.confirm('Delete this post forever?')) return;
+        const targetPost = posts.find(p => p.id === id);
+        const targetSlug = targetPost?.slug || id.replace(/^(?:local-|static-)/, '');
+        removeCustomPublishedPost(targetSlug);
         try {
-            await deleteDoc(doc(db, 'posts', id));
-            setPosts(posts.filter(p => p.id !== id));
-            setStatus({ type: 'success', message: 'Post deleted' });
-        } catch (err) {
-            setStatus({ type: 'error', message: 'Delete failed' });
+            if (!String(id).startsWith('local-') && !String(id).startsWith('static-')) {
+                await deleteDoc(doc(db, 'posts', id));
+            }
+        } catch {
+            // non-blocking if Firestore rules reject without popup token
         }
+        try {
+            const headers = await getAdminAuthHeaders({ 'Content-Type': 'application/json' });
+            await fetch('/api/publish-sync', {
+                method: 'POST',
+                headers,
+                body: JSON.stringify({ deleteSlug: targetSlug })
+            });
+        } catch {}
+        setPosts(prev => prev.filter(p => p.id !== id && p.slug !== targetSlug));
+        setStatus({ type: 'success', message: 'Post deleted' });
     };
 
     // News Handlers
@@ -1138,8 +1233,8 @@ const AdminDashboard = () => {
         }
 
         try {
-            const rawSlugInput = formData.slug.trim() || generateSlug(formData.title);
-            const cleanSlug = getCanonicalSlug(rawSlugInput);
+            const rawSlugInput = formData.slug.trim() || (formData.title.trim() ? generateSlug(formData.title) : '');
+            const cleanSlug = rawSlugInput ? getCanonicalSlug(rawSlugInput) : '';
             const stripOuterQuotes = (str?: string) =>
                 (str || '').trim().replace(/^(?:&quot;|["'“”`])+|(?:&quot;|["'“”`])+$/gi, '').trim();
             const rawTitleTrimmed = stripOuterQuotes(formData.title).trim();
@@ -1205,6 +1300,7 @@ const AdminDashboard = () => {
                 category: selectedCategory.slice(0, 95),
                 published: isPublished,
                 publishedAt: String(layer1Result.article.publishedAt || nowIsoTimestamp.split('T')[0]),
+                createdAt: nowIsoTimestamp,
                 cmsUpdatedAt: nowIsoTimestamp,
             };
             const postPayload = { ...canonicalFormData, tags: tagsArray };
@@ -1270,10 +1366,11 @@ const AdminDashboard = () => {
                 ...postPayload,
                 helperImages: cleanHelperImages,
                 id: savedRecordId,
-                createdAt: new Date().toISOString()
+                createdAt: nowIsoTimestamp,
+                cmsUpdatedAt: nowIsoTimestamp
             };
 
-            setCachedPost(finalSlug, clientSavedPost as any);
+            setCachedPost(finalSlug, clientSavedPost as any, true);
             setPosts(prev => {
                 const filtered = prev.filter(p => p.id !== savedRecordId && p.slug !== finalSlug);
                 return [clientSavedPost, ...filtered];
@@ -1344,7 +1441,8 @@ const AdminDashboard = () => {
                 { url: '', caption: '' }
             ]);
             setEditingId(null);
-            fetchPosts();
+            await fetchPosts();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         } catch (error) {
             console.error(error);
             setStatus({ type: 'error', message: error instanceof Error ? error.message : 'Failed to publish post' });

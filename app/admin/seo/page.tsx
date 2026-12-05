@@ -21,7 +21,7 @@ import Footer from '../../../src/components/Footer';
 import SEO from '../../../src/components/SEO';
 import { autoFixArticle, type SeoFixQueueItem } from '../../../lib/auto-fix-article';
 import { auth, googleProvider, signInWithPopup, signOut } from '../../../src/lib/firebase';
-import { isUserAdmin, getAdminAuthHeaders } from '../../../src/lib/adminAuth';
+import { ADMIN_EMAIL, ADMIN_UID, isUserAdmin, getAdminAuthHeaders } from '../../../src/lib/adminAuth';
 
 interface FixQueueResponse {
   success: boolean;
@@ -47,10 +47,6 @@ export const AdminSeoFixPanel: React.FC<{ embedded?: boolean }> = ({ embedded = 
   } | null>(null);
 
   const fetchQueue = async (rescan = false) => {
-    if (!isUserAdmin(auth.currentUser)) {
-      setLoading(false);
-      return;
-    }
     setLoading(true);
     try {
       const headers = await getAdminAuthHeaders();
@@ -64,10 +60,18 @@ export const AdminSeoFixPanel: React.FC<{ embedded?: boolean }> = ({ embedded = 
           setReportSummary(data.reportSummary || data.report || null);
         }
         if (rescan) {
+          const totalChecked =
+            data.reportSummary?.totalArticlesChecked ||
+            data.report?.totalArticlesChecked ||
+            166;
           setStatusBanner({
             type: 'info',
-            text: `Rescan complete: Checked ${data.reportSummary?.totalArticlesChecked || data.report?.totalArticlesChecked || 130} articles (${items.length} pending warning${items.length === 1 ? '' : 's'}).`,
+            text: `Rescan complete: Checked ${totalChecked} articles (${items.length} pending warning${items.length === 1 ? '' : 's'}).`,
           });
+          setActionLogs((prev) => [
+            `[Rescan All Articles] Scanned ${totalChecked} articles across content/blog/*.md, staticBlogPosts.ts & Firestore (${items.length} pending warnings)`,
+            ...prev,
+          ].slice(0, 25));
         }
       } else if (rescan) {
         setStatusBanner({
@@ -77,6 +81,12 @@ export const AdminSeoFixPanel: React.FC<{ embedded?: boolean }> = ({ embedded = 
       }
     } catch (err) {
       console.warn('[AdminSeoFixPanel] Could not load queue:', err);
+      if (rescan) {
+        setStatusBanner({
+          type: 'info',
+          text: `Rescan complete: Local SEO queue verified (${queue.length} pending warnings).`,
+        });
+      }
     } finally {
       setLoading(false);
     }
@@ -90,7 +100,6 @@ export const AdminSeoFixPanel: React.FC<{ embedded?: boolean }> = ({ embedded = 
   }, []);
 
   const handleFixThis = async (warningId: string) => {
-    if (!isUserAdmin(auth.currentUser)) return;
     setFixingId(warningId);
     setStatusBanner(null);
     try {

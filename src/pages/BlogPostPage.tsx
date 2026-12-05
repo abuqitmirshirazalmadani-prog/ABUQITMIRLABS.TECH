@@ -208,6 +208,27 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                     }
                 }
 
+                // Also check local markdown posts via /api/local-blog-posts?slug=...
+                try {
+                    const localRes = await fetch(`/api/local-blog-posts?slug=${encodeURIComponent(canonical || slug)}`);
+                    if (localRes.ok) {
+                        const localJson = await localRes.json();
+                        const localPost = localJson?.post;
+                        if (localPost && localPost.published !== false) {
+                            const localCmsMs = localPost.cmsUpdatedAtMs || parseTsMs(localPost.cmsUpdatedAt || localPost.updatedAt || localPost.createdAt);
+                            const foundCmsMs = foundPost ? parseTsMs((foundPost as any).cmsUpdatedAt || foundPost.updatedAt || foundPost.createdAt) : 0;
+                            if (!foundPost || localCmsMs >= foundCmsMs) {
+                                foundPost = {
+                                    ...localPost,
+                                    cmsUpdatedAt: localPost.cmsUpdatedAtMs ? new Date(localPost.cmsUpdatedAtMs).toISOString() : localPost.updatedAt || localPost.createdAt,
+                                };
+                            }
+                        }
+                    }
+                } catch {
+                    // non-blocking
+                }
+
                 if (foundPost) {
                     const cleanQuoteStr = (s?: string) =>
                         typeof s === 'string'

@@ -1,6 +1,6 @@
 ---
 {
-  "title": "Flutter vs React Native: 2026 Guide",
+  "title": "Flutter vs React Native: Which Framework Is Better for Mobile App Development in 2026?",
   "slug": "flutter-vs-react-native-which-framework-is-better-for-mobile-app-development-in-2026",
   "excerpt": "A complete comparison of Flutter vs React Native covering performance, costs, scalability, UI design, startup use cases, and future trends in 2026.",
   "metaDescription": "A complete comparison of Flutter vs React Native covering performance, costs, scalability, UI design, startup use cases, and future trends in 2026.",

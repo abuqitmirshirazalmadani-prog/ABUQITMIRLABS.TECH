@@ -1,5 +1,6 @@
 ---
 {
+  "title": "Brand Consistency Checklist for Startups (2026 Guide)",
   "seoTitle": "Brand Consistency Checklist for Startups (2026 Guide)",
   "slug": "brand-consistency-checklist",
   "excerpt": "Is your brand sending mixed signals? Use this 20-point checklist to audit logo, colors, fonts, tone, and digital presence across every channel.",

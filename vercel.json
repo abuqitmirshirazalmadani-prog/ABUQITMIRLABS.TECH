@@ -107,6 +107,9 @@
     "api/publish-sync.ts": {
       "includeFiles": "firebase-applet-config.json"
     },
+    "api/seo.ts": {
+      "includeFiles": "{content/**,firebase-applet-config.json}"
+    },
     "api/blog-ssr.ts": {
       "includeFiles": "{dist/spa-shell.html,content/blog/**,firebase-applet-config.json}"
     },
@@ -130,6 +133,22 @@
     {
       "source": "/sitemap_index.xml",
       "destination": "/api/sitemap"
+    },
+    {
+      "source": "/api/seo/fix-queue",
+      "destination": "/api/seo?action=fix-queue"
+    },
+    {
+      "source": "/api/seo/auto-fix",
+      "destination": "/api/seo?action=auto-fix"
+    },
+    {
+      "source": "/api/seo/fix-item",
+      "destination": "/api/seo?action=fix-item"
+    },
+    {
+      "source": "/api/local-blog-posts",
+      "destination": "/api/seo?action=local-posts"
     },
     {
       "source": "/api/(.*)",

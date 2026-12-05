@@ -91,6 +91,9 @@ export function generateSeoReport(): BuildTimeSeoReport {
     const files = fs.readdirSync(contentBlogDir).filter((f) => f.endsWith('.md'));
     for (const file of files) {
       const slugFromFile = file.replace(/\.md$/, '');
+      if (slugFromFile === 'layer-1-auto-fix-verification') {
+        continue;
+      }
       if (BLOG_SLUG_REDIRECTS[slugFromFile] && BLOG_SLUG_REDIRECTS[slugFromFile] !== slugFromFile) {
         continue;
       }
@@ -122,7 +125,11 @@ export function generateSeoReport(): BuildTimeSeoReport {
   let externalImages = 0;
 
   for (const [slug, article] of articlesBySlug.entries()) {
-    const rawTitle = String(article.title || '')
+    const candidateTitle =
+      article.title && String(article.title).trim().toLowerCase() !== 'untitled article'
+        ? article.title
+        : article.seoTitle || '';
+    const rawTitle = String(candidateTitle || '')
       .replace(/\s*\|\s*Abu\s*Qitmir\s*Labs.*$/i, '')
       .trim();
     const content = String(article.content || '').trim();
