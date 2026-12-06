@@ -5,6 +5,7 @@
  */
 
 export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "https://i.postimg.cc/522fd2Rg/UAE-Real-Estate-CRM-Automation-Dashboard.png": "/images/blog-covers/uae-real-estate-crm-automation.webp",
   "https://i.postimg.cc/2jqtMrJR/Pakistan-App-Development-Cost-Comparison.png": "/images/blog-covers/mobile-app-development-company-pakistan.webp",
   "https://i.postimg.cc/L8fs595s/Build-Trust-Online-Pakistani-Business-Guide.png": "/images/blog-covers/brand-trust-online-pakistan-l8fs595s.webp",
   "https://i.postimg.cc/zBSBr4nC/SME-ERP-Pakistan-One-System-Greater-Growth.png": "/images/blog-covers/sme-erp-software-pakistan-zbsbr4nc.webp",
