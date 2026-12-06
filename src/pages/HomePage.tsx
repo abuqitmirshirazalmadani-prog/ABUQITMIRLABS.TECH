@@ -18,10 +18,12 @@ import FAQSection, { faqItems } from '../components/FAQSection';
 import ContactSection from '../components/ContactSection';
 import FeaturedToolsSection from '../components/FeaturedToolsSection';
 import { db, collection, getDocs, query, where } from '../lib/firebase';
-import { getStaticBlogList } from '../data/staticBlogPosts';
+import { getStaticBlogSummaryList } from '../data/staticBlogSummaryList';
 import { BLOG_SLUG_REDIRECTS, getCanonicalSlug } from '../data/canonicalRedirects';
 import { resolveOptimizedCoverImage, getRemoteCoverFallback } from '../data/localCoverImageMap';
-import { DEFAULT_BRAND_COVER } from './BlogPage';
+import { collectAllBrowserCustomPosts, syncCustomPostsToServer } from '../utils/blogCache';
+
+const DEFAULT_BRAND_COVER = '/images/hero-abuqitmirlabs.webp';
 
 interface HomeBlogHighlight {
   slug: string;
@@ -121,12 +123,15 @@ const getPillarForPost = (slug: string, category?: string): { pillarPath: string
 };
 
 const buildInitialLatestPosts = (): HomeBlogHighlight[] => {
-  const staticList = getStaticBlogList() as any[];
+  const staticList = getStaticBlogSummaryList() as any[];
+  const customBrowserPosts = collectAllBrowserCustomPosts();
   const seenSlugs = new Set<string>();
   const normalized: HomeBlogHighlight[] = [];
 
-  for (const p of staticList) {
-    const canonSlug = BLOG_SLUG_REDIRECTS[p.slug] || getCanonicalSlug(p.slug) || p.slug;
+  for (const p of [...customBrowserPosts, ...staticList]) {
+    if (!p || !p.slug) continue;
+    const rawSlug = String(p.slug).replace(/^\/+/, '').replace(/^blog\//, '');
+    const canonSlug = BLOG_SLUG_REDIRECTS[rawSlug] || getCanonicalSlug(rawSlug) || rawSlug;
     const key = String(canonSlug).toLowerCase().trim();
     if (seenSlugs.has(key)) continue;
     seenSlugs.add(key);
@@ -134,7 +139,7 @@ const buildInitialLatestPosts = (): HomeBlogHighlight[] => {
     const cleanTitle = String(p.title || 'Untitled Article').replace(/\s*\|\s*Abu\s*Qitmir\s*Labs.*$/i, '').trim();
     const cover = formatCoverImage(p.coverImage, 800, canonSlug);
     const pillar = getPillarForPost(canonSlug, p.category);
-    const createdAt = p.createdAt || '2026-11-15';
+    const createdAt = p.publishedAt || p.createdAt || '2026-11-15';
 
     normalized.push({
       slug: canonSlug,
@@ -159,8 +164,25 @@ export default function HomePage() {
 
   useEffect(() => {
     let isMounted = true;
-    const syncLatestFromFirestore = async () => {
+    syncCustomPostsToServer().catch(() => {});
+
+    const syncLatestPosts = async () => {
       try {
+        const staticList = getStaticBlogSummaryList() as any[];
+        const customBrowserPosts = collectAllBrowserCustomPosts();
+        let localDiskPosts: any[] = [];
+        try {
+          const localRes = await fetch('/api/local-blog-posts');
+          if (localRes.ok) {
+            const localJson = await localRes.json();
+            if (Array.isArray(localJson?.posts)) {
+              localDiskPosts = localJson.posts;
+            }
+          }
+        } catch {
+          // ignore
+        }
+
         let rawDocs: any[] = [];
         try {
           const q = query(collection(db, 'posts'), where('published', '==', true));
@@ -169,22 +191,9 @@ export default function HomePage() {
         } catch {
           // ignore
         }
-        if (rawDocs.length === 0) {
-          try {
-            const fallbackSnap = await getDocs(collection(db, 'posts'));
-            if (!fallbackSnap.empty) {
-              rawDocs = fallbackSnap.docs.filter(doc => {
-                const d = doc.data();
-                return d.published === true || d.published === 'true' || d.published === undefined;
-              });
-            }
-          } catch {
-            // ignore
-          }
-        }
-        if (!rawDocs.length || !isMounted) return;
 
-        const staticList = getStaticBlogList() as any[];
+        if (!isMounted) return;
+
         const staticBySlug = new Map<string, any>();
         for (const sp of staticList) {
           const cs = (BLOG_SLUG_REDIRECTS[sp.slug] || getCanonicalSlug(sp.slug) || sp.slug).toLowerCase().trim();
@@ -194,13 +203,16 @@ export default function HomePage() {
         const seenSlugs = new Set<string>();
         const merged: HomeBlogHighlight[] = [];
 
-        for (const sp of staticList) {
-          const canonSlug = BLOG_SLUG_REDIRECTS[sp.slug] || getCanonicalSlug(sp.slug) || sp.slug;
+        for (const sp of [...customBrowserPosts, ...localDiskPosts, ...staticList]) {
+          if (!sp || !sp.slug) continue;
+          const rawS = String(sp.slug).replace(/^\/+/, '').replace(/^blog\//, '');
+          const canonSlug = BLOG_SLUG_REDIRECTS[rawS] || getCanonicalSlug(rawS) || rawS;
           const key = canonSlug.toLowerCase().trim();
           if (seenSlugs.has(key)) continue;
           seenSlugs.add(key);
           const cleanTitle = String(sp.title || 'Untitled Article').replace(/\s*\|\s*Abu\s*Qitmir\s*Labs.*$/i, '').trim();
           const pillar = getPillarForPost(canonSlug, sp.category);
+          const createdAt = sp.publishedAt || sp.createdAt || '2026-11-15';
           merged.push({
             slug: canonSlug,
             title: cleanTitle,
@@ -208,8 +220,8 @@ export default function HomePage() {
             category: sp.category || 'Development',
             pillarPath: pillar.pillarPath,
             pillarLabel: pillar.pillarLabel,
-            date: typeof sp.createdAt === 'string' ? sp.createdAt : '2026-11-15',
-            createdAt: sp.createdAt || '2026-11-15',
+            date: typeof createdAt === 'string' ? createdAt : '2026-11-15',
+            createdAt,
             coverImage: formatCoverImage(sp.coverImage, 800, canonSlug),
             coverImageAlt: sp.coverImageAlt || `${cleanTitle} | AbuQitmirLabs`,
           });
@@ -230,7 +242,7 @@ export default function HomePage() {
             .trim();
           const rawCover = staticMatch?.coverImage || data.coverImage || data.featuredImage || data.imageUrl || data.image;
           const pillar = getPillarForPost(cleanSlug, staticMatch?.category || data.category);
-          const createdAt = staticMatch?.createdAt || data.createdAt || data.date || new Date().toISOString();
+          const createdAt = staticMatch?.createdAt || data.publishedAt || data.createdAt || data.date || new Date().toISOString();
 
           merged.push({
             slug: cleanSlug,
@@ -254,7 +266,7 @@ export default function HomePage() {
         // fallback to static initial posts
       }
     };
-    syncLatestFromFirestore();
+    syncLatestPosts();
     return () => {
       isMounted = false;
     };

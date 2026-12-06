@@ -1,7 +1,7 @@
+import './index.css';
 import React, { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
-import './index.css';
 import { initPerformanceMonitoring } from './utils/performanceMonitor.ts';
 
 // Guard React 19 DOM operations (e.g., Hoistable <head> tags & Helmet nodes) against NotFoundError during route transitions

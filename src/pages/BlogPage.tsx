@@ -8,7 +8,7 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import Breadcrumbs from '../components/Breadcrumbs';
 import CountryMarquee from '../components/CountryMarquee';
-import { getStaticBlogList } from '../data/staticBlogPosts';
+import { getStaticBlogSummaryList as getStaticBlogList } from '../data/staticBlogSummaryList';
 import { BLOG_SLUG_REDIRECTS, getCanonicalSlug } from '../data/canonicalRedirects';
 import { resolveOptimizedCoverImage, getRemoteCoverFallback } from '../data/localCoverImageMap';
 import { setCachedPosts, getCustomPublishedPosts, syncCustomPostsToServer } from '../utils/blogCache';

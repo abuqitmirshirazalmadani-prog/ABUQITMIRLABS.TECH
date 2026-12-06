@@ -41,6 +41,7 @@ export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
 };
 
 export const SLUG_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "uae-real-estate-crm-automation": "/images/blog-covers/uae-real-estate-crm-automation.webp",
   "mobile-app-development-company-pakistan": "/images/blog-covers/mobile-app-development-company-pakistan.webp",
   "brand-trust-online-pakistan": "/images/blog-covers/brand-trust-online-pakistan-l8fs595s.webp",
   "sme-erp-software-pakistan": "/images/blog-covers/sme-erp-software-pakistan-zbsbr4nc.webp",

@@ -13,9 +13,13 @@
 import React from 'react';
 import { SEO_ROUTES_METADATA } from '../src/data/seoRoutesMetadata';
 import { getCanonicalPath, getCanonicalSlug } from '../src/data/canonicalRedirects';
-import { STATIC_BLOG_POSTS } from '../src/data/staticBlogPosts';
+import { STATIC_BLOG_SUMMARY_LIST } from '../src/data/staticBlogSummaryList';
 import { resolveOptimizedCoverImage } from '../src/data/localCoverImageMap';
 import { generateBlogPostMeta } from '../src/utils/seoUtils';
+
+const STATIC_BLOG_SUMMARY_BY_SLUG: Record<string, any> = Object.fromEntries(
+  STATIC_BLOG_SUMMARY_LIST.map((item) => [item.slug, item])
+);
 
 export interface MetadataInput {
   pathname?: string;
@@ -788,7 +792,7 @@ export function generateMetadata(input: MetadataInput = {}): NextStyleMetadata {
   const isBlogPost = normalizedPath.startsWith('/blog/') && normalizedPath !== '/blog';
   const rawSlug = isBlogPost ? normalizedPath.replace(/^\/blog\//, '') : '';
   const blogSlug = rawSlug ? getCanonicalSlug(rawSlug) : '';
-  const staticBlogPost = blogSlug ? STATIC_BLOG_POSTS[blogSlug] : undefined;
+  const staticBlogPost = blogSlug ? STATIC_BLOG_SUMMARY_BY_SLUG[blogSlug] : undefined;
 
   const blogAutoMeta =
     staticBlogPost && blogSlug

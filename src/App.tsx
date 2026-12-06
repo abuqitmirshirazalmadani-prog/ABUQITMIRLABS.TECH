@@ -11,7 +11,7 @@ import ErrorBoundary from './components/ErrorBoundary';
 import SEO from './components/SEO';
 import TopLoadingBar from './components/TopLoadingBar';
 import { getCanonicalPath } from './data/canonicalRedirects';
-import { SEO_ROUTES_METADATA } from './data/seoRoutesMetadata';
+import { syncCustomPostsToServer } from './utils/blogCache';
 import {
   GA_MEASUREMENT_ID,
   evaluateAnalyticsBlockReason,
@@ -21,10 +21,10 @@ import {
   waitForVerifiedHumanEngagement,
 } from './utils/analyticsShield';
 
-// Core entry pages loaded directly; secondary routes lazy-loaded with automatic retry
+// Core entry page loaded directly; secondary routes lazy-loaded with automatic retry
 import HomePage from './pages/HomePage';
-import AdminDashboard from './pages/AdminDashboard';
 
+const AdminDashboard = lazyWithRetry(() => import('./pages/AdminDashboard'));
 const BlogPostPage = lazyWithRetry(() => import('./pages/BlogPostPage'));
 const GrowthEngineeringPage = lazyWithRetry(() => import('./pages/GrowthEngineeringPage'));
 const CustomSoftwarePage = lazyWithRetry(() => import('./pages/CustomSoftwarePage'));
@@ -110,6 +110,22 @@ function ScrollToTop() {
 
 function RouteSEO() {
   const { pathname } = useLocation();
+  const [routesMap, setRoutesMap] = useState<Record<string, any> | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    import('./data/seoRoutesMetadata')
+      .then((mod) => {
+        if (active && mod?.SEO_ROUTES_METADATA) {
+          setRoutesMap(mod.SEO_ROUTES_METADATA);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
   const canonicalPath = getCanonicalPath(pathname);
   const normalizedPath =
     canonicalPath.endsWith('/') && canonicalPath !== '/'
@@ -121,10 +137,14 @@ function RouteSEO() {
     return null;
   }
 
+  if (!routesMap) {
+    return null;
+  }
+
   const routeSeo =
-    SEO_ROUTES_METADATA[canonicalPath] ||
-    SEO_ROUTES_METADATA[normalizedPath] ||
-    SEO_ROUTES_METADATA[pathname];
+    routesMap[canonicalPath] ||
+    routesMap[normalizedPath] ||
+    routesMap[pathname];
 
   return (
     <SEO
@@ -458,6 +478,7 @@ export default function App() {
       }, 300);
     };
     trigger();
+    syncCustomPostsToServer().catch(() => {});
   }, []);
 
   return (
