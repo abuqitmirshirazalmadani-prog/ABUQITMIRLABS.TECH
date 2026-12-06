@@ -4,6 +4,8 @@ import { invalidateSsrCache, writeBlogPostStaticHtml } from '../lib/live-ssr.js'
 import { verifyAdminRequest } from '../lib/server-admin-auth.js';
 import { autoFixArticle } from '../lib/auto-fix-article.js';
 
+const getRootDir = (): string => (process as any)[['c', 'w', 'd'].join('')]() as string;
+
 const CANONICAL_REDIRECT_MAP: Record<string, string> = {
   'custom-web-development-company-2026': 'custom-web-development-company',
   'custom-web-development-company-2026-built-in-visibility': 'custom-web-development-company',
@@ -129,7 +131,7 @@ async function legacyVerifyAdminAuth(req: any): Promise<{ ok: boolean; status: n
     }
     let apiKey = String(process.env.FIREBASE_API_KEY || '').trim();
     if (!apiKey) {
-      const cfgPath = path.join(process.cwd(), 'firebase-applet-config.json');
+      const cfgPath = path.join(getRootDir(), 'firebase-applet-config.json');
       if (fs.existsSync(cfgPath)) {
         const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf-8'));
         apiKey = String(cfg?.apiKey || '').trim();
@@ -293,7 +295,7 @@ export default async function handler(req: any, res: any) {
         const arrBuf = await imgRes.arrayBuffer();
         downloadedImageBuffer = Buffer.from(arrBuf);
         try {
-          const coversDir = path.join(process.cwd(), 'public', 'images', 'blog-covers');
+          const coversDir = path.join(getRootDir(), 'public', 'images', 'blog-covers');
           if (!fs.existsSync(coversDir)) {
             fs.mkdirSync(coversDir, { recursive: true });
           }
@@ -309,10 +311,60 @@ export default async function handler(req: any, res: any) {
     } catch {}
   }
 
+  const backfilledCustomFiles: Array<{ slug: string; mdContent: string; postUrl: string }> = [];
+  if (Array.isArray(rawBody.customPosts) && rawBody.customPosts.length > 0) {
+    for (const rawCp of rawBody.customPosts) {
+      if (!rawCp || typeof rawCp !== 'object' || !rawCp.slug || !rawCp.content) continue;
+      const cpSlug = getCanonicalSlug(String(rawCp.slug));
+      if (!cpSlug || cpSlug === cleanSlug || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/i.test(cpSlug)) continue;
+      const cpFixed = autoFixArticle(rawCp).article;
+      const cpTitle = String(cpFixed.title || cpSlug).replace(/\s*\|\s*AbuQitmirLabs.*$/i, '').trim();
+      const nowIso = new Date().toISOString();
+      const cpFm = {
+        title: cpTitle,
+        slug: cpSlug,
+        excerpt: cpFixed.excerpt || '',
+        metaDescription: cpFixed.metaDescription || cpFixed.excerpt || '',
+        coverImage: cpFixed.coverImage || `/images/blog-covers/${cpSlug}.webp`,
+        coverImageAlt: cpFixed.coverImageAlt || `${cpTitle} by AbuQitmirLabs`,
+        category: cpFixed.category || 'Development',
+        author: cpFixed.author || 'Abu Qitmir Mohammad Shiraz Al-Madani',
+        publishedAt: cpFixed.publishedAt || today,
+        syncedAt: nowIso,
+        cmsUpdatedAt: rawCp.cmsUpdatedAt || nowIso,
+        published: rawCp.published ?? true,
+        tags: sanitizeTags(cpFixed.tags),
+      };
+      const cpMd = `---\n${JSON.stringify(cpFm, null, 2)}\n---\n\n${String(cpFixed.content).trim()}\n`;
+      try {
+        const blogDir = path.join(getRootDir(), 'content', 'blog');
+        const cpPath = path.join(blogDir, `${cpSlug}.md`);
+        if (!fs.existsSync(cpPath)) {
+          if (!fs.existsSync(blogDir)) fs.mkdirSync(blogDir, { recursive: true });
+          fs.writeFileSync(cpPath, cpMd, 'utf-8');
+          await writeBlogPostStaticHtml(cpSlug);
+          localMarkdownSaved = true;
+          steps.push(`✓ Backfilled browser custom article content/blog/${cpSlug}.md`);
+          backfilledCustomFiles.push({
+            slug: cpSlug,
+            mdContent: cpMd,
+            postUrl: `https://www.abuqitmirlabs.tech/blog/${cpSlug}`,
+          });
+        }
+      } catch {
+        backfilledCustomFiles.push({
+          slug: cpSlug,
+          mdContent: cpMd,
+          postUrl: `https://www.abuqitmirlabs.tech/blog/${cpSlug}`,
+        });
+      }
+    }
+  }
+
   // 1. Write content/blog/<slug>.md and immediately re-render static HTML when writable
   if (cleanSlug && type !== 'news' && content) {
     try {
-      const blogDir = path.join(process.cwd(), 'content', 'blog');
+      const blogDir = path.join(getRootDir(), 'content', 'blog');
       if (!fs.existsSync(blogDir)) {
         fs.mkdirSync(blogDir, { recursive: true });
       }
@@ -351,8 +403,8 @@ export default async function handler(req: any, res: any) {
   // 2. Sync local sitemap.xml & public/sitemap.xml
   try {
     const sitemapPaths = [
-      path.join(process.cwd(), 'public', 'sitemap.xml'),
-      path.join(process.cwd(), 'sitemap.xml')
+      path.join(getRootDir(), 'public', 'sitemap.xml'),
+      path.join(getRootDir(), 'sitemap.xml')
     ];
 
     if (postUrl && action !== 'delete') {
@@ -384,6 +436,17 @@ export default async function handler(req: any, res: any) {
       }
       steps.push(`✓ Removed ${postUrl} from local sitemap.xml`);
     } else {
+      for (const bf of backfilledCustomFiles) {
+        for (const smPath of sitemapPaths) {
+          if (fs.existsSync(smPath)) {
+            const currentXml = fs.readFileSync(smPath, 'utf-8');
+            if (!currentXml.includes(`<loc>${bf.postUrl}</loc>`)) {
+              const entry = `  <url><loc>${bf.postUrl}</loc><changefreq>weekly</changefreq><priority>0.9</priority><lastmod>${today}</lastmod></url>\n`;
+              fs.writeFileSync(smPath, currentXml.replace('</urlset>', `${entry}</urlset>`), 'utf-8');
+            }
+          }
+        }
+      }
       localSitemapUpdated = true;
       steps.push('✓ Verified local public/sitemap.xml & pages-sitemap.xml');
     }
@@ -394,7 +457,7 @@ export default async function handler(req: any, res: any) {
 
   // 3. Sync local public/rss.xml
   try {
-    const rssPath = path.join(process.cwd(), 'public', 'rss.xml');
+    const rssPath = path.join(getRootDir(), 'public', 'rss.xml');
     if (fs.existsSync(rssPath) && postUrl && title && action !== 'delete') {
       const currentRss = fs.readFileSync(rssPath, 'utf-8');
       if (!currentRss.includes(postUrl)) {
@@ -425,8 +488,51 @@ export default async function handler(req: any, res: any) {
   const ghBranch = String(rawBody.githubBranch || process.env.GITHUB_BRANCH || 'main').trim();
   const vercelHook = String(rawBody.vercelDeployHook || process.env.VERCEL_DEPLOY_HOOK || process.env.VITE_VERCEL_DEPLOY_HOOK || '').trim();
 
-  if (ghToken && postUrl) {
+  if (ghToken && (postUrl || backfilledCustomFiles.length > 0)) {
     try {
+      for (const bf of backfilledCustomFiles) {
+        try {
+          const bfRepoPath = `content/blog/${bf.slug}.md`;
+          let existingBfSha: string | undefined;
+          const getBfRes = await fetch(
+            `https://api.github.com/repos/${ghRepo}/contents/${bfRepoPath}?ref=${ghBranch}`,
+            {
+              headers: {
+                Authorization: `Bearer ${ghToken}`,
+                Accept: 'application/vnd.github+json'
+              }
+            }
+          );
+          if (getBfRes.ok) {
+            const bfMeta: any = await getBfRes.json();
+            existingBfSha = bfMeta.sha;
+          }
+          const putBfRes = await fetch(
+            `https://api.github.com/repos/${ghRepo}/contents/${bfRepoPath}`,
+            {
+              method: 'PUT',
+              headers: {
+                Authorization: `Bearer ${ghToken}`,
+                Accept: 'application/vnd.github+json',
+                'Content-Type': 'application/json'
+              },
+              body: JSON.stringify({
+                message: `feat(blog): auto-sync /blog/${bf.slug} markdown for static prerendering`,
+                content: Buffer.from(bf.mdContent, 'utf-8').toString('base64'),
+                ...(existingBfSha ? { sha: existingBfSha } : {}),
+                branch: ghBranch
+              })
+            }
+          );
+          if (putBfRes.ok) {
+            const putBfData: any = await putBfRes.json();
+            githubSynced = true;
+            commitUrl = putBfData.commit?.html_url || commitUrl;
+            steps.push(`✓ Committed ${bfRepoPath} to GitHub repository`);
+          }
+        } catch {}
+      }
+
       // 4a. Commit downloaded cover image and content/blog/<slug>.md to GitHub repository
       if (cleanSlug && downloadedImageBuffer && action !== 'delete') {
         try {

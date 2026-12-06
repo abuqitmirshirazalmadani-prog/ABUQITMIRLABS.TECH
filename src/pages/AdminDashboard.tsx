@@ -19,7 +19,9 @@ import { Link } from 'react-router-dom';
 import {
     setCachedPost,
     getCustomPublishedPosts,
-    removeCustomPublishedPost
+    removeCustomPublishedPost,
+    collectAllBrowserCustomPosts,
+    syncCustomPostsToServer
 } from '../utils/blogCache';
 import { getStaticBlogList } from '../data/staticBlogPosts';
 import { syncPostToGitHubAndDeploy, testGitHubConnection } from '../utils/githubPublisher';
@@ -311,8 +313,9 @@ const AdminDashboard = () => {
             if (key) mergedBySlug.set(key, sp);
         }
 
-        // Merge localStorage custom published posts
-        const customCached = getCustomPublishedPosts();
+        // Merge localStorage custom published posts and auto-backfill any missing ones to server
+        const customCached = collectAllBrowserCustomPosts();
+        syncCustomPostsToServer().catch(() => {});
         for (const cp of customCached) {
             const cleanSlug = getCleanBlogSlug(cp.slug);
             if (!cleanSlug) continue;
@@ -1112,11 +1115,13 @@ const AdminDashboard = () => {
             let data: any = null;
             try {
                 const headers = await getAdminAuthHeaders({ 'Content-Type': 'application/json' });
+                const customPostsList = collectAllBrowserCustomPosts();
                 const res = await fetch('/api/publish-sync', {
                     method: 'POST',
                     headers,
                     body: JSON.stringify({
                         post: postData || null,
+                        customPosts: customPostsList,
                         githubToken: githubToken.trim(),
                         githubRepo: githubRepo.trim(),
                         githubBranch: githubBranch.trim(),

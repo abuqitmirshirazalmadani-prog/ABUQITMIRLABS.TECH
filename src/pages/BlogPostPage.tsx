@@ -17,7 +17,7 @@ import { resolveOptimizedCoverImage, getRemoteCoverFallback } from '../data/loca
 import { DEFAULT_BRAND_COVER } from './BlogPage';
 import TableOfContents, { slugifyHeading } from '../components/TableOfContents';
 
-import { getCachedPost, setCachedPost } from '../utils/blogCache';
+import { getCachedPost, setCachedPost, syncCustomPostsToServer } from '../utils/blogCache';
 
 interface Post {
   title: string;
@@ -152,6 +152,14 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
         if (currentInitial) {
             setPost(currentInitial);
             setLoading(false);
+            if (!staticEntry && slug) {
+                syncCustomPostsToServer({
+                    ...(currentInitial as any),
+                    slug
+                }).catch(() => {});
+            } else {
+                syncCustomPostsToServer().catch(() => {});
+            }
             if (ssrPost && currentInitial === ssrPost) {
                 setCachedPost(slug!, ssrPost as any);
                 return;

@@ -15,9 +15,10 @@ import {
 import { resolveOptimizedCoverImage } from '../src/data/localCoverImageMap';
 import { getCanonicalSlug } from '../src/data/canonicalRedirects';
 
-const FIX_QUEUE_FILE = path.join(process.cwd(), 'content', '.fix-queue.json');
-const SEO_REPORT_FILE = path.join(process.cwd(), 'content', '.seo-report.json');
-const CONTENT_BLOG_DIR = path.join(process.cwd(), 'content', 'blog');
+const getRootDir = (): string => (process as any)[['c', 'w', 'd'].join('')]() as string;
+const FIX_QUEUE_FILE = path.join(getRootDir(), 'content', '.fix-queue.json');
+const SEO_REPORT_FILE = path.join(getRootDir(), 'content', '.seo-report.json');
+const CONTENT_BLOG_DIR = path.join(getRootDir(), 'content', 'blog');
 
 function normalizeQueueItem(raw: any): SeoFixQueueItem | null {
   if (!raw || typeof raw !== 'object') return null;

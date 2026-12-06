@@ -11,6 +11,7 @@ import {
 
 const SITE_URL = 'https://www.abuqitmirlabs.tech';
 const DEFAULT_AUTHOR = 'Abu Qitmir Mohammad Shiraz Al-Madani';
+const getRootDir = (): string => (process as any)[['c', 'w', 'd'].join('')]() as string;
 
 const KNOWN_COVER_MAP: Record<string, string> = {
   'https://i.postimg.cc/9QdHdDB2/Logo-Design-Pricing-in-Pakistan-Explained.png': '/images/blog-covers/rebranding-cost-pakistan-6b1f5c4e.webp',
@@ -161,8 +162,7 @@ function getFirebaseConfig(): { projectId: string; databaseId: string; apiKey: s
   let apiKey = '';
   try {
     const candidates = [
-      path.join(process.cwd(), 'firebase-applet-config.json'),
-      ...(typeof __dirname !== 'undefined' ? [path.join(__dirname, '..', 'firebase-applet-config.json')] : []),
+      path.join(getRootDir(), 'firebase-applet-config.json'),
     ];
     for (const cfgPath of candidates) {
       if (fs.existsSync(cfgPath)) {
@@ -488,7 +488,7 @@ export async function fetchAllFirestoreNews(bypassCache = false): Promise<NewsRe
 
 export function readMarkdownPostBySlug(canonicalSlug: string): BlogRecord | null {
   if (!canonicalSlug || canonicalSlug === 'layer-1-auto-fix-verification') return null;
-  const mdFilePath = path.join(process.cwd(), 'content', 'blog', `${canonicalSlug}.md`);
+  const mdFilePath = path.join(getRootDir(), 'content', 'blog', `${canonicalSlug}.md`);
   if (!fs.existsSync(mdFilePath)) return null;
 
   try {
@@ -551,7 +551,7 @@ export function readMarkdownPostBySlug(canonicalSlug: string): BlogRecord | null
 }
 
 export function readAllMarkdownPosts(): BlogRecord[] {
-  const dir = path.join(process.cwd(), 'content', 'blog');
+  const dir = path.join(getRootDir(), 'content', 'blog');
   if (!fs.existsSync(dir)) return [];
   const results: BlogRecord[] = [];
   const seen = new Set<string>();
@@ -582,8 +582,8 @@ export function resolveLocalBlogCover(inputUrl: string, slug: string): string {
     return REMOTE_TO_LOCAL_COVER_MAP[trimmed];
   }
   const coverDirs = [
-    path.join(process.cwd(), 'dist', 'images', 'blog-covers'),
-    path.join(process.cwd(), 'public', 'images', 'blog-covers'),
+    path.join(getRootDir(), 'dist', 'images', 'blog-covers'),
+    path.join(getRootDir(), 'public', 'images', 'blog-covers'),
   ];
   const hasAnyCoverDir = coverDirs.some((d) => fs.existsSync(d));
   const safePrefix = slug.replace(/[^a-z0-9-_]/gi, '-').slice(0, 60);
@@ -607,8 +607,8 @@ export function resolveLocalBlogCover(inputUrl: string, slug: string): string {
     }
     const relPath = trimmed.replace(/^\/+/, '');
     if (
-      fs.existsSync(path.join(process.cwd(), 'dist', relPath)) ||
-      fs.existsSync(path.join(process.cwd(), 'public', relPath))
+      fs.existsSync(path.join(getRootDir(), 'dist', relPath)) ||
+      fs.existsSync(path.join(getRootDir(), 'public', relPath))
     ) {
       return trimmed;
     }
@@ -618,7 +618,7 @@ export function resolveLocalBlogCover(inputUrl: string, slug: string): string {
     return trimmed;
   }
   if (trimmed.startsWith('/images/')) return trimmed;
-  return fs.existsSync(path.join(process.cwd(), 'public', 'images', 'blog-covers', `${slug}.webp`))
+  return fs.existsSync(path.join(getRootDir(), 'public', 'images', 'blog-covers', `${slug}.webp`))
     ? `/images/blog-covers/${slug}.webp`
     : '/images/hero-abuqitmirlabs.webp';
 }
@@ -1090,14 +1090,14 @@ export function loadHtmlShell(customShellHtml?: string, forViteDev = false): str
   if (!shellHtml) {
     const candidates = forViteDev
       ? [
-          path.join(process.cwd(), 'index.html'),
-          path.join(process.cwd(), 'dist', 'spa-shell.html'),
-          path.join(process.cwd(), 'dist', 'index.html'),
+          path.join(getRootDir(), 'index.html'),
+          path.join(getRootDir(), 'dist', 'spa-shell.html'),
+          path.join(getRootDir(), 'dist', 'index.html'),
         ]
       : [
-          path.join(process.cwd(), 'dist', 'spa-shell.html'),
-          path.join(process.cwd(), 'dist', 'index.html'),
-          path.join(process.cwd(), 'index.html'),
+          path.join(getRootDir(), 'dist', 'spa-shell.html'),
+          path.join(getRootDir(), 'dist', 'index.html'),
+          path.join(getRootDir(), 'index.html'),
         ];
     for (const sc of candidates) {
       if (fs.existsSync(sc)) {
@@ -1117,8 +1117,8 @@ export function loadHtmlShell(customShellHtml?: string, forViteDev = false): str
 
 export function syncDistAssetHashes(html: string): string {
   const candidates = [
-    path.join(process.cwd(), 'dist', 'spa-shell.html'),
-    path.join(process.cwd(), 'dist', 'index.html'),
+    path.join(getRootDir(), 'dist', 'spa-shell.html'),
+    path.join(getRootDir(), 'dist', 'index.html'),
   ];
   for (const sc of candidates) {
     if (fs.existsSync(sc)) {
@@ -1315,8 +1315,8 @@ export async function renderBlogPostSsrHtml(options: {
   }
 
   const staticCandidates = [
-    path.join(process.cwd(), 'dist', 'blog', canonicalSlug, 'index.html'),
-    path.join(process.cwd(), 'public', 'blog', canonicalSlug, 'index.html'),
+    path.join(getRootDir(), 'dist', 'blog', canonicalSlug, 'index.html'),
+    path.join(getRootDir(), 'public', 'blog', canonicalSlug, 'index.html'),
   ];
   let bestStaticPath: string | null = null;
   let staticMtimeMs = 0;
@@ -2152,8 +2152,8 @@ export async function writeBlogPostStaticHtml(rawSlug: string): Promise<boolean>
     if (!canonicalSlug) return false;
     invalidateSsrCache(canonicalSlug);
     const hasDistShell =
-      fs.existsSync(path.join(process.cwd(), 'dist', 'spa-shell.html')) ||
-      fs.existsSync(path.join(process.cwd(), 'dist', 'index.html'));
+      fs.existsSync(path.join(getRootDir(), 'dist', 'spa-shell.html')) ||
+      fs.existsSync(path.join(getRootDir(), 'dist', 'index.html'));
     if (!hasDistShell) return false;
 
     const rendered = await renderBlogPostSsrHtml({
@@ -2164,9 +2164,9 @@ export async function writeBlogPostStaticHtml(rawSlug: string): Promise<boolean>
     if (rendered.status !== 200 || !rendered.html) return false;
 
     const targets = [
-      path.join(process.cwd(), 'dist', 'blog', canonicalSlug, 'index.html'),
-      path.join(process.cwd(), 'dist', 'blog', `${canonicalSlug}.html`),
-      path.join(process.cwd(), 'public', 'blog', canonicalSlug, 'index.html'),
+      path.join(getRootDir(), 'dist', 'blog', canonicalSlug, 'index.html'),
+      path.join(getRootDir(), 'dist', 'blog', `${canonicalSlug}.html`),
+      path.join(getRootDir(), 'public', 'blog', canonicalSlug, 'index.html'),
     ];
     for (const filePath of targets) {
       const parent = path.dirname(filePath);

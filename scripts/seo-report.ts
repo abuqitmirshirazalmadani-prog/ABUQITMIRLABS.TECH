@@ -18,9 +18,10 @@ import {
   parsePublishDateAndClampFuture,
 } from '../lib/auto-fix-article';
 import { SEO_ROUTES_METADATA } from '../src/data/seoRoutesMetadata';
-import { STATIC_BLOG_POSTS } from '../src/data/staticBlogPosts';
 import { BLOG_SLUG_REDIRECTS, getCanonicalSlug } from '../src/data/canonicalRedirects';
 import { resolveOptimizedCoverImage } from '../src/data/localCoverImageMap';
+
+const getRootDir = (): string => (process as any)[['c', 'w', 'd'].join('')]() as string;
 
 export interface BuildTimeSeoReport {
   generatedAt: string;
@@ -74,18 +75,13 @@ function parseMarkdownFile(filePath: string): Record<string, any> | null {
 export function generateSeoReport(): BuildTimeSeoReport {
   const nowIso = new Date().toISOString();
   const warnings: SeoFixQueueItem[] = [];
-  const contentBlogDir = path.join(process.cwd(), 'content', 'blog');
-  const fixQueuePath = path.join(process.cwd(), 'content', '.fix-queue.json');
-  const reportPath = path.join(process.cwd(), 'content', '.seo-report.json');
+  const rootDir = getRootDir();
+  const contentBlogDir = path.join(rootDir, 'content', 'blog');
+  const fixQueuePath = path.join(rootDir, 'content', '.fix-queue.json');
+  const reportPath = path.join(rootDir, 'content', '.seo-report.json');
 
-  // Merge articles from STATIC_BLOG_POSTS and content/blog/*.md (canonical slugs only)
+  // Load articles from content/blog/*.md (all 160+ canonical articles are stored in content/blog/*.md)
   const articlesBySlug = new Map<string, Record<string, any>>();
-
-  for (const [slug, post] of Object.entries(STATIC_BLOG_POSTS)) {
-    if (BLOG_SLUG_REDIRECTS[slug] && BLOG_SLUG_REDIRECTS[slug] !== slug) continue;
-    const canonicalSlug = getCanonicalSlug(slug);
-    articlesBySlug.set(canonicalSlug, { ...post, slug: canonicalSlug, source: 'staticBlogPosts' });
-  }
 
   if (fs.existsSync(contentBlogDir)) {
     const files = fs.readdirSync(contentBlogDir).filter((f) => f.endsWith('.md'));
@@ -356,7 +352,7 @@ export function generateSeoReport(): BuildTimeSeoReport {
   };
 
   try {
-    const contentDir = path.join(process.cwd(), 'content');
+    const contentDir = path.join(rootDir, 'content');
     if (!fs.existsSync(contentDir)) {
       fs.mkdirSync(contentDir, { recursive: true });
     }

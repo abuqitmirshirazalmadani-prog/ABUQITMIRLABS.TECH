@@ -11,7 +11,7 @@ import CountryMarquee from '../components/CountryMarquee';
 import { getStaticBlogList } from '../data/staticBlogPosts';
 import { BLOG_SLUG_REDIRECTS, getCanonicalSlug } from '../data/canonicalRedirects';
 import { resolveOptimizedCoverImage, getRemoteCoverFallback } from '../data/localCoverImageMap';
-import { setCachedPosts, getCustomPublishedPosts } from '../utils/blogCache';
+import { setCachedPosts, getCustomPublishedPosts, syncCustomPostsToServer } from '../utils/blogCache';
 
 interface Post {
   id: string;
@@ -191,6 +191,7 @@ const BlogPage = () => {
 
     useEffect(() => {
         let isMounted = true;
+        syncCustomPostsToServer().catch(() => {});
         const fetchPosts = async () => {
             try {
                 setLoading(true);

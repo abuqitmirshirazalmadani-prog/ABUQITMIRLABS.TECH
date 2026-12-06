@@ -1,0 +1,562 @@
+02:42:34.392 Running build in Washington, D.C., USA (East) – iad1
+02:42:34.393 Build machine configuration: 2 cores, 8 GB
+02:42:34.502 Cloning github.com/abuqitmirshirazalmadani-prog/ABUQITMIRLABS.TECH (Branch: main, Commit: 069d137)
+02:42:40.182 Cloning completed: 5.679s
+02:42:40.322 Restored build cache from previous deployment (Eeg4Qcqyq13rcNhrZStGeLXrTibm)
+02:42:41.216 Warning: "vercel" found in project dependencies and will be ignored.
+02:42:41.219 Running "vercel build"
+02:42:41.226 Vercel CLI 68.6.0
+02:42:42.164 Running "install" command: `npm install`...
+02:42:42.639 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+02:42:51.325 
+02:42:51.326 up to date, audited 1239 packages in 9s
+02:42:51.326 
+02:42:51.326 256 packages are looking for funding
+02:42:51.326   run `npm fund` for details
+02:42:51.533 
+02:42:51.533 89 vulnerabilities (4 low, 22 moderate, 59 high, 4 critical)
+02:42:51.533 
+02:42:51.533 To address issues that do not require attention, run:
+02:42:51.533   npm audit fix
+02:42:51.533 
+02:42:51.533 To address all issues possible (including breaking changes), run:
+02:42:51.533   npm audit fix --force
+02:42:51.533 
+02:42:51.533 Some issues need review, and may require choosing
+02:42:51.534 a different dependency.
+02:42:51.534 
+02:42:51.534 Run `npm audit` for details.
+02:42:51.535 npm warn install-scripts 12 packages have install scripts not yet covered by allowScripts:
+02:42:51.535 npm warn install-scripts   @firebase/util@1.15.1 (postinstall: node ./postinstall.js)
+02:42:51.535 npm warn install-scripts   @google/genai@1.52.0 (preinstall: echo 'preinstall: no-op')
+02:42:51.535 npm warn install-scripts   esbuild@0.27.0 (postinstall: node install.js)
+02:42:51.535 npm warn install-scripts   esbuild@0.27.0 (postinstall: node install.js)
+02:42:51.536 npm warn install-scripts   core-js@3.50.0 (postinstall: node -e "try{require('./postinstall')}catch(e){}")
+02:42:51.536 npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+02:42:51.536 npm warn install-scripts   msw@2.14.3 (postinstall: node -e "import('./config/scripts/postinstall.js').catch(() => void 0)")
+02:42:51.537 npm warn install-scripts   protobufjs@7.5.6 (postinstall: node scripts/postinstall)
+02:42:51.537 npm warn install-scripts   puppeteer@1.20.0 (install: node install.js)
+02:42:51.537 npm warn install-scripts   esbuild@0.27.7 (postinstall: node install.js)
+02:42:51.537 npm warn install-scripts   esbuild@0.27.0 (postinstall: node install.js)
+02:42:51.537 npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+02:42:51.537 npm warn install-scripts
+02:42:51.537 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+02:42:51.790 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+02:42:51.804 
+02:42:51.804 > react-example@0.0.0 build
+02:42:51.804 > vite build && esbuild src/ssr-entry.tsx --bundle --platform=node --format=cjs --packages=external --alias:@=./src --outfile=dist/ssr-bundle.cjs && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs
+02:42:51.804 
+02:42:52.783 vite v6.4.2 building for production...
+02:42:52.891 transforming...
+02:43:02.885 ✓ 2678 modules transformed.
+02:43:03.557 rendering chunks...
+02:43:04.626 [plugin vite:reporter] 
+02:43:04.626 (!) /vercel/path0/src/pages/BlogPage.tsx is dynamically imported by /vercel/path0/src/App.tsx, /vercel/path0/src/utils/preloader.ts but also statically imported by /vercel/path0/src/pages/BlogPostPage.tsx, /vercel/path0/src/pages/HomePage.tsx, dynamic import will not move module into another chunk.
+02:43:04.626 
+02:43:04.626 [plugin vite:reporter] 
+02:43:04.626 (!) /vercel/path0/app/admin/seo/page.tsx is dynamically imported by /vercel/path0/src/App.tsx but also statically imported by /vercel/path0/src/pages/AdminDashboard.tsx, dynamic import will not move module into another chunk.
+02:43:04.626 
+02:43:05.113 computing gzip size...
+02:43:05.832 dist/assets/geist-cyrillic-wght-normal-CHSlOQsW.woff2      14.69 kB
+02:43:05.832 dist/assets/geist-latin-ext-wght-normal-DMtmJ5ZE.woff2     15.31 kB
+02:43:05.832 dist/index.html                                            16.35 kB │ gzip:     5.74 kB
+02:43:05.833 dist/assets/geist-latin-wght-normal-Dm3htQBi.woff2         28.40 kB
+02:43:05.833 dist/assets/index-CB42rl6n.css                            316.86 kB │ gzip:    40.11 kB
+02:43:05.833 dist/assets/check-Bk-TRvnn.js                               0.12 kB │ gzip:     0.14 kB
+02:43:05.833 dist/assets/chevron-up-CSaAIyZv.js                          0.13 kB │ gzip:     0.14 kB
+02:43:05.833 dist/assets/terminal-CSRgFu0l.js                            0.16 kB │ gzip:     0.16 kB
+02:43:05.833 dist/assets/code-KqoH1hd3.js                                0.16 kB │ gzip:     0.15 kB
+02:43:05.833 dist/assets/arrow-down-CYefUNCD.js                          0.17 kB │ gzip:     0.16 kB
+02:43:05.833 dist/assets/search-ylCrZ-bv.js                              0.17 kB │ gzip:     0.17 kB
+02:43:05.833 dist/assets/trending-up-DLaQaT8X.js                         0.18 kB │ gzip:     0.17 kB
+02:43:05.834 dist/assets/smartphone-DTC1Js4A.js                          0.20 kB │ gzip:     0.18 kB
+02:43:05.834 dist/assets/rotate-ccw-CXW4ERZR.js                          0.20 kB │ gzip:     0.18 kB
+02:43:05.834 dist/assets/circle-x-C3-YqUf5.js                            0.20 kB │ gzip:     0.18 kB
+02:43:05.834 dist/assets/credit-card-COD3gJXp.js                         0.21 kB │ gzip:     0.19 kB
+02:43:05.834 dist/assets/code-xml-CBBfqF39.js                            0.21 kB │ gzip:     0.17 kB
+02:43:05.834 dist/assets/anchor-BNuHvKky.js                              0.22 kB │ gzip:     0.19 kB
+02:43:05.834 dist/assets/dollar-sign-DJakHdQb.js                         0.22 kB │ gzip:     0.19 kB
+02:43:05.834 dist/assets/target-D50RVjf4.js                              0.22 kB │ gzip:     0.16 kB
+02:43:05.834 dist/assets/panels-top-left-DCyUPMqQ.js                     0.23 kB │ gzip:     0.20 kB
+02:43:05.834 dist/assets/copy-D9MSZ8a3.js                                0.23 kB │ gzip:     0.21 kB
+02:43:05.834 dist/assets/download-DsM-L7wd.js                            0.23 kB │ gzip:     0.19 kB
+02:43:05.834 dist/assets/message-square-CJRopIBB.js                      0.23 kB │ gzip:     0.20 kB
+02:43:05.834 dist/assets/activity-B5berrGz.js                            0.24 kB │ gzip:     0.20 kB
+02:43:05.835 dist/assets/user-check-vs5l0bmc.js                          0.24 kB │ gzip:     0.21 kB
+02:43:05.835 dist/assets/message-circle-2PQusU5R.js                      0.24 kB │ gzip:     0.21 kB
+02:43:05.835 dist/assets/database-DMIgyxSe.js                            0.24 kB │ gzip:     0.20 kB
+02:43:05.835 dist/assets/compass-D2rOBCd3.js                             0.25 kB │ gzip:     0.20 kB
+02:43:05.835 dist/assets/video-CnNtSeJj.js                               0.25 kB │ gzip:     0.22 kB
+02:43:05.835 dist/assets/chart-column-BEQ0ht6f.js                        0.25 kB │ gzip:     0.19 kB
+02:43:05.835 dist/assets/eye-C0lt7W1A.js                                 0.25 kB │ gzip:     0.20 kB
+02:43:05.835 dist/assets/map-pin-Bq2M4hrg.js                             0.26 kB │ gzip:     0.22 kB
+02:43:05.835 dist/assets/heart-DASvZka0.js                               0.26 kB │ gzip:     0.22 kB
+02:43:05.835 dist/assets/key-4YlzH-Cg.js                                 0.26 kB │ gzip:     0.22 kB
+02:43:05.835 dist/assets/monitor-DuA73LNa.js                             0.26 kB │ gzip:     0.21 kB
+02:43:05.835 dist/assets/workflow-urksIS9X.js                            0.27 kB │ gzip:     0.20 kB
+02:43:05.835 dist/assets/file-check-5A0jCB2e.js                          0.27 kB │ gzip:     0.20 kB
+02:43:05.835 dist/assets/search-code-B2j9INIg.js                         0.27 kB │ gzip:     0.22 kB
+02:43:05.835 dist/assets/book-open-Cc7Fk5vL.js                           0.28 kB │ gzip:     0.21 kB
+02:43:05.835 dist/assets/send-B6JEEAXs.js                                0.29 kB │ gzip:     0.23 kB
+02:43:05.836 dist/assets/laptop-14WfSafY.js                              0.31 kB │ gzip:     0.23 kB
+02:43:05.836 dist/assets/users-LVIU1CgR.js                               0.31 kB │ gzip:     0.22 kB
+02:43:05.836 dist/assets/printer-BdOlOsBr.js                             0.32 kB │ gzip:     0.24 kB
+02:43:05.836 dist/assets/file-search-B4dRRWgR.js                         0.33 kB │ gzip:     0.24 kB
+02:43:05.836 dist/assets/magic-text-DwGZU20T.js                          0.33 kB │ gzip:     0.23 kB
+02:43:05.836 dist/assets/graduation-cap-CTvmcsfe.js                      0.33 kB │ gzip:     0.25 kB
+02:43:05.836 dist/assets/heart-pulse-Bv0WM1a2.js                         0.33 kB │ gzip:     0.26 kB
+02:43:05.836 dist/assets/server-MuorrdNO.js                              0.34 kB │ gzip:     0.22 kB
+02:43:05.836 dist/assets/stethoscope-Cijr5iK9.js                         0.34 kB │ gzip:     0.24 kB
+02:43:05.836 dist/assets/share-2-CSW6Btw8.js                             0.35 kB │ gzip:     0.23 kB
+02:43:05.836 dist/assets/shield-alert-ZSVz8AyX.js                        0.35 kB │ gzip:     0.26 kB
+02:43:05.836 dist/assets/scale-CW_rdVf2.js                               0.36 kB │ gzip:     0.24 kB
+02:43:05.836 dist/assets/radio-BO8mpY0r.js                               0.38 kB │ gzip:     0.25 kB
+02:43:05.836 dist/assets/file-spreadsheet-DvkQnd4H.js                    0.38 kB │ gzip:     0.23 kB
+02:43:05.836 dist/assets/building-2-CoqdXLUG.js                          0.38 kB │ gzip:     0.24 kB
+02:43:05.836 dist/assets/earth-_IAKd85E.js                               0.39 kB │ gzip:     0.27 kB
+02:43:05.836 dist/assets/phone-call-B_A7tGdY.js                          0.42 kB │ gzip:     0.27 kB
+02:43:05.836 dist/assets/rocket-DKYoqybN.js                              0.45 kB │ gzip:     0.31 kB
+02:43:05.836 dist/assets/pen-tool-DF0Fx2Ph.js                            0.47 kB │ gzip:     0.30 kB
+02:43:05.836 dist/assets/star-etXDWAiU.js                                0.47 kB │ gzip:     0.29 kB
+02:43:05.836 dist/assets/palette-CYu8HFsu.js                             0.51 kB │ gzip:     0.28 kB
+02:43:05.836 dist/assets/building-BefAEOak.js                            0.56 kB │ gzip:     0.28 kB
+02:43:05.836 dist/assets/brain-circuit-CaMbgINK.js                       0.80 kB │ gzip:     0.40 kB
+02:43:05.836 dist/assets/hero-shutter-text-CJXPY-C0.js                   2.70 kB │ gzip:     1.00 kB
+02:43:05.836 dist/assets/ServiceToolCtaBanner-BBC2sADf.js                4.13 kB │ gzip:     1.66 kB
+02:43:05.836 dist/assets/AnimatedDownload-DsR2sGTj.js                    4.89 kB │ gzip:     1.79 kB
+02:43:05.836 dist/assets/analytics-Burp_AZ0.js                           5.42 kB │ gzip:     2.09 kB
+02:43:05.836 dist/assets/sharedStaticHeader-hIhfTdp-.js                  5.64 kB │ gzip:     1.38 kB
+02:43:05.836 dist/assets/NotFoundPage-D1aV5jR1.js                        6.33 kB │ gzip:     2.40 kB
+02:43:05.837 dist/assets/EditorialPolicyPage-DdbiKG2E.js                 6.65 kB │ gzip:     2.10 kB
+02:43:05.837 dist/assets/TermsPage-CcOGEpDF.js                          17.87 kB │ gzip:     4.58 kB
+02:43:05.837 dist/assets/LatestNewsPage-C7qqjuHZ.js                     18.37 kB │ gzip:     5.04 kB
+02:43:05.837 dist/assets/IndustryInsightsPage-Pn5kHo4Q.js               18.41 kB │ gzip:     4.99 kB
+02:43:05.837 dist/assets/AllNewsPage-nEPJQBSg.js                        18.50 kB │ gzip:     5.04 kB
+02:43:05.837 dist/assets/OurProcessPage-DFlQWRRO.js                     19.40 kB │ gzip:     5.25 kB
+02:43:05.838 dist/assets/PressReleasesPage-ZwZBgEBa.js                  19.53 kB │ gzip:     5.13 kB
+02:43:05.838 dist/assets/ProgrammaticSEOPage-MWOfHEHa.js                20.46 kB │ gzip:     6.48 kB
+02:43:05.838 dist/assets/PrivacyPage-c1J7bK9i.js                        20.96 kB │ gzip:     5.13 kB
+02:43:05.838 dist/assets/CareersPage-CjDpvvbJ.js                        21.82 kB │ gzip:     5.57 kB
+02:43:05.838 dist/assets/OurTeamPage-SlmvV7VX.js                        23.93 kB │ gzip:     6.40 kB
+02:43:05.838 dist/assets/OurCompanyPage-abdG-Mlz.js                     24.18 kB │ gzip:     6.03 kB
+02:43:05.838 dist/assets/AboutPage-BV4rcKzN.js                          24.20 kB │ gzip:     6.95 kB
+02:43:05.838 dist/assets/ContactPage-D7vzNzkG.js                        25.70 kB │ gzip:     6.35 kB
+02:43:05.839 dist/assets/ToolsIndexPage-xE8OyPKL.js                     25.83 kB │ gzip:     7.06 kB
+02:43:05.839 dist/assets/CaseStudyTajweedPage-BHwOM8cx.js               26.13 kB │ gzip:     6.76 kB
+02:43:05.840 dist/assets/NewsArticlePage-DqRpJLNY.js                    29.07 kB │ gzip:     9.78 kB
+02:43:05.840 dist/assets/AustraliaMarketPage-dvD3ddth.js                29.47 kB │ gzip:     7.17 kB
+02:43:05.840 dist/assets/PolandMarketPage-CJ4859cR.js                   29.72 kB │ gzip:     7.82 kB
+02:43:05.840 dist/assets/purify.es-18JuyMri.js                          30.12 kB │ gzip:    11.51 kB
+02:43:05.840 dist/assets/USMarketPage-Ckk0F3K1.js                       30.73 kB │ gzip:     8.32 kB
+02:43:05.840 dist/assets/WhiteLabelLocalSEOPage-Da74-dbv.js             30.89 kB │ gzip:     8.22 kB
+02:43:05.841 dist/assets/UKMarketPage-Dxv-A4pe.js                       32.15 kB │ gzip:     8.18 kB
+02:43:05.841 dist/assets/WebsiteContractPage-D7AXyWsi.js                32.26 kB │ gzip:     8.26 kB
+02:43:05.841 dist/assets/LocalSEOCitationBuildingPage-DfJPBcWM.js       32.92 kB │ gzip:     8.68 kB
+02:43:05.841 dist/assets/LocalSEOAuditPage-Ddeg9G3p.js                  32.95 kB │ gzip:     9.20 kB
+02:43:05.841 dist/assets/PakistanMarketPage-BxzG0GKG.js                 33.09 kB │ gzip:     9.37 kB
+02:43:05.841 dist/assets/KuwaitMarketPage-Dok8fROS.js                   33.40 kB │ gzip:     8.52 kB
+02:43:05.841 dist/assets/DigitalMarketingPage-Dv6gMWqH.js               33.86 kB │ gzip:     9.18 kB
+02:43:05.841 dist/assets/UAEMarketPage-DuQNnLTD.js                      34.02 kB │ gzip:     8.86 kB
+02:43:05.841 dist/assets/GuestPostServicePage-C2iy0Jme.js               34.40 kB │ gzip:     9.63 kB
+02:43:05.841 dist/assets/CanadaMarketPage-RwgpjXSi.js                   34.53 kB │ gzip:     8.51 kB
+02:43:05.841 dist/assets/locomotive-scroll.modern-CsPuFI96.js           35.13 kB │ gzip:     9.03 kB
+02:43:05.842 dist/assets/CustomSoftwarePage-CwlySI1s.js                 36.62 kB │ gzip:     9.48 kB
+02:43:05.842 dist/assets/CaseStudiesPage-DbvAmAfb.js                    37.37 kB │ gzip:    13.21 kB
+02:43:05.842 dist/assets/SaudiArabiaMarketPage-CWKBVQnj.js              37.76 kB │ gzip:     9.65 kB
+02:43:05.842 dist/assets/BrandAssetsPage-CYAr6Bfh.js                    37.91 kB │ gzip:     8.57 kB
+02:43:05.842 dist/assets/MobileAppDevelopmentPage-DSRZame1.js           38.72 kB │ gzip:     9.84 kB
+02:43:05.842 dist/assets/WebsiteAuthorityAnalyzerPage-BbD_LHZX.js       45.83 kB │ gzip:    12.63 kB
+02:43:05.842 dist/assets/QatarMarketPage-BTjS8Khr.js                    46.01 kB │ gzip:    10.49 kB
+02:43:05.842 dist/assets/index-DoGkFliN.js                              48.10 kB │ gzip:    14.88 kB
+02:43:05.842 dist/assets/EdTechPlatformsPage-C7X9ut8M.js                52.63 kB │ gzip:    12.43 kB
+02:43:05.842 dist/assets/GrowthEngineeringPage-DilD4Pnk.js              56.24 kB │ gzip:     9.71 kB
+02:43:05.842 dist/assets/AiReadinessScorePage-j0tNeM0n.js               58.41 kB │ gzip:    17.39 kB
+02:43:05.842 dist/assets/TechStackRecommenderPage-DS0JsewB.js           58.77 kB │ gzip:    16.53 kB
+02:43:05.843 dist/assets/BrandBuildingPage-Dr__2m9x.js                  59.88 kB │ gzip:    14.46 kB
+02:43:05.843 dist/assets/AIVideoCreator-De9R0thD.js                     61.37 kB │ gzip:    15.35 kB
+02:43:05.843 dist/assets/FintechSolutionsPage-D2nQJKzo.js               66.52 kB │ gzip:    13.94 kB
+02:43:05.843 dist/assets/SkillsAcademyPage-CAUrTCCd.js                  67.21 kB │ gzip:    16.11 kB
+02:43:05.843 dist/assets/SEOPage-CDKHrIkH.js                            79.64 kB │ gzip:    19.83 kB
+02:43:05.843 dist/assets/LocalSEOSmallBusinessPage-DxVc-ah9.js          80.16 kB │ gzip:    16.65 kB
+02:43:05.843 dist/assets/HealthcarePlatformsPage-BgYS30WK.js            86.79 kB │ gzip:    18.18 kB
+02:43:05.843 dist/assets/SeoChecklistPage-Dczxdfky.js                   88.52 kB │ gzip:    25.39 kB
+02:43:05.843 dist/assets/ECommerceDevelopmentPage-G-rW1--_.js           88.69 kB │ gzip:    17.87 kB
+02:43:05.844 dist/assets/AIAutomationPage-DBRG51sj.js                   93.38 kB │ gzip:    18.05 kB
+02:43:05.844 dist/assets/ProjectCostEstimatorPage-Dwy0WjeO.js           97.03 kB │ gzip:    27.29 kB
+02:43:05.844 dist/assets/GraphicsDesignPage-BMmp6KUg.js                 98.99 kB │ gzip:    22.38 kB
+02:43:05.844 dist/assets/ContentWritingPage-BFlTv7Hh.js                105.88 kB │ gzip:    25.31 kB
+02:43:05.844 dist/assets/BlogPostPage-D15HzZhS.js                      110.87 kB │ gzip:    27.30 kB
+02:43:05.844 dist/assets/AIAgentDevelopmentPage-R1D9nvEt.js            111.89 kB │ gzip:    29.19 kB
+02:43:05.844 dist/assets/WebDevelopmentPage-B9VTZtj7.js                114.62 kB │ gzip:    25.34 kB
+02:43:05.844 dist/assets/LuxuryBrandExperiencePage-x3sydirj.js         152.85 kB │ gzip:    56.44 kB
+02:43:05.844 dist/assets/index.es-CeuBLJOq.js                          158.95 kB │ gzip:    53.06 kB
+02:43:05.844 dist/assets/WebsiteAuditPage-CzWOJrYB.js                  177.17 kB │ gzip:    49.33 kB
+02:43:05.844 dist/assets/html2canvas.esm-D7rSJjVx.js                   201.35 kB │ gzip:    47.46 kB
+02:43:05.844 dist/assets/jspdf.es.min-BTNuoduE.js                      386.26 kB │ gzip:   126.27 kB
+02:43:05.844 dist/assets/index-CM6UzE9g.js                           5,294.34 kB │ gzip: 1,466.84 kB
+02:43:05.844 ✓ built in 13.01s
+02:43:05.844 ✨ [Vite Prerender] Successfully prepared static pages safely for routes: [
+02:43:05.844   '/',
+02:43:05.845   '/growth-engineering',
+02:43:05.845   '/ai-video-creation',
+02:43:05.845   '/custom-software',
+02:43:05.845   '/mobile-app-development',
+02:43:05.845   '/web-development',
+02:43:05.845   '/ai-agent-development',
+02:43:05.845   '/seo-mastery',
+02:43:05.845   '/graphic-design',
+02:43:05.845   '/content-writing',
+02:43:05.845   '/solutions/fintech',
+02:43:05.845   '/solutions/healthcare',
+02:43:05.845   '/solutions/ai-automation',
+02:43:05.845   '/solutions/e-commerce',
+02:43:05.845   '/solutions/edtech',
+02:43:05.845   '/case-studies',
+02:43:05.846   '/case-studies/tajweedpage',
+02:43:05.846   '/about',
+02:43:05.846   '/about/our-company',
+02:43:05.846   '/about/our-team',
+02:43:05.846   '/about/our-process',
+02:43:05.846   '/about/careers',
+02:43:05.846   '/us-market',
+02:43:05.846   '/uk-market',
+02:43:05.846   '/pakistan-market',
+02:43:05.846   '/canada-market',
+02:43:05.846   '/poland-market',
+02:43:05.846   '/australia-market',
+02:43:05.846   '/privacy',
+02:43:05.846   '/terms',
+02:43:05.846   '/blog',
+02:43:05.846   '/blog/custom-web-development-company',
+02:43:05.846   '/blog/content-calendar-strategy',
+02:43:05.846   '/blog/brand-strategy-vs-logo-design-pakistan-sme',
+02:43:05.846   '/blog/ai-content-vs-human-content',
+02:43:05.846   '/blog/startup-brand-identity-checklist',
+02:43:05.847   '/local-seo-for-small-business',
+02:43:05.847   '/local-seo-citation-building',
+02:43:05.847   '/white-label-local-seo',
+02:43:05.847   '/local-seo-audit',
+02:43:05.847   '/website-contract',
+02:43:05.847   '/contact'
+02:43:05.847 ]
+02:43:05.847 
+02:43:05.847 (!) Some chunks are larger than 2000 kB after minification. Consider:
+02:43:05.847 - Using dynamic import() to code-split the application
+02:43:05.847 - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+02:43:05.848 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+02:43:06.755 ✅ [Sitemap] Generated & validated 233 canonical absolute URLs across dist & public sitemaps!
+02:43:06.757 ✅ [RSS Feed] Regenerated RSS Feed with 166 dynamic articles!
+02:43:07.296 ✅ SEO Assets and RSS dynamic feed generated successfully!
+02:43:07.838 
+02:43:07.839   dist/ssr-bundle.cjs  9.8mb ⚠️
+02:43:07.839 
+02:43:07.839 ⚡ Done in 186ms
+02:43:07.854 ▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+02:43:07.854 
+02:43:07.854     server.ts:1:1680:
+02:43:07.854       1 │ ...t __filename=fileURLToPath(import.meta.url);const __dirname=path...
+02:43:07.854         ╵                               ~~~~~~~~~~~
+02:43:07.854 
+02:43:07.854   You need to set the output format to "esm" for "import.meta" to work correctly.
+02:43:07.854 
+02:43:08.014 1 warning
+02:43:08.014 
+02:43:08.014   dist/server.cjs      4.9mb ⚠️
+02:43:08.014   dist/server.cjs.map  5.7mb
+02:43:08.014 
+02:43:08.014 ⚡ Done in 164ms
+02:43:08.099 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+02:43:08.112 
+02:43:08.112 > react-example@0.0.0 prerender
+02:43:08.112 > node scripts/prerender.cjs
+02:43:08.112 
+02:43:08.164 🚀 [AbuQitmirLabs SSG] Starting high-fidelity React SSR Pre-rendering...
+02:43:08.555 ✓ [AbuQitmirLabs SSG] Compiled SSR bundle successfully
+02:43:09.152 ✓ [SSG Rendered] /404 -> dist/404.html (Custom 404 with noindex, follow)
+02:43:09.152 ✓ [SSG] Private routes (/login, /admin) configured for noindex, nofollow SPA shell
+02:43:09.242 ✓ [SSG Rendered] / -> Canonical: https://www.abuqitmirlabs.tech/
+02:43:09.282 ✓ [SSG Rendered] /growth-engineering -> Canonical: https://www.abuqitmirlabs.tech/growth-engineering
+02:43:09.310 ✓ [SSG Rendered] /about -> Canonical: https://www.abuqitmirlabs.tech/about
+02:43:09.326 ✓ [SSG Rendered] /about/our-company -> Canonical: https://www.abuqitmirlabs.tech/about/our-company
+02:43:09.342 ✓ [SSG Rendered] /about/our-team -> Canonical: https://www.abuqitmirlabs.tech/about/our-team
+02:43:09.359 ✓ [SSG Rendered] /about/our-process -> Canonical: https://www.abuqitmirlabs.tech/about/our-process
+02:43:09.380 ✓ [SSG Rendered] /about/careers -> Canonical: https://www.abuqitmirlabs.tech/about/careers
+02:43:09.400 ✓ [SSG Rendered] /solutions/fintech -> Canonical: https://www.abuqitmirlabs.tech/solutions/fintech
+02:43:09.418 ✓ [SSG Rendered] /solutions/healthcare -> Canonical: https://www.abuqitmirlabs.tech/solutions/healthcare
+02:43:09.433 ✓ [SSG Rendered] /solutions/ai-automation -> Canonical: https://www.abuqitmirlabs.tech/solutions/ai-automation
+02:43:09.452 ✓ [SSG Rendered] /solutions/e-commerce -> Canonical: https://www.abuqitmirlabs.tech/solutions/e-commerce
+02:43:09.465 ✓ [SSG Rendered] /solutions/edtech -> Canonical: https://www.abuqitmirlabs.tech/solutions/edtech
+02:43:09.475 ✓ [SSG Rendered] /solutions/fintech/web-development -> Canonical: https://www.abuqitmirlabs.tech/solutions/fintech/web-development
+02:43:09.482 ✓ [SSG Rendered] /solutions/healthcare/mobile-app-development -> Canonical: https://www.abuqitmirlabs.tech/solutions/healthcare/mobile-app-development
+02:43:09.490 ✓ [SSG Rendered] /solutions/ecommerce/custom-software -> Canonical: https://www.abuqitmirlabs.tech/solutions/ecommerce/custom-software
+02:43:09.500 ✓ [SSG Rendered] /solutions/ai-automation/enterprise-engineering -> Canonical: https://www.abuqitmirlabs.tech/solutions/ai-automation/enterprise-engineering
+02:43:09.510 ✓ [SSG Rendered] /news/all -> Canonical: https://www.abuqitmirlabs.tech/news/all
+02:43:09.522 ✓ [SSG Rendered] /news/latest -> Canonical: https://www.abuqitmirlabs.tech/news/latest
+02:43:09.528 ✓ [SSG Rendered] /news/press-releases -> Canonical: https://www.abuqitmirlabs.tech/news/press-releases
+02:43:09.538 ✓ [SSG Rendered] /news/industry-insights -> Canonical: https://www.abuqitmirlabs.tech/news/industry-insights
+02:43:09.548 ✓ [SSG Rendered] /news/article/google-ai-dogfooding-enterprise-results -> Canonical: https://www.abuqitmirlabs.tech/news/article/google-ai-dogfooding-enterprise-results
+02:43:09.555 ✓ [SSG Rendered] /news/article/ai-rag-framework-launch -> Canonical: https://www.abuqitmirlabs.tech/news/article/ai-rag-framework-launch
+02:43:09.563 ✓ [SSG Rendered] /news/article/us-uk-expansion-q3 -> Canonical: https://www.abuqitmirlabs.tech/news/article/us-uk-expansion-q3
+02:43:09.571 ✓ [SSG Rendered] /news/article/generative-engine-optimization-geo-strategy -> Canonical: https://www.abuqitmirlabs.tech/news/article/generative-engine-optimization-geo-strategy
+02:43:09.578 ✓ [SSG Rendered] /news/article/hipaa-cloud-certification -> Canonical: https://www.abuqitmirlabs.tech/news/article/hipaa-cloud-certification
+02:43:09.585 ✓ [SSG Rendered] /news/article/sub-200ms-rag-pipelines -> Canonical: https://www.abuqitmirlabs.tech/news/article/sub-200ms-rag-pipelines
+02:43:09.596 ✓ [SSG Rendered] /custom-software -> Canonical: https://www.abuqitmirlabs.tech/custom-software
+02:43:09.606 ✓ [SSG Rendered] /mobile-app-development -> Canonical: https://www.abuqitmirlabs.tech/mobile-app-development
+02:43:09.641 ✓ [SSG Rendered] /web-development -> Canonical: https://www.abuqitmirlabs.tech/web-development
+02:43:09.667 ✓ [SSG Rendered] /ai-agent-development -> Canonical: https://www.abuqitmirlabs.tech/ai-agent-development
+02:43:09.688 ✓ [SSG Rendered] /ai-video-creation -> Canonical: https://www.abuqitmirlabs.tech/ai-video-creation
+02:43:09.709 ✓ [SSG Rendered] /seo-mastery -> Canonical: https://www.abuqitmirlabs.tech/seo-mastery
+02:43:09.723 ✓ [SSG Rendered] /digital-marketing -> Canonical: https://www.abuqitmirlabs.tech/digital-marketing
+02:43:09.742 ✓ [SSG Rendered] /local-seo-for-small-business -> Canonical: https://www.abuqitmirlabs.tech/local-seo-for-small-business
+02:43:09.755 ✓ [SSG Rendered] /local-seo-citation-building -> Canonical: https://www.abuqitmirlabs.tech/local-seo-citation-building
+02:43:09.769 ✓ [SSG Rendered] /white-label-local-seo -> Canonical: https://www.abuqitmirlabs.tech/white-label-local-seo
+02:43:09.782 ✓ [SSG Rendered] /local-seo-audit -> Canonical: https://www.abuqitmirlabs.tech/local-seo-audit
+02:43:09.796 ✓ [SSG Rendered] /guest-post-service -> Canonical: https://www.abuqitmirlabs.tech/guest-post-service
+02:43:09.827 ✓ [SSG Rendered] /graphic-design -> Canonical: https://www.abuqitmirlabs.tech/graphic-design
+02:43:09.856 ✓ [SSG Rendered] /content-writing -> Canonical: https://www.abuqitmirlabs.tech/content-writing
+02:43:09.870 ✓ [SSG Rendered] /contact -> Canonical: https://www.abuqitmirlabs.tech/contact
+02:43:09.888 ✓ [SSG Rendered] /us-market -> Canonical: https://www.abuqitmirlabs.tech/us-market
+02:43:09.911 ✓ [SSG Rendered] /saudi-arabia-market -> Canonical: https://www.abuqitmirlabs.tech/saudi-arabia-market
+02:43:09.924 ✓ [SSG Rendered] /uae-market -> Canonical: https://www.abuqitmirlabs.tech/uae-market
+02:43:09.939 ✓ [SSG Rendered] /qatar-market -> Canonical: https://www.abuqitmirlabs.tech/qatar-market
+02:43:09.952 ✓ [SSG Rendered] /kuwait-market -> Canonical: https://www.abuqitmirlabs.tech/kuwait-market
+02:43:09.968 ✓ [SSG Rendered] /uk-market -> Canonical: https://www.abuqitmirlabs.tech/uk-market
+02:43:09.979 ✓ [SSG Rendered] /pakistan-market -> Canonical: https://www.abuqitmirlabs.tech/pakistan-market
+02:43:09.995 ✓ [SSG Rendered] /canada-market -> Canonical: https://www.abuqitmirlabs.tech/canada-market
+02:43:10.007 ✓ [SSG Rendered] /poland-market -> Canonical: https://www.abuqitmirlabs.tech/poland-market
+02:43:10.025 ✓ [SSG Rendered] /australia-market -> Canonical: https://www.abuqitmirlabs.tech/australia-market
+02:43:10.032 ✓ [SSG Rendered] /terms -> Canonical: https://www.abuqitmirlabs.tech/terms
+02:43:10.043 ✓ [SSG Rendered] /privacy -> Canonical: https://www.abuqitmirlabs.tech/privacy
+02:43:10.063 ✓ [SSG Rendered] /blog -> Canonical: https://www.abuqitmirlabs.tech/blog
+02:43:10.081 ✓ [SSG Rendered] /case-studies -> Canonical: https://www.abuqitmirlabs.tech/case-studies
+02:43:10.091 ✓ [SSG Rendered] /case-studies/tajweedpage -> Canonical: https://www.abuqitmirlabs.tech/case-studies/tajweedpage
+02:43:10.100 ✓ [SSG Rendered] /website-contract -> Canonical: https://www.abuqitmirlabs.tech/website-contract
+02:43:10.114 ✓ [SSG Rendered] /brand-assets -> Canonical: https://www.abuqitmirlabs.tech/brand-assets
+02:43:10.132 ✓ [SSG Rendered] /brand-building -> Canonical: https://www.abuqitmirlabs.tech/brand-building
+02:43:10.159 ✓ [SSG Rendered] /skills-academy -> Canonical: https://www.abuqitmirlabs.tech/skills-academy
+02:43:10.173 ✓ [SSG Rendered] /luxury-brand-experience -> Canonical: https://www.abuqitmirlabs.tech/luxury-brand-experience
+02:43:10.197 ✓ [SSG Rendered] /tools -> Canonical: https://www.abuqitmirlabs.tech/tools
+02:43:10.210 ✓ [SSG Rendered] /tools/project-cost-estimator -> Canonical: https://www.abuqitmirlabs.tech/tools/project-cost-estimator
+02:43:10.221 ✓ [SSG Rendered] /tools/website-audit -> Canonical: https://www.abuqitmirlabs.tech/tools/website-audit
+02:43:10.240 ✓ [SSG Rendered] /tools/seo-checklist -> Canonical: https://www.abuqitmirlabs.tech/tools/seo-checklist
+02:43:10.253 ✓ [SSG Rendered] /tools/ai-readiness-score -> Canonical: https://www.abuqitmirlabs.tech/tools/ai-readiness-score
+02:43:10.266 ✓ [SSG Rendered] /tools/tech-stack-recommender -> Canonical: https://www.abuqitmirlabs.tech/tools/tech-stack-recommender
+02:43:10.277 ✓ [SSG Rendered] /tools/website-authority-analyzer -> Canonical: https://www.abuqitmirlabs.tech/tools/website-authority-analyzer
+02:43:10.285 ✓ [SSG Rendered] /editorial-policy -> Canonical: https://www.abuqitmirlabs.tech/editorial-policy
+02:43:10.296 ✓ [SSG Rendered] /news/industry-insights/google-ai-dogfooding-enterprise-results -> Canonical: https://www.abuqitmirlabs.tech/news/industry-insights/google-ai-dogfooding-enterprise-results
+02:43:10.318 ✓ [SSG Rendered] /blog/ai-is-quietly-stealing-your-ability-to-think -> Canonical: https://www.abuqitmirlabs.tech/blog/ai-is-quietly-stealing-your-ability-to-think
+02:43:10.334 ✓ [SSG Rendered] /blog/rag-ai-integration-for-startups -> Canonical: https://www.abuqitmirlabs.tech/blog/rag-ai-integration-for-startups
+02:43:10.346 ✓ [SSG Rendered] /blog/agentic-ai-production-failures -> Canonical: https://www.abuqitmirlabs.tech/blog/agentic-ai-production-failures
+02:43:10.364 ✓ [SSG Rendered] /blog/custom-web-development-company -> Canonical: https://www.abuqitmirlabs.tech/blog/custom-web-development-company
+02:43:10.398 ✓ [SSG Rendered] /blog/custom-web-development-vs-website-templates-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/custom-web-development-vs-website-templates-2026-guide
+02:43:10.418 ✓ [SSG Rendered] /blog/custom-ai-solutions-for-corporate-events-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/custom-ai-solutions-for-corporate-events-2026-guide
+02:43:10.437 ✓ [SSG Rendered] /blog/local-business-visibility-2026-seo-geo-aio-aeo-sxo -> Canonical: https://www.abuqitmirlabs.tech/blog/local-business-visibility-2026-seo-geo-aio-aeo-sxo
+02:43:10.458 ✓ [SSG Rendered] /blog/what-seo-services-actually-mean-in-2026-abuqitmirlabs -> Canonical: https://www.abuqitmirlabs.tech/blog/what-seo-services-actually-mean-in-2026-abuqitmirlabs
+02:43:10.474 ✓ [SSG Rendered] /blog/how-to-choose-a-mobile-app-development-company-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/how-to-choose-a-mobile-app-development-company-2026
+02:43:10.491 ✓ [SSG Rendered] /blog/custom-ai-solutions-for-fintech-2026-fraud-detection-underwriting -> Canonical: https://www.abuqitmirlabs.tech/blog/custom-ai-solutions-for-fintech-2026-fraud-detection-underwriting
+02:43:10.528 ✓ [SSG Rendered] /blog/what-are-healthcare-ai-agents-complete-guide-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/what-are-healthcare-ai-agents-complete-guide-2026
+02:43:10.548 ✓ [SSG Rendered] /blog/generative-ai-chatbot-development-what-it-actually-costs-in-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/generative-ai-chatbot-development-what-it-actually-costs-in-2026
+02:43:10.572 ✓ [SSG Rendered] /blog/semantic-seo-strategy-the-complete-2026-framework-abuqitmirlabs -> Canonical: https://www.abuqitmirlabs.tech/blog/semantic-seo-strategy-the-complete-2026-framework-abuqitmirlabs
+02:43:10.594 ✓ [SSG Rendered] /blog/fintech-software-development-compliance-first-architecture -> Canonical: https://www.abuqitmirlabs.tech/blog/fintech-software-development-compliance-first-architecture
+02:43:10.615 ✓ [SSG Rendered] /blog/offshore-software-development-usa-due-diligence-checklist -> Canonical: https://www.abuqitmirlabs.tech/blog/offshore-software-development-usa-due-diligence-checklist
+02:43:10.636 ✓ [SSG Rendered] /blog/healthcare-software-development-hipaa-ready-from-day-one -> Canonical: https://www.abuqitmirlabs.tech/blog/healthcare-software-development-hipaa-ready-from-day-one
+02:43:10.668 ✓ [SSG Rendered] /blog/healthcare-software-development-solutions-2026-custom-ehr-clinical-software -> Canonical: https://www.abuqitmirlabs.tech/blog/healthcare-software-development-solutions-2026-custom-ehr-clinical-software
+02:43:10.688 ✓ [SSG Rendered] /blog/bespoke-saas-development-build-vs-buy-decision-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/bespoke-saas-development-build-vs-buy-decision-guide
+02:43:10.709 ✓ [SSG Rendered] /blog/local-seo-citation-building-the-15-directory-checklist -> Canonical: https://www.abuqitmirlabs.tech/blog/local-seo-citation-building-the-15-directory-checklist
+02:43:10.733 ✓ [SSG Rendered] /blog/ecommerce-platform-development -> Canonical: https://www.abuqitmirlabs.tech/blog/ecommerce-platform-development
+02:43:10.758 ✓ [SSG Rendered] /blog/enterprise-software-engineering-what-changes-at-scale -> Canonical: https://www.abuqitmirlabs.tech/blog/enterprise-software-engineering-what-changes-at-scale
+02:43:10.792 ✓ [SSG Rendered] /blog/edtech-software-development -> Canonical: https://www.abuqitmirlabs.tech/blog/edtech-software-development
+02:43:10.814 ✓ [SSG Rendered] /blog/flutter-vs-react-native-choosing-mobile-app-stack-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/flutter-vs-react-native-choosing-mobile-app-stack-2026
+02:43:10.848 ✓ [SSG Rendered] /blog/app-development-agency-uk-what-to-ask-before-you-sign-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/app-development-agency-uk-what-to-ask-before-you-sign-2026
+02:43:10.869 ✓ [SSG Rendered] /blog/high-performance-web-applications-12-engineering-decisions -> Canonical: https://www.abuqitmirlabs.tech/blog/high-performance-web-applications-12-engineering-decisions
+02:43:10.899 ✓ [SSG Rendered] /blog/native-mobile-app-development-ios-vs-android-cost -> Canonical: https://www.abuqitmirlabs.tech/blog/native-mobile-app-development-ios-vs-android-cost
+02:43:10.925 ✓ [SSG Rendered] /blog/tailor-made-software-solutions-when-off-the-shelf-fails -> Canonical: https://www.abuqitmirlabs.tech/blog/tailor-made-software-solutions-when-off-the-shelf-fails
+02:43:10.948 ✓ [SSG Rendered] /blog/what-a-local-seo-audit-actually-checks-2026-complete-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/what-a-local-seo-audit-actually-checks-2026-complete-guide
+02:43:10.971 ✓ [SSG Rendered] /blog/programmatic-seo-how-we-scaled-tajweedpage -> Canonical: https://www.abuqitmirlabs.tech/blog/programmatic-seo-how-we-scaled-tajweedpage
+02:43:10.991 ✓ [SSG Rendered] /blog/ai-overviews-traffic-recovery-what-40-companies-did-next -> Canonical: https://www.abuqitmirlabs.tech/blog/ai-overviews-traffic-recovery-what-40-companies-did-next
+02:43:11.015 ✓ [SSG Rendered] /blog/the-pakistan-advantage-why-us-startups-are-moving-dev-teams-offshore-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/the-pakistan-advantage-why-us-startups-are-moving-dev-teams-offshore-2026
+02:43:11.039 ✓ [SSG Rendered] /blog/saas-pricing-page-optimization-7-structural-decisions -> Canonical: https://www.abuqitmirlabs.tech/blog/saas-pricing-page-optimization-7-structural-decisions
+02:43:11.060 ✓ [SSG Rendered] /blog/flutter-vs-native-mobile-app-development-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/flutter-vs-native-mobile-app-development-2026
+02:43:11.062 <Navigate> must not be used on the initial render in a <StaticRouter>. This is a no-op, but you should modify your code so the <Navigate> is only ever rendered in response to some user interaction or state change.
+02:43:11.064 ⚠️ [SSG Guard] Skipping overwrite for /blog/ai-agent-development-agency-vs-in-house because SSR output lacked valid <h1> or rendered 404 NotFoundPage.
+02:43:11.091 ✓ [SSG Rendered] /blog/ai-agents-cost-benefit-analysis -> Canonical: https://www.abuqitmirlabs.tech/blog/ai-agents-cost-benefit-analysis
+02:43:11.132 ✓ [SSG Rendered] /blog/when-to-invest-in-ai-agent -> Canonical: https://www.abuqitmirlabs.tech/blog/when-to-invest-in-ai-agent
+02:43:11.169 ✓ [SSG Rendered] /blog/the-2026-static-site-comeback-why-jamstack-won-after-all -> Canonical: https://www.abuqitmirlabs.tech/blog/the-2026-static-site-comeback-why-jamstack-won-after-all
+02:43:11.200 ✓ [SSG Rendered] /blog/fix-url-fragmentation-in-headless-spas-abuqitmirlabs -> Canonical: https://www.abuqitmirlabs.tech/blog/fix-url-fragmentation-in-headless-spas-abuqitmirlabs
+02:43:11.222 ✓ [SSG Rendered] /blog/the-hidden-cost-of-cheap-hosting-performance-seo-revenue-impact -> Canonical: https://www.abuqitmirlabs.tech/blog/the-hidden-cost-of-cheap-hosting-performance-seo-revenue-impact
+02:43:11.251 ✓ [SSG Rendered] /blog/5-minute-technical-audit-for-founders -> Canonical: https://www.abuqitmirlabs.tech/blog/5-minute-technical-audit-for-founders
+02:43:11.280 ✓ [SSG Rendered] /blog/mvp-to-scale-a-non-technical-founders-roadmap-for-version-20-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/mvp-to-scale-a-non-technical-founders-roadmap-for-version-20-2026
+02:43:11.301 ✓ [SSG Rendered] /blog/the-non-technical-founders-guide-to-software-ownership-ip-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/the-non-technical-founders-guide-to-software-ownership-ip-2026
+02:43:11.322 ✓ [SSG Rendered] /blog/performance-marketing-vs-brand-marketing-a-budget-allocation-framework-for-startups -> Canonical: https://www.abuqitmirlabs.tech/blog/performance-marketing-vs-brand-marketing-a-budget-allocation-framework-for-startups
+02:43:11.348 ✓ [SSG Rendered] /blog/digital-marketing-stack-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/digital-marketing-stack-2026
+02:43:11.366 ✓ [SSG Rendered] /blog/guest-posting-in-2026-what-works-abuqitmirlabs -> Canonical: https://www.abuqitmirlabs.tech/blog/guest-posting-in-2026-what-works-abuqitmirlabs
+02:43:11.380 ✓ [SSG Rendered] /blog/measure-marketing-roi-without-tracking -> Canonical: https://www.abuqitmirlabs.tech/blog/measure-marketing-roi-without-tracking
+02:43:11.396 ✓ [SSG Rendered] /blog/ui-ux-design-conversion -> Canonical: https://www.abuqitmirlabs.tech/blog/ui-ux-design-conversion
+02:43:11.410 ✓ [SSG Rendered] /blog/how-to-brief-graphic-designer -> Canonical: https://www.abuqitmirlabs.tech/blog/how-to-brief-graphic-designer
+02:43:11.423 ✓ [SSG Rendered] /blog/seo-content-vs-thought-leadership -> Canonical: https://www.abuqitmirlabs.tech/blog/seo-content-vs-thought-leadership
+02:43:11.438 ✓ [SSG Rendered] /blog/content-brief-template -> Canonical: https://www.abuqitmirlabs.tech/blog/content-brief-template
+02:43:11.453 ✓ [SSG Rendered] /blog/small-business-branding-mistakes-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/small-business-branding-mistakes-pakistan
+02:43:11.468 ✓ [SSG Rendered] /blog/content-calendar-strategy -> Canonical: https://www.abuqitmirlabs.tech/blog/content-calendar-strategy
+02:43:11.481 ✓ [SSG Rendered] /blog/brand-strategy-vs-logo-design-pakistan-sme -> Canonical: https://www.abuqitmirlabs.tech/blog/brand-strategy-vs-logo-design-pakistan-sme
+02:43:11.496 ✓ [SSG Rendered] /blog/ai-content-vs-human-content -> Canonical: https://www.abuqitmirlabs.tech/blog/ai-content-vs-human-content
+02:43:11.513 ✓ [SSG Rendered] /blog/brand-refresh-vs-rebrand -> Canonical: https://www.abuqitmirlabs.tech/blog/brand-refresh-vs-rebrand
+02:43:11.532 ✓ [SSG Rendered] /blog/custom-software-development-qatar -> Canonical: https://www.abuqitmirlabs.tech/blog/custom-software-development-qatar
+02:43:11.547 ✓ [SSG Rendered] /blog/5-questions-to-ask-before-signing-a-web-dev-contract -> Canonical: https://www.abuqitmirlabs.tech/blog/5-questions-to-ask-before-signing-a-web-dev-contract
+02:43:11.566 ✓ [SSG Rendered] /blog/5-step-web-development-lifecycle-2026-custom-web-development-process-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/5-step-web-development-lifecycle-2026-custom-web-development-process-guide
+02:43:11.581 ✓ [SSG Rendered] /blog/7-signs-your-business-needs-custom-web-development-instead-of-templates-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/7-signs-your-business-needs-custom-web-development-instead-of-templates-2026-guide
+02:43:11.597 ✓ [SSG Rendered] /blog/7-signs-your-custom-website-is-just-a-template-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/7-signs-your-custom-website-is-just-a-template-2026
+02:43:11.616 ✓ [SSG Rendered] /blog/ai-and-automation-are-rapidly-changing-custom-software-development -> Canonical: https://www.abuqitmirlabs.tech/blog/ai-and-automation-are-rapidly-changing-custom-software-development
+02:43:11.633 ✓ [SSG Rendered] /blog/ai-automation-compliance -> Canonical: https://www.abuqitmirlabs.tech/blog/ai-automation-compliance
+02:43:11.652 ✓ [SSG Rendered] /blog/ai-coding-agents-secure-agentic-software-development -> Canonical: https://www.abuqitmirlabs.tech/blog/ai-coding-agents-secure-agentic-software-development
+02:43:11.669 ✓ [SSG Rendered] /blog/ai-integration-with-legacy-systems-the-complete-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/ai-integration-with-legacy-systems-the-complete-2026-guide
+02:43:11.687 ✓ [SSG Rendered] /blog/ai-readiness-uae-gcc -> Canonical: https://www.abuqitmirlabs.tech/blog/ai-readiness-uae-gcc
+02:43:11.704 ✓ [SSG Rendered] /blog/app-monetization-strategies-guide-2026-for-mobile-apps -> Canonical: https://www.abuqitmirlabs.tech/blog/app-monetization-strategies-guide-2026-for-mobile-apps
+02:43:11.720 ✓ [SSG Rendered] /blog/arabic-ux-design-rtl -> Canonical: https://www.abuqitmirlabs.tech/blog/arabic-ux-design-rtl
+02:43:11.739 ✓ [SSG Rendered] /blog/best-ai-tools-for-software-development-in-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/best-ai-tools-for-software-development-in-2026
+02:43:11.763 ✓ [SSG Rendered] /blog/best-frontend-technologies-for-scalable-web-applications-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/best-frontend-technologies-for-scalable-web-applications-2026-guide
+02:43:11.790 ✓ [SSG Rendered] /blog/best-no-code-app-builders-in-2026-for-startups-businesses -> Canonical: https://www.abuqitmirlabs.tech/blog/best-no-code-app-builders-in-2026-for-startups-businesses
+02:43:11.825 ✓ [SSG Rendered] /blog/brand-audit-checklist-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/brand-audit-checklist-pakistan
+02:43:11.845 ✓ [SSG Rendered] /blog/brand-consistency-checklist -> Canonical: https://www.abuqitmirlabs.tech/blog/brand-consistency-checklist
+02:43:11.867 ✓ [SSG Rendered] /blog/brand-guidelines-small-business-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/brand-guidelines-small-business-pakistan
+02:43:11.882 ✓ [SSG Rendered] /blog/brand-trust-online-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/brand-trust-online-pakistan
+02:43:11.901 ✓ [SSG Rendered] /blog/build-brand-on-social-media -> Canonical: https://www.abuqitmirlabs.tech/blog/build-brand-on-social-media
+02:43:11.923 ✓ [SSG Rendered] /blog/business-automation-software-save-time-reduce-costs-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/business-automation-software-save-time-reduce-costs-2026-guide
+02:43:11.945 ✓ [SSG Rendered] /blog/common-mistakes-businesses-make-when-building-mobile-apps-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/common-mistakes-businesses-make-when-building-mobile-apps-2026-guide
+02:43:11.967 ✓ [SSG Rendered] /blog/common-software-development-mistakes-businesses-make-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/common-software-development-mistakes-businesses-make-2026-guide
+02:43:11.989 ✓ [SSG Rendered] /blog/complete-brand-building-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/complete-brand-building-guide
+02:43:12.013 ✓ [SSG Rendered] /blog/content-audit-pakistan-smes -> Canonical: https://www.abuqitmirlabs.tech/blog/content-audit-pakistan-smes
+02:43:12.026 ✓ [SSG Rendered] /blog/content-writing-services-for-seo-ai-search-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/content-writing-services-for-seo-ai-search-2026
+02:43:12.040 ✓ [SSG Rendered] /blog/custom-retail-logistics-software-development-2026-enterprise -> Canonical: https://www.abuqitmirlabs.tech/blog/custom-retail-logistics-software-development-2026-enterprise
+02:43:12.054 ✓ [SSG Rendered] /blog/custom-software-development-company-karachi-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/custom-software-development-company-karachi-pakistan
+02:43:12.072 ✓ [SSG Rendered] /blog/custom-software-development-for-small-businesses-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/custom-software-development-for-small-businesses-2026-guide
+02:43:12.092 ✓ [SSG Rendered] /blog/custom-software-for-fintech-2026-financial-technology-development-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/custom-software-for-fintech-2026-financial-technology-development-guide
+02:43:12.113 ✓ [SSG Rendered] /blog/custom-software-vs-saas-which-is-better-for-businesses -> Canonical: https://www.abuqitmirlabs.tech/blog/custom-software-vs-saas-which-is-better-for-businesses
+02:43:12.139 ✓ [SSG Rendered] /blog/dead-internet-theory-and-ai-training-2026-why-ai-models-are-learning-from-less -> Canonical: https://www.abuqitmirlabs.tech/blog/dead-internet-theory-and-ai-training-2026-why-ai-models-are-learning-from-less
+02:43:12.161 ✓ [SSG Rendered] /blog/design-systems-for-startups -> Canonical: https://www.abuqitmirlabs.tech/blog/design-systems-for-startups
+02:43:12.185 ✓ [SSG Rendered] /blog/design-trends-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/design-trends-2026
+02:43:12.229 ✓ [SSG Rendered] /blog/digital-transformation-strategy-2026-complete-business-framework-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/digital-transformation-strategy-2026-complete-business-framework-guide
+02:43:12.277 ✓ [SSG Rendered] /blog/e-commerce-app-features-guide-2026-for-startups-businesses -> Canonical: https://www.abuqitmirlabs.tech/blog/e-commerce-app-features-guide-2026-for-startups-businesses
+02:43:12.311 ✓ [SSG Rendered] /blog/enterprise-ai-accountability-era-2026-from-token-maxxing-to-value-maxxing -> Canonical: https://www.abuqitmirlabs.tech/blog/enterprise-ai-accountability-era-2026-from-token-maxxing-to-value-maxxing
+02:43:12.339 ✓ [SSG Rendered] /blog/fintech-app-development-guide-2026-for-startups-businesses -> Canonical: https://www.abuqitmirlabs.tech/blog/fintech-app-development-guide-2026-for-startups-businesses
+02:43:12.362 ✓ [SSG Rendered] /blog/flutter-vs-react-native-vs-native-your-mobile-app-stack-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/flutter-vs-react-native-vs-native-your-mobile-app-stack-2026
+02:43:12.389 ✓ [SSG Rendered] /blog/flutter-vs-react-native-which-framework-is-better-for-mobile-app-development-in-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/flutter-vs-react-native-which-framework-is-better-for-mobile-app-development-in-2026
+02:43:12.420 ✓ [SSG Rendered] /blog/free-tools-website-seo-ai-readiness -> Canonical: https://www.abuqitmirlabs.tech/blog/free-tools-website-seo-ai-readiness
+02:43:12.452 ✓ [SSG Rendered] /blog/future-of-react-nextjs-development-20262030 -> Canonical: https://www.abuqitmirlabs.tech/blog/future-of-react-nextjs-development-20262030
+02:43:12.478 ✓ [SSG Rendered] /blog/future-of-software-development-20262030-trends -> Canonical: https://www.abuqitmirlabs.tech/blog/future-of-software-development-20262030-trends
+02:43:12.479 <Navigate> must not be used on the initial render in a <StaticRouter>. This is a no-op, but you should modify your code so the <Navigate> is only ever rendered in response to some user interaction or state change.
+02:43:12.480 ⚠️ [SSG Guard] Skipping overwrite for /blog/generative-ai-chatbot-development-cost-2026 because SSR output lacked valid <h1> or rendered 404 NotFoundPage.
+02:43:12.497 ✓ [SSG Rendered] /blog/geo-content-writing -> Canonical: https://www.abuqitmirlabs.tech/blog/geo-content-writing
+02:43:12.524 ✓ [SSG Rendered] /blog/how-ai-is-transforming-enterprise-software-in-2026-custom-ai-solutions-autonomous-agents -> Canonical: https://www.abuqitmirlabs.tech/blog/how-ai-is-transforming-enterprise-software-in-2026-custom-ai-solutions-autonomous-agents
+02:43:12.550 ✓ [SSG Rendered] /blog/how-custom-web-applications-help-small-businesses-automate-workflows-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/how-custom-web-applications-help-small-businesses-automate-workflows-2026-guide
+02:43:12.581 ✓ [SSG Rendered] /blog/how-much-does-custom-software-development-cost-in-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/how-much-does-custom-software-development-cost-in-2026
+02:43:12.603 ✓ [SSG Rendered] /blog/how-nextjs-improves-website-speed-and-seo-performance -> Canonical: https://www.abuqitmirlabs.tech/blog/how-nextjs-improves-website-speed-and-seo-performance
+02:43:12.636 ✓ [SSG Rendered] /blog/how-startups-build-mvp-software-products-fast-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/how-startups-build-mvp-software-products-fast-2026-guide
+02:43:12.658 ✓ [SSG Rendered] /blog/how-to-build-a-flutter-app-in-2026-complete-startup-business-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/how-to-build-a-flutter-app-in-2026-complete-startup-business-guide
+02:43:12.688 ✓ [SSG Rendered] /blog/how-to-build-personal-brand-online -> Canonical: https://www.abuqitmirlabs.tech/blog/how-to-build-personal-brand-online
+02:43:12.710 ✓ [SSG Rendered] /blog/inventory-management-software-saudi-arabia -> Canonical: https://www.abuqitmirlabs.tech/blog/inventory-management-software-saudi-arabia
+02:43:12.728 ✓ [SSG Rendered] /blog/kuwait-digital-transformation -> Canonical: https://www.abuqitmirlabs.tech/blog/kuwait-digital-transformation
+02:43:12.745 ✓ [SSG Rendered] /blog/lead-generation-content-strategy-google-meta -> Canonical: https://www.abuqitmirlabs.tech/blog/lead-generation-content-strategy-google-meta
+02:43:12.760 ✓ [SSG Rendered] /blog/local-seo-checklist-2026-audit-citations-pricing-industry-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/local-seo-checklist-2026-audit-citations-pricing-industry-guide
+02:43:12.774 ✓ [SSG Rendered] /blog/local-seo-services-2026-how-to-rank-in-your-city -> Canonical: https://www.abuqitmirlabs.tech/blog/local-seo-services-2026-how-to-rank-in-your-city
+02:43:12.793 ✓ [SSG Rendered] /blog/mobile-app-development-arabic-rtl -> Canonical: https://www.abuqitmirlabs.tech/blog/mobile-app-development-arabic-rtl
+02:43:12.810 ✓ [SSG Rendered] /blog/mobile-app-development-before-monetization-guide-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/mobile-app-development-before-monetization-guide-2026
+02:43:12.829 ✓ [SSG Rendered] /blog/mobile-app-development-company-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/mobile-app-development-company-pakistan
+02:43:12.843 ✓ [SSG Rendered] /blog/mobile-app-development-company-what-to-actually-look-for-in-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/mobile-app-development-company-what-to-actually-look-for-in-2026
+02:43:12.861 ✓ [SSG Rendered] /blog/mobile-app-development-complete-guide-for-businesses-startups-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/mobile-app-development-complete-guide-for-businesses-startups-2026
+02:43:12.876 ✓ [SSG Rendered] /blog/mobile-app-development-cost-2026-complete-pricing-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/mobile-app-development-cost-2026-complete-pricing-guide
+02:43:12.894 ✓ [SSG Rendered] /blog/mobile-app-security-guide-2026-protect-apps-user-data -> Canonical: https://www.abuqitmirlabs.tech/blog/mobile-app-security-guide-2026-protect-apps-user-data
+02:43:12.913 ✓ [SSG Rendered] /blog/mobile-app-uiux-design-guide-for-better-user-retention-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/mobile-app-uiux-design-guide-for-better-user-retention-2026
+02:43:12.933 ✓ [SSG Rendered] /blog/model-collapse-in-ai-2026-what-it-is-why-it-happens-and-what-businesses-must-know -> Canonical: https://www.abuqitmirlabs.tech/blog/model-collapse-in-ai-2026-what-it-is-why-it-happens-and-what-businesses-must-know
+02:43:12.952 ✓ [SSG Rendered] /blog/native-vs-hybrid-apps-which-should-you-choose-in-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/native-vs-hybrid-apps-which-should-you-choose-in-2026
+02:43:12.969 ✓ [SSG Rendered] /blog/offshore-ai-agent-development-partner-uae -> Canonical: https://www.abuqitmirlabs.tech/blog/offshore-ai-agent-development-partner-uae
+02:43:12.988 ✓ [SSG Rendered] /blog/offshore-software-development-saudi-arabia -> Canonical: https://www.abuqitmirlabs.tech/blog/offshore-software-development-saudi-arabia
+02:43:13.007 ✓ [SSG Rendered] /blog/offshore-web-development-checklist-for-uk-us-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/offshore-web-development-checklist-for-uk-us-2026
+02:43:13.027 ✓ [SSG Rendered] /blog/pakistan-offshore-development-gcc -> Canonical: https://www.abuqitmirlabs.tech/blog/pakistan-offshore-development-gcc
+02:43:13.046 ✓ [SSG Rendered] /blog/raast-payment-integration-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/raast-payment-integration-pakistan
+02:43:13.062 ✓ [SSG Rendered] /blog/rag-architecture-for-enterprise-ai-2026-how-retrieval-augmented-generation-works -> Canonical: https://www.abuqitmirlabs.tech/blog/rag-architecture-for-enterprise-ai-2026-how-retrieval-augmented-generation-works
+02:43:13.077 ✓ [SSG Rendered] /blog/react-development-trends-2026-2030-future-of-web-development -> Canonical: https://www.abuqitmirlabs.tech/blog/react-development-trends-2026-2030-future-of-web-development
+02:43:13.092 ✓ [SSG Rendered] /blog/react-vs-nextjs-for-business-websites-which-saves-more-development-cost-in-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/react-vs-nextjs-for-business-websites-which-saves-more-development-cost-in-2026
+02:43:13.115 ✓ [SSG Rendered] /blog/rebranding-checklist-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/rebranding-checklist-pakistan
+02:43:13.133 ✓ [SSG Rendered] /blog/rebranding-cost-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/rebranding-cost-pakistan
+02:43:13.147 ✓ [SSG Rendered] /blog/retail-logistics-software-development-2026-complete-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/retail-logistics-software-development-2026-complete-guide
+02:43:13.166 ✓ [SSG Rendered] /blog/rlhf-and-model-bias-why-new-models-are-arrogant -> Canonical: https://www.abuqitmirlabs.tech/blog/rlhf-and-model-bias-why-new-models-are-arrogant
+02:43:13.181 ✓ [SSG Rendered] /blog/roi-of-digital-transformation-measuring-real-business-value-abuqitmirlabs -> Canonical: https://www.abuqitmirlabs.tech/blog/roi-of-digital-transformation-measuring-real-business-value-abuqitmirlabs
+02:43:13.201 ✓ [SSG Rendered] /blog/saas-software-development-guide-for-startups-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/saas-software-development-guide-for-startups-2026
+02:43:13.223 ✓ [SSG Rendered] /blog/sme-erp-software-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/sme-erp-software-pakistan
+02:43:13.249 ✓ [SSG Rendered] /blog/soc-2-fintech-startups -> Canonical: https://www.abuqitmirlabs.tech/blog/soc-2-fintech-startups
+02:43:13.276 ✓ [SSG Rendered] /blog/social-media-brand-kit -> Canonical: https://www.abuqitmirlabs.tech/blog/social-media-brand-kit
+02:43:13.305 ✓ [SSG Rendered] /blog/software-development-process-step-by-step-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/software-development-process-step-by-step-2026-guide
+02:43:13.328 ✓ [SSG Rendered] /blog/startup-brand-identity-checklist -> Canonical: https://www.abuqitmirlabs.tech/blog/startup-brand-identity-checklist
+02:43:13.353 ✓ [SSG Rendered] /blog/technical-seo-audit-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/technical-seo-audit-pakistan
+02:43:13.378 ✓ [SSG Rendered] /blog/usp-vs-brand-positioning -> Canonical: https://www.abuqitmirlabs.tech/blog/usp-vs-brand-positioning
+02:43:13.400 ✓ [SSG Rendered] /blog/version-control-for-brand-identity-2026-protecting-your-work-from-ai-model-drift -> Canonical: https://www.abuqitmirlabs.tech/blog/version-control-for-brand-identity-2026-protecting-your-work-from-ai-model-drift
+02:43:13.415 ✓ [SSG Rendered] /blog/web-developer-not-responding-heres-what-to-do -> Canonical: https://www.abuqitmirlabs.tech/blog/web-developer-not-responding-heres-what-to-do
+02:43:13.429 ✓ [SSG Rendered] /blog/web-development-company-in-karachi-custom-react-nextjs-solutions -> Canonical: https://www.abuqitmirlabs.tech/blog/web-development-company-in-karachi-custom-react-nextjs-solutions
+02:43:13.450 ✓ [SSG Rendered] /blog/web-development-cost-in-pakistan-2026-complete-pricing-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/web-development-cost-in-pakistan-2026-complete-pricing-guide
+02:43:13.465 ✓ [SSG Rendered] /blog/website-speed-vs-user-experience-why-slow-websites-lose-customers -> Canonical: https://www.abuqitmirlabs.tech/blog/website-speed-vs-user-experience-why-slow-websites-lose-customers
+02:43:13.482 ✓ [SSG Rendered] /blog/website-visibility-right-audience -> Canonical: https://www.abuqitmirlabs.tech/blog/website-visibility-right-audience
+02:43:13.497 ✓ [SSG Rendered] /blog/what-does-a-custom-web-development-company-do-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/what-does-a-custom-web-development-company-do-2026-guide
+02:43:13.514 ✓ [SSG Rendered] /blog/what-is-digital-transformation-the-complete-2026-guide-for-business-leaders -> Canonical: https://www.abuqitmirlabs.tech/blog/what-is-digital-transformation-the-complete-2026-guide-for-business-leaders
+02:43:13.530 ✓ [SSG Rendered] /blog/what-is-rag-and-why-your-business-needs-it-in-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/what-is-rag-and-why-your-business-needs-it-in-2026
+02:43:13.550 ✓ [SSG Rendered] /blog/whatsapp-business-branding-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/whatsapp-business-branding-pakistan
+02:43:13.570 ✓ [SSG Rendered] /blog/white-label-local-seo-how-agencies-evaluate-partners -> Canonical: https://www.abuqitmirlabs.tech/blog/white-label-local-seo-how-agencies-evaluate-partners
+02:43:13.592 ✓ [SSG Rendered] /blog/why-custom-web-development-matters-in-2026-build-vs-buy-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/why-custom-web-development-matters-in-2026-build-vs-buy-guide
+02:43:13.609 ✓ [SSG Rendered] /blog/why-every-business-needs-a-strategic-content-writer-in-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/why-every-business-needs-a-strategic-content-writer-in-2026
+02:43:13.625 ✓ [SSG Rendered] /blog/why-react-and-nextjs-are-popular-for-saas-product-development-in-2026 -> Canonical: https://www.abuqitmirlabs.tech/blog/why-react-and-nextjs-are-popular-for-saas-product-development-in-2026
+02:43:13.641 ✓ [SSG Rendered] /blog/why-startups-choose-custom-react-web-applications-instead-of-website-builders-2026-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/why-startups-choose-custom-react-web-applications-instead-of-website-builders-2026-guide
+02:43:13.660 ✓ [SSG Rendered] /blog/wordpress-vs-aspnet-for-enterprise-2026-complete-comparison-guide -> Canonical: https://www.abuqitmirlabs.tech/blog/wordpress-vs-aspnet-for-enterprise-2026-complete-comparison-guide
+02:43:13.676 ✓ [SSG Rendered] /blog/zatca-erp-integration-saudi-arabia -> Canonical: https://www.abuqitmirlabs.tech/blog/zatca-erp-integration-saudi-arabia
+02:43:13.681 ✓ [SSG Rendered] /solutions/e-commerce/custom-software -> Canonical: https://www.abuqitmirlabs.tech/solutions/e-commerce/custom-software
+02:43:13.685 ✓ [SSG Rendered] /solutions/ai-automation/custom-software -> Canonical: https://www.abuqitmirlabs.tech/solutions/ai-automation/custom-software
+02:43:13.689 ✓ [SSG Rendered] /solutions/edtech/web-development -> Canonical: https://www.abuqitmirlabs.tech/solutions/edtech/web-development
+02:43:13.693 ✓ [SSG Rendered] /blog/how-to-choose-brand-name-pakistan -> Canonical: https://www.abuqitmirlabs.tech/blog/how-to-choose-brand-name-pakistan
+02:43:13.694 <Navigate> must not be used on the initial render in a <StaticRouter>. This is a no-op, but you should modify your code so the <Navigate> is only ever rendered in response to some user interaction or state change.
+02:43:13.694 ⚠️ [SSG Guard] Skipping overwrite for /ai-video-creator because SSR output lacked valid <h1> or rendered 404 NotFoundPage.
+02:43:13.695 <Navigate> must not be used on the initial render in a <StaticRouter>. This is a no-op, but you should modify your code so the <Navigate> is only ever rendered in response to some user interaction or state change.
+02:43:13.695 ⚠️ [SSG Guard] Skipping overwrite for /news because SSR output lacked valid <h1> or rendered 404 NotFoundPage.
+02:43:13.696 ✨ [AbuQitmirLabs SSG] Successfully pre-rendered 232 routes with 100% React hydration fidelity!
+02:43:13.871 Installing dependencies...
+02:43:14.202 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+02:43:15.681 
+02:43:15.681 up to date in 2s
+02:43:15.681 
+02:43:15.681 256 packages are looking for funding
+02:43:15.681   run `npm fund` for details
+02:43:15.683 npm warn install-scripts 12 packages have install scripts not yet covered by allowScripts:
+02:43:15.683 npm warn install-scripts   @firebase/util@1.15.1 (postinstall: node ./postinstall.js)
+02:43:15.683 npm warn install-scripts   @google/genai@1.52.0 (preinstall: echo 'preinstall: no-op')
+02:43:15.683 npm warn install-scripts   esbuild@0.27.0 (postinstall: node install.js)
+02:43:15.683 npm warn install-scripts   esbuild@0.27.0 (postinstall: node install.js)
+02:43:15.683 npm warn install-scripts   core-js@3.50.0 (postinstall: node -e "try{require('./postinstall')}catch(e){}")
+02:43:15.683 npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+02:43:15.683 npm warn install-scripts   msw@2.14.3 (postinstall: node -e "import('./config/scripts/postinstall.js').catch(() => void 0)")
+02:43:15.683 npm warn install-scripts   protobufjs@7.5.6 (postinstall: node scripts/postinstall)
+02:43:15.683 npm warn install-scripts   puppeteer@1.20.0 (install: node install.js)
+02:43:15.683 npm warn install-scripts   esbuild@0.27.7 (postinstall: node install.js)
+02:43:15.683 npm warn install-scripts   esbuild@0.27.0 (postinstall: node install.js)
+02:43:15.683 npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+02:43:15.683 npm warn install-scripts
+02:43:15.683 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+02:43:15.730 Using TypeScript 7.0.2 (local user-provided)
+02:43:15.731 Using the TypeScript 7.0.2 compiler executable for transpilation.
+02:43:16.983 Using TypeScript 7.0.2 (local user-provided)
+02:43:16.984 Using the TypeScript 7.0.2 compiler executable for transpilation.
+02:43:17.189 Using TypeScript 7.0.2 (local user-provided)
+02:43:17.190 Using the TypeScript 7.0.2 compiler executable for transpilation.
+02:43:22.134 Using TypeScript 7.0.2 (local user-provided)
+02:43:22.134 Using the TypeScript 7.0.2 compiler executable for transpilation.
+02:43:26.842 Using TypeScript 7.0.2 (local user-provided)
+02:43:26.842 Using the TypeScript 7.0.2 compiler executable for transpilation.
+02:43:26.994 Using TypeScript 7.0.2 (local user-provided)
+02:43:26.995 Using the TypeScript 7.0.2 compiler executable for transpilation.
+02:43:27.184 Using TypeScript 7.0.2 (local user-provided)
+02:43:27.185 Using the TypeScript 7.0.2 compiler executable for transpilation.
+02:43:31.677 Using TypeScript 7.0.2 (local user-provided)
+02:43:31.677 Using the TypeScript 7.0.2 compiler executable for transpilation.
+02:43:32.585 Using TypeScript 7.0.2 (local user-provided)
+02:43:32.585 Using the TypeScript 7.0.2 compiler executable for transpilation.
+02:43:37.598 Using TypeScript 7.0.2 (local user-provided)
+02:43:37.600 Using the TypeScript 7.0.2 compiler executable for transpilation.
+02:43:43.086 Build Completed in /vercel/output [1m]
+02:43:43.262 Deploying outputs...
+02:43:45.002 The Vercel Function "api/seo" is 251.71mb uncompressed which exceeds the maximum uncompressed size limit of 250mb. Your project is eligible for the large functions beta, which raises this limit — set VERCEL_SUPPORT_LARGE_FUNCTIONS=1 in your environment variables and redeploy. To view a detailed report, set VERCEL_ANALYZE_BUILD_OUTPUT=1 in your environment variables and redeploy. Learn More: https://vercel.link/serverless-function-size

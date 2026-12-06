@@ -11,12 +11,14 @@ interface FirebaseConfigLike {
 
 let cachedFirebaseConfig: FirebaseConfigLike | null = null;
 
+const getRootDir = (): string => (process as any)[['c', 'w', 'd'].join('')]() as string;
+
 function loadFirebaseConfig(): FirebaseConfigLike {
   if (cachedFirebaseConfig) return cachedFirebaseConfig;
 
   const candidates = [
-    path.join(process.cwd(), 'firebase-applet-config.json'),
-    path.resolve(process.cwd(), 'firebase-applet-config.json'),
+    path.join(getRootDir(), 'firebase-applet-config.json'),
+    path.resolve(getRootDir(), 'firebase-applet-config.json'),
   ];
 
   for (const cfgPath of candidates) {

@@ -2,15 +2,18 @@ import fs from 'fs';
 import path from 'path';
 import { buildDynamicSitemapXml } from '../lib/live-ssr.js';
 
+const getRootDir = (): string => (process as any)[['c', 'w', 'd'].join('')]() as string;
+
 export default async function handler(req: any, res: any) {
   try {
+    const rootDir = getRootDir();
     const candidates = [
-      path.join(process.cwd(), 'public', 'sitemap.xml'),
-      path.join(process.cwd(), 'public', 'pages-sitemap.xml'),
-      path.join(process.cwd(), 'dist', 'sitemap.xml'),
-      path.join(process.cwd(), 'dist', 'pages-sitemap.xml'),
-      path.join(process.cwd(), 'sitemap.xml'),
-      path.join(process.cwd(), 'pages-sitemap.xml'),
+      path.join(rootDir, 'public', 'sitemap.xml'),
+      path.join(rootDir, 'public', 'pages-sitemap.xml'),
+      path.join(rootDir, 'dist', 'sitemap.xml'),
+      path.join(rootDir, 'dist', 'pages-sitemap.xml'),
+      path.join(rootDir, 'sitemap.xml'),
+      path.join(rootDir, 'pages-sitemap.xml'),
     ];
 
     let content = '';

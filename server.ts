@@ -502,6 +502,7 @@ app.post("/api/publish-sync", async (req, res) => {
     }
     const {
       post: rawPost,
+      customPosts: rawCustomPosts,
       githubToken: customGithubToken,
       githubRepo: customGithubRepo,
       githubBranch: customGithubBranch,
@@ -527,6 +528,35 @@ app.post("/api/publish-sync", async (req, res) => {
     }
     if (unfixedWarningsList.length > 0) {
       logs.push(`⚠️ [Fix Queue] ${unfixedWarningsList.length} non-blocking warning(s) saved to content/.fix-queue.json`);
+    }
+
+    // Backfill any browser localStorage customPosts that are not yet saved in content/blog/*.md
+    const backfilledCustomPosts: Array<{ slug: string; title: string; mdContent: string }> = [];
+    if (Array.isArray(rawCustomPosts) && rawCustomPosts.length > 0) {
+      const contentBlogDir = path.join(process.cwd(), "content", "blog");
+      if (!fs.existsSync(contentBlogDir)) fs.mkdirSync(contentBlogDir, { recursive: true });
+      for (const cp of rawCustomPosts) {
+        if (!cp || typeof cp !== "object" || !cp.slug || !cp.content) continue;
+        const cpSlug = getCanonicalSlug(String(cp.slug).replace(/^\/+/, "").replace(/^blog\//, ""));
+        if (!cpSlug || !isSafeAdminSlug(cpSlug)) continue;
+        if (post && getCanonicalSlug(String(post.slug || "").replace(/^\/+/, "").replace(/^blog\//, "")) === cpSlug) {
+          continue;
+        }
+        const mdFile = path.join(contentBlogDir, `${cpSlug}.md`);
+        if (!fs.existsSync(mdFile)) {
+          const cpFixed = runAutoFixAndPersistOnSave(cp);
+          await writeBlogPostStaticHtml(cpSlug);
+          invalidateSsrCache(cpSlug);
+          if (fs.existsSync(mdFile)) {
+            backfilledCustomPosts.push({
+              slug: cpSlug,
+              title: cpFixed.article.title || cpSlug,
+              mdContent: fs.readFileSync(mdFile, "utf-8"),
+            });
+            logs.push(`✓ Backfilled browser custom article content/blog/${cpSlug}.md & static SSR HTML`);
+          }
+        }
+      }
     }
 
     // When syncAll is triggered (Sync Sitemaps & Deploy Now), also auto-heal any pending SEO Fix-It queue items
@@ -811,6 +841,20 @@ ${post.content || ""}
             logs.push(`✓ Committed content/blog/${localPostSlug}.md to GitHub! GitHub commit triggers Vercel automatic deployment.`);
           } else {
             logs.push(`⚠️ GitHub post commit notice: ${postSync.error}`);
+          }
+        }
+
+        // Also commit any backfilled browser customPosts to GitHub
+        for (const bf of backfilledCustomPosts) {
+          const bfSync = await updateGitHubFile(
+            `content/blog/${bf.slug}.md`,
+            bf.mdContent,
+            `publish: auto-sync custom blog post "${bf.title}" [deploy vercel]`
+          );
+          if (bfSync.success) {
+            results.githubPostFile = true;
+            results.commitUrl = bfSync.commitUrl || results.commitUrl;
+            logs.push(`✓ Committed backfilled content/blog/${bf.slug}.md to GitHub!`);
           }
         }
       }

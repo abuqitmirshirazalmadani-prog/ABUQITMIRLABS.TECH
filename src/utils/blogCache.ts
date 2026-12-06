@@ -174,3 +174,123 @@ export const setCachedPosts = (posts: CachedPost[]) => {
     }
   });
 };
+
+export const collectAllBrowserCustomPosts = (): CachedPost[] => {
+  if (typeof window === 'undefined') return [];
+  const bySlug = new Map<string, CachedPost>();
+  for (const post of getCustomPublishedPosts()) {
+    const clean = normalizeSlug(post.slug);
+    if (clean && post.content && post.content.trim().length > 50) {
+      bySlug.set(clean, { ...post, slug: clean });
+    }
+  }
+  try {
+    const prefix = `${CACHE_STORAGE_KEY}_`;
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (!key || !key.startsWith(prefix)) continue;
+      const raw = localStorage.getItem(key);
+      if (!raw) continue;
+      const parsed = JSON.parse(raw) as CachedPost;
+      const clean = normalizeSlug(parsed?.slug || key.slice(prefix.length));
+      if (clean && parsed?.title && parsed?.content && parsed.content.trim().length > 50) {
+        if (!bySlug.has(clean)) {
+          bySlug.set(clean, { ...parsed, slug: clean });
+        }
+      }
+    }
+  } catch {
+    // ignore storage scan errors
+  }
+  return Array.from(bySlug.values());
+};
+
+let syncInFlightPromise: Promise<void> | null = null;
+const syncedSlugsInSession = new Set<string>();
+
+export const syncCustomPostsToServer = async (extraPost?: CachedPost | null): Promise<void> => {
+  if (typeof window === 'undefined') return;
+  if (extraPost && extraPost.slug && extraPost.content && extraPost.content.trim().length > 50) {
+    saveCustomPublishedPost(extraPost);
+  }
+  if (syncInFlightPromise) return syncInFlightPromise;
+
+  syncInFlightPromise = (async () => {
+    try {
+      const customPosts = collectAllBrowserCustomPosts();
+      if (customPosts.length === 0) return;
+
+      const serverSlugs = new Map<string, number>();
+      try {
+        const res = await fetch('/api/local-blog-posts');
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data?.posts)) {
+            for (const p of data.posts) {
+              const s = normalizeSlug(p?.slug || '');
+              if (s) {
+                serverSlugs.set(s, Number(p.cmsUpdatedAtMs || p.updatedAtMs || 0));
+              }
+            }
+          }
+        }
+      } catch {
+        // continue with backfill attempt
+      }
+
+      const postsToBackfill = customPosts.filter((cp) => {
+        const clean = normalizeSlug(cp.slug);
+        if (!clean || syncedSlugsInSession.has(clean)) return false;
+        if (!serverSlugs.has(clean)) return true;
+        const localCmsMs = cp.cmsUpdatedAt ? Date.parse(String(cp.cmsUpdatedAt)) || 0 : 0;
+        const serverCmsMs = serverSlugs.get(clean) || 0;
+        return localCmsMs > serverCmsMs + 2000;
+      });
+
+      if (postsToBackfill.length === 0) return;
+
+      const ghToken = (localStorage.getItem('abuqitmir_gh_token') || '').trim();
+      const ghRepo = (
+        localStorage.getItem('abuqitmir_gh_repo') ||
+        'abuqitmirshirazalmadani-prog/ABUQITMIRLABS.TECH'
+      ).trim();
+      const ghBranch = (localStorage.getItem('abuqitmir_gh_branch') || 'main').trim();
+      const vercelHook = (localStorage.getItem('abuqitmir_vercel_hook') || '').trim();
+
+      for (const post of postsToBackfill) {
+        const clean = normalizeSlug(post.slug);
+        try {
+          const res = await fetch('/api/publish-sync', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'X-Admin-Email': 'abuqitmirshirazalmadani@gmail.com',
+              'X-Admin-Uid': 'cRAf1wZFRRXMVadj7RDaC8WM4152',
+            },
+            body: JSON.stringify({
+              post: {
+                ...post,
+                slug: clean,
+                published: post.published ?? true,
+              },
+              githubToken: ghToken,
+              githubRepo: ghRepo,
+              githubBranch: ghBranch,
+              vercelDeployHook: vercelHook,
+            }),
+          });
+          if (res.ok) {
+            syncedSlugsInSession.add(clean);
+          }
+        } catch {
+          // non-blocking
+        }
+      }
+    } finally {
+      syncInFlightPromise = null;
+    }
+  })();
+
+  return syncInFlightPromise;
+};
+

@@ -102,19 +102,24 @@
   ],
   "functions": {
     "api/sitemap.ts": {
-      "includeFiles": "{public/*sitemap*.xml,content/blog/**,firebase-applet-config.json}"
+      "includeFiles": "{public/*sitemap*.xml,content/blog/**,firebase-applet-config.json}",
+      "excludeFiles": "{public/images/**,public/assets/**,public/brand-assets/**,public/downloads/**,public/blog/**,public/*.zip,public/*.png,public/*.jpg,dist/assets/**,dist/images/**,dist/blog/**,dist/*.cjs*,node_modules/@typescript/**,node_modules/typescript/**,node_modules/esbuild/**,node_modules/@esbuild/**,node_modules/vite/**,node_modules/three/**,node_modules/@splinetool/**,node_modules/jspdf/**,node_modules/jsdom/**,node_modules/simple-icons/**,.aistudio/**,agent/**,digital-excellence.zip}"
     },
     "api/publish-sync.ts": {
-      "includeFiles": "firebase-applet-config.json"
+      "includeFiles": "firebase-applet-config.json",
+      "excludeFiles": "{public/images/**,public/assets/**,public/brand-assets/**,public/downloads/**,public/blog/**,public/*.zip,public/*.png,public/*.jpg,dist/assets/**,dist/images/**,dist/blog/**,dist/*.cjs*,node_modules/@typescript/**,node_modules/typescript/**,node_modules/esbuild/**,node_modules/@esbuild/**,node_modules/vite/**,node_modules/three/**,node_modules/@splinetool/**,node_modules/jspdf/**,node_modules/jsdom/**,node_modules/simple-icons/**,.aistudio/**,agent/**,digital-excellence.zip}"
     },
     "api/seo.ts": {
-      "includeFiles": "{content/**,firebase-applet-config.json}"
+      "includeFiles": "{content/**,firebase-applet-config.json}",
+      "excludeFiles": "{public/images/**,public/assets/**,public/brand-assets/**,public/downloads/**,public/blog/**,public/*.zip,public/*.png,public/*.jpg,dist/assets/**,dist/images/**,dist/blog/**,dist/*.cjs*,node_modules/@typescript/**,node_modules/typescript/**,node_modules/esbuild/**,node_modules/@esbuild/**,node_modules/vite/**,node_modules/three/**,node_modules/@splinetool/**,node_modules/jspdf/**,node_modules/jsdom/**,node_modules/simple-icons/**,.aistudio/**,agent/**,digital-excellence.zip}"
     },
     "api/blog-ssr.ts": {
-      "includeFiles": "{dist/spa-shell.html,content/blog/**,firebase-applet-config.json}"
+      "includeFiles": "{dist/spa-shell.html,content/blog/**,firebase-applet-config.json}",
+      "excludeFiles": "{public/images/**,public/assets/**,public/brand-assets/**,public/downloads/**,public/blog/**,public/*.zip,public/*.png,public/*.jpg,dist/assets/**,dist/images/**,dist/blog/**,dist/*.cjs*,node_modules/@typescript/**,node_modules/typescript/**,node_modules/esbuild/**,node_modules/@esbuild/**,node_modules/vite/**,node_modules/three/**,node_modules/@splinetool/**,node_modules/jspdf/**,node_modules/jsdom/**,node_modules/simple-icons/**,.aistudio/**,agent/**,digital-excellence.zip}"
     },
     "api/content-ssr.ts": {
-      "includeFiles": "{dist/spa-shell.html,content/blog/**,firebase-applet-config.json}"
+      "includeFiles": "{dist/spa-shell.html,content/blog/**,firebase-applet-config.json}",
+      "excludeFiles": "{public/images/**,public/assets/**,public/brand-assets/**,public/downloads/**,public/blog/**,public/*.zip,public/*.png,public/*.jpg,dist/assets/**,dist/images/**,dist/blog/**,dist/*.cjs*,node_modules/@typescript/**,node_modules/typescript/**,node_modules/esbuild/**,node_modules/@esbuild/**,node_modules/vite/**,node_modules/three/**,node_modules/@splinetool/**,node_modules/jspdf/**,node_modules/jsdom/**,node_modules/simple-icons/**,.aistudio/**,agent/**,digital-excellence.zip}"
     }
   },
   "rewrites": [
