@@ -720,6 +720,13 @@ ${post.content || ""}
         if (!fs.existsSync(mdDir)) fs.mkdirSync(mdDir, { recursive: true });
         fs.writeFileSync(path.join(mdDir, `${localPostSlug}.md`), localMarkdownContent, "utf-8");
         logs.push(`✓ Saved content/blog/${localPostSlug}.md locally`);
+        try {
+          const { execSync } = await import("child_process");
+          execSync("node scripts/sync-blog-markdown.cjs", { cwd: process.cwd(), stdio: "inherit" });
+          logs.push(`✓ Synchronized static blog posts, summary list, SEO routes metadata, and sitemaps`);
+        } catch (syncErr: any) {
+          logs.push(`⚠️ Blog sync notice: ${syncErr?.message || syncErr}`);
+        }
         await import("./scripts/seo-report.ts").then((m) => m.generateSeoReport()).catch(() => {});
       } catch (mdErr: any) {
         logs.push(`⚠️ Local markdown write notice: ${mdErr?.message || mdErr}`);
@@ -737,6 +744,11 @@ ${post.content || ""}
           try {
             fs.unlinkSync(mdFile);
             logs.push(`✓ Removed content/blog/${delSlug}.md`);
+            try {
+              const { execSync } = await import("child_process");
+              execSync("node scripts/sync-blog-markdown.cjs", { cwd: process.cwd(), stdio: "inherit" });
+              logs.push(`✓ Synchronized static blog posts and metadata after deletion`);
+            } catch {}
             await import("./scripts/seo-report.ts").then((m) => m.generateSeoReport()).catch(() => {});
           } catch {}
         }
