@@ -839,6 +839,32 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Business Automation Software — Save Time & Reduce Costs (2026 Guide) by AbuQitmirLabs"
   },
   {
+    "slug": "clinic-appointment-automation-uae",
+    "title": "Clinic Appointment Automation UAE: Cut No-Shows Safely",
+    "excerpt": "A practical clinic appointment automation guide for UAE clinics that lose patients to missed calls, double-booked slots, and WhatsApp requests that never reach the schedule. Covers the one-schedule principle, minimal-detail reminders (no diagnosis or test results in messages), consent-aware intake, Arabic-English bilingual flows, human handover for sensitive cases, and the UAE health-data rules to check before choosing hosting including Federal Law No. 2 of 2019 and Ministerial Decision No. 51 of 2021. Built for clinic owners and practice managers in Dubai, Abu Dhabi, and the Northern Emirates.",
+    "metaDescription": "Automate clinic bookings in the UAE with one reliable schedule, minimal reminders, consent-aware intake and human handover. Check health-data rules first.",
+    "category": "AI",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "clinic appointment automation UAE",
+      "Dubai clinic appointment software",
+      "UAE patient booking system",
+      "clinic WhatsApp appointment reminders",
+      "healthcare CRM UAE",
+      "patient registration automation",
+      "UAE health data law",
+      "no-show reduction clinic",
+      "DHA telehealth consent",
+      "bilingual clinic booking UAE",
+      "Abuqitmirlabs"
+    ],
+    "publishedAt": "2026-12-07",
+    "createdAt": "2026-12-07",
+    "cmsUpdatedAt": "2026-12-07T21:08:04.778Z",
+    "coverImage": "/images/blog-covers/clinic-appointment-automation-uae.webp",
+    "coverImageAlt": "A UAE clinic reception team reviewing one shared appointment schedule on a laptop, with Arabic and English labels softly visible, and a phone showing a short reminder message with no clinical details."
+  },
+  {
     "slug": "common-mistakes-businesses-make-when-building-mobile-apps-2026-guide",
     "title": "Common Mistakes Businesses Make When Building Mobile Apps",
     "excerpt": "Complete guide explaining common mobile app development mistakes, startup app failures, UX problems, retention issues, monetization challenges, and smarter app-building strategies.",
