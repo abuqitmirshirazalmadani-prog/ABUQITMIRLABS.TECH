@@ -5,6 +5,7 @@
  */
 
 export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "https://i.postimg.cc/3RKGfbPq/Repeat-Purchase-Strategy-Pakistan.jpg": "/images/blog-covers/repeat-purchase-strategy-pakistan-ecommerce.webp",
   "https://i.postimg.cc/bJjRQmCX/Whats-App-CRM-Integration-in-Dubai.png": "/images/blog-covers/whatsapp-crm-integration-dubai.webp",
   "https://i.postimg.cc/gkqckKrS/Technical-SEO-Audit-for-Pakistani-B2B-Sites.jpg": "/images/blog-covers/technical-seo-audit-pakistan.webp",
   "https://i.postimg.cc/T11jYPJc/USP-vs-Positioning-Small-Business-Branding.png": "/images/blog-covers/usp-vs-brand-positioning.webp",
@@ -45,6 +46,7 @@ export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
 };
 
 export const SLUG_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "repeat-purchase-strategy-pakistan-ecommerce": "/images/blog-covers/repeat-purchase-strategy-pakistan-ecommerce.webp",
   "whatsapp-crm-integration-dubai": "/images/blog-covers/whatsapp-crm-integration-dubai.webp",
   "uae-real-estate-crm-automation": "/images/blog-covers/uae-real-estate-crm-automation.webp",
   "mobile-app-development-company-pakistan": "/images/blog-covers/mobile-app-development-company-pakistan.webp",

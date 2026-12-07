@@ -2975,6 +2975,32 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Rebranding cost in Pakistan breakdown for small businesses infographic"
   },
   {
+    "slug": "repeat-purchase-strategy-pakistan-ecommerce",
+    "title": "Repeat Purchase Strategy Pakistan: Win the Second Order",
+    "excerpt": "A practical repeat-purchase and retention guide for Pakistani online stores that win the first order and lose the customer within weeks. Covers the post-delivery trust checkpoint (packaging, inserts, support route), product-matched follow-up sequences (consumables vs. apparel vs. beauty vs. high-consideration), the two-week repeat-intent window, consent-based WhatsApp and email messaging, and first-party measurement of second-order rate and time-to-second-order. Built for founders who want fewer one-time buyers and more returning customers without fabricated benchmarks or guaranteed-lift claims.",
+    "metaDescription": "A practical repeat-purchase and retention system for Pakistani online stores: delivery, unboxing, follow-up messaging, and honest first-party measurement.",
+    "category": "AI",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "repeat purchase strategy Pakistan",
+      "ecommerce customer retention Pakistan",
+      "Pakistani online store loyalty",
+      "post-purchase messaging",
+      "unboxing experience",
+      "second-order rate",
+      "ecommerce branding Pakistan",
+      "COD ecommerce",
+      "customer retention research",
+      "WhatsApp retention Pakistan",
+      "Abuqitmirlabs"
+    ],
+    "publishedAt": "2026-12-07",
+    "createdAt": "2026-12-07",
+    "cmsUpdatedAt": "2026-12-07T14:46:59.050Z",
+    "coverImage": "/images/blog-covers/repeat-purchase-strategy-pakistan-ecommerce.webp",
+    "coverImageAlt": "Pakistani online store team building a repeat-purchase and retention journey after delivery"
+  },
+  {
     "slug": "retail-logistics-software-development-2026-complete-guide",
     "title": "Retail & Logistics Software Development 2026: Complete Guide",
     "excerpt": "Retail software and logistics software solve different problems — and confusing them is where most projects fail. A complete 2026 guide to building both correctly.",
