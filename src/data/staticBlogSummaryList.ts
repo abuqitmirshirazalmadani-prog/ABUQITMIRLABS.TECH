@@ -865,6 +865,32 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "A UAE clinic reception team reviewing one shared appointment schedule on a laptop, with Arabic and English labels softly visible, and a phone showing a short reminder message with no clinical details."
   },
   {
+    "slug": "clinic-management-software-qatar",
+    "title": "Clinic Management Software Qatar: Buyer's Checklist",
+    "excerpt": "A practical buyer's guide to clinic management software in Qatar that helps Doha clinics compare systems by workflow fit, patient-record control, role-based access, PDPPL compliance questions, and phased rollout risk. Covers the 12-module clinic system checklist, the three software paths (booking-only vs. packaged vs. custom), Qatar's special-nature data permission under Article 16 of Law No. 13 of 2016, hosting and sub-processor questions, and a 13-point readiness checklist. Built for clinic owners and practice managers who need one controlled record not another demo.",
+    "metaDescription": "Compare clinic management software in Qatar by workflow, patient records, access control, integrations, privacy permissions and rollout risk.",
+    "category": "Software",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "clinic management software Qatar",
+      "clinic software Doha",
+      "patient management system Qatar",
+      "healthcare software Qatar",
+      "medical appointment software Qatar",
+      "role-based access clinic",
+      "clinic audit logs",
+      "Qatar PDPPL clinic software",
+      "Arabic English clinic system",
+      "Doha healthcare CRM",
+      "Abuqitmirlabs"
+    ],
+    "publishedAt": "2026-12-08",
+    "createdAt": "2026-12-08",
+    "cmsUpdatedAt": "2026-12-08T21:36:19.430Z",
+    "coverImage": "/images/blog-covers/clinic-management-software-qatar.webp",
+    "coverImageAlt": "A clinic administrator in a modern Doha outpatient reception reviewing a bilingual Arabic-English scheduling dashboard on a monitor, with no patient data or readable names visible."
+  },
+  {
     "slug": "common-mistakes-businesses-make-when-building-mobile-apps-2026-guide",
     "title": "Common Mistakes Businesses Make When Building Mobile Apps",
     "excerpt": "Complete guide explaining common mobile app development mistakes, startup app failures, UX problems, retention issues, monetization challenges, and smarter app-building strategies.",
