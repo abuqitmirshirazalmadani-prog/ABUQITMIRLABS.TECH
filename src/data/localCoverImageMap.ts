@@ -5,6 +5,7 @@
  */
 
 export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "https://i.postimg.cc/tRnYhyKf/Smart-Packaging-Stronger-Brands-in-Pakistan.png": "/images/blog-covers/packaging-branding-pakistan.webp",
   "https://i.postimg.cc/hjLDPvFX/Clinic-Appointment-Automation-UAE-Cut-No-Shows-Safely.jpg": "/images/blog-covers/clinic-appointment-automation-uae.webp",
   "https://i.postimg.cc/3RKGfbPq/Repeat-Purchase-Strategy-Pakistan.jpg": "/images/blog-covers/repeat-purchase-strategy-pakistan-ecommerce.webp",
   "https://i.postimg.cc/bJjRQmCX/Whats-App-CRM-Integration-in-Dubai.png": "/images/blog-covers/whatsapp-crm-integration-dubai.webp",
@@ -47,6 +48,7 @@ export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
 };
 
 export const SLUG_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "packaging-branding-pakistan": "/images/blog-covers/packaging-branding-pakistan.webp",
   "clinic-appointment-automation-uae": "/images/blog-covers/clinic-appointment-automation-uae.webp",
   "repeat-purchase-strategy-pakistan-ecommerce": "/images/blog-covers/repeat-purchase-strategy-pakistan-ecommerce.webp",
   "whatsapp-crm-integration-dubai": "/images/blog-covers/whatsapp-crm-integration-dubai.webp",
