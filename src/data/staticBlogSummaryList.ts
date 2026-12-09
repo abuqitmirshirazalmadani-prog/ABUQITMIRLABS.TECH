@@ -668,6 +668,28 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Brand consistency checklist for small businesses in Pakistan 16 touchpoints"
   },
   {
+    "slug": "brand-experience-checklist-cod-delivery",
+    "title": "Brand Experience Checklist for COD and Delivery Businesses",
+    "excerpt": "A practical checklist for COD brands and delivery businesses that want a clearer customer journey, fewer avoidable handoff problems and better post-purchase communication.",
+    "metaDescription": "Use this COD and delivery brand experience checklist to reduce order friction across product pages, confirmation, dispatch, payment, delivery and returns.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "COD brand experience",
+      "cash on delivery business",
+      "delivery customer experience",
+      "ecommerce order journey",
+      "COD checklist",
+      "ecommerce operations",
+      "Abuqitmirlabs"
+    ],
+    "publishedAt": "2026-12-09",
+    "createdAt": "2026-12-09",
+    "cmsUpdatedAt": "2026-12-09T19:31:54.629Z",
+    "coverImage": "/images/blog-covers/brand-experience-checklist-cod-delivery.webp",
+    "coverImageAlt": "Brand Experience Checklist for COD and Delivery Businesses — Engineering Guide by AbuQitmirLabs"
+  },
+  {
     "slug": "brand-guidelines-small-business-pakistan",
     "title": "Brand Guidelines for Small Business in Pakistan 2026 Guide",
     "excerpt": "A practical guide for Pakistani SMEs on creating a 1-page brand style guide. Keep your logo, colors, and voice consistent across print and web.",

@@ -20311,4 +20311,144 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
       ]
     }
   },
+  "/blog/brand-experience-checklist-cod-delivery": {
+    "title": "Brand Experience Checklist for COD and Delivery Businesses | AbuQitmirLabs",
+    "description": "Use this COD and delivery brand experience checklist to reduce order friction across product pages, confirmation, dispatch, payment, delivery and returns.",
+    "canonical": "https://www.abuqitmirlabs.tech/blog/brand-experience-checklist-cod-delivery",
+    "keywords": "COD brand experience, cash on delivery business, delivery customer experience, ecommerce order journey, COD checklist, ecommerce operations, Abuqitmirlabs",
+    "ogTitle": "Brand Experience Checklist for COD and Delivery Businesses | AbuQitmirLabs",
+    "ogDescription": "Use this COD and delivery brand experience checklist to reduce order friction across product pages, confirmation, dispatch, payment, delivery and returns.",
+    "ogImage": "https://www.abuqitmirlabs.tech/images/blog-covers/brand-experience-checklist-cod-delivery.webp",
+    "ogImageAlt": "Brand Experience Checklist for COD and Delivery Businesses — Engineering Guide by AbuQitmirLabs",
+    "ogType": "article",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Brand Experience Checklist for COD and Delivery Businesses | AbuQitmirLabs",
+    "twitterDescription": "Use this COD and delivery brand experience checklist to reduce order friction across product pages, confirmation, dispatch, payment, delivery and returns.",
+    "twitterImage": "https://www.abuqitmirlabs.tech/images/blog-covers/brand-experience-checklist-cod-delivery.webp",
+    "h1": "Brand Experience Checklist for COD and Delivery Businesses",
+    "schemaJsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.abuqitmirlabs.tech/blog/brand-experience-checklist-cod-delivery#webpage",
+          "url": "https://www.abuqitmirlabs.tech/blog/brand-experience-checklist-cod-delivery",
+          "name": "Brand Experience Checklist for COD and Delivery Businesses | AbuQitmirLabs",
+          "description": "Use this COD and delivery brand experience checklist to reduce order friction across product pages, confirmation, dispatch, payment, delivery and returns.",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/brand-experience-checklist-cod-delivery#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.abuqitmirlabs.tech/blog/brand-experience-checklist-cod-delivery#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.abuqitmirlabs.tech/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.abuqitmirlabs.tech/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Brand Experience Checklist for COD and Delivery Businesses",
+              "item": "https://www.abuqitmirlabs.tech/blog/brand-experience-checklist-cod-delivery"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "@id": "https://www.abuqitmirlabs.tech/blog/brand-experience-checklist-cod-delivery#article",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/brand-experience-checklist-cod-delivery#webpage"
+          },
+          "headline": "Brand Experience Checklist for COD and Delivery Businesses",
+          "description": "Use this COD and delivery brand experience checklist to reduce order friction across product pages, confirmation, dispatch, payment, delivery and returns.",
+          "image": "https://www.abuqitmirlabs.tech/images/blog-covers/brand-experience-checklist-cod-delivery.webp",
+          "author": {
+            "@type": "Person",
+            "name": "Abu Qitmir Mohammad Shiraz Al-Madani",
+            "jobTitle": "Founder & Lead Systems Architect",
+            "url": "https://www.abuqitmirlabs.tech/about/our-team",
+            "sameAs": [
+              "https://www.linkedin.com/in/abu-qitmir-697423390/",
+              "https://x.com/AbuQitmir"
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.abuqitmirlabs.tech/#organization"
+          },
+          "mainEntityOfPage": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/brand-experience-checklist-cod-delivery#webpage"
+          },
+          "datePublished": "2026-12-09T00:00:00+05:00",
+          "dateModified": "2026-12-09T00:00:00+05:00"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.abuqitmirlabs.tech/blog/brand-experience-checklist-cod-delivery#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is a COD brand experience?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "COD brand experience is the customer’s complete interaction with a cash-on-delivery business, from product information and checkout through confirmation, dispatch, delivery, payment, support and returns."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can a COD business build customer trust?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Show the product, total payable amount, delivery conditions, estimated timing, seller identity and return route before the customer confirms the order. Send accurate status updates and make support easy to reach."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should a COD confirmation message include?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Include the order number, items, quantity, delivery summary, total amount, payment method, estimated delivery timing, change or cancellation route and the next expected update."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why do COD orders fail at delivery?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Failures can come from unclear addresses, unavailable customers, incorrect amounts, stock problems, weak confirmation, courier exceptions or a mismatch between the website promise and the delivery process. Record the reason consistently before deciding on a fix."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should a COD business automate delivery support?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Automation can help with status lookups, approved policy answers and routing. Keep human review for disputed payments, exceptions, refunds outside policy, sensitive information and cases where the system lacks reliable data."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should businesses measure after publishing a COD guide?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use Search Console for search impressions, clicks, queries and CTR. Use Google Analytics for sessions, engagement and website actions. Use LinkedIn, Instagram and Facebook reporting for platform-level content and audience signals, then connect social links with UTM parameters."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
 };
