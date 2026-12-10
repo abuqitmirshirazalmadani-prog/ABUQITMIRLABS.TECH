@@ -20,7 +20,7 @@ export interface RouteSeoMetadata {
 
 export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
   "/": {
-    title: "Custom Software, AI & SEO Engineering | AbuQitmirLabs",
+    title: "Custom Software, AI Agents & Technical SEO | AbuQitmirLabs",
     description: "Growth Engineering Firm for US, UK & global B2B companies. Custom software, AI agents & technical SEO as one revenue system. Free technical audit.",
     canonical: "https://www.abuqitmirlabs.tech/",
     ogTitle: "Growth Engineering Firm | AbuQitmirLabs",
