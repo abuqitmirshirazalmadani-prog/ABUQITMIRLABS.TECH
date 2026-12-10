@@ -3101,6 +3101,33 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Pakistani online store team building a repeat-purchase and retention journey after delivery"
   },
   {
+    "slug": "restaurant-branding-pakistan",
+    "title": "Restaurant Branding Pakistan: Menu, Packaging & Reviews",
+    "excerpt": "Pakistani restaurants lose repeat orders when the menu, box, delivery listing and review replies look like different businesses. This guide maps every touchpoint, gives a one-page checklist, and explains the Sindh and Punjab food-licence rules that branding must respect. Read it, download the checklist, and fix the touchpoint that is costing you customers.",
+    "metaDescription": "Build a recognisable restaurant brand in Pakistan across menu design, packaging, delivery apps, social media, Google reviews and repeat orders.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "restaurant branding Pakistan",
+      "restaurant brand identity",
+      "food business branding",
+      "restaurant menu design Pakistan",
+      "restaurant packaging Pakistan",
+      "Foodpanda listing",
+      "Google Business Profile restaurant",
+      "restaurant WhatsApp ordering",
+      "restaurant reviews Pakistan",
+      "Sindh Food Authority licence",
+      "Punjab Food Authority licence",
+      "delivery packaging safety"
+    ],
+    "publishedAt": "2026-12-10",
+    "createdAt": "2026-12-10",
+    "cmsUpdatedAt": "2026-12-10T19:43:46.488Z",
+    "coverImage": "/images/blog-covers/restaurant-branding-pakistan.webp",
+    "coverImageAlt": "Branded Pakistani restaurant takeaway box with sticker seal, printed menu and thank-you insert on a wooden counter."
+  },
+  {
     "slug": "retail-logistics-software-development-2026-complete-guide",
     "title": "Retail & Logistics Software Development 2026: Complete Guide",
     "excerpt": "Retail software and logistics software solve different problems — and confusing them is where most projects fail. A complete 2026 guide to building both correctly.",
