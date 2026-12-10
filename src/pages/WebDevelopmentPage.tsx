@@ -1662,20 +1662,9 @@ Do not sign a website contract without these protective legal terms.
                     <Plus width={24} />
                   </div>
                 </button>
-                <AnimatePresence>
-                  {activeFaq === idx && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      className="overflow-hidden"
-                    >
-                      <p className="p-6 pt-0 text-neutral-400 text-lg font-light leading-relaxed">
-                        {faq.a}
-                      </p>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                <div className="p-6 pt-0 text-neutral-400 text-lg font-light leading-relaxed">
+                  {faq.a}
+                </div>
               </div>
             ))}
           </div>
