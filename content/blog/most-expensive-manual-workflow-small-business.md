@@ -6,7 +6,7 @@
   "metaDescription": "Find your costliest manual workflow with a five-day log, a cost formula, a safe automation test and a Pakistan invoicing check before you buy software.",
   "coverImage": "/images/blog-covers/most-expensive-manual-workflow-small-business.webp",
   "coverImageAlt": "Small business owner timing a repeated office task with a notebook and a laptop spreadsheet",
-  "category": "AI",
+  "category": "Business Automation",
   "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
   "publishedAt": "2026-12-11",
   "tags": [
@@ -42,7 +42,7 @@ Most small businesses decide what to automate by instinct. The task that annoys 
 - Log five working days of real cases before buying anything. Record volume, active minutes, people, rework, delay and outcome.
 - Calculate active labour cost first. Keep rework, delay and risk as separate lines so no assumption hides inside another.
 - Use first-party data for internal workflow cost rather than generic benchmarks.
-- Check current FBR invoicing requirements and extend deadlines accordingly.
+- Check the current FBR invoicing requirements and verify whether any applicable extension or compliance deadline affects your business.
 
 
 ## Why do small businesses misjudge what a workflow costs?
@@ -245,11 +245,15 @@ Which workflow takes the most staff time in your business today: lead follow-up,
 
 ## Sources
 
-1. Similarweb, "Similarweb vs. Google Analytics," official explanation of first-party analytics and modelled competitive data: https://www.similarweb.com/blog/daas/data-basics/similarweb-vs-google-analytics/
-2. Federal Board of Revenue, Digital Invoicing FAQs, including the description of S.R.O. 709(I)/2025 dated 22 April 2025, the licensed-integrator requirement and the precedence of the Sales Tax Act 1990 and Sales Tax Rules 2006: https://fbr.gov.pk/faqs/173967/173969
-3. EY Global Tax News, "Pakistan extends scope of electronic invoicing to corporate and noncorporate registered persons" (30 April 2025), and Sovos regulatory update on the second extension to 1 July and 1 August 2025: https://taxnews.ey.com/news/2025-0968 and https://sovos.com/regulatory-updates/trr/pakistan-further-extension-of-e-invoicing-integration-deadline-2/ (confirm the current FBR position before relying on either).
-4. Pakistan Code, Electronic Transactions Ordinance, 2002, official law page and text: https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Fta5Y%3D-sg-jjjjjjjjjjjjj (the Pakistan Code advises consulting the original Gazette where needed).
-5. Pakistan Code, Prevention of Electronic Crimes Act, 2016, official law page and text: https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Jvbp8%253D-sg-jjjjjjjjjjjjj
+1. [Similarweb — Similarweb vs. Google Analytics](https://www.similarweb.com/blog/daas/data-basics/similarweb-vs-google-analytics/) — official explanation of first-party analytics and modelled competitive data.
+
+2. [Federal Board of Revenue (FBR) Digital Invoicing FAQs](https://fbr.gov.pk/faqs/173967/173969) — official guidance detailing S.R.O. 709(I)/2025 dated 22 April 2025, licensed-integrator requirements, and the precedence of the Sales Tax Act 1990 and Sales Tax Rules 2006.
+
+3. [EY Global Tax News](https://taxnews.ey.com/news/2025-0968) — Pakistan extends scope of electronic invoicing to corporate and noncorporate registered persons (30 April 2025), and [Sovos Regulatory Update](https://sovos.com/regulatory-updates/trr/pakistan-further-extension-of-e-invoicing-integration-deadline-2/) on the second extension to 1 July and 1 August 2025 (confirm current FBR status before relying on either).
+
+4. [Pakistan Code — Electronic Transactions Ordinance, 2002](https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Fta5Y%3D-sg-jjjjjjjjjjjjj) — official law page and text (consult original Gazette where needed).
+
+5. [Pakistan Code — Prevention of Electronic Crimes Act, 2016](https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Jvbp8%253D-sg-jjjjjjjjjjjjj) — official law page and text.
 
 **Legal note:** This article is educational information, not legal, tax or regulatory advice. The FBR's own FAQ says the Sales Tax Act 1990 and the Sales Tax Rules 2006 prevail in a conflict. Confirm your position with FBR, a licensed integrator and a qualified adviser before changing any invoicing, POS, ERP, payment, healthcare or personal-data workflow.
 
