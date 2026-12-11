@@ -20608,17 +20608,17 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     }
   },
   "/blog/most-expensive-manual-workflow-small-business": {
-    "title": "Find Most Expensive Manual Workflow in a Small Business | AbuQitmirLabs",
+    "title": "Most Expensive Manual Workflow | AbuQitmirLabs",
     "description": "Find your costliest manual workflow with a five-day log, a cost formula, a safe automation test and a Pakistan invoicing check before you buy software.",
     "canonical": "https://www.abuqitmirlabs.tech/blog/most-expensive-manual-workflow-small-business",
     "keywords": "most expensive manual workflow, manual workflow cost, workflow audit, small business automation, process improvement, automation ROI, CRM workflow, Pakistan digital invoicing, FBR e-invoicing, five-day workflow log, Abuqitmirlabs",
-    "ogTitle": "Find Most Expensive Manual Workflow in a Small Business | AbuQitmirLabs",
+    "ogTitle": "Most Expensive Manual Workflow | AbuQitmirLabs",
     "ogDescription": "Find your costliest manual workflow with a five-day log, a cost formula, a safe automation test and a Pakistan invoicing check before you buy software.",
     "ogImage": "https://www.abuqitmirlabs.tech/images/blog-covers/most-expensive-manual-workflow-small-business.webp",
     "ogImageAlt": "Small business owner timing a repeated office task with a notebook and a laptop spreadsheet",
     "ogType": "article",
     "twitterCard": "summary_large_image",
-    "twitterTitle": "Find Most Expensive Manual Workflow in a Small Business | AbuQitmirLabs",
+    "twitterTitle": "Most Expensive Manual Workflow | AbuQitmirLabs",
     "twitterDescription": "Find your costliest manual workflow with a five-day log, a cost formula, a safe automation test and a Pakistan invoicing check before you buy software.",
     "twitterImage": "https://www.abuqitmirlabs.tech/images/blog-covers/most-expensive-manual-workflow-small-business.webp",
     "h1": "Find Most Expensive Manual Workflow in a Small Business",
@@ -20629,7 +20629,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           "@type": "WebPage",
           "@id": "https://www.abuqitmirlabs.tech/blog/most-expensive-manual-workflow-small-business#webpage",
           "url": "https://www.abuqitmirlabs.tech/blog/most-expensive-manual-workflow-small-business",
-          "name": "Find Most Expensive Manual Workflow in a Small Business | AbuQitmirLabs",
+          "name": "Find Most Expensive Manual Workflow in a Small Business",
           "description": "Find your costliest manual workflow with a five-day log, a cost formula, a safe automation test and a Pakistan invoicing check before you buy software.",
           "isPartOf": {
             "@id": "https://www.abuqitmirlabs.tech/#website"
@@ -20669,6 +20669,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
             "@id": "https://www.abuqitmirlabs.tech/blog/most-expensive-manual-workflow-small-business#webpage"
           },
           "headline": "Find Most Expensive Manual Workflow in a Small Business",
+          "articleSection": "Business",
           "description": "Find your costliest manual workflow with a five-day log, a cost formula, a safe automation test and a Pakistan invoicing check before you buy software.",
           "image": "https://www.abuqitmirlabs.tech/images/blog-covers/most-expensive-manual-workflow-small-business.webp",
           "author": {

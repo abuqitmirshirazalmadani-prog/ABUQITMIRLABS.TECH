@@ -1,12 +1,12 @@
 ---
 {
-  "title": "Find Most Expensive Manual Workflow in a Small Business",
+  "title": "Most Expensive Manual Workflow | AbuQitmirLabs",
   "slug": "most-expensive-manual-workflow-small-business",
   "excerpt": "Most small businesses automate the task that annoys them most. This guide shows how to find the workflow that actually costs the most with a five-day log, a layered cost formula that separates labour from rework, a safe pilot, and the Pakistan-specific invoicing checks to run before you buy anything.",
   "metaDescription": "Find your costliest manual workflow with a five-day log, a cost formula, a safe automation test and a Pakistan invoicing check before you buy software.",
   "coverImage": "/images/blog-covers/most-expensive-manual-workflow-small-business.webp",
   "coverImageAlt": "Small business owner timing a repeated office task with a notebook and a laptop spreadsheet",
-  "category": "Operations",
+  "category": "Business",
   "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
   "publishedAt": "2026-12-11",
   "tags": [
@@ -34,12 +34,16 @@ Most small businesses decide what to automate by instinct. The task that annoys 
 
 > **Direct answer:** Your most expensive manual workflow is the process with the highest combined cost of staff time, rework, delay, missed opportunity and risk. Find it by logging real cases for five working days, calculating the labour cost, recording rework and delay separately, and then testing one narrow improvement.
 
-### Quick Takeaways
-- The most expensive workflow is often the one that repeats, involves several people and delays a customer or a payment, not the one that looks hardest.
-- Log five working days of real cases before buying anything. Record volume, active minutes, people, rework, delay and outcome.
-- Calculate active labour cost first. Keep rework, delay and risk as separate lines so no assumption hides inside another.
-- Use Similarweb for market direction. Use your own time logs, CRM, accounting and task records for internal cost.
-- Pakistani businesses that issue sales tax invoices should check FBR digital invoicing obligations, and the dates in the original notification have since been extended.
+<blockquote class="border-l-4 border-[#ccff00] pl-6 py-3 my-6 text-zinc-300 italic bg-[#141418] rounded-r-2xl border-y border-r border-zinc-800/50">
+  <p class="text-zinc-300 text-base md:text-lg leading-relaxed mb-3 font-sans"><strong class="text-white font-black">Quick Takeaways</strong></p>
+  <ul class="list-disc list-inside space-y-2 text-zinc-300 pl-2">
+    <li class="leading-relaxed">The most expensive workflow is often the one that repeats, involves several people, and delays a customer or a payment — not the one that looks hardest.</li>
+    <li class="leading-relaxed">Log five working days of real cases before buying anything. Record volume, active minutes, people, rework, delay and outcome.</li>
+    <li class="leading-relaxed">Calculate active labour cost first. Keep rework, delay and risk as separate lines so no assumption hides inside another.</li>
+    <li class="leading-relaxed">Use Similarweb for market direction. Use your own time logs, CRM, accounting and task records for internal cost.</li>
+    <li class="leading-relaxed">Pakistani businesses that issue sales tax invoices should check FBR digital invoicing obligations — the dates in the original notification have since been extended.</li>
+  </ul>
+</blockquote>
 
 ## Why do small businesses misjudge what a workflow costs?
 
