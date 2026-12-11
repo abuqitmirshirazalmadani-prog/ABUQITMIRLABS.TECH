@@ -2605,6 +2605,32 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Model Collapse in AI 2026 | What It Is, Why It Happens, and What Businesses Must Know by AbuQitmirLabs"
   },
   {
+    "slug": "most-expensive-manual-workflow-small-business",
+    "title": "Find Most Expensive Manual Workflow in a Small Business",
+    "excerpt": "Most small businesses automate the task that annoys them most. This guide shows how to find the workflow that actually costs the most with a five-day log, a layered cost formula that separates labour from rework, a safe pilot, and the Pakistan-specific invoicing checks to run before you buy anything.",
+    "metaDescription": "Find your costliest manual workflow with a five-day log, a cost formula, a safe automation test and a Pakistan invoicing check before you buy software.",
+    "category": "AI",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "most expensive manual workflow",
+      "manual workflow cost",
+      "workflow audit",
+      "small business automation",
+      "process improvement",
+      "automation ROI",
+      "CRM workflow",
+      "Pakistan digital invoicing",
+      "FBR e-invoicing",
+      "five-day workflow log",
+      "Abuqitmirlabs"
+    ],
+    "publishedAt": "2026-12-11",
+    "createdAt": "2026-12-11",
+    "cmsUpdatedAt": "2026-12-11T19:24:37.097Z",
+    "coverImage": "/images/blog-covers/most-expensive-manual-workflow-small-business.webp",
+    "coverImageAlt": "Small business owner timing a repeated office task with a notebook and a laptop spreadsheet"
+  },
+  {
     "slug": "mvp-to-scale-a-non-technical-founders-roadmap-for-version-20-2026",
     "title": "MVP to Scale: A Non-Technical Founder's Roadmap for",
     "excerpt": "Most founders assume the hard part is launching an MVP. The harder part is what comes next. This seven-phase roadmap for MVP to scale gives non-technical founders a step-by-step plan for taking a live Version 1.0 product to a scalable Version 2.0. It covers stabilisation, user research, data audit, architecture decisions, rebuild versus refactor analysis, Version 2 scoping, and execution with decision gates. Includes real cost ranges for each path, a foundation-versus-liability framework for the rebuild decision, and the common mistakes that turn Version 2.0 into a six-figure unplanned rebuild. Written by AbuQitmirLabs, a Karachi-based software studio that has helped founders scale from MVP to production across web, mobile, and AI products.",
