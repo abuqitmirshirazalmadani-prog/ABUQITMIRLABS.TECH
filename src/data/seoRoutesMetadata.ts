@@ -20629,7 +20629,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           "@type": "WebPage",
           "@id": "https://www.abuqitmirlabs.tech/blog/most-expensive-manual-workflow-small-business#webpage",
           "url": "https://www.abuqitmirlabs.tech/blog/most-expensive-manual-workflow-small-business",
-          "name": "Find Most Expensive Manual Workflow in a Small Business",
+          "name": "Most Expensive Manual Workflow | AbuQitmirLabs",
           "description": "Find your costliest manual workflow with a five-day log, a cost formula, a safe automation test and a Pakistan invoicing check before you buy software.",
           "isPartOf": {
             "@id": "https://www.abuqitmirlabs.tech/#website"
