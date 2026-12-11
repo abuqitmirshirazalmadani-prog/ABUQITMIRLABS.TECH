@@ -2606,7 +2606,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
   },
   {
     "slug": "most-expensive-manual-workflow-small-business",
-    "title": "Find Most Expensive Manual Workflow in a Small Business",
+    "title": "Most Expensive Manual Workflow | AbuQitmirLabs",
     "excerpt": "Most small businesses automate the task that annoys them most. This guide shows how to find the workflow that actually costs the most with a five-day log, a layered cost formula that separates labour from rework, a safe pilot, and the Pakistan-specific invoicing checks to run before you buy anything.",
     "metaDescription": "Find your costliest manual workflow with a five-day log, a cost formula, a safe automation test and a Pakistan invoicing check before you buy software.",
     "category": "AI",
