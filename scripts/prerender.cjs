@@ -665,14 +665,19 @@ for (const routeUrl of allRoutes) {
                 postDesc = `${(lastSp > 80 ? cut.slice(0, lastSp) : cut).replace(/[.,;:!?—–-]+$/, '')}.`;
               }
             }
+            const baseTitle = parsedMeta.seoTitle || parsedMeta.title || 'AbuQitmirLabs Journal';
+            const seoTitle = baseTitle.includes('AbuQitmirLabs') ? baseTitle : `${baseTitle} | AbuQitmirLabs`;
             seo = {
-              title: parsedMeta.seoTitle || (parsedMeta.title ? (parsedMeta.title.includes('AbuQitmirLabs') ? parsedMeta.title : `${parsedMeta.title} | AbuQitmirLabs`) : 'AbuQitmirLabs Journal'),
+              title: seoTitle,
               description: postDesc,
               canonical: `https://www.abuqitmirlabs.tech/blog/${blogSlug}`,
-              ogTitle: parsedMeta.seoTitle || parsedMeta.title,
+              ogTitle: seoTitle,
+              twitterTitle: seoTitle,
               ogDescription: postDesc,
+              twitterDescription: postDesc,
               ogImage: parsedMeta.coverImage || 'https://www.abuqitmirlabs.tech/logo.png',
-              ogType: 'article'
+              ogType: 'article',
+              twitterCard: 'summary_large_image'
             };
           }
         } catch (e) {}
