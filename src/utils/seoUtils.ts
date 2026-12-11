@@ -173,7 +173,7 @@ export function formatConciseSeoTitle(rawTitle?: string, slug?: string, siteName
     return 'WhatsApp Business Branding Pakistan | AbuQitmirLabs';
   }
   if (slug === 'most-expensive-manual-workflow-small-business' || (rawTitle && /Most Expensive Manual Workflow/i.test(rawTitle))) {
-    return 'Most Expensive Manual Workflow | AbuQitmirLabs';
+    return 'How to Find the Most Expensive Manual Workflow in a Small Business | AbuQitmirLabs';
   }
   if (slug === 'what-are-healthcare-ai-agents-complete-guide-2026' || (rawTitle && /Healthcare AI Agents/i.test(rawTitle))) {
     return 'Healthcare AI Agents: Uses, RAG, EHRs & Costs | AbuQitmirLabs';
