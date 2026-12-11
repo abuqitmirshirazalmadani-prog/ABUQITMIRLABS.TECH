@@ -1435,7 +1435,9 @@ if (process.env.NODE_ENV !== "production") {
 
       const isPrivateRoute = isPrivateNoIndexRoute(cleanPath);
       if (isPrivateRoute) {
-        let adminTpl = replaceRootElement(getProdShellHtml(), "");
+        let shell = getProdShellHtml();
+        shell = shell.replace(/<div id="ssr-home-fallback"[\s\S]*?<\/main>\s*<\/div>/gi, "");
+        let adminTpl = replaceRootElement(shell, "");
         adminTpl = adminTpl
           .replace(/<link\b[^>]*rel=["']canonical["'][^>]*\/?>/gi, "")
           .replace(/<meta\b[^>]*name=["']robots["'][^>]*\/?>/gi, "")
