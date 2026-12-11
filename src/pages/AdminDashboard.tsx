@@ -26,7 +26,7 @@ import {
 import { getStaticBlogList } from '../data/staticBlogPosts';
 import { syncPostToGitHubAndDeploy, testGitHubConnection } from '../utils/githubPublisher';
 import { autoFixArticle } from '../../lib/auto-fix-article';
-import { AdminSeoFixPage } from '../../app/admin/seo/page';
+import { AdminSeoFixPage } from './AdminSeoFixPage';
 import AnalyticsShieldCard from '../components/AnalyticsShieldCard';
 import SEO from '../components/SEO';
 import { markBrowserAsInternalTraffic } from '../utils/analyticsShield';

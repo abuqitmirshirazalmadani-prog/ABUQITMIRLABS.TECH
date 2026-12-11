@@ -87,7 +87,7 @@ const AiReadinessScorePage = lazyWithRetry(() => import('./pages/AiReadinessScor
 const TechStackRecommenderPage = lazyWithRetry(() => import('./pages/TechStackRecommenderPage'));
 const WebsiteAuthorityAnalyzerPage = lazyWithRetry(() => import('./pages/WebsiteAuthorityAnalyzerPage'));
 const NotFoundPage = lazyWithRetry(() => import('./pages/NotFoundPage'));
-const AdminSeoFixPage = lazyWithRetry(() => import('../app/admin/seo/page'));
+const AdminSeoFixPage = lazyWithRetry(() => import('./pages/AdminSeoFixPage'));
 
 const PageLoader = () => (
   <div className="min-h-[60vh] bg-[#09090b] flex items-center justify-center py-24" role="status" aria-label="Loading page">
