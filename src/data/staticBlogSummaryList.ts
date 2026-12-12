@@ -913,6 +913,32 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "A clinic administrator in a modern Doha outpatient reception reviewing a bilingual Arabic-English scheduling dashboard on a monitor, with no patient data or readable names visible."
   },
   {
+    "slug": "clothing-brand-identity-pakistan",
+    "title": "Clothing Brand Identity Pakistan | Naming & Packaging",
+    "excerpt": "Two brands sell the same cotton kurta. One has a different logo on every platform, vague sizes, edited photos and a plain polythene bag. The other uses one wordmark, measures every garment the same way, shows the fabric honestly and packs the order in a mailer that matches its website. A buyer who has never touched either garment will trust the second brand before reading a single review. Clothing brand identity in Pakistan is not a logo it is the system that answers the buyer's doubts about fit, fabric, delivery and exchange. This guide gives you the name-screening steps, the visual rules, the size-chart method, the packaging test and the 30-day sprint. Book a brand-building consultation and bring your name shortlist, product photos and packaging proof. Which part is creating the most friction for your brand right now: naming, sizing, photography or packaging?",
+    "metaDescription": "Build a clothing brand identity in Pakistan with a checked name, a usable visual system, honest sizing, protective packaging and clear care information.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "clothing brand identity Pakistan",
+      "fashion brand branding Pakistan",
+      "clothing brand name Pakistan",
+      "apparel packaging design",
+      "fashion brand style guide",
+      "size chart Pakistan",
+      "ecommerce fashion Pakistan",
+      "garment labels Pakistan",
+      "SECP company name",
+      "IPO trademark Class 25",
+      "Abuqitmirlabs"
+    ],
+    "publishedAt": "2026-12-12",
+    "createdAt": "2026-12-12",
+    "cmsUpdatedAt": "2026-12-12T19:25:57.426Z",
+    "coverImage": "/images/blog-covers/clothing-brand-identity-pakistan.webp",
+    "coverImageAlt": "Pakistani clothing brand swing tag, folded garment and a branded mailer on a neutral table"
+  },
+  {
     "slug": "common-mistakes-businesses-make-when-building-mobile-apps-2026-guide",
     "title": "Common Mistakes Businesses Make When Building Mobile Apps",
     "excerpt": "Complete guide explaining common mobile app development mistakes, startup app failures, UX problems, retention issues, monetization challenges, and smarter app-building strategies.",
