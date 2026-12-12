@@ -1433,14 +1433,14 @@ if (process.env.NODE_ENV !== "production") {
         return fs.readFileSync(path.resolve(__dirname, "index.html"), "utf-8");
       };
 
-      const isPrivateRoute = isPrivateNoIndexRoute(cleanPath);
+            const isPrivateRoute = isPrivateNoIndexRoute(cleanPath);
       if (isPrivateRoute) {
-        let shell = getProdShellHtml();
-        shell = shell.replace(/<div id="ssr-home-fallback"[\s\S]*?<\/main>\s*<\/div>/gi, "");
-        let adminTpl = replaceRootElement(shell, "");
+        const prodShellHtml = getProdShellHtml();
+        const rendered = await renderReactAppRouteProd(cleanPath, prodShellHtml);
+        let adminTpl = rendered ? rendered.html : prodShellHtml;
         adminTpl = adminTpl
-          .replace(/<link\b[^>]*rel=["']canonical["'][^>]*\/?>/gi, "")
-          .replace(/<meta\b[^>]*name=["']robots["'][^>]*\/?>/gi, "")
+          .replace(/<link\b[^>]*rel=["\']canonical["\'][^>]*\/?>/gi, "")
+          .replace(/<meta\b[^>]*name=["\']robots["\'][^>]*\/?>/gi, "")
           .replace("</head>", '  <meta name="robots" content="noindex, nofollow" />\n</head>');
         return res
           .status(200)
@@ -1451,7 +1451,6 @@ if (process.env.NODE_ENV !== "production") {
           })
           .end(adminTpl);
       }
-
       const prodShellHtml = getProdShellHtml();
       const handledDynamic = await tryServeDynamicContentSsr({
         cleanPath,
