@@ -1302,7 +1302,78 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     ogTitle: 'Custom Software Development Pakistan | AbuQitmirLabs',
     ogDescription: 'Custom software built for your workflows by senior engineers in Karachi. Full IP ownership, 100% source code transfer, zero vendor lock-in. Book a call.',
     ogImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
-    twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp'
+    twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
+    schemaJsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': 'https://www.abuqitmirlabs.tech/#organization',
+          name: 'AbuQitmirLabs',
+          url: 'https://www.abuqitmirlabs.tech/',
+          logo: 'https://www.abuqitmirlabs.tech/logo.png',
+          sameAs: [
+            'https://www.linkedin.com/in/abu-qitmir-697423390/',
+            'https://x.com/AbuQitmir',
+            'https://github.com/abuqitmir'
+          ]
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://www.abuqitmirlabs.tech/#website',
+          url: 'https://www.abuqitmirlabs.tech/',
+          name: 'AbuQitmirLabs',
+          publisher: { '@id': 'https://www.abuqitmirlabs.tech/#organization' }
+        },
+        {
+          '@type': 'WebPage',
+          '@id': 'https://www.abuqitmirlabs.tech/custom-software#webpage',
+          url: 'https://www.abuqitmirlabs.tech/custom-software',
+          name: 'Custom Software Development Pakistan | AbuQitmirLabs',
+          description: 'Custom software built for your workflows by senior engineers in Karachi. Full IP ownership, 100% source code transfer, zero vendor lock-in.',
+          isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' },
+          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/custom-software#breadcrumb' }
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': 'https://www.abuqitmirlabs.tech/custom-software#breadcrumb',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.abuqitmirlabs.tech/' },
+            { '@type': 'ListItem', position: 2, name: 'Custom Software', item: 'https://www.abuqitmirlabs.tech/custom-software' }
+          ]
+        },
+        {
+          '@type': 'Service',
+          '@id': 'https://www.abuqitmirlabs.tech/custom-software#service',
+          name: 'Custom Software Development',
+          provider: { '@id': 'https://www.abuqitmirlabs.tech/#organization' },
+          description: 'Custom web and software platforms built around your business logic with 100% source code transfer and zero vendor lock-in.',
+          areaServed: ['PK', 'US', 'GB', 'AE', 'SA', 'QA', 'KW']
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': 'https://www.abuqitmirlabs.tech/custom-software#faq',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              'name': 'What is custom software development?',
+              'acceptedAnswer': {
+                '@type': 'Answer',
+                'text': 'Custom software development is the process of designing, building, and deploying applications tailored to your exact business workflows and data requirements, rather than adapting your processes to off-the-shelf SaaS limitations.'
+              }
+            },
+            {
+              '@type': 'Question',
+              'name': 'Do I own the source code and IP?',
+              'acceptedAnswer': {
+                '@type': 'Answer',
+                'text': 'Yes. AbuQitmirLabs transfers 100% of source code ownership and intellectual property rights to your company upon project completion or milestone sign-off.'
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   '/mobile-app-development': {
     title: 'Mobile App Development Services Pakistan | AbuQitmirLabs',
@@ -1311,7 +1382,78 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     ogTitle: 'Mobile App Development Services Pakistan | AbuQitmirLabs',
     ogDescription: 'Flutter and native iOS/Android app development from Karachi. One codebase, both app stores, full source code ownership. Senior-led delivery. Book a call.',
     ogImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
-    twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp'
+    twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
+    schemaJsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': 'https://www.abuqitmirlabs.tech/#organization',
+          name: 'AbuQitmirLabs',
+          url: 'https://www.abuqitmirlabs.tech/',
+          logo: 'https://www.abuqitmirlabs.tech/logo.png',
+          sameAs: [
+            'https://www.linkedin.com/in/abu-qitmir-697423390/',
+            'https://x.com/AbuQitmir',
+            'https://github.com/abuqitmir'
+          ]
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://www.abuqitmirlabs.tech/#website',
+          url: 'https://www.abuqitmirlabs.tech/',
+          name: 'AbuQitmirLabs',
+          publisher: { '@id': 'https://www.abuqitmirlabs.tech/#organization' }
+        },
+        {
+          '@type': 'WebPage',
+          '@id': 'https://www.abuqitmirlabs.tech/mobile-app-development#webpage',
+          url: 'https://www.abuqitmirlabs.tech/mobile-app-development',
+          name: 'Mobile App Development Services Pakistan | AbuQitmirLabs',
+          description: 'Flutter and native iOS/Android app development from Karachi. One codebase, both app stores, full source code ownership.',
+          isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' },
+          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/mobile-app-development#breadcrumb' }
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': 'https://www.abuqitmirlabs.tech/mobile-app-development#breadcrumb',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.abuqitmirlabs.tech/' },
+            { '@type': 'ListItem', position: 2, name: 'Mobile App Development', item: 'https://www.abuqitmirlabs.tech/mobile-app-development' }
+          ]
+        },
+        {
+          '@type': 'Service',
+          '@id': 'https://www.abuqitmirlabs.tech/mobile-app-development#service',
+          name: 'Mobile App Development',
+          provider: { '@id': 'https://www.abuqitmirlabs.tech/#organization' },
+          description: 'Cross-platform and native iOS and Android mobile applications built with Flutter and React Native.',
+          areaServed: ['PK', 'US', 'GB', 'AE', 'SA', 'QA', 'KW']
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': 'https://www.abuqitmirlabs.tech/mobile-app-development#faq',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              'name': 'How much does mobile app development cost?',
+              'acceptedAnswer': {
+                '@type': 'Answer',
+                'text': 'Mobile app development costs range from $5,000 for startup MVPs to $35,000+ for enterprise platforms with complex backend integrations and multi-role access control.'
+              }
+            },
+            {
+              '@type': 'Question',
+              'name': 'Should I choose Flutter or Native development?',
+              'acceptedAnswer': {
+                '@type': 'Answer',
+                'text': 'Flutter allows you to build a single codebase that deploys to both iOS and App Store with native performance, saving 40% to 50% in development and ongoing maintenance costs.'
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   '/web-development': {
     title: 'Web Development Services Pakistan | AbuQitmirLabs',
