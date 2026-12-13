@@ -48,6 +48,8 @@ import PressReleasesPage from './pages/news/PressReleasesPage';
 import IndustryInsightsPage from './pages/news/IndustryInsightsPage';
 import AllNewsPage from './pages/news/AllNewsPage';
 import NewsArticlePage from './pages/news/NewsArticlePage';
+import AdminDashboard from './pages/AdminDashboard';
+import AdminSeoFixPage from './pages/AdminSeoFixPage';
 import USMarketPage from './pages/USMarketPage';
 import SaudiArabiaMarketPage from './pages/SaudiArabiaMarketPage';
 import UAEMarketPage from './pages/UAEMarketPage';
@@ -191,6 +193,9 @@ export function renderFullApp(url: string = '/') {
               <Route path="/blog/startup-brand-identity-checklist" element={<BlogPostPage overrideSlug="startup-brand-identity-checklist" />} />
               <Route path="/blog/content-calendar-strategy" element={<BlogPostPage overrideSlug="content-calendar-strategy" />} />
               <Route path="/blog/:slug" element={<BlogPostPage />} />
+              <Route path="/login" element={<AdminDashboard />} />
+              <Route path="/admin" element={<AdminDashboard />} />
+              <Route path="/admin/seo" element={<AdminSeoFixPage />} />
               <Route path="/404" element={<NotFoundPage />} />
               <Route path="*" element={<NotFoundPage />} />
             </Routes>

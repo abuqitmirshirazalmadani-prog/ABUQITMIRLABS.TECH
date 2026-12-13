@@ -1436,9 +1436,7 @@ if (process.env.NODE_ENV !== "production") {
             const isPrivateRoute = isPrivateNoIndexRoute(cleanPath);
       if (isPrivateRoute) {
         const prodShellHtml = getProdShellHtml();
-        const rendered = await renderReactAppRouteProd(cleanPath, prodShellHtml);
-        let adminTpl = rendered ? rendered.html : prodShellHtml;
-        adminTpl = adminTpl
+        let adminTpl = prodShellHtml
           .replace(/<link\b[^>]*rel=["\']canonical["\'][^>]*\/?>/gi, "")
           .replace(/<meta\b[^>]*name=["\']robots["\'][^>]*\/?>/gi, "")
           .replace("</head>", '  <meta name="robots" content="noindex, nofollow" />\n</head>');
