@@ -4062,6 +4062,33 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "What SEO Services Actually Mean in 2026"
   },
   {
+    "slug": "whatsapp-appointment-booking-qatar",
+    "title": "WhatsApp Appointment Booking Qatar: Reliable Flow Guide",
+    "excerpt": "Editorial workplace photograph, warm daylight, Doha clinic reception desk. A receptionist in modest professional attire holds a smartphone showing a WhatsApp-style chat thread (no readable names, no patient data, no real brand logos). Beside the phone, a laptop screen shows a simple bilingual calendar with open and held slots, Arabic on one side and English on the other. Neutral desk, no clutter, no identifiable faces. 16:9 composition with clear negative space on the left for a headline. Colour palette: warm neutrals, soft teal accent, no saturated brand colours. Photorealistic, not illustrated.",
+    "metaDescription": "Build WhatsApp appointment booking in Qatar with live calendar checks, Arabic and English flows, consent-aware reminders, human handover and analytics.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "WhatsApp appointment booking Qatar",
+      "Doha booking system",
+      "appointment automation Qatar",
+      "Arabic English WhatsApp",
+      "WhatsApp reminders Qatar",
+      "slot hold",
+      "WhatsApp Business Platform",
+      "Qatar PDPPL",
+      "clinic booking automation",
+      "bilingual appointment flow",
+      "WhatsApp Business Messaging Policy",
+      "per-message pricing"
+    ],
+    "publishedAt": "2026-12-13",
+    "createdAt": "2026-12-13",
+    "cmsUpdatedAt": "2026-12-13T20:27:26.819Z",
+    "coverImage": "/images/blog-covers/whatsapp-appointment-booking-qatar.webp",
+    "coverImageAlt": "Qatari receptionist confirming an appointment on a smartphone beside a laptop showing a bilingual Arabic and English calendar with open slots."
+  },
+  {
     "slug": "whatsapp-business-branding-pakistan",
     "title": "WhatsApp Business Branding for Small Businesses in Pakistan",
     "excerpt": "A customer finds your product on Instagram, taps your WhatsApp link, and lands on a profile with no logo, no description, and a personal selfie as the display picture. They close the chat and buy from someone else. This guide shows Pakistani small business owners how to fix that with seven setup steps, three implementation levels, and fifteen bilingual message templates in English and Roman Urdu.",
