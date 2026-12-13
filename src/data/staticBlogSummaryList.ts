@@ -4063,7 +4063,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
   },
   {
     "slug": "whatsapp-appointment-booking-qatar",
-    "title": "WhatsApp Appointment Booking Qatar: Reliable Flow Guide",
+    "title": "WhatsApp Booking Qatar: Reliable Flow Guide",
     "excerpt": "Editorial workplace photograph, warm daylight, Doha clinic reception desk. A receptionist in modest professional attire holds a smartphone showing a WhatsApp-style chat thread (no readable names, no patient data, no real brand logos). Beside the phone, a laptop screen shows a simple bilingual calendar with open and held slots, Arabic on one side and English on the other. Neutral desk, no clutter, no identifiable faces. 16:9 composition with clear negative space on the left for a headline. Colour palette: warm neutrals, soft teal accent, no saturated brand colours. Photorealistic, not illustrated.",
     "metaDescription": "Build WhatsApp appointment booking in Qatar with live calendar checks, Arabic and English flows, consent-aware reminders, human handover and analytics.",
     "category": "Business",
