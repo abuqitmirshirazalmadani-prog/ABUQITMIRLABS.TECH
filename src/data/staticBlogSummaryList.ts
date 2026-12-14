@@ -173,14 +173,20 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
   },
   {
     "slug": "ai-agent-safety-human-approval",
-    "title": "AI Agent Safety: When Human Approval Is Required Guide",
+    "title": "AI Agent Safety: When Human Approval Is Required",
     "excerpt": "Most AI agent projects claim “human oversight” without defining what triggers a review, what the reviewer sees, or what happens if nobody responds. This guide gives a five-question gate, seven action categories that should pause for approval by default, an approval record schema, and a 30-day rollout with accurate boundaries between NIST’s voluntary guidance, the EU AI Act’s risk-based obligations, and OWASP’s agentic threat model.",
     "metaDescription": "Learn which AI agent actions need human approval, how to set risk thresholds, protect tools and data, keep audit trails, and design safer automation.",
     "category": "AI",
     "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
     "tags": [
-      "edit",
-      "and reject controls."
+      "ai agent safety",
+      "human approval",
+      "approval workflow",
+      "prompt injection",
+      "NIST AI RMF",
+      "EU AI Act",
+      "agentic AI governance",
+      "AI workflow automation"
     ],
     "publishedAt": "2026-12-14",
     "createdAt": "2026-12-14",

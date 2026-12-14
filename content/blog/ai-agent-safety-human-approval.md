@@ -1,6 +1,6 @@
 ---
 {
-  "title": "AI Agent Safety: When Human Approval Is Required Guide",
+  "title": "AI Agent Safety: When Human Approval Is Required",
   "slug": "ai-agent-safety-human-approval",
   "excerpt": "Most AI agent projects claim “human oversight” without defining what triggers a review, what the reviewer sees, or what happens if nobody responds. This guide gives a five-question gate, seven action categories that should pause for approval by default, an approval record schema, and a 30-day rollout with accurate boundaries between NIST’s voluntary guidance, the EU AI Act’s risk-based obligations, and OWASP’s agentic threat model.",
   "metaDescription": "Learn which AI agent actions need human approval, how to set risk thresholds, protect tools and data, keep audit trails, and design safer automation.",
@@ -9,16 +9,16 @@
   "category": "AI",
   "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
   "publishedAt": "2026-12-14",
-      "tags": [
-    "AI agent safety",
+  "tags": [
+    "ai agent safety",
     "human approval",
     "approval workflow",
     "prompt injection",
     "NIST AI RMF",
     "EU AI Act",
     "agentic AI governance",
-    "Abuqitmirlabs"
-  ],,,
+    "AI workflow automation"
+  ],
   "published": true,
   "syncedAt": "2026-12-14T19:35:23.496Z",
   "cmsUpdatedAt": "2026-12-14T19:33:45.299Z"
@@ -33,13 +33,14 @@ Nothing in that story requires a sophisticated attack. It requires an agent that
 
 > **Direct answer:** AI agent safety means controlling the actions an AI system can take, not only checking whether its language sounds accurate. Human approval should be required before an agent commits an action that is high-impact, hard to reverse, sensitive, externally binding, rights-affecting or outside its tested pattern. Low-risk, reversible and well-bounded work can run automatically when permissions, validation and monitoring are in place.
 
-> **Quick Takeaways**
-> - Start with the action, not the model. Ask what happens if the action is wrong, delayed, duplicated or aimed at the wrong person.
-> - Require approval for money movement, legal or public commitments, rights-affecting decisions, sensitive or safety-related actions, destructive data changes and security changes.
-> - An approval is useful only when the reviewer sees the evidence, the exact parameters, the risk reason and the option to edit, reject or stop.
-> - Keep permissions in a tool gateway and policy engine, not in a prompt. The model proposes, deterministic services validate, and people approve exceptions.
-> - Treat document, email and web content as untrusted input. Instructions inside those sources are data to inspect, not authority to obey.
-> - Measure safety with your own approval, incident and execution logs, not with market data or a single accuracy score.
+**Quick Takeaways**
+
+- Start with the action, not the model. Ask what happens if the action is wrong, delayed, duplicated or aimed at the wrong person.
+- Require approval for money movement, legal or public commitments, rights-affecting decisions, sensitive or safety-related actions, destructive data changes and security changes.
+- An approval is useful only when the reviewer sees the evidence, the exact parameters, the risk reason and the option to edit, reject or stop.
+- Keep permissions in a tool gateway and policy engine, not in a prompt. The model proposes, deterministic services validate, and people approve exceptions.
+- Treat document, email and web content as untrusted input. Instructions inside those sources are data to inspect, not authority to obey.
+- Measure safety with your own approval, incident and execution logs, not with market data or a single accuracy score.
 
 ## Why "human in the loop" is not enough
 
@@ -323,7 +324,7 @@ Track approval and rejection reasons, edited approvals, escalations, policy bloc
 
 ---
 
-## SOURCES
+## Sources
 
 1. European Commission, Digital Strategy, "Regulatory framework for AI" (EU AI Act overview, high-risk uses, human oversight and obligations): https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai (check the current application dates before relying on them).
 2. OWASP GenAI Security Project, "Agentic AI: Threats and Mitigations": https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/

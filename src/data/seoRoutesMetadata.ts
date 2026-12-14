@@ -21442,20 +21442,20 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     }
   },
   "/blog/ai-agent-safety-human-approval": {
-    "title": "AI Agent Safety: When Human Approval Is Required Guide | AbuQitmirLabs",
+    "title": "AI Agent Safety: When Human Approval Is Required | AbuQitmirLabs",
     "description": "Learn which AI agent actions need human approval, how to set risk thresholds, protect tools and data, keep audit trails, and design safer automation.",
     "canonical": "https://www.abuqitmirlabs.tech/blog/ai-agent-safety-human-approval",
-    "keywords": "edit, and reject controls.",
-    "ogTitle": "AI Agent Safety: When Human Approval Is Required Guide | AbuQitmirLabs",
+    "keywords": "ai agent safety, human approval, approval workflow, prompt injection, NIST AI RMF, EU AI Act, agentic AI governance, AI workflow automation",
+    "ogTitle": "AI Agent Safety: When Human Approval Is Required | AbuQitmirLabs",
     "ogDescription": "Learn which AI agent actions need human approval, how to set risk thresholds, protect tools and data, keep audit trails, and design safer automation.",
     "ogImage": "https://www.abuqitmirlabs.tech/images/blog-covers/ai-agent-safety-human-approval.webp",
     "ogImageAlt": "Finance operations reviewer at a desk checking an AI agent’s proposed payment action on a screen with evidence panels and approve, edit, and reject controls.",
     "ogType": "article",
     "twitterCard": "summary_large_image",
-    "twitterTitle": "AI Agent Safety: When Human Approval Is Required Guide | AbuQitmirLabs",
+    "twitterTitle": "AI Agent Safety: When Human Approval Is Required | AbuQitmirLabs",
     "twitterDescription": "Learn which AI agent actions need human approval, how to set risk thresholds, protect tools and data, keep audit trails, and design safer automation.",
     "twitterImage": "https://www.abuqitmirlabs.tech/images/blog-covers/ai-agent-safety-human-approval.webp",
-    "h1": "AI Agent Safety: When Human Approval Is Required Guide",
+    "h1": "AI Agent Safety: When Human Approval Is Required",
     "schemaJsonLd": {
       "@context": "https://schema.org",
       "@graph": [
@@ -21463,7 +21463,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           "@type": "WebPage",
           "@id": "https://www.abuqitmirlabs.tech/blog/ai-agent-safety-human-approval#webpage",
           "url": "https://www.abuqitmirlabs.tech/blog/ai-agent-safety-human-approval",
-          "name": "AI Agent Safety: When Human Approval Is Required Guide | AbuQitmirLabs",
+          "name": "AI Agent Safety: When Human Approval Is Required | AbuQitmirLabs",
           "description": "Learn which AI agent actions need human approval, how to set risk thresholds, protect tools and data, keep audit trails, and design safer automation.",
           "isPartOf": {
             "@id": "https://www.abuqitmirlabs.tech/#website"
@@ -21491,7 +21491,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "AI Agent Safety: When Human Approval Is Required Guide",
+              "name": "AI Agent Safety: When Human Approval Is Required",
               "item": "https://www.abuqitmirlabs.tech/blog/ai-agent-safety-human-approval"
             }
           ]
@@ -21502,7 +21502,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           "isPartOf": {
             "@id": "https://www.abuqitmirlabs.tech/blog/ai-agent-safety-human-approval#webpage"
           },
-          "headline": "AI Agent Safety: When Human Approval Is Required Guide",
+          "headline": "AI Agent Safety: When Human Approval Is Required",
           "description": "Learn which AI agent actions need human approval, how to set risk thresholds, protect tools and data, keep audit trails, and design safer automation.",
           "image": "https://www.abuqitmirlabs.tech/images/blog-covers/ai-agent-safety-human-approval.webp",
           "author": {
@@ -21554,7 +21554,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
             },
             {
               "@type": "Question",
-              "name": "What should always require human approval? (Frequently asked questions)",
+              "name": "What should always require human approval?",
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Payments, refunds, contract commitments, high-impact eligibility decisions, clinical or safety-critical actions, destructive data changes, privileged access changes and sensitive external communications should require approval, unless a documented risk assessment supports another control."
