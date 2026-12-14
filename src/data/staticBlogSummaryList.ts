@@ -172,6 +172,23 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Comparison illustration of AI agent development agency versus in-house engineering team for building production AI agents"
   },
   {
+    "slug": "ai-agent-safety-human-approval",
+    "title": "AI Agent Safety: When Human Approval Is Required Guide",
+    "excerpt": "Most AI agent projects claim “human oversight” without defining what triggers a review, what the reviewer sees, or what happens if nobody responds. This guide gives a five-question gate, seven action categories that should pause for approval by default, an approval record schema, and a 30-day rollout with accurate boundaries between NIST’s voluntary guidance, the EU AI Act’s risk-based obligations, and OWASP’s agentic threat model.",
+    "metaDescription": "Learn which AI agent actions need human approval, how to set risk thresholds, protect tools and data, keep audit trails, and design safer automation.",
+    "category": "AI",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "edit",
+      "and reject controls."
+    ],
+    "publishedAt": "2026-12-14",
+    "createdAt": "2026-12-14",
+    "cmsUpdatedAt": "2026-12-14T19:33:45.299Z",
+    "coverImage": "/images/blog-covers/ai-agent-safety-human-approval.webp",
+    "coverImageAlt": "Finance operations reviewer at a desk checking an AI agent’s proposed payment action on a screen with evidence panels and approve, edit, and reject controls."
+  },
+  {
     "slug": "ai-agents-cost-benefit-analysis",
     "title": "AI Agents Cost Benefit Analysis: 2026 Guide",
     "excerpt": "Every AI agent demo looks impressive. The invoice tells a different story. A 7-question framework to know when AI agents actually save money and when they don't.",

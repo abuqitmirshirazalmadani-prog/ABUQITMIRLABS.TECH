@@ -8,6 +8,13 @@
     <lastBuildDate>Sat, 27 Sep 2026 06:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.abuqitmirlabs.tech/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+      <title>AI Agent Safety: When Human Approval Is Required Guide</title>
+      <link>https://www.abuqitmirlabs.tech/blog/ai-agent-safety-human-approval</link>
+      <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/ai-agent-safety-human-approval</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Most AI agent projects claim “human oversight” without defining what triggers a review, what the reviewer sees, or what happens if nobody responds. This guide gives a five-question gate, seven action categories that should pause for approval by default, an approval record schema, and a 30-day rollout with accurate boundaries between NIST’s voluntary guidance, the EU AI Act’s risk-based obligations, and OWASP’s agentic threat model.</description>
+    </item>
+    <item>
       <title>WhatsApp Appointment Booking Qatar: Reliable Flow Guide</title>
       <link>https://www.abuqitmirlabs.tech/blog/whatsapp-appointment-booking-qatar</link>
       <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/whatsapp-appointment-booking-qatar</guid>
