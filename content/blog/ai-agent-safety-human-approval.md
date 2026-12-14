@@ -9,7 +9,7 @@
   "category": "AI",
   "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
   "publishedAt": "2026-12-14",
-    "tags": [
+      "tags": [
     "AI agent safety",
     "human approval",
     "approval workflow",
@@ -18,7 +18,7 @@
     "EU AI Act",
     "agentic AI governance",
     "Abuqitmirlabs"
-  ],,
+  ],,,
   "published": true,
   "syncedAt": "2026-12-14T19:35:23.496Z",
   "cmsUpdatedAt": "2026-12-14T19:33:45.299Z"
@@ -301,7 +301,7 @@ No. Low-impact, reversible and well-bounded actions can often run automatically 
 
 It is a workflow in which a person reviews, approves, edits or rejects an AI proposal before a defined action is completed. It works only when the reviewer has enough evidence, authority and time to make a meaningful decision.
 
-### What should always require human approval? (Frequently asked questions)
+### What should always require human approval?
 
 Payments, refunds, contract commitments, high-impact eligibility decisions, clinical or safety-critical actions, destructive data changes, privileged access changes and sensitive external communications should require approval, unless a documented risk assessment supports another control.
 
