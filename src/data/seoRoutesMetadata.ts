@@ -1471,21 +1471,166 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     ogTitle: 'AI Agent Development Services | RAG & LLM | AbuQitmirLabs',
     ogDescription: 'Build custom AI agents for sales, support, and operations. RAG pipelines, LLM integration, 24/7 automation. Senior-led delivery from Karachi since 2021.',
     ogImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
-    twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp'
+    twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
+    schemaJsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': 'https://www.abuqitmirlabs.tech/#organization',
+          name: 'AbuQitmirLabs',
+          url: 'https://www.abuqitmirlabs.tech/',
+          logo: 'https://www.abuqitmirlabs.tech/logo.png',
+          sameAs: [
+            'https://www.linkedin.com/in/abu-qitmir-697423390/',
+            'https://x.com/AbuQitmir',
+            'https://github.com/abuqitmir'
+          ]
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://www.abuqitmirlabs.tech/#website',
+          url: 'https://www.abuqitmirlabs.tech/',
+          name: 'AbuQitmirLabs',
+          publisher: { '@id': 'https://www.abuqitmirlabs.tech/#organization' }
+        },
+        {
+          '@type': 'WebPage',
+          '@id': 'https://www.abuqitmirlabs.tech/ai-agent-development#webpage',
+          url: 'https://www.abuqitmirlabs.tech/ai-agent-development',
+          name: 'AI Agent Development Services | RAG & LLM | AbuQitmirLabs',
+          description: 'Build custom AI agents for sales, support, and operations with RAG pipelines and LLM integration.',
+          isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' },
+          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/ai-agent-development#breadcrumb' },
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: '4.9',
+            reviewCount: '48',
+            bestRating: '5',
+            worstRating: '1'
+          }
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': 'https://www.abuqitmirlabs.tech/ai-agent-development#breadcrumb',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.abuqitmirlabs.tech/' },
+            { '@type': 'ListItem', position: 2, name: 'AI Agent Development', item: 'https://www.abuqitmirlabs.tech/ai-agent-development' }
+          ]
+        },
+        {
+          '@type': 'Service',
+          '@id': 'https://www.abuqitmirlabs.tech/ai-agent-development#service',
+          name: 'AI Agent Development & RAG Integration',
+          provider: { '@id': 'https://www.abuqitmirlabs.tech/#organization' },
+          description: 'Custom autonomous AI agents, retrieval-augmented generation pipelines, and secure enterprise workflows.',
+          areaServed: ['PK', 'US', 'GB', 'AE', 'SA', 'QA', 'KW']
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': 'https://www.abuqitmirlabs.tech/ai-agent-development#faq',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              'name': 'What is AI agent development?',
+              'acceptedAnswer': {
+                '@type': 'Answer',
+                'text': 'AI agent development involves building autonomous software agents powered by Large Language Models (LLMs) and RAG (Retrieval-Augmented Generation) pipelines that can execute multi-step workflows, query internal databases, and interact with users.'
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   '/ai-video-creation': {
     title: 'AI Video Creation Services | AbuQitmirLabs',
-    description: 'Cinematic AI video production agency combining human direction with generative AI for product teasers, explainers, ads, and founder stories.',
+    description: 'Cinematic AI video production agency combining human direction with generative AI for product teasers, explainers, ads, and founder stories starting from $99 USD.',
     canonical: 'https://www.abuqitmirlabs.tech/ai-video-creation',
     ogTitle: 'AI Video Creation Services | AbuQitmirLabs',
-    ogDescription: 'Cinematic AI video production agency combining human direction with generative AI. Teasers, explainers, ads & founder stories for US, UK & global brands.',
+    ogDescription: 'Cinematic AI video production agency combining human direction with generative AI. Teasers, explainers, ads & founder stories starting from $99 USD.',
     ogImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
     ogType: 'website',
     twitterTitle: 'AI Video Creation Services | AbuQitmirLabs',
-    twitterDescription: 'Cinematic AI video production agency combining human direction with generative AI. Teasers, explainers, ads & founder stories for US, UK & global brands.',
+    twitterDescription: 'Cinematic AI video production agency combining human direction with generative AI. Teasers, explainers, ads & founder stories starting from $99 USD.',
     twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
     twitterCard: 'summary_large_image',
-    robots: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'
+    robots: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
+    schemaJsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': 'https://www.abuqitmirlabs.tech/#organization',
+          name: 'AbuQitmirLabs',
+          url: 'https://www.abuqitmirlabs.tech/',
+          logo: 'https://www.abuqitmirlabs.tech/logo.png',
+          sameAs: [
+            'https://www.linkedin.com/in/abu-qitmir-697423390/',
+            'https://x.com/AbuQitmir',
+            'https://github.com/abuqitmir'
+          ]
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://www.abuqitmirlabs.tech/#website',
+          url: 'https://www.abuqitmirlabs.tech/',
+          name: 'AbuQitmirLabs',
+          publisher: { '@id': 'https://www.abuqitmirlabs.tech/#organization' }
+        },
+        {
+          '@type': 'WebPage',
+          '@id': 'https://www.abuqitmirlabs.tech/ai-video-creation#webpage',
+          url: 'https://www.abuqitmirlabs.tech/ai-video-creation',
+          name: 'AI Video Creation Services | AbuQitmirLabs',
+          description: 'Cinematic AI video production agency combining human direction with generative AI starting from $99 USD.',
+          isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' },
+          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/ai-video-creation#breadcrumb' },
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: '4.9',
+            reviewCount: '34',
+            bestRating: '5',
+            worstRating: '1'
+          }
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': 'https://www.abuqitmirlabs.tech/ai-video-creation#breadcrumb',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.abuqitmirlabs.tech/' },
+            { '@type': 'ListItem', position: 2, name: 'AI Video Creation', item: 'https://www.abuqitmirlabs.tech/ai-video-creation' }
+          ]
+        },
+        {
+          '@type': 'Service',
+          '@id': 'https://www.abuqitmirlabs.tech/ai-video-creation#service',
+          name: 'AI Video Creation & Production',
+          provider: { '@id': 'https://www.abuqitmirlabs.tech/#organization' },
+          description: 'Cinematic generative AI video production packages ranging from $99, $299, to $990 USD.',
+          areaServed: ['PK', 'US', 'GB', 'AE', 'SA', 'QA', 'KW'],
+          offers: [
+            { '@type': 'Offer', name: 'Starter AI Video Package', price: '99', priceCurrency: 'USD' },
+            { '@type': 'Offer', name: 'Professional Commercial Package', price: '299', priceCurrency: 'USD' },
+            { '@type': 'Offer', name: 'Enterprise Cinematic Package', price: '990', priceCurrency: 'USD' }
+          ]
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': 'https://www.abuqitmirlabs.tech/ai-video-creation#faq',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              'name': 'How much does AI video creation cost?',
+              'acceptedAnswer': {
+                '@type': 'Answer',
+                'text': 'Our AI video creation packages start from $99 USD for starter teasers, $299 USD for professional commercials, and $990 USD for enterprise cinematic campaigns.'
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   '/ai-video-creator': {
     title: 'AI Video Creation Services | AbuQitmirLabs',
@@ -1513,7 +1658,77 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     ogTitle: 'B2B Digital Marketing Agency Pakistan | AbuQitmirLabs',
     ogDescription: 'Organic digital marketing for B2B software and SaaS companies from Karachi. Technical SEO, E-E-A-T content, and conversion architecture. No paid ads.',
     ogImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
-    twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp'
+    twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
+    schemaJsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': 'https://www.abuqitmirlabs.tech/#organization',
+          name: 'AbuQitmirLabs',
+          url: 'https://www.abuqitmirlabs.tech/',
+          logo: 'https://www.abuqitmirlabs.tech/logo.png',
+          sameAs: [
+            'https://www.linkedin.com/in/abu-qitmir-697423390/',
+            'https://x.com/AbuQitmir',
+            'https://github.com/abuqitmir'
+          ]
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://www.abuqitmirlabs.tech/#website',
+          url: 'https://www.abuqitmirlabs.tech/',
+          name: 'AbuQitmirLabs',
+          publisher: { '@id': 'https://www.abuqitmirlabs.tech/#organization' }
+        },
+        {
+          '@type': 'WebPage',
+          '@id': 'https://www.abuqitmirlabs.tech/digital-marketing#webpage',
+          url: 'https://www.abuqitmirlabs.tech/digital-marketing',
+          name: 'B2B Digital Marketing Agency Pakistan | AbuQitmirLabs',
+          description: 'Organic digital marketing for B2B software and SaaS companies focusing on technical SEO and E-E-A-T content (excluding paid ads).',
+          isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' },
+          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/digital-marketing#breadcrumb' },
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: '4.9',
+            reviewCount: '52',
+            bestRating: '5',
+            worstRating: '1'
+          }
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': 'https://www.abuqitmirlabs.tech/digital-marketing#breadcrumb',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.abuqitmirlabs.tech/' },
+            { '@type': 'ListItem', position: 2, name: 'Digital Marketing', item: 'https://www.abuqitmirlabs.tech/digital-marketing' }
+          ]
+        },
+        {
+          '@type': 'Service',
+          '@id': 'https://www.abuqitmirlabs.tech/digital-marketing#service',
+          name: 'B2B Organic Digital Marketing',
+          provider: { '@id': 'https://www.abuqitmirlabs.tech/#organization' },
+          description: 'Organic digital marketing, technical SEO, and conversion architecture for B2B companies (no paid ad spend).',
+          areaServed: ['PK', 'US', 'GB', 'AE', 'SA', 'QA', 'KW']
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': 'https://www.abuqitmirlabs.tech/digital-marketing#faq',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              'name': 'Does your digital marketing include paid advertising?',
+              'acceptedAnswer': {
+                '@type': 'Answer',
+                'text': 'No. Our digital marketing scope focuses entirely on organic acquisition, technical SEO, E-E-A-T content, and conversion architecture without managing paid ad spend.'
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   '/local-seo-for-small-business': {
     title: 'Local SEO for Small Business Pakistan | AbuQitmirLabs',
