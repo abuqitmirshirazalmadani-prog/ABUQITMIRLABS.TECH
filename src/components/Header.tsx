@@ -48,6 +48,7 @@ const Header = () => {
                 { name: '  ↳ Guest Post Service', href: '/guest-post-service' },
                 { name: 'Brand Building Services', href: '/brand-building' },
                 { name: '  ↳ Restaurant Branding', href: '/brand-building/restaurants' },
+                { name: '  ↳ Clinic Branding', href: '/brand-building/clinics' },
                 { name: 'Skills Academy (AI Course)', href: '/skills-academy' },
                 { name: 'Graphic & UI/UX Design', href: '/graphic-design' },
                 { name: 'Professional Content Writing', href: '/content-writing' },

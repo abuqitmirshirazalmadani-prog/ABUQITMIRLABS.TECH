@@ -72,6 +72,7 @@ import WebsiteAuthorityAnalyzerPage from './pages/WebsiteAuthorityAnalyzerPage';
 import LuxuryBrandExperiencePage from './pages/LuxuryBrandExperiencePage';
 import BrandBuildingPage from './pages/BrandBuildingPage';
 import BrandBuildingRestaurantsPage from './pages/BrandBuildingRestaurantsPage';
+import BrandBuildingClinicsPage from './pages/BrandBuildingClinicsPage';
 import SkillsAcademyPage from './pages/SkillsAcademyPage';
 import DigitalMarketingPage from './pages/DigitalMarketingPage';
 import EditorialPolicyPage from './pages/EditorialPolicyPage';

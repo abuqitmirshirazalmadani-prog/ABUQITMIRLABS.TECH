@@ -243,6 +243,12 @@ const BrandBuildingPage: React.FC = () => {
       desc: 'Pakistani restaurants, cafés, and cloud kitchens need a connected identity across print and digital menus, packaging, delivery listings, WhatsApp ordering, and a custom website.',
       link: '/brand-building/restaurants',
       stat: 'Menus, Packaging & Delivery'
+    },
+    {
+      name: 'Clinic Branding Packages',
+      desc: 'Pakistani clinics and medical practices need patient trust, professional signage, intake forms, appointment booking templates, and a responsive website.',
+      link: '/brand-building/clinics',
+      stat: 'Patient Trust & Signage'
     }
   ];
 
