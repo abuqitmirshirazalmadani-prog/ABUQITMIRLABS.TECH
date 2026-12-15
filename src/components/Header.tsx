@@ -47,6 +47,7 @@ const Header = () => {
                 { name: '  ↳ Free Local SEO Audit', href: '/local-seo-audit' },
                 { name: '  ↳ Guest Post Service', href: '/guest-post-service' },
                 { name: 'Brand Building Services', href: '/brand-building' },
+                { name: '  ↳ Restaurant Branding', href: '/brand-building/restaurants' },
                 { name: 'Skills Academy (AI Course)', href: '/skills-academy' },
                 { name: 'Graphic & UI/UX Design', href: '/graphic-design' },
                 { name: 'Professional Content Writing', href: '/content-writing' },

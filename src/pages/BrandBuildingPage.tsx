@@ -237,6 +237,12 @@ const BrandBuildingPage: React.FC = () => {
       desc: 'Artificial intelligence products and automated service platforms require a distinct brand that demystifies complex workflows and highlights tangible business ROI.',
       link: '/solutions/ai-automation',
       stat: 'Clear Value Propositions'
+    },
+    {
+      name: 'Restaurant Branding Packages',
+      desc: 'Pakistani restaurants, cafés, and cloud kitchens need a connected identity across print and digital menus, packaging, delivery listings, WhatsApp ordering, and a custom website.',
+      link: '/brand-building/restaurants',
+      stat: 'Menus, Packaging & Delivery'
     }
   ];
 
