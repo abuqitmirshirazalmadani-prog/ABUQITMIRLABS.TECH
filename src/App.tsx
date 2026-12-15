@@ -48,6 +48,7 @@ const CaseStudiesPage = lazyWithRetry(() => import('./pages/CaseStudiesPage'));
 const CaseStudyTajweedPage = lazyWithRetry(() => import('./pages/CaseStudyTajweedPage'));
 const LuxuryBrandExperiencePage = lazyWithRetry(() => import('./pages/LuxuryBrandExperiencePage'));
 const BrandBuildingPage = lazyWithRetry(() => import('./pages/BrandBuildingPage'));
+const BrandBuildingRestaurantsPage = lazyWithRetry(() => import('./pages/BrandBuildingRestaurantsPage'));
 const SkillsAcademyPage = lazyWithRetry(() => import('./pages/SkillsAcademyPage'));
 const FintechSolutionsPage = lazyWithRetry(() => import('./pages/solutions/FintechSolutionsPage'));
 const HealthcarePlatformsPage = lazyWithRetry(() => import('./pages/solutions/HealthcarePlatformsPage'));
@@ -326,6 +327,7 @@ function AppRoutes() {
           <Route path="/graphic-design" element={<GraphicsDesignPage />} />
           <Route path="/graphics-design" element={<Navigate to="/graphic-design" replace />} />
           <Route path="/brand-building" element={<BrandBuildingPage />} />
+          <Route path="/brand-building/restaurants" element={<BrandBuildingRestaurantsPage />} />
           <Route path="/brand-building-services" element={<Navigate to="/brand-building" replace />} />
           <Route path="/brand-building-services-for-small-businesses" element={<Navigate to="/brand-building" replace />} />
           <Route path="/skills-academy" element={<SkillsAcademyPage />} />

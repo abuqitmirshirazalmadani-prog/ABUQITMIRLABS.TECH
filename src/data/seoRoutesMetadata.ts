@@ -684,6 +684,80 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     twitterDescription: "Brand strategy agency in Pakistan offering startup brand identity design, brand voice development, brand guidelines, Next.js web builds, and SEO from $1,200.",
     twitterImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
   },
+  "/brand-building/restaurants": {
+    title: "Restaurant Branding Package Pakistan | AbuQitmirLabs",
+    description: "Restaurant branding in Pakistan: logo, menu, packaging, delivery listings, Google profile, WhatsApp ordering and a website, scoped to your restaurant.",
+    canonical: "https://www.abuqitmirlabs.tech/brand-building/restaurants",
+    keywords: "restaurant branding package Pakistan, restaurant brand identity Pakistan, menu design Pakistan, restaurant packaging design, Foodpanda listing design, café branding Karachi",
+    ogTitle: "Restaurant Branding Package Pakistan | AbuQitmirLabs",
+    ogDescription: "Restaurant branding in Pakistan: logo, menu, packaging, delivery listings, Google profile, WhatsApp ordering and a website, scoped to your restaurant.",
+    ogImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
+    ogType: "article",
+    twitterCard: "summary_large_image",
+    twitterTitle: "Restaurant Branding Package Pakistan | AbuQitmirLabs",
+    twitterDescription: "Restaurant branding in Pakistan: logo, menu, packaging, delivery listings, Google profile, WhatsApp ordering and a website, scoped to your restaurant.",
+    twitterImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
+    h1: "Restaurant Branding Packages for Pakistani Restaurants and Cafés",
+    schemaJsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.abuqitmirlabs.tech/#organization",
+          "name": "AbuQitmirLabs",
+          "url": "https://www.abuqitmirlabs.tech",
+          "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+          "sameAs": [
+            "https://www.facebook.com/profile.php?id=61583768706452",
+            "https://www.instagram.com/abuqitmirlabs/",
+            "https://x.com/AbuQitmir",
+            "https://www.linkedin.com/company/abuqitmirlabs/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/restaurants#webpage",
+          "url": "https://www.abuqitmirlabs.tech/brand-building/restaurants",
+          "name": "Restaurant Branding Package Pakistan | AbuQitmirLabs",
+          "description": "Restaurant branding in Pakistan: logo, menu, packaging, delivery listings, Google profile, WhatsApp ordering and a website, scoped to your restaurant.",
+          "inLanguage": "en-PK",
+          "isPartOf": { "@type": "WebSite", "url": "https://www.abuqitmirlabs.tech/", "name": "AbuQitmirLabs" },
+          "breadcrumb": { "@id": "https://www.abuqitmirlabs.tech/brand-building/restaurants#breadcrumb" }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/restaurants#service",
+          "name": "Restaurant Branding Package",
+          "serviceType": "Restaurant branding and website design",
+          "provider": { "@id": "https://www.abuqitmirlabs.tech/#organization" },
+          "areaServed": ["Pakistan"],
+          "description": "Brand identity, menu design, packaging, delivery-platform profiles, Google Business Profile setup, WhatsApp ordering templates, social starter kit, review playbook and a restaurant website. Quote-based pricing."
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/restaurants#faq",
+          "mainEntity": [
+            { "@type": "Question", "name": "What does a restaurant branding package include?", "acceptedAnswer": { "@type": "Answer", "text": "A logo suite, colour and typography system, a bilingual menu design, packaging and insert design, delivery-platform listing assets, Google Business Profile setup, WhatsApp ordering message templates, a social starter kit, a review-response playbook and a restaurant website scoped to your pages." } },
+            { "@type": "Question", "name": "Is the restaurant website included?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every restaurant package includes a website. The number of pages, menu functionality and ordering links are agreed in the scoping call, and the final quote reflects that scope." } },
+            { "@type": "Question", "name": "Why is there no price on this page?", "acceptedAnswer": { "@type": "Answer", "text": "Menu size, number of packaging formats, languages and website scope change the work substantially. We give a written quote after a short discovery call so the figure matches your restaurant." } },
+            { "@type": "Question", "name": "Do you handle printing and food photography?", "acceptedAnswer": { "@type": "Answer", "text": "We design print-ready files and direct the photography shot list. Printing production and the photography shoot are arranged and paid separately, with the supplier or photographer of your choice." } },
+            { "@type": "Question", "name": "Do you design Urdu and English menus?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Menus are set up for English, Urdu or both, with matching dish names, prices and portion descriptions in each language. A fluent reader reviews the Urdu before print." } },
+            { "@type": "Question", "name": "Can you help with Foodpanda and Cheetah listings?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We prepare the logo, banner, description, category tags and photo direction for delivery-platform listings, and we check offer copy against the platform's current terms before it goes live." } },
+            { "@type": "Question", "name": "Does a restaurant need a food licence before branding?", "acceptedAnswer": { "@type": "Answer", "text": "Food businesses in Sindh must hold a valid registration and licence under the Sindh Food Authority Act 2016. We never design a licence claim for a restaurant that does not hold one. Confirm current requirements with the relevant food authority." } }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/restaurants#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.abuqitmirlabs.tech/" },
+            { "@type": "ListItem", "position": 2, "name": "Brand Building", "item": "https://www.abuqitmirlabs.tech/brand-building" },
+            { "@type": "ListItem", "position": 3, "name": "Restaurants", "item": "https://www.abuqitmirlabs.tech/brand-building/restaurants" }
+          ]
+        }
+      ]
+    }
+  },
   "/skills-academy": {
     title: "Learn to Build a Brand & Business Online | AbuQitmirLabs",
     description: "Pakistan's AI-powered course in Urdu teaching brand building, Next.js web development, and international client acquisition.",
