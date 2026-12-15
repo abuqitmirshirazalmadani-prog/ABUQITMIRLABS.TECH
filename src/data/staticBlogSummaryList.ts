@@ -910,6 +910,31 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "A UAE clinic reception team reviewing one shared appointment schedule on a laptop, with Arabic and English labels softly visible, and a phone showing a short reminder message with no clinical details."
   },
   {
+    "slug": "clinic-branding-pakistan",
+    "title": "Clinic Branding in Pakistan: Trust Without Overclaiming",
+    "excerpt": "Patients don't trust a clinic the way they trust a food brand. They're trusting someone with their body so every claim is read more suspiciously. This guide explains what PM&DC's code actually restricts, and how Pakistani clinics build trust by swapping claims for proof: verifiable doctor credentials, honest reviews, plain-language pricing, and a website that answers a patient's fear before they ask.",
+    "metaDescription": "A practical guide to clinic branding in Pakistan: doctor profiles, honest reviews, appointment UX and PM&DC-safe messaging that builds real trust.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "clinic branding Pakistan",
+      "clinic website Pakistan",
+      "doctor profile page",
+      "PM&DC advertising rules",
+      "healthcare branding Pakistan",
+      "clinic trust signals",
+      "patient reviews clinic",
+      "medical practice marketing Pakistan",
+      "clinic branding checklist",
+      "AbuQitmirLabs"
+    ],
+    "publishedAt": "2026-12-15",
+    "createdAt": "2026-12-15",
+    "cmsUpdatedAt": "2026-12-15T20:45:21.420Z",
+    "coverImage": "/images/blog-covers/clinic-branding-pakistan.webp",
+    "coverImageAlt": "Best doctor in Lahore\" can put a licence at risk. A practical guide to clinic branding that builds trust without overclaiming."
+  },
+  {
     "slug": "clinic-management-software-qatar",
     "title": "Clinic Management Software Qatar: Buyer's Checklist",
     "excerpt": "A practical buyer's guide to clinic management software in Qatar that helps Doha clinics compare systems by workflow fit, patient-record control, role-based access, PDPPL compliance questions, and phased rollout risk. Covers the 12-module clinic system checklist, the three software paths (booking-only vs. packaged vs. custom), Qatar's special-nature data permission under Article 16 of Law No. 13 of 2016, hosting and sub-processor questions, and a 13-point readiness checklist. Built for clinic owners and practice managers who need one controlled record not another demo.",

@@ -21671,4 +21671,90 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
       ]
     }
   },
+  "/blog/clinic-branding-pakistan": {
+    "title": "Clinic Branding in Pakistan: Trust Without Overclaiming | AbuQitmirLabs",
+    "description": "A practical guide to clinic branding in Pakistan: doctor profiles, honest reviews, appointment UX and PM&DC-safe messaging that builds real trust.",
+    "canonical": "https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan",
+    "keywords": "clinic branding Pakistan, clinic website Pakistan, doctor profile page, PM&DC advertising rules, healthcare branding Pakistan, clinic trust signals, patient reviews clinic, medical practice marketing Pakistan, clinic branding checklist, AbuQitmirLabs",
+    "ogTitle": "Clinic Branding in Pakistan: Trust Without Overclaiming | AbuQitmirLabs",
+    "ogDescription": "A practical guide to clinic branding in Pakistan: doctor profiles, honest reviews, appointment UX and PM&DC-safe messaging that builds real trust.",
+    "ogImage": "https://www.abuqitmirlabs.tech/images/blog-covers/clinic-branding-pakistan.webp",
+    "ogImageAlt": "Best doctor in Lahore\" can put a licence at risk. A practical guide to clinic branding that builds trust without overclaiming.",
+    "ogType": "article",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Clinic Branding in Pakistan: Trust Without Overclaiming | AbuQitmirLabs",
+    "twitterDescription": "A practical guide to clinic branding in Pakistan: doctor profiles, honest reviews, appointment UX and PM&DC-safe messaging that builds real trust.",
+    "twitterImage": "https://www.abuqitmirlabs.tech/images/blog-covers/clinic-branding-pakistan.webp",
+    "h1": "Clinic Branding in Pakistan: Trust Without Overclaiming",
+    "schemaJsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan#webpage",
+          "url": "https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan",
+          "name": "Clinic Branding in Pakistan: Trust Without Overclaiming | AbuQitmirLabs",
+          "description": "A practical guide to clinic branding in Pakistan: doctor profiles, honest reviews, appointment UX and PM&DC-safe messaging that builds real trust.",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.abuqitmirlabs.tech/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.abuqitmirlabs.tech/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Clinic Branding in Pakistan: Trust Without Overclaiming",
+              "item": "https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "@id": "https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan#article",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan#webpage"
+          },
+          "headline": "Clinic Branding in Pakistan: Trust Without Overclaiming",
+          "description": "A practical guide to clinic branding in Pakistan: doctor profiles, honest reviews, appointment UX and PM&DC-safe messaging that builds real trust.",
+          "image": "https://www.abuqitmirlabs.tech/images/blog-covers/clinic-branding-pakistan.webp",
+          "author": {
+            "@type": "Person",
+            "name": "Abu Qitmir Mohammad Shiraz Al-Madani",
+            "jobTitle": "Founder & Lead Systems Architect",
+            "url": "https://www.abuqitmirlabs.tech/about/our-team",
+            "sameAs": [
+              "https://www.linkedin.com/in/abu-qitmir-697423390/",
+              "https://x.com/AbuQitmir"
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.abuqitmirlabs.tech/#organization"
+          },
+          "mainEntityOfPage": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan#webpage"
+          },
+          "datePublished": "2026-12-15T00:00:00+05:00",
+          "dateModified": "2026-12-15T00:00:00+05:00"
+        }
+      ]
+    }
+  },
 };
