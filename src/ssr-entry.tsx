@@ -71,6 +71,7 @@ import TechStackRecommenderPage from './pages/TechStackRecommenderPage';
 import WebsiteAuthorityAnalyzerPage from './pages/WebsiteAuthorityAnalyzerPage';
 import LuxuryBrandExperiencePage from './pages/LuxuryBrandExperiencePage';
 import BrandBuildingPage from './pages/BrandBuildingPage';
+import BrandBuildingRestaurantsPage from './pages/BrandBuildingRestaurantsPage';
 import SkillsAcademyPage from './pages/SkillsAcademyPage';
 import DigitalMarketingPage from './pages/DigitalMarketingPage';
 import EditorialPolicyPage from './pages/EditorialPolicyPage';
@@ -124,6 +125,7 @@ export function renderFullApp(url: string = '/') {
               <Route path="/graphic-design" element={<GraphicsDesignPage />} />
               <Route path="/graphics-design" element={<Navigate to="/graphic-design" replace />} />
               <Route path="/brand-building" element={<BrandBuildingPage />} />
+              <Route path="/brand-building/restaurants" element={<BrandBuildingRestaurantsPage />} />
               <Route path="/skills-academy" element={<SkillsAcademyPage />} />
               <Route path="/content-writing" element={<ContentWritingPage />} />
               <Route path="/contact" element={<ContactPage />} />
