@@ -127,6 +127,7 @@ export function renderFullApp(url: string = '/') {
               <Route path="/graphics-design" element={<Navigate to="/graphic-design" replace />} />
               <Route path="/brand-building" element={<BrandBuildingPage />} />
               <Route path="/brand-building/restaurants" element={<BrandBuildingRestaurantsPage />} />
+              <Route path="/brand-building/clinics" element={<BrandBuildingClinicsPage />} />
               <Route path="/skills-academy" element={<SkillsAcademyPage />} />
               <Route path="/content-writing" element={<ContentWritingPage />} />
               <Route path="/contact" element={<ContactPage />} />

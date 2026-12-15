@@ -758,6 +758,80 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
       ]
     }
   },
+  "/brand-building/clinics": {
+    title: "Clinic Branding Package Pakistan | AbuQitmirLabs",
+    description: "Clinic branding in Pakistan: identity, signage, patient forms, appointment templates and a clinic website that makes booking clear. Quote-based.",
+    canonical: "https://www.abuqitmirlabs.tech/brand-building/clinics",
+    keywords: "clinic branding package Pakistan, clinic brand identity Pakistan, medical clinic website design, clinic signage design, patient form design, clinic appointment website",
+    ogTitle: "Clinic Branding Package Pakistan | AbuQitmirLabs",
+    ogDescription: "Clinic branding in Pakistan: identity, signage, patient forms, appointment templates and a clinic website that makes booking clear. Quote-based.",
+    ogImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
+    ogType: "article",
+    twitterCard: "summary_large_image",
+    twitterTitle: "Clinic Branding Package Pakistan | AbuQitmirLabs",
+    twitterDescription: "Clinic branding in Pakistan: identity, signage, patient forms, appointment templates and a clinic website that makes booking clear. Quote-based.",
+    twitterImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
+    h1: "Clinic Branding Packages That Build Patient Trust",
+    schemaJsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.abuqitmirlabs.tech/#organization",
+          "name": "AbuQitmirLabs",
+          "url": "https://www.abuqitmirlabs.tech",
+          "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+          "sameAs": [
+            "https://www.facebook.com/profile.php?id=61583768706452",
+            "https://www.instagram.com/abuqitmirlabs/",
+            "https://x.com/AbuQitmir",
+            "https://www.linkedin.com/company/abuqitmirlabs/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/clinics#webpage",
+          "url": "https://www.abuqitmirlabs.tech/brand-building/clinics",
+          "name": "Clinic Branding Package Pakistan | AbuQitmirLabs",
+          "description": "Clinic branding in Pakistan: identity, signage, patient forms, appointment templates and a clinic website that makes booking clear. Quote-based.",
+          "inLanguage": "en-PK",
+          "isPartOf": { "@type": "WebSite", "url": "https://www.abuqitmirlabs.tech/", "name": "AbuQitmirLabs" },
+          "breadcrumb": { "@id": "https://www.abuqitmirlabs.tech/brand-building/clinics#breadcrumb" }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/clinics#service",
+          "name": "Clinic Branding Package",
+          "serviceType": "Clinic branding and website design",
+          "provider": { "@id": "https://www.abuqitmirlabs.tech/#organization" },
+          "areaServed": ["Pakistan"],
+          "description": "Clinic brand identity, patient-facing signage, patient form and consent-notice design, appointment reminder templates and a clinic website with clear booking routes. Quote-based pricing."
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/clinics#faq",
+          "mainEntity": [
+            { "@type": "Question", "name": "What does a clinic branding package include?", "acceptedAnswer": { "@type": "Answer", "text": "A clinic identity system, reception and wayfinding signage, patient forms and consent-notice layouts, appointment reminder templates, a clinic website with booking and contact routes, a Google Business Profile setup and a short brand guideline." } },
+            { "@type": "Question", "name": "Is the clinic website included?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every clinic package includes a website. Page count, service pages and booking routes are agreed on the discovery call before the quote is issued." } },
+            { "@type": "Question", "name": "Why is there no price on this page?", "acceptedAnswer": { "@type": "Answer", "text": "The number of specialties, branches, forms and website pages changes the scope. A written quote after a discovery call reflects your actual clinic." } },
+            { "@type": "Question", "name": "Do you write medical claims or treatment copy?", "acceptedAnswer": { "@type": "Answer", "text": "No. Clinical claims, treatment outcomes and medical credentials must come from the clinic and its licensed practitioners. We design layout, language clarity and structure, and we flag any claim that needs clinical review before publication." } },
+            { "@type": "Question", "name": "How do you handle patient forms and privacy?", "acceptedAnswer": { "@type": "Answer", "text": "We design forms that ask only for information the visit needs and show a clear consent notice. The final wording must be reviewed by the clinic and its legal adviser against the privacy rules that apply to health information." } },
+            { "@type": "Question", "name": "Can the website show appointment booking?", "acceptedAnswer": { "@type": "Answer", "text": "The website can show a booking route, such as a form, WhatsApp link or a connected scheduling tool. Live booking integration is scoped separately, because it depends on your calendar and staff rules." } },
+            { "@type": "Question", "name": "Do you design signage and print materials?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We prepare print-ready files for signage, brochures, forms and appointment cards. Printing production is quoted by your supplier." } }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/clinics#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.abuqitmirlabs.tech/" },
+            { "@type": "ListItem", "position": 2, "name": "Brand Building", "item": "https://www.abuqitmirlabs.tech/brand-building" },
+            { "@type": "ListItem", "position": 3, "name": "Clinics", "item": "https://www.abuqitmirlabs.tech/brand-building/clinics" }
+          ]
+        }
+      ]
+    }
+  },
   "/skills-academy": {
     title: "Learn to Build a Brand & Business Online | AbuQitmirLabs",
     description: "Pakistan's AI-powered course in Urdu teaching brand building, Next.js web development, and international client acquisition.",
