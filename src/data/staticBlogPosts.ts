@@ -24,7 +24,7 @@ export const STATIC_BLOG_POSTS: Record<string, BlogPost> = {
     "slug": "qatar-pdppl-compliant-crm",
     "title": "How to Build a CRM in Qatar That Actually Meets PDPPL Rules",
     "excerpt": "A CRM in Qatar is not just a sales tool it is a data protection system. This guide explains what the PDPPL actually requires of a CRM (consent records, role-based access, audit logs, retention, breach response), how the mainland PDPPL differs from the QFC regime, and the eight controls to build in from day one rather than patch in later.",
-    "metaDescription": "A practical guide to building a CRM in Qatar that supports PDPPL: consent records, role-based access, audit logs, retention rules and breach response.",
+    "metaDescription": "Build a PDPPL-compliant CRM in Qatar: consent records, role-based access, audit logs, retention and breach response. Book a review.",
     "category": "Software",
     "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
     "tags": [
