@@ -30,7 +30,7 @@
 ## Quick Takeaways
 
 - PDPPL is Qatar's Law No. 13 of 2016. No CRM is "PDPPL certified" by itself. Compliance comes from how the business collects, uses and protects data, not from a vendor's badge.
-- The law treats health information, ethnic origin, religious belief, criminal records and children's data as personal data of a special nature (Article 16), which needs extra permission and care.
+- The law treats health information, ethnic origin, religious belief, marital relations, physical or psychological condition, criminal records and children's data as personal data of a special nature (Article 16), which needs extra permission and care.
 - Fines reach up to QAR 1,000,000 for core violations like unlawful processing or missed breach notification (Article 23), and up to QAR 5,000,000 for serious ones such as mishandling special-nature data (Article 24). A legal person can be fined up to QAR 1,000,000 too (Article 25).
 - Article 15 does not require every CRM database to sit physically inside Qatar. What matters is the processing arrangement, not the server's postcode.
 - The fix is building consent records, role-based access, audit logs, retention rules and a breach-response plan into the CRM from day one, not patching them in later.
@@ -76,15 +76,15 @@ A privacy policy can't fix a badly configured CRM. These are the parts of the la
 
 **Collecting only what's needed (Article 10).** A booking form asking for ID documents and family details when it only needs a name and phone number is collecting more than the law allows. *Fix:* review every CRM field and ask what business purpose it actually serves.
 
-**An operational process, not just a policy (Article 11).** Having a privacy policy means nothing if no employee knows what to do when a customer asks for their data to be deleted. *Fix:* assign real owners for complaints, access requests, processor onboarding and staff training.
+**Controller accountability and organizational measures (Article 11).** Having a privacy policy means nothing if no employee knows what to do when a customer asks for their data to be deleted. *Fix:* assign real owners for complaints, access requests, processor onboarding and staff training.
 
 **Sharing data with processors (Article 12).** Connecting a CRM to a marketing tool without checking what data moves is a common, quiet mistake. *Fix:* an integration register listing every connected tool, what it receives and why.
 
-**Security and breach response (Articles 13 and 14).** A lost laptop or an exposed API key is a security problem until someone has to decide whether to tell the regulator and affected customers, and by when. NCSA guidance points to notifying serious breaches quickly, commonly cited as within 72 hours, though this should be confirmed against current guidance rather than assumed. *Fix:* encryption, MFA, audit logs and a written incident-response plan with a named owner, prepared before an incident happens, not during one.
+**Security and breach response (Articles 13 and 14).** A lost laptop or an exposed API key is a security problem until someone has to decide whether to tell the regulator and affected customers, and by when. NCSA guidance states notification within 72 hours, and QFC Article 31 sets the same 72-hour deadline for QFC entities (confirm against current NCSA guidance for mainland updates). *Fix:* encryption, MFA, audit logs and a written incident-response plan with a named owner, prepared before an incident happens, not during one.
 
 **Cross-border data (Article 15).** A common myth is that a CRM hosted outside Qatar is automatically against the law. It isn't. Article 15 restricts measures that would limit cross-border flows, with exceptions where processing breaches the law. *Fix:* assess where the database, backups, and any AI or analytics providers actually sit, rather than picking a hosting location based on a slogan.
 
-**Special-nature data (Article 16).** Health records, religious belief, ethnic origin, criminal history and children's data need specific permission before processing, not just a standard consent checkbox. This matters most for clinics, schools and HR systems. *Fix:* keep this data out of the ordinary sales pipeline, behind its own permissions and monitoring.
+**Special-nature data (Article 16).** Health records, religious belief, ethnic origin, marital relations, physical or psychological condition, criminal history and children's data need specific permission before processing, not just a standard consent checkbox. This matters most for clinics, schools and HR systems. *Fix:* keep this data out of the ordinary sales pipeline, behind its own permissions and monitoring.
 
 **Direct marketing (Article 22).** A customer who asks for a property viewing isn't automatically opted into every future WhatsApp promotion. *Fix:* separate transactional messages from marketing messages, and keep a consent record for each marketing channel (date, source, wording version, opt-out status).
 

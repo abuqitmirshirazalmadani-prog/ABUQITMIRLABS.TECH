@@ -8,6 +8,13 @@
     <lastBuildDate>Sat, 27 Sep 2026 06:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.abuqitmirlabs.tech/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+      <title>How to Build a CRM in Qatar That Actually Meets PDPPL Rules</title>
+      <link>https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm</link>
+      <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A CRM in Qatar is not just a sales tool it is a data protection system. This guide explains what the PDPPL actually requires of a CRM (consent records, role-based access, audit logs, retention, breach response), how the mainland PDPPL differs from the QFC regime, and the eight controls to build in from day one rather than patch in later.</description>
+    </item>
+    <item>
       <title>Clinic Branding in Pakistan: Trust Without Overclaiming</title>
       <link>https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan</link>
       <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/clinic-branding-pakistan</guid>
