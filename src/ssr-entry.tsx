@@ -196,6 +196,7 @@ export function renderFullApp(url: string = '/') {
               <Route path="/blog/ai-content-vs-human-content" element={<BlogPostPage overrideSlug="ai-content-vs-human-content" />} />
               <Route path="/blog/startup-brand-identity-checklist" element={<BlogPostPage overrideSlug="startup-brand-identity-checklist" />} />
               <Route path="/blog/content-calendar-strategy" element={<BlogPostPage overrideSlug="content-calendar-strategy" />} />
+              <Route path="/blog/qatar-pdppl-compliant-crm" element={<BlogPostPage overrideSlug="qatar-pdppl-compliant-crm" />} />
               <Route path="/blog/:slug" element={<BlogPostPage />} />
               <Route path="/login" element={<AdminDashboard />} />
               <Route path="/admin" element={<AdminDashboard />} />
