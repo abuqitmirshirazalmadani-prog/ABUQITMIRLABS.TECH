@@ -42,14 +42,14 @@ export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
   "https://i.postimg.cc/FFYJByXS/Brand-Your-Whats-App-Business-in-Pakistan.jpg": "/images/blog-covers/whatsapp-business-branding-pakistan.webp",
   "https://i.postimg.cc/cHQRwnLJ/Logo-vs-Brand-Identity-Guide.png": "/images/blog-covers/brand-identity-vs-logo-design-2f8e9a63.webp",
   "https://i.postimg.cc/nc6WzMjj/AI-Coding-Agents-and-Secure-Agentic-Software-Development.jpg": "/images/blog-covers/ai-coding-agents-secure-agentic-software-development.webp",
-  "https://i.postimg.cc/NMD7yDL5/Qatar-PDPPL-Compliant-CRM.jpg": "https://i.postimg.cc/NMD7yDL5/Qatar-PDPPL-Compliant-CRM.jpg",
+  "https://i.postimg.cc/NMD7yDL5/Qatar-PDPPL-Compliant-CRM.jpg": "/images/blog-covers/qatar-pdppl-compliant-crm.webp",
   "/images/blog-covers/lead-generation-content-strategy-google-meta-1576aa01.webp": "/images/blog-covers/lead-generation-content-strategy-google-meta-v2.webp",
   "/images/blog-covers/rebranding-checklist-pakistan-9252c088.webp": "/images/blog-covers/rebranding-checklist-pakistan-v2.webp",
   "/images/blog-covers/kuwait-digital-transformation-866e51c6.webp": "/images/blog-covers/kuwait-cybersecurity-partner-evaluation.webp"
 };
 
 export const SLUG_TO_LOCAL_COVER_MAP: Record<string, string> = {
-  "qatar-pdppl-compliant-crm": "https://i.postimg.cc/NMD7yDL5/Qatar-PDPPL-Compliant-CRM.jpg",
+  "qatar-pdppl-compliant-crm": "/images/blog-covers/qatar-pdppl-compliant-crm.webp",
   "clinic-branding-pakistan": "/images/blog-covers/clinic-branding-pakistan.webp",
   "ai-agent-safety-human-approval": "/images/blog-covers/ai-agent-safety-human-approval.webp",
   "whatsapp-appointment-booking-qatar": "/images/blog-covers/whatsapp-appointment-booking-qatar.webp",

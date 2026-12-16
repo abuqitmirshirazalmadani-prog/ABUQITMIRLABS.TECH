@@ -176,7 +176,10 @@ export function formatConciseSeoTitle(rawTitle?: string, slug?: string, siteName
   if (slug === 'whatsapp-appointment-booking-qatar' || (rawTitle && /WhatsApp Booking Qatar/i.test(rawTitle))) {
     return 'WhatsApp Booking Qatar: Reliable Flow Guide';
   }
-if (slug === 'most-expensive-manual-workflow-small-business' || (rawTitle && /Most Expensive Manual Workflow/i.test(rawTitle))) {
+  if (slug === 'qatar-pdppl-compliant-crm' || (rawTitle && /PDPPL-Compliant CRM in Qatar/i.test(rawTitle))) {
+    return 'PDPPL-Compliant CRM in Qatar: Build Guide | AbuQitmirLabs';
+  }
+  if (slug === 'most-expensive-manual-workflow-small-business' || (rawTitle && /Most Expensive Manual Workflow/i.test(rawTitle))) {
     return 'Most Expensive Manual Workflow | AbuQitmirLabs';
   }
   if (slug === 'what-are-healthcare-ai-agents-complete-guide-2026' || (rawTitle && /Healthcare AI Agents/i.test(rawTitle))) {

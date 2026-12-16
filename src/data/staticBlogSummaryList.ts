@@ -39,7 +39,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "publishedAt": "2026-12-16",
     "createdAt": "2026-12-16",
     "cmsUpdatedAt": "2026-12-16T19:42:05.069Z",
-    "coverImage": "https://i.postimg.cc/NMD7yDL5/Qatar-PDPPL-Compliant-CRM.jpg",
+    "coverImage": "/images/blog-covers/qatar-pdppl-compliant-crm.webp",
     "coverImageAlt": "A CRM that can't answer why was this collected and who can see it? is a data protection problem. A Qatar PDPPL build guide."
   },
   {
