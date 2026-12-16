@@ -18,31 +18,6 @@ export interface BlogPostSummaryItem {
 
 export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
   {
-    "slug": "qatar-pdppl-compliant-crm",
-    "title": "How to Build a CRM in Qatar That Actually Meets PDPPL Rules",
-    "excerpt": "A CRM in Qatar is not just a sales tool it is a data protection system. This guide explains what the PDPPL actually requires of a CRM (consent records, role-based access, audit logs, retention, breach response), how the mainland PDPPL differs from the QFC regime, and the eight controls to build in from day one rather than patch in later.",
-    "metaDescription": "A practical guide to building a CRM in Qatar that supports PDPPL: consent records, role-based access, audit logs, retention rules and breach response.",
-    "category": "Software",
-    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
-    "tags": [
-      "Qatar PDPPL CRM",
-      "PDPPL compliant CRM",
-      "Qatar data protection",
-      "CRM consent records",
-      "role-based access CRM",
-      "CRM audit logs",
-      "Qatar breach notification",
-      "QFC data protection",
-      "Law No 13 of 2016",
-      "CRM Qatar compliance"
-    ],
-    "publishedAt": "2026-12-16",
-    "createdAt": "2026-12-16",
-    "cmsUpdatedAt": "2026-12-16T19:42:05.069Z",
-    "coverImage": "/images/blog-covers/qatar-pdppl-compliant-crm.webp",
-    "coverImageAlt": "A CRM that can't answer why was this collected and who can see it? is a data protection problem. A Qatar PDPPL build guide."
-  },
-  {
     "slug": "5-minute-technical-audit-for-founders",
     "title": "Technical Audit Checklist for Founders 2026 | AbuQitmirLabs",
     "excerpt": "Run a 5-minute technology audit before hiring any developer. Check Git history, IP ownership, security, and architecture red flags. Full guide inside.",
@@ -3035,6 +3010,31 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "cmsUpdatedAt": "2026-09-29T01:20:41.011Z",
     "coverImage": "/images/blog-covers/programmatic-seo-how-we-scaled-tajweedpage-c823894c.webp",
     "coverImageAlt": "Programmatic SEO case study showing semantic hub-and-spoke architecture used to scale TajweedPage.com across 20+ country markets"
+  },
+  {
+    "slug": "qatar-pdppl-compliant-crm",
+    "title": "How to Build a CRM in Qatar That Actually Meets PDPPL Rules",
+    "excerpt": "A CRM in Qatar is not just a sales tool it is a data protection system. This guide explains what the PDPPL actually requires of a CRM (consent records, role-based access, audit logs, retention, breach response), how the mainland PDPPL differs from the QFC regime, and the eight controls to build in from day one rather than patch in later.",
+    "metaDescription": "Build a PDPPL-compliant CRM in Qatar: consent records, role-based access, audit logs, retention and breach response. Book a review.",
+    "category": "Software",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "Qatar PDPPL CRM",
+      "PDPPL compliant CRM",
+      "Qatar data protection",
+      "CRM consent records",
+      "role-based access CRM",
+      "CRM audit logs",
+      "Qatar breach notification",
+      "QFC data protection",
+      "Law No 13 of 2016",
+      "CRM Qatar compliance"
+    ],
+    "publishedAt": "2026-12-16",
+    "createdAt": "2026-12-16",
+    "cmsUpdatedAt": "2026-12-16T19:42:05.069Z",
+    "coverImage": "/images/blog-covers/qatar-pdppl-compliant-crm.webp",
+    "coverImageAlt": "A CRM that can't answer \"why was this collected and who can see it?\" is a data protection problem. A Qatar PDPPL build guide."
   },
   {
     "slug": "raast-payment-integration-pakistan",

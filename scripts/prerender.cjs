@@ -169,7 +169,7 @@ const TITLE_OVERRIDES = {
   '/brand-building/restaurants': 'Restaurant Branding Package Pakistan | AbuQitmirLabs',
   '/brand-building/clinics': 'Clinic Branding Package Pakistan | AbuQitmirLabs',
   '/content-writing': 'Technical Content Writing for B2B SaaS | AbuQitmirLabs',
-  '/blog/qatar-pdppl-compliant-crm': 'How to Build a CRM in Qatar That Actually Meets PDPPL Rules | AbuQitmirLabs',
+  '/blog/qatar-pdppl-compliant-crm': 'PDPPL-Compliant CRM in Qatar: Build Guide | AbuQitmirLabs',
   '/local-seo-for-small-business': 'Local SEO for Small Business Pakistan | AbuQitmirLabs',
   '/local-seo-citation-building': 'NAP Citation Building Service Pakistan | AbuQitmirLabs',
   '/white-label-local-seo': 'White Label Local SEO Services for Agencies | AbuQitmirLabs',

@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDPPL-Compliant CRM in Qatar: Build Guide | AbuQitmirLabs</title>
+  <meta name="description" content="A practical guide to building a CRM in Qatar that supports PDPPL: consent records, role-based access, audit logs, retention rules and breach response." />
+  <meta name="author" content="Abu Qitmir Mohammad Shiraz Al-Madani" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm" />
+  <link rel="alternate" hreflang="en" href="https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm" />
+  <link rel="alternate" hreflang="x-default" href="https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="AbuQitmirLabs" />
+  <meta property="og:title" content="PDPPL-Compliant CRM in Qatar: Build Guide | AbuQitmirLabs" />
+  <meta property="og:description" content="A practical guide to building a CRM in Qatar that supports PDPPL: consent records, role-based access, audit logs, retention rules and breach response." />
+  <meta property="og:url" content="https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm" />
+  <meta property="og:image" content="https://www.abuqitmirlabs.tech/images/blog-covers/qatar-pdppl-compliant-crm.webp" />
+  <meta property="og:image:alt" content="A CRM that can't answer why was this collected and who can see it? is a data protection problem. A Qatar PDPPL build guide." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PDPPL-Compliant CRM in Qatar: Build Guide | AbuQitmirLabs" />
+  <meta name="twitter:description" content="A practical guide to building a CRM in Qatar that supports PDPPL: consent records, role-based access, audit logs, retention rules and breach response." />
+  <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/images/blog-covers/qatar-pdppl-compliant-crm.webp" />
+  <meta name="twitter:image:alt" content="A CRM that can't answer why was this collected and who can see it? is a data protection problem. A Qatar PDPPL build guide." />
+  <script id="canonical-schema-graph" type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.abuqitmirlabs.tech/#organization",
+      "name": "AbuQitmirLabs",
+      "alternateName": "AbuQitmirLabs",
+      "url": "https://www.abuqitmirlabs.tech/",
+      "logo": "https://www.abuqitmirlabs.tech/logo.png",
+      "foundingDate": "2021",
+      "sameAs": [
+        "https://www.linkedin.com/in/abu-qitmir-697423390/",
+        "https://www.facebook.com/profile.php?id=61583768706452",
+        "https://www.instagram.com/abuqitmirshirazalmadani/",
+        "https://x.com/AbuQitmir",
+        "https://www.youtube.com/@AbuQitmir",
+        "https://clutch.co/profile/abuqitmirlabstech",
+        "https://www.goodfirms.co/company/abuqitmirlabs-tech"
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.abuqitmirlabs.tech/#localbusiness",
+      "name": "AbuQitmirLabs",
+      "url": "https://www.abuqitmirlabs.tech/",
+      "image": "https://www.abuqitmirlabs.tech/logo.png",
+      "telephone": "+923233260859",
+      "email": "hello@abuqitmirlabs.tech",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "8/15, 37-A/3, Shah Khalid Colony, Sector 37-A, Landhi Town",
+        "addressLocality": "Karachi",
+        "addressRegion": "Sindh",
+        "postalCode": "75160",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 24.842691448838718,
+        "longitude": 67.1862014846566
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "10:00",
+          "closes": "20:00"
+        }
+      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "Pakistan"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.abuqitmirlabs.tech/#website",
+      "url": "https://www.abuqitmirlabs.tech/",
+      "name": "AbuQitmirLabs",
+      "publisher": {
+        "@id": "https://www.abuqitmirlabs.tech/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm#webpage",
+      "url": "https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm",
+      "name": "PDPPL-Compliant CRM in Qatar: Build Guide | AbuQitmirLabs",
+      "description": "A practical guide to building a CRM in Qatar that supports PDPPL: consent records, role-based access, audit logs, retention rules and breach response.",
+      "datePublished": "2026-12-16T00:00:00+05:00",
+      "dateModified": "2026-12-16T00:00:00+05:00",
+      "isPartOf": {
+        "@id": "https://www.abuqitmirlabs.tech/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.abuqitmirlabs.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.abuqitmirlabs.tech/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PDPPL-Compliant CRM in Qatar: Build Guide | AbuQitmirLabs",
+          "item": "https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm#article",
+      "isPartOf": {
+        "@id": "https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm#webpage"
+      },
+      "headline": "How to Build a CRM in Qatar That Actually Meets PDPPL Rules",
+      "description": "A practical guide to building a CRM in Qatar that supports PDPPL: consent records, role-based access, audit logs, retention rules and breach response.",
+      "image": "https://www.abuqitmirlabs.tech/images/blog-covers/qatar-pdppl-compliant-crm.webp",
+      "author": {
+        "@type": "Person",
+        "name": "Abu Qitmir Mohammad Shiraz Al-Madani",
+        "jobTitle": "Founder & Lead Systems Architect",
+        "description": "Founder of AbuQitmirLabs (established 2021 in Karachi); M.B.A. Commerce, University of Karachi; 410+ systems and brand builds delivered across 350+ clients.",
+        "url": "https://www.abuqitmirlabs.tech/about/our-team",
+        "sameAs": [
+          "https://www.linkedin.com/in/abu-qitmir-697423390/",
+          "https://x.com/AbuQitmir"
+        ]
+      },
+      "publisher": {
+        "@id": "https://www.abuqitmirlabs.tech/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm#webpage"
+      },
+      "datePublished": "2026-12-16T00:00:00+05:00",
+      "dateModified": "2026-12-16T00:00:00+05:00"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a PDPPL-compliant CRM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's not a product you can buy off the shelf. It's a CRM configured and run to support Qatar's Law No. 13 of 2016: consent and purpose records, role-based access, audit logs, security controls and a tested breach-response process. The software helps, but the business stays responsible for lawful use of the data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Qatar require every CRM database to be hosted inside the country?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Article 15 addresses cross-border data flows and doesn't set a blanket requirement to host everything inside Qatar. What matters is the processing arrangement: where data goes, who can access it and what safeguards apply."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is customer consent always required for CRM processing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. Article 4 allows processing without consent when it's necessary for a lawful purpose. Direct electronic marketing is the exception that always needs prior consent, under Article 22."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a Qatar business use an international CRM like Salesforce or HubSpot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, an international CRM isn't automatically prohibited. The business still needs to assess the provider's hosting, subprocessors, security controls and contract terms against whichever framework applies, national or QFC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the penalties for non-compliance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fines reach up to QAR 1,000,000 for core violations such as unlawful processing or missed breach notification (Article 23), and up to QAR 5,000,000 for serious violations like mishandling special-nature data (Article 24). A legal person can be separately fined up to QAR 1,000,000 (Article 25)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a custom CRM better than a packaged one for privacy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neither wins by default. A packaged CRM works fine if it genuinely offers roles, consent fields, logs and suitable hosting. A custom CRM makes more sense for sensitive data, unusual workflows or strict access rules a packaged tool can't accommodate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can AI assistants access CRM customer data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but only the fields needed for the specific task, with permissions and logging, and sensitive actions kept behind human review. Full, unrestricted access to a customer database is rarely necessary for any single AI task."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the national PDPPL apply to QFC-registered companies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally no. QFC entities assess the separate QFC Data Protection Regulations 2021, administered by the QFC Data Protection Office, rather than the national law. *Which part of your CRM would struggle most under a PDPPL review: consent records, employee access, hosting, WhatsApp integration, or AI automation?*"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+    <link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiA.woff2" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@600;700&display=swap" />
+    <script>(function(){var g='G-EJH1V89EP0',w=window,d=document,l=w.location,h=(l.hostname||'').toLowerCase(),p=(l.pathname||'').toLowerCase(),s=(l.search||'').toLowerCase(),r=(d.referrer||'').toLowerCase(),u=(navigator.userAgent||'').toLowerCase(),a=p==='/admin'||p.indexOf('/admin/')===0||p==='/login'||p.indexOf('/login/')===0;if(a||s.indexOf('internal=1')!==-1||s.indexOf('internal_traffic=1')!==-1||s.indexOf('traffic_type=internal')!==-1){try{w.localStorage.setItem('aql_internal_traffic','true');d.cookie='aql_internal_traffic=1;path=/;max-age=31536000;SameSite=Lax';}catch(e){}}var i=a;try{if(w.localStorage.getItem('aql_internal_traffic')==='true'||d.cookie.indexOf('aql_internal_traffic=1')!==-1){i=true;}}catch(e){}var v=h==='localhost'||h==='127.0.0.1'||h.slice(-8)==='.run.app'||h.slice(-11)==='.vercel.app'||r.indexOf('tagassistant.google.com')!==-1||r.indexOf('googletagmanager.com')!==-1||s.indexOf('gtm_debug')!==-1||s.indexOf('tagassistant')!==-1||s.indexOf('ga_debug')!==-1,x=r.indexOf('ghastlypages.com')!==-1||r.indexOf('semalt.com')!==-1||r.indexOf('buttons-for-website.com')!==-1||r.indexOf('darodar.com')!==-1||r.indexOf('ilovevitaly.com')!==-1||r.indexOf('free-social-buttons.com')!==-1,b=Boolean(navigator.webdriver)||/headlesschrome|phantomjs|slimerjs|puppeteer|playwright|lighthouse|ptst|pagespeed|facebookexternalhit|facebot|meta-externalagent/i.test(u),f=x||r.indexOf('m.facebook.com')!==-1||r.indexOf('l.facebook.com')!==-1||r.indexOf('lm.facebook.com')!==-1||r.indexOf('tagassistant.google.com')!==-1;if(i||v||x||b){w['ga-disable-'+g]=true;}w.dataLayer=w.dataLayer||[];function gtag(){w.dataLayer.push(arguments);}w.gtag=gtag;if(!w['ga-disable-'+g]){var c=d.createElement('script');c.async=true;c.src='https://www.googletagmanager.com/gtag/js?id='+g;d.head.appendChild(c);gtag('js',new Date());var o={send_page_view:false};if(i){o.traffic_type='internal';}if(f){o.page_referrer='';o.ignore_referrer=true;}gtag('config',g,o);}})();</script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="alternate icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/logo.png" />
+    <style>@font-face{font-family:'Cormorant Garamond Fallback';src:local('Georgia'),local('Times New Roman');font-display:swap;size-adjust:106%;ascent-override:92%;descent-override:24%;line-gap-override:0%}@font-face{font-family:'Inter Fallback';src:local('Inter'),local('-apple-system'),local('BlinkMacSystemFont'),local('Segoe UI'),local('Roboto'),local('Arial');font-display:swap;size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}@font-face{font-family:'Space Grotesk Fallback';src:local('Segoe UI'),local('Roboto'),local('Helvetica Neue'),local('Arial');font-display:swap;size-adjust:103%;ascent-override:92%;descent-override:24%;line-gap-override:0%}html,body{background-color:#09090b!important;color:#f4f4f5!important;font-family:'Inter','Inter Fallback',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-synthesis:none;margin:0;padding:0;text-rendering:optimizeSpeed;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:'Cormorant Garamond','Cormorant Garamond Fallback','Space Grotesk','Space Grotesk Fallback',Georgia,serif;font-weight:700}button,.btn,.cta{font-family:'Sora','Inter Fallback',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-weight:600}#root a{text-decoration:none}#root a:hover{text-decoration:underline}#root img{max-width:100%;height:auto}html.is-subroute #ssr-home-fallback{display:none!important}</style>
+    <script>if(typeof window!=='undefined'&&window.location.pathname!=='/'&&window.location.pathname!=='/index.html'){document.documentElement.classList.add('is-subroute');}</script>
+    <meta name="p:domain_verify" content="6b353b2d2bc7713e02417a6096df20ce"/>
+    <meta name="msvalidate.01" content="8C9AD61EBF6841864CA29D2A78E46D1D" />
+    <meta name="trustpilot-one-time-domain-verification-id" content="e76444b6-ef80-47c1-a9bd-a6c33c3df4cd"/>
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="prefetch" href="/custom-software" />
+    <link rel="prefetch" href="/solutions/fintech" />
+<script type="module" crossorigin src="/assets/index-Cfuc7YM8.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Ci3klkW5.css">
+  </head>
+  <body style="background-color:#020202;color:#f4f4f5;margin:0;padding:0;">
+    <div id="root" data-rendered-route="/blog/qatar-pdppl-compliant-crm"><div class="min-h-screen bg-[#050505] text-white"><header class="fixed top-0 left-0 w-full z-[100] transition-all duration-300 h-20 md:h-24 flex items-center bg-transparent">
+  <div class="max-w-[1400px] mx-auto px-6 md:px-12 w-full flex items-center justify-between">
+    <a href="/" class="flex flex-col no-underline group transition-all duration-300" aria-label="AbuQitmirLabs Home">
+      <div class="flex flex-col leading-[0.8]">
+        <span class="text-[#0066ff] font-black text-xl md:text-2xl tracking-tighter uppercase group-hover:text-white transition-colors">ABUQITMIR</span>
+        <div class="bg-[#ccff00] text-black text-[10px] md:text-[11px] font-black px-2 py-0.5 rounded-sm tracking-[0.1em] uppercase self-start mt-1">LABS.TECH</div>
+      </div>
+    </a>
+    <nav role="navigation" aria-label="Main Navigation" class="hidden xl:flex items-center gap-4 2xl:gap-7">
+      <a href="/" class="text-xs xl:text-sm font-semibold text-gray-300 hover:text-white">Home</a>
+      <a href="/custom-software" class="text-xs xl:text-sm font-semibold text-gray-300 hover:text-white">Services</a>
+      <a href="/solutions/fintech" class="text-xs xl:text-sm font-semibold text-gray-300 hover:text-white">Solutions</a>
+      <a href="/about/our-company" class="text-xs xl:text-sm font-semibold text-gray-300 hover:text-white">About</a>
+      <a href="/blog" class="text-xs xl:text-sm font-semibold text-[#ccff00]">Resources</a>
+    </nav>
+    <div class="flex items-center gap-3 shrink-0">
+      <a href="/contact" class="inline-flex items-center justify-center px-5 py-2.5 bg-[#ccff00] !text-black font-black text-xs uppercase tracking-wider rounded-full">Contact Now</a>
+    </div>
+  </div>
+</header><main id="main-content" class="max-w-7xl mx-auto px-6 pt-24 md:pt-32 pb-16"><nav aria-label="Breadcrumb" class="mb-6 text-xs font-mono text-zinc-400 flex flex-wrap items-center gap-2"><a href="/" class="hover:text-[#ccff00]">Home</a><span>/</span><a href="/blog" class="hover:text-[#ccff00]">Blog</a><span>/</span><span class="text-zinc-200">How to Build a CRM in Qatar That Actually Meets PDPPL Rules</span></nav><header class="mb-6"><span class="inline-block px-3 py-1 mb-4 rounded-full bg-[#ccff00]/10 border border-[#ccff00]/30 text-[#ccff00] text-[10px] font-mono font-bold uppercase tracking-wider">Software</span><h1 itemProp="headline" class="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-6">How to Build a CRM in Qatar That Actually Meets PDPPL Rules</h1></header><div aria-label="Article metadata" class="mb-8 flex flex-wrap gap-4 text-xs text-zinc-400 font-mono"><p>2026-12-16</p><p>By <a href="/about/our-team" class="text-white underline">Abu Qitmir Mohammad Shiraz Al-Madani</a> (<a href="https://www.linkedin.com/in/abu-qitmir-697423390/" target="_blank" rel="noopener noreferrer" class="text-[#ccff00] underline">LinkedIn</a>)</p></div><figure class="mb-10 overflow-hidden rounded-3xl border border-zinc-800"><img src="/images/hero-abuqitmirlabs.webp" alt="A CRM that can&#39;t answer &quot;why was this collected and who can see it?&quot; is a data protection problem. A Qatar PDPPL build guide." class="w-full h-auto max-h-[520px] object-cover" /></figure><article itemProp="articleBody" data-article-content="true" class="prose prose-invert max-w-none text-neutral-300"><h2 id="quick-takeaways" class="text-2xl font-bold mt-10 mb-4">Quick Takeaways</h2>
+<ul class="list-disc pl-6 my-4 space-y-2 text-neutral-300"><li>PDPPL is Qatar&#39;s Law No. 13 of 2016. No CRM is &quot;PDPPL certified&quot; by itself. Compliance comes from how the business collects, uses and protects data, not from a vendor&#39;s badge.</li><li>The law treats health information, ethnic origin, religious belief, criminal records and children&#39;s data as personal data of a special nature (Article 16), which needs extra permission and care.</li><li>Fines reach up to QAR 1,000,000 for core violations like unlawful processing or missed breach notification (Article 23), and up to QAR 5,000,000 for serious ones such as mishandling special-nature data (Article 24). A legal person can be fined up to QAR 1,000,000 too (Article 25).</li><li>Article 15 does not require every CRM database to sit physically inside Qatar. What matters is the processing arrangement, not the server&#39;s postcode.</li><li>The fix is building consent records, role-based access, audit logs, retention rules and a breach-response plan into the CRM from day one, not patching them in later.</li></ul>
+<h2 id="a-crm-is-not-just-a-sales-tool-in-qatar-its-a-data-protection-system" class="text-2xl font-bold mt-10 mb-4">A CRM Is Not Just a Sales Tool in Qatar. It&#39;s a Data Protection System.</h2>
+<p class="text-neutral-300 mb-4 leading-relaxed">Picture a property agency in Doha running one CRM for website enquiries, WhatsApp chats, property-portal leads and its sales team.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">A buyer submits an enquiry. The CRM now holds their name, phone number, budget, preferred location and the full conversation. The sales team can see it. Marketing exports the list. An automation tool receives the chat. An analytics service logs the activity. A manager downloads a spreadsheet for a monthly report.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">Each step looks harmless on its own. The problem shows up when someone asks a basic question the business can&#39;t answer: Why was this collected? Did the person know how it would be used? Who can actually see it? How long will it be kept? Can it be corrected or deleted on request?</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">A CRM that can&#39;t answer those questions isn&#39;t just a sales database anymore. It&#39;s a system that collects, stores, shares and sometimes loses personal data, and in Qatar that makes it a data protection system whether the business planned it that way or not.</p>
+<h2 id="what-qatars-pdppl-actually-covers" class="text-2xl font-bold mt-10 mb-4">What Qatar&#39;s PDPPL Actually Covers</h2>
+<p class="text-neutral-300 mb-4 leading-relaxed">Qatar&#39;s Personal Data Privacy Protection Law, Law No. 13 of 2016, was the first standalone data protection law in the Gulf. It covers personal data that is processed electronically, prepared for electronic processing, or handled through a mix of electronic and traditional methods, which is exactly how a modern CRM works.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">That makes it relevant to almost any business holding customer contact details: retailers, real estate agencies, clinics, schools, hospitality businesses and the software companies that host or integrate their CRMs.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">One detail trips up a lot of businesses: Qatar runs two separate privacy regimes.</p>
+<div class="overflow-x-auto my-6"><table class="w-full border-collapse border border-zinc-800"><thead><tr><th class="border border-zinc-800 p-3 text-left font-bold"></th><th class="border border-zinc-800 p-3 text-left font-bold">Qatar mainland</th><th class="border border-zinc-800 p-3 text-left font-bold">Qatar Financial Centre (QFC)</th></tr></thead><tbody><tr><td class="border border-zinc-800 p-3">Law</td><td class="border border-zinc-800 p-3">Law No. 13 of 2016</td><td class="border border-zinc-800 p-3">QFC Data Protection Regulations 2021</td></tr><tr><td class="border border-zinc-800 p-3">Regulator</td><td class="border border-zinc-800 p-3">National Cyber Security Agency (NCSA)</td><td class="border border-zinc-800 p-3">QFC Data Protection Office</td></tr><tr><td class="border border-zinc-800 p-3">Applies to</td><td class="border border-zinc-800 p-3">Organisations processing data under the national law&#39;s scope</td><td class="border border-zinc-800 p-3">Controllers and processors operating within the QFC</td></tr><tr><td class="border border-zinc-800 p-3">Cross-border rules</td><td class="border border-zinc-800 p-3">Article 15</td><td class="border border-zinc-800 p-3">Articles 23 and 24 of the QFC Regulations</td></tr></tbody></table></div>
+<p class="text-neutral-300 mb-4 leading-relaxed">Registering a company in Qatar doesn&#39;t automatically put it under the QFC regime, and a QFC company shouldn&#39;t assume the national law is its only reference point either. Confirm which regime actually applies before configuring anything.</p>
+<h2 id="the-pdppl-rules-that-actually-shape-a-crm" class="text-2xl font-bold mt-10 mb-4">The PDPPL Rules That Actually Shape a CRM</h2>
+<p class="text-neutral-300 mb-4 leading-relaxed">A privacy policy can&#39;t fix a badly configured CRM. These are the parts of the law that actually change how the system should be built, each paired with the problem it solves.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Consent and lawful basis (Article 4).</strong> Not every CRM action has the same legal basis. Responding to an enquiry, fulfilling a booking and sending a marketing message are different activities and shouldn&#39;t be treated as one blanket permission. <em>Fix:</em> keep a purpose register. For every CRM workflow, record its purpose, the data it touches and its legal basis.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Individual rights (Articles 5 and 6).</strong> Customers can ask to access, correct, object to or withdraw consent for their data. The problem is that the same wrong phone number often lives in three different systems. <em>Fix:</em> a single request-handling workflow that locates every copy of a record before responding, not just the one in the CRM&#39;s main screen.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Privacy by design (Article 8).</strong> Many businesses only think about privacy after the CRM is already full of customer data. <em>Fix:</em> build role-based access, encryption, data minimisation and retention rules in from the start, not as a pre-launch checklist.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Telling people what happens to their data (Article 9).</strong> A website form collects an email and phone number, but never mentions that a third-party CRM or messaging platform will process it. <em>Fix:</em> a privacy notice at the point of collection that matches what the CRM actually does, not a generic template.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Collecting only what&#39;s needed (Article 10).</strong> A booking form asking for ID documents and family details when it only needs a name and phone number is collecting more than the law allows. <em>Fix:</em> review every CRM field and ask what business purpose it actually serves.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>An operational process, not just a policy (Article 11).</strong> Having a privacy policy means nothing if no employee knows what to do when a customer asks for their data to be deleted. <em>Fix:</em> assign real owners for complaints, access requests, processor onboarding and staff training.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Sharing data with processors (Article 12).</strong> Connecting a CRM to a marketing tool without checking what data moves is a common, quiet mistake. <em>Fix:</em> an integration register listing every connected tool, what it receives and why.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Security and breach response (Articles 13 and 14).</strong> A lost laptop or an exposed API key is a security problem until someone has to decide whether to tell the regulator and affected customers, and by when. NCSA guidance points to notifying serious breaches quickly, commonly cited as within 72 hours, though this should be confirmed against current guidance rather than assumed. <em>Fix:</em> encryption, MFA, audit logs and a written incident-response plan with a named owner, prepared before an incident happens, not during one.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Cross-border data (Article 15).</strong> A common myth is that a CRM hosted outside Qatar is automatically against the law. It isn&#39;t. Article 15 restricts measures that would limit cross-border flows, with exceptions where processing breaches the law. <em>Fix:</em> assess where the database, backups, and any AI or analytics providers actually sit, rather than picking a hosting location based on a slogan.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Special-nature data (Article 16).</strong> Health records, religious belief, ethnic origin, criminal history and children&#39;s data need specific permission before processing, not just a standard consent checkbox. This matters most for clinics, schools and HR systems. <em>Fix:</em> keep this data out of the ordinary sales pipeline, behind its own permissions and monitoring.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Direct marketing (Article 22).</strong> A customer who asks for a property viewing isn&#39;t automatically opted into every future WhatsApp promotion. <em>Fix:</em> separate transactional messages from marketing messages, and keep a consent record for each marketing channel (date, source, wording version, opt-out status).</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Penalties (Articles 23 to 25).</strong> Fines run up to QAR 1,000,000 for core violations like unlawful processing or missed breach notification, and up to QAR 5,000,000 for serious ones such as mishandling special-nature data or failing to protect children&#39;s data online. A legal person can separately be fined up to QAR 1,000,000 when the violation is committed in its name.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">This is general information, not legal advice. A business&#39;s exact obligations depend on its sector, registration and customer base, so confirm specifics with NCSA guidance or qualified Qatar legal counsel before launch.</p>
+<h2 id="the-eight-crm-controls-that-actually-support-pdppl" class="text-2xl font-bold mt-10 mb-4">The Eight CRM Controls That Actually Support PDPPL</h2>
+<div class="overflow-x-auto my-6"><table class="w-full border-collapse border border-zinc-800"><thead><tr><th class="border border-zinc-800 p-3 text-left font-bold">Control</th><th class="border border-zinc-800 p-3 text-left font-bold">What it does</th><th class="border border-zinc-800 p-3 text-left font-bold">Risk it reduces</th></tr></thead><tbody><tr><td class="border border-zinc-800 p-3">Consent and purpose records</td><td class="border border-zinc-800 p-3">Stores when, how and why someone agreed, and to what</td><td class="border border-zinc-800 p-3">Contacting people without permission</td></tr><tr><td class="border border-zinc-800 p-3">Role-based access</td><td class="border border-zinc-800 p-3">Limits who can see which records</td><td class="border border-zinc-800 p-3">Staff viewing data they don&#39;t need</td></tr><tr><td class="border border-zinc-800 p-3">Audit logs</td><td class="border border-zinc-800 p-3">Records views, exports and edits</td><td class="border border-zinc-800 p-3">No way to show who accessed what</td></tr><tr><td class="border border-zinc-800 p-3">Encryption</td><td class="border border-zinc-800 p-3">Protects data in transit and at rest</td><td class="border border-zinc-800 p-3">Exposure if data is intercepted or lost</td></tr><tr><td class="border border-zinc-800 p-3">Retention and deletion rules</td><td class="border border-zinc-800 p-3">Sets review dates and removes old data</td><td class="border border-zinc-800 p-3">Holding data with no remaining reason</td></tr><tr><td class="border border-zinc-800 p-3">Export limits</td><td class="border border-zinc-800 p-3">Restricts and monitors bulk downloads</td><td class="border border-zinc-800 p-3">Customer lists leaving the system unnoticed</td></tr><tr><td class="border border-zinc-800 p-3">Incident response</td><td class="border border-zinc-800 p-3">Alerts, escalation steps and a named owner</td><td class="border border-zinc-800 p-3">A slow, confused reaction to a breach</td></tr><tr><td class="border border-zinc-800 p-3">Documentation</td><td class="border border-zinc-800 p-3">Records data flows, purposes and decisions</td><td class="border border-zinc-800 p-3">No evidence of how the system actually works</td></tr></tbody></table></div>
+<p class="text-neutral-300 mb-4 leading-relaxed">Here&#39;s how a consent record should move through the system in practice:</p>
+<pre class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 overflow-x-auto my-6 font-mono text-sm text-zinc-200"><code>Customer shares data (web form / WhatsApp / in person)
+   -&gt; Purpose and consent wording shown
+   -&gt; CRM stores: time, source, purpose, wording version
+   -&gt; Staff see only the permitted purpose on the record
+   -&gt; Marketing contact allowed only where consent exists
+   -&gt; Opt-out recorded; that use stops immediately
+   -&gt; Review date triggers a retention check
+   -&gt; Every view, export and change is logged</code></pre>
+<h2 id="ai-whatsapp-and-cloud-crm-where-the-new-risk-sits" class="text-2xl font-bold mt-10 mb-4">AI, WhatsApp and Cloud CRM: Where the New Risk Sits</h2>
+<p class="text-neutral-300 mb-4 leading-relaxed">Most Qatar businesses aren&#39;t building their own CRM from scratch. They&#39;re connecting WhatsApp, cloud platforms and increasingly AI assistants to one they already have, and each connection is its own processing activity.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>AI assistants.</strong> An AI tool that drafts replies or summarises conversations should only receive the fields its task actually needs, not the full customer record. A response to a property enquiry needs the question, the property and the available slots, not the customer&#39;s entire history. Keep sensitive actions behind human review and log what the AI retrieved.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>WhatsApp integration.</strong> Treat a WhatsApp enquiry like any other CRM entry point: identify the purpose, restrict access, and don&#39;t let a customer&#39;s first message double as permission for unlimited future marketing.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><strong>Cloud CRM vendors.</strong> Before picking a platform, ask where the database and backups are hosted, which countries support staff can access records from, whether the vendor uses subprocessors, and what happens to the data when the contract ends. A vendor&#39;s ISO 27001 or SOC 2 certificate is useful evidence, but it doesn&#39;t by itself make your own CRM setup PDPPL-compliant. That still depends on how your business configures and uses it.</p>
+<h2 id="a-practical-example-a-doha-property-agencys-crm-fix" class="text-2xl font-bold mt-10 mb-4">A Practical Example: A Doha Property Agency&#39;s CRM Fix</h2>
+<p class="text-neutral-300 mb-4 leading-relaxed">A real estate agency takes enquiries through its website, WhatsApp and property portals. Its CRM holds buyer details, rental enquiries, budgets and full sales conversations.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">The problem: marketing staff can export every customer record, sales reps can see enquiries that aren&#39;t theirs, and nobody tracks marketing consent. The agency also can&#39;t say which outside tools receive its customer data.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">The fix: website and WhatsApp enquiries enter through authenticated integrations tied to a documented purpose. Sales reps see only their own assigned records. Marketing access is restricted and consent-gated. Every connected tool is reviewed and logged. Record changes and exports are tracked. Retention rules apply by data type.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">The result: the agency can finally say where customer data goes, who can see it and how marketing permission is tracked. This is an illustrative scenario, not a claim about a specific client project.</p>
+<h2 id="a-seven-step-roadmap-to-a-pdppl-ready-crm" class="text-2xl font-bold mt-10 mb-4">A Seven-Step Roadmap to a PDPPL-Ready CRM</h2>
+<ol class="list-decimal pl-6 my-4 space-y-2 text-neutral-300"><li><strong>Confirm the legal framework.</strong> Decide whether the business sits under the national PDPPL, the QFC regulations, or both for different activities.</li><li><strong>Map the data.</strong> List every source of customer data, its purpose, where it&#39;s stored and who can access it, including spreadsheets and WhatsApp.</li><li><strong>Fix consent and collection.</strong> Update privacy notices and collection points so they match what the CRM actually does.</li><li><strong>Set access by role.</strong> Give each role only the fields its job needs, and remove standing access nobody uses.</li><li><strong>Review every vendor and integration.</strong> List CRM hosting, messaging, email, analytics and AI tools, and what each one receives.</li><li><strong>Build retention and incident procedures.</strong> Set deletion timelines per data type and write a breach-response plan with a named owner.</li><li><strong>Test the whole system, including failure.</strong> Test exports, consent withdrawal, correction requests and the incident plan itself, not just the normal customer journey.</li></ol>
+<h2 id="what-a-secure-crm-actually-costs" class="text-2xl font-bold mt-10 mb-4">What a Secure CRM Actually Costs</h2>
+<p class="text-neutral-300 mb-4 leading-relaxed">There&#39;s no single price, because cost depends on the existing system, the number of integrations, data sensitivity and how much custom work is needed.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">A business with a reasonably well-configured CRM might only need an access review, better logging and updated consent workflows. A business running several disconnected tools may need a secure integration layer or a custom build.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">Budget for the costs that are easy to miss: legal review, data cleanup, staff training, and an annual access review, on top of whatever the platform or build itself costs.</p>
+<h2 id="common-mistakes-businesses-make-with-customer-data" class="text-2xl font-bold mt-10 mb-4">Common Mistakes Businesses Make With Customer Data</h2>
+<ul class="list-disc pl-6 my-4 space-y-2 text-neutral-300"><li><strong>Trusting a vendor&#39;s compliance badge.</strong> The law places the duty on your business, not the software you bought.</li><li><strong>One consent checkbox for everything.</strong> A contact form submission isn&#39;t permission for every future marketing campaign.</li><li><strong>Giving every employee admin access.</strong> More access means more exposure if something goes wrong.</li><li><strong>Sending full records to AI tools.</strong> Most AI tasks only need a few fields, not the entire customer history.</li><li><strong>Treating the privacy policy as the whole programme.</strong> A document doesn&#39;t replace access controls, training and a tested request process.</li><li><strong>Ignoring old backups and exports.</strong> Deleting a record from the CRM doesn&#39;t delete it from last year&#39;s spreadsheet export.</li></ul>
+<h2 id="where-to-start" class="text-2xl font-bold mt-10 mb-4">Where to Start</h2>
+<p class="text-neutral-300 mb-4 leading-relaxed">Most businesses don&#39;t need to rebuild their CRM from scratch. The fastest wins are usually a data map and an access review, both doable in a week or two without touching the platform itself.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">Our <a href="/custom-software" class="text-[#ccff00] underline">custom software team</a> builds CRMs with this kind of privacy-aware architecture from the start, and our <a href="/ai-agent-development" class="text-[#ccff00] underline">AI agent development</a> work follows the same access rules when an assistant is added on top. See our <a href="/qatar-market" class="text-[#ccff00] underline">Qatar market page</a> for how we work with businesses there, or <a href="/contact" class="text-[#ccff00] underline">get in touch</a> for a CRM data-flow review.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">If your business also operates elsewhere in the Gulf, the same approach applies to how <a href="/blog/zatca-erp-integration-saudi-arabia" class="text-[#ccff00] underline">Saudi businesses are integrating ZATCA-ready systems</a> and <a href="/blog/how-uae-startups-choose-offshore-ai-agent-partner" class="text-[#ccff00] underline">how UAE startups choose an offshore development partner</a>. More from our <a href="/qatar-market" class="text-[#ccff00] underline">Qatar market page</a> and the <a href="/blog" class="text-[#ccff00] underline">AbuQitmirLabs blog</a>.</p>
+<h2 id="faqs" class="text-2xl font-bold mt-10 mb-4">FAQs</h2>
+<h3 id="1-what-is-a-pdppl-compliant-crm" class="text-xl font-bold mt-6 mb-3">1. What is a PDPPL-compliant CRM?</h3>
+<p class="text-neutral-300 mb-4 leading-relaxed">It&#39;s not a product you can buy off the shelf. It&#39;s a CRM configured and run to support Qatar&#39;s Law No. 13 of 2016: consent and purpose records, role-based access, audit logs, security controls and a tested breach-response process. The software helps, but the business stays responsible for lawful use of the data.</p>
+<h3 id="2-does-qatar-require-every-crm-database-to-be-hosted-inside-the-country" class="text-xl font-bold mt-6 mb-3">2. Does Qatar require every CRM database to be hosted inside the country?</h3>
+<p class="text-neutral-300 mb-4 leading-relaxed">No. Article 15 addresses cross-border data flows and doesn&#39;t set a blanket requirement to host everything inside Qatar. What matters is the processing arrangement: where data goes, who can access it and what safeguards apply.</p>
+<h3 id="3-is-customer-consent-always-required-for-crm-processing" class="text-xl font-bold mt-6 mb-3">3. Is customer consent always required for CRM processing?</h3>
+<p class="text-neutral-300 mb-4 leading-relaxed">Not always. Article 4 allows processing without consent when it&#39;s necessary for a lawful purpose. Direct electronic marketing is the exception that always needs prior consent, under Article 22.</p>
+<h3 id="4-can-a-qatar-business-use-an-international-crm-like-salesforce-or-hubspot" class="text-xl font-bold mt-6 mb-3">4. Can a Qatar business use an international CRM like Salesforce or HubSpot?</h3>
+<p class="text-neutral-300 mb-4 leading-relaxed">Yes, an international CRM isn&#39;t automatically prohibited. The business still needs to assess the provider&#39;s hosting, subprocessors, security controls and contract terms against whichever framework applies, national or QFC.</p>
+<h3 id="5-what-are-the-penalties-for-non-compliance" class="text-xl font-bold mt-6 mb-3">5. What are the penalties for non-compliance?</h3>
+<p class="text-neutral-300 mb-4 leading-relaxed">Fines reach up to QAR 1,000,000 for core violations such as unlawful processing or missed breach notification (Article 23), and up to QAR 5,000,000 for serious violations like mishandling special-nature data (Article 24). A legal person can be separately fined up to QAR 1,000,000 (Article 25).</p>
+<h3 id="6-is-a-custom-crm-better-than-a-packaged-one-for-privacy" class="text-xl font-bold mt-6 mb-3">6. Is a custom CRM better than a packaged one for privacy?</h3>
+<p class="text-neutral-300 mb-4 leading-relaxed">Neither wins by default. A packaged CRM works fine if it genuinely offers roles, consent fields, logs and suitable hosting. A custom CRM makes more sense for sensitive data, unusual workflows or strict access rules a packaged tool can&#39;t accommodate.</p>
+<h3 id="7-can-ai-assistants-access-crm-customer-data" class="text-xl font-bold mt-6 mb-3">7. Can AI assistants access CRM customer data?</h3>
+<p class="text-neutral-300 mb-4 leading-relaxed">Yes, but only the fields needed for the specific task, with permissions and logging, and sensitive actions kept behind human review. Full, unrestricted access to a customer database is rarely necessary for any single AI task.</p>
+<h3 id="8-does-the-national-pdppl-apply-to-qfc-registered-companies" class="text-xl font-bold mt-6 mb-3">8. Does the national PDPPL apply to QFC-registered companies?</h3>
+<p class="text-neutral-300 mb-4 leading-relaxed">Generally no. QFC entities assess the separate QFC Data Protection Regulations 2021, administered by the QFC Data Protection Office, rather than the national law.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed"><em>Which part of your CRM would struggle most under a PDPPL review: consent records, employee access, hosting, WhatsApp integration, or AI automation?</em></p></article><section aria-label="Related Articles" data-testid="related-articles-section" class="mt-16 pt-10 border-t border-zinc-800/80"><h2 class="mb-8 text-2xl md:text-3xl font-black text-white uppercase tracking-tight font-serif">Related Articles</h2><ul class="grid grid-cols-1 md:grid-cols-3 gap-6 list-none p-0 m-0"><li class="group bg-[#0b0b0e] border border-zinc-800/80 rounded-[2rem] p-7 flex flex-col justify-between"><div><div class="flex items-center justify-between gap-2 mb-4"><span class="inline-block px-3 py-1 rounded-full bg-[#ccff00]/10 border border-[#ccff00]/30 text-[#ccff00] text-[10px] font-mono font-bold uppercase tracking-wider">Software</span></div><h3 class="text-lg font-black text-white leading-snug mb-3 font-serif uppercase tracking-tight"><a href="/blog/fintech-software-development-compliance-first-architecture" data-testid="related-article-link" class="hover:text-[#ccff00] transition-colors">Fintech Software Development: Compliance-First Architecture</a></h3><p class="text-zinc-400 text-xs leading-relaxed mb-6 font-sans">Why fintech systems require audit-ready ledgers, deterministic transaction states, role-based access control, and compliance-first software architecture.</p></div><div class="pt-4 border-t border-zinc-800/60"><a href="/blog/fintech-software-development-compliance-first-architecture" class="inline-flex items-center justify-between w-full text-xs font-mono font-bold uppercase tracking-wider text-zinc-300 hover:text-[#ccff00]"><span>Read Article</span></a></div></li><li class="group bg-[#0b0b0e] border border-zinc-800/80 rounded-[2rem] p-7 flex flex-col justify-between"><div><div class="flex items-center justify-between gap-2 mb-4"><span class="inline-block px-3 py-1 rounded-full bg-[#ccff00]/10 border border-[#ccff00]/30 text-[#ccff00] text-[10px] font-mono font-bold uppercase tracking-wider">Software</span></div><h3 class="text-lg font-black text-white leading-snug mb-3 font-serif uppercase tracking-tight"><a href="/blog/custom-software-for-fintech-2026-financial-technology-development-guide" data-testid="related-article-link" class="hover:text-[#ccff00] transition-colors">Custom Software for Fintech in 2026: Financial Technology Development Guide</a></h3><p class="text-zinc-400 text-xs leading-relaxed mb-6 font-sans">A complete engineering guide to building custom financial technology, payment workflows, automated reconciliation, and secure banking integrations.</p></div><div class="pt-4 border-t border-zinc-800/60"><a href="/blog/custom-software-for-fintech-2026-financial-technology-development-guide" class="inline-flex items-center justify-between w-full text-xs font-mono font-bold uppercase tracking-wider text-zinc-300 hover:text-[#ccff00]"><span>Read Article</span></a></div></li><li class="group bg-[#0b0b0e] border border-zinc-800/80 rounded-[2rem] p-7 flex flex-col justify-between"><div><div class="flex items-center justify-between gap-2 mb-4"><span class="inline-block px-3 py-1 rounded-full bg-[#ccff00]/10 border border-[#ccff00]/30 text-[#ccff00] text-[10px] font-mono font-bold uppercase tracking-wider">Development</span></div><h3 class="text-lg font-black text-white leading-snug mb-3 font-serif uppercase tracking-tight"><a href="/blog/custom-software-development-company-karachi-pakistan" data-testid="related-article-link" class="hover:text-[#ccff00] transition-colors">Custom Software Development Company in Karachi, Pakistan</a></h3><p class="text-zinc-400 text-xs leading-relaxed mb-6 font-sans">How AbuQitmirLabs scopes, architects, and delivers production-grade custom business software, ERP integrations, and payment systems from Karachi.</p></div><div class="pt-4 border-t border-zinc-800/60"><a href="/blog/custom-software-development-company-karachi-pakistan" class="inline-flex items-center justify-between w-full text-xs font-mono font-bold uppercase tracking-wider text-zinc-300 hover:text-[#ccff00]"><span>Read Article</span></a></div></li></ul></section></main><footer class="border-t border-white/10 bg-[#050505] text-zinc-400 py-14 mt-16">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8 text-xs">
+    <div>
+      <p class="text-white font-black uppercase tracking-wider mb-3">AbuQitmirLabs</p>
+      <p class="leading-relaxed">Karachi-based growth engineering studio delivering custom software, AI agents, and technical SEO for global B2B teams.</p>
+    </div>
+    <div>
+      <p class="text-white font-bold uppercase tracking-wider mb-3">Services</p>
+      <ul class="space-y-2 list-none p-0 m-0">
+        <li><a href="/custom-software" class="hover:text-[#ccff00]">Custom Software</a></li>
+        <li><a href="/web-development" class="hover:text-[#ccff00]">Web Development</a></li>
+        <li><a href="/ai-agent-development" class="hover:text-[#ccff00]">AI Agent Development</a></li>
+        <li><a href="/seo-mastery" class="hover:text-[#ccff00]">SEO &amp; GEO Engineering</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-white font-bold uppercase tracking-wider mb-3">Resources</p>
+      <ul class="space-y-2 list-none p-0 m-0">
+        <li><a href="/blog" class="hover:text-[#ccff00]">Engineering Blog</a></li>
+        <li><a href="/news/latest" class="hover:text-[#ccff00]">News &amp; Releases</a></li>
+        <li><a href="/case-studies/tajweedpage" class="hover:text-[#ccff00]">Case Studies</a></li>
+        <li><a href="/tools" class="hover:text-[#ccff00]">Free Tools</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-white font-bold uppercase tracking-wider mb-3">Company</p>
+      <ul class="space-y-2 list-none p-0 m-0">
+        <li><a href="/about/our-company" class="hover:text-[#ccff00]">Our Company</a></li>
+        <li><a href="/about/our-team" class="hover:text-[#ccff00]">Our Team</a></li>
+        <li><a href="/editorial-policy" class="hover:text-[#ccff00]">Editorial Policy</a></li>
+        <li><a href="/contact" class="hover:text-[#ccff00]">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</footer></div></div>
+    <script id="__SSR_BLOG_POST__" type="application/json" data-encoding="base64">eyJzbHVnIjoicWF0YXItcGRwcGwtY29tcGxpYW50LWNybSIsInRpdGxlIjoiSG93IHRvIEJ1aWxkIGEgQ1JNIGluIFFhdGFyIFRoYXQgQWN0dWFsbHkgTWVldHMgUERQUEwgUnVsZXMiLCJzZW9UaXRsZSI6IkhvdyB0byBCdWlsZCBhIENSTSBpbiBRYXRhciBUaGF0IEFjdHVhbGx5IE1lZXRzIFBEUFBMIFJ1bGVzIiwiaGVyb1N1YnRpdGxlIjoiIiwiZXhjZXJwdCI6IkEgQ1JNIGluIFFhdGFyIGlzIG5vdCBqdXN0IGEgc2FsZXMgdG9vbCBpdCBpcyBhIGRhdGEgcHJvdGVjdGlvbiBzeXN0ZW0uIFRoaXMgZ3VpZGUgZXhwbGFpbnMgd2hhdCB0aGUgUERQUEwgYWN0dWFsbHkgcmVxdWlyZXMgb2YgYSBDUk0gKGNvbnNlbnQgcmVjb3Jkcywgcm9sZS1iYXNlZCBhY2Nlc3MsIGF1ZGl0IGxvZ3MsIHJldGVudGlvbiwgYnJlYWNoIHJlc3BvbnNlKSwgaG93IHRoZSBtYWlubGFuZCBQRFBQTCBkaWZmZXJzIGZyb20gdGhlIFFGQyByZWdpbWUsIGFuZCB0aGUgZWlnaHQgY29udHJvbHMgdG8gYnVpbGQgaW4gZnJvbSBkYXkgb25lIHJhdGhlciB0aGFuIHBhdGNoIGluIGxhdGVyLiIsIm1ldGFEZXNjcmlwdGlvbiI6IkEgcHJhY3RpY2FsIGd1aWRlIHRvIGJ1aWxkaW5nIGEgQ1JNIGluIFFhdGFyIHRoYXQgc3VwcG9ydHMgUERQUEw6IGNvbnNlbnQgcmVjb3Jkcywgcm9sZS1iYXNlZCBhY2Nlc3MsIGF1ZGl0IGxvZ3MsIHJldGVudGlvbiBydWxlcyBhbmQgYnJlYWNoIHJlc3BvbnNlLiIsImNvbnRlbnQiOiIjIyBRdWljayBUYWtlYXdheXNcblxuLSBQRFBQTCBpcyBRYXRhcidzIExhdyBOby4gMTMgb2YgMjAxNi4gTm8gQ1JNIGlzIFwiUERQUEwgY2VydGlmaWVkXCIgYnkgaXRzZWxmLiBDb21wbGlhbmNlIGNvbWVzIGZyb20gaG93IHRoZSBidXNpbmVzcyBjb2xsZWN0cywgdXNlcyBhbmQgcHJvdGVjdHMgZGF0YSwgbm90IGZyb20gYSB2ZW5kb3IncyBiYWRnZS5cbi0gVGhlIGxhdyB0cmVhdHMgaGVhbHRoIGluZm9ybWF0aW9uLCBldGhuaWMgb3JpZ2luLCByZWxpZ2lvdXMgYmVsaWVmLCBjcmltaW5hbCByZWNvcmRzIGFuZCBjaGlsZHJlbidzIGRhdGEgYXMgcGVyc29uYWwgZGF0YSBvZiBhIHNwZWNpYWwgbmF0dXJlIChBcnRpY2xlIDE2KSwgd2hpY2ggbmVlZHMgZXh0cmEgcGVybWlzc2lvbiBhbmQgY2FyZS5cbi0gRmluZXMgcmVhY2ggdXAgdG8gUUFSIDEsMDAwLDAwMCBmb3IgY29yZSB2aW9sYXRpb25zIGxpa2UgdW5sYXdmdWwgcHJvY2Vzc2luZyBvciBtaXNzZWQgYnJlYWNoIG5vdGlmaWNhdGlvbiAoQXJ0aWNsZSAyMyksIGFuZCB1cCB0byBRQVIgNSwwMDAsMDAwIGZvciBzZXJpb3VzIG9uZXMgc3VjaCBhcyBtaXNoYW5kbGluZyBzcGVjaWFsLW5hdHVyZSBkYXRhIChBcnRpY2xlIDI0KS4gQSBsZWdhbCBwZXJzb24gY2FuIGJlIGZpbmVkIHVwIHRvIFFBUiAxLDAwMCwwMDAgdG9vIChBcnRpY2xlIDI1KS5cbi0gQXJ0aWNsZSAxNSBkb2VzIG5vdCByZXF1aXJlIGV2ZXJ5IENSTSBkYXRhYmFzZSB0byBzaXQgcGh5c2ljYWxseSBpbnNpZGUgUWF0YXIuIFdoYXQgbWF0dGVycyBpcyB0aGUgcHJvY2Vzc2luZyBhcnJhbmdlbWVudCwgbm90IHRoZSBzZXJ2ZXIncyBwb3N0Y29kZS5cbi0gVGhlIGZpeCBpcyBidWlsZGluZyBjb25zZW50IHJlY29yZHMsIHJvbGUtYmFzZWQgYWNjZXNzLCBhdWRpdCBsb2dzLCByZXRlbnRpb24gcnVsZXMgYW5kIGEgYnJlYWNoLXJlc3BvbnNlIHBsYW4gaW50byB0aGUgQ1JNIGZyb20gZGF5IG9uZSwgbm90IHBhdGNoaW5nIHRoZW0gaW4gbGF0ZXIuXG5cbiMjIEEgQ1JNIElzIE5vdCBKdXN0IGEgU2FsZXMgVG9vbCBpbiBRYXRhci4gSXQncyBhIERhdGEgUHJvdGVjdGlvbiBTeXN0ZW0uXG5cblBpY3R1cmUgYSBwcm9wZXJ0eSBhZ2VuY3kgaW4gRG9oYSBydW5uaW5nIG9uZSBDUk0gZm9yIHdlYnNpdGUgZW5xdWlyaWVzLCBXaGF0c0FwcCBjaGF0cywgcHJvcGVydHktcG9ydGFsIGxlYWRzIGFuZCBpdHMgc2FsZXMgdGVhbS5cblxuQSBidXllciBzdWJtaXRzIGFuIGVucXVpcnkuIFRoZSBDUk0gbm93IGhvbGRzIHRoZWlyIG5hbWUsIHBob25lIG51bWJlciwgYnVkZ2V0LCBwcmVmZXJyZWQgbG9jYXRpb24gYW5kIHRoZSBmdWxsIGNvbnZlcnNhdGlvbi4gVGhlIHNhbGVzIHRlYW0gY2FuIHNlZSBpdC4gTWFya2V0aW5nIGV4cG9ydHMgdGhlIGxpc3QuIEFuIGF1dG9tYXRpb24gdG9vbCByZWNlaXZlcyB0aGUgY2hhdC4gQW4gYW5hbHl0aWNzIHNlcnZpY2UgbG9ncyB0aGUgYWN0aXZpdHkuIEEgbWFuYWdlciBkb3dubG9hZHMgYSBzcHJlYWRzaGVldCBmb3IgYSBtb250aGx5IHJlcG9ydC5cblxuRWFjaCBzdGVwIGxvb2tzIGhhcm1sZXNzIG9uIGl0cyBvd24uIFRoZSBwcm9ibGVtIHNob3dzIHVwIHdoZW4gc29tZW9uZSBhc2tzIGEgYmFzaWMgcXVlc3Rpb24gdGhlIGJ1c2luZXNzIGNhbid0IGFuc3dlcjogV2h5IHdhcyB0aGlzIGNvbGxlY3RlZD8gRGlkIHRoZSBwZXJzb24ga25vdyBob3cgaXQgd291bGQgYmUgdXNlZD8gV2hvIGNhbiBhY3R1YWxseSBzZWUgaXQ/IEhvdyBsb25nIHdpbGwgaXQgYmUga2VwdD8gQ2FuIGl0IGJlIGNvcnJlY3RlZCBvciBkZWxldGVkIG9uIHJlcXVlc3Q/XG5cbkEgQ1JNIHRoYXQgY2FuJ3QgYW5zd2VyIHRob3NlIHF1ZXN0aW9ucyBpc24ndCBqdXN0IGEgc2FsZXMgZGF0YWJhc2UgYW55bW9yZS4gSXQncyBhIHN5c3RlbSB0aGF0IGNvbGxlY3RzLCBzdG9yZXMsIHNoYXJlcyBhbmQgc29tZXRpbWVzIGxvc2VzIHBlcnNvbmFsIGRhdGEsIGFuZCBpbiBRYXRhciB0aGF0IG1ha2VzIGl0IGEgZGF0YSBwcm90ZWN0aW9uIHN5c3RlbSB3aGV0aGVyIHRoZSBidXNpbmVzcyBwbGFubmVkIGl0IHRoYXQgd2F5IG9yIG5vdC5cblxuIyMgV2hhdCBRYXRhcidzIFBEUFBMIEFjdHVhbGx5IENvdmVyc1xuXG5RYXRhcidzIFBlcnNvbmFsIERhdGEgUHJpdmFjeSBQcm90ZWN0aW9uIExhdywgTGF3IE5vLiAxMyBvZiAyMDE2LCB3YXMgdGhlIGZpcnN0IHN0YW5kYWxvbmUgZGF0YSBwcm90ZWN0aW9uIGxhdyBpbiB0aGUgR3VsZi4gSXQgY292ZXJzIHBlcnNvbmFsIGRhdGEgdGhhdCBpcyBwcm9jZXNzZWQgZWxlY3Ryb25pY2FsbHksIHByZXBhcmVkIGZvciBlbGVjdHJvbmljIHByb2Nlc3NpbmcsIG9yIGhhbmRsZWQgdGhyb3VnaCBhIG1peCBvZiBlbGVjdHJvbmljIGFuZCB0cmFkaXRpb25hbCBtZXRob2RzLCB3aGljaCBpcyBleGFjdGx5IGhvdyBhIG1vZGVybiBDUk0gd29ya3MuXG5cblRoYXQgbWFrZXMgaXQgcmVsZXZhbnQgdG8gYWxtb3N0IGFueSBidXNpbmVzcyBob2xkaW5nIGN1c3RvbWVyIGNvbnRhY3QgZGV0YWlsczogcmV0YWlsZXJzLCByZWFsIGVzdGF0ZSBhZ2VuY2llcywgY2xpbmljcywgc2Nob29scywgaG9zcGl0YWxpdHkgYnVzaW5lc3NlcyBhbmQgdGhlIHNvZnR3YXJlIGNvbXBhbmllcyB0aGF0IGhvc3Qgb3IgaW50ZWdyYXRlIHRoZWlyIENSTXMuXG5cbk9uZSBkZXRhaWwgdHJpcHMgdXAgYSBsb3Qgb2YgYnVzaW5lc3NlczogUWF0YXIgcnVucyB0d28gc2VwYXJhdGUgcHJpdmFjeSByZWdpbWVzLlxuXG58ICB8IFFhdGFyIG1haW5sYW5kIHwgUWF0YXIgRmluYW5jaWFsIENlbnRyZSAoUUZDKSB8XG58IC0tLSB8IC0tLSB8IC0tLSB8XG58IExhdyB8IExhdyBOby4gMTMgb2YgMjAxNiB8IFFGQyBEYXRhIFByb3RlY3Rpb24gUmVndWxhdGlvbnMgMjAyMSB8XG58IFJlZ3VsYXRvciB8IE5hdGlvbmFsIEN5YmVyIFNlY3VyaXR5IEFnZW5jeSAoTkNTQSkgfCBRRkMgRGF0YSBQcm90ZWN0aW9uIE9mZmljZSB8XG58IEFwcGxpZXMgdG8gfCBPcmdhbmlzYXRpb25zIHByb2Nlc3NpbmcgZGF0YSB1bmRlciB0aGUgbmF0aW9uYWwgbGF3J3Mgc2NvcGUgfCBDb250cm9sbGVycyBhbmQgcHJvY2Vzc29ycyBvcGVyYXRpbmcgd2l0aGluIHRoZSBRRkMgfFxufCBDcm9zcy1ib3JkZXIgcnVsZXMgfCBBcnRpY2xlIDE1IHwgQXJ0aWNsZXMgMjMgYW5kIDI0IG9mIHRoZSBRRkMgUmVndWxhdGlvbnMgfFxuXG5SZWdpc3RlcmluZyBhIGNvbXBhbnkgaW4gUWF0YXIgZG9lc24ndCBhdXRvbWF0aWNhbGx5IHB1dCBpdCB1bmRlciB0aGUgUUZDIHJlZ2ltZSwgYW5kIGEgUUZDIGNvbXBhbnkgc2hvdWxkbid0IGFzc3VtZSB0aGUgbmF0aW9uYWwgbGF3IGlzIGl0cyBvbmx5IHJlZmVyZW5jZSBwb2ludCBlaXRoZXIuIENvbmZpcm0gd2hpY2ggcmVnaW1lIGFjdHVhbGx5IGFwcGxpZXMgYmVmb3JlIGNvbmZpZ3VyaW5nIGFueXRoaW5nLlxuXG4jIyBUaGUgUERQUEwgUnVsZXMgVGhhdCBBY3R1YWxseSBTaGFwZSBhIENSTVxuXG5BIHByaXZhY3kgcG9saWN5IGNhbid0IGZpeCBhIGJhZGx5IGNvbmZpZ3VyZWQgQ1JNLiBUaGVzZSBhcmUgdGhlIHBhcnRzIG9mIHRoZSBsYXcgdGhhdCBhY3R1YWxseSBjaGFuZ2UgaG93IHRoZSBzeXN0ZW0gc2hvdWxkIGJlIGJ1aWx0LCBlYWNoIHBhaXJlZCB3aXRoIHRoZSBwcm9ibGVtIGl0IHNvbHZlcy5cblxuKipDb25zZW50IGFuZCBsYXdmdWwgYmFzaXMgKEFydGljbGUgNCkuKiogTm90IGV2ZXJ5IENSTSBhY3Rpb24gaGFzIHRoZSBzYW1lIGxlZ2FsIGJhc2lzLiBSZXNwb25kaW5nIHRvIGFuIGVucXVpcnksIGZ1bGZpbGxpbmcgYSBib29raW5nIGFuZCBzZW5kaW5nIGEgbWFya2V0aW5nIG1lc3NhZ2UgYXJlIGRpZmZlcmVudCBhY3Rpdml0aWVzIGFuZCBzaG91bGRuJ3QgYmUgdHJlYXRlZCBhcyBvbmUgYmxhbmtldCBwZXJtaXNzaW9uLiAqRml4Oioga2VlcCBhIHB1cnBvc2UgcmVnaXN0ZXIuIEZvciBldmVyeSBDUk0gd29ya2Zsb3csIHJlY29yZCBpdHMgcHVycG9zZSwgdGhlIGRhdGEgaXQgdG91Y2hlcyBhbmQgaXRzIGxlZ2FsIGJhc2lzLlxuXG4qKkluZGl2aWR1YWwgcmlnaHRzIChBcnRpY2xlcyA1IGFuZCA2KS4qKiBDdXN0b21lcnMgY2FuIGFzayB0byBhY2Nlc3MsIGNvcnJlY3QsIG9iamVjdCB0byBvciB3aXRoZHJhdyBjb25zZW50IGZvciB0aGVpciBkYXRhLiBUaGUgcHJvYmxlbSBpcyB0aGF0IHRoZSBzYW1lIHdyb25nIHBob25lIG51bWJlciBvZnRlbiBsaXZlcyBpbiB0aHJlZSBkaWZmZXJlbnQgc3lzdGVtcy4gKkZpeDoqIGEgc2luZ2xlIHJlcXVlc3QtaGFuZGxpbmcgd29ya2Zsb3cgdGhhdCBsb2NhdGVzIGV2ZXJ5IGNvcHkgb2YgYSByZWNvcmQgYmVmb3JlIHJlc3BvbmRpbmcsIG5vdCBqdXN0IHRoZSBvbmUgaW4gdGhlIENSTSdzIG1haW4gc2NyZWVuLlxuXG4qKlByaXZhY3kgYnkgZGVzaWduIChBcnRpY2xlIDgpLioqIE1hbnkgYnVzaW5lc3NlcyBvbmx5IHRoaW5rIGFib3V0IHByaXZhY3kgYWZ0ZXIgdGhlIENSTSBpcyBhbHJlYWR5IGZ1bGwgb2YgY3VzdG9tZXIgZGF0YS4gKkZpeDoqIGJ1aWxkIHJvbGUtYmFzZWQgYWNjZXNzLCBlbmNyeXB0aW9uLCBkYXRhIG1pbmltaXNhdGlvbiBhbmQgcmV0ZW50aW9uIHJ1bGVzIGluIGZyb20gdGhlIHN0YXJ0LCBub3QgYXMgYSBwcmUtbGF1bmNoIGNoZWNrbGlzdC5cblxuKipUZWxsaW5nIHBlb3BsZSB3aGF0IGhhcHBlbnMgdG8gdGhlaXIgZGF0YSAoQXJ0aWNsZSA5KS4qKiBBIHdlYnNpdGUgZm9ybSBjb2xsZWN0cyBhbiBlbWFpbCBhbmQgcGhvbmUgbnVtYmVyLCBidXQgbmV2ZXIgbWVudGlvbnMgdGhhdCBhIHRoaXJkLXBhcnR5IENSTSBvciBtZXNzYWdpbmcgcGxhdGZvcm0gd2lsbCBwcm9jZXNzIGl0LiAqRml4OiogYSBwcml2YWN5IG5vdGljZSBhdCB0aGUgcG9pbnQgb2YgY29sbGVjdGlvbiB0aGF0IG1hdGNoZXMgd2hhdCB0aGUgQ1JNIGFjdHVhbGx5IGRvZXMsIG5vdCBhIGdlbmVyaWMgdGVtcGxhdGUuXG5cbioqQ29sbGVjdGluZyBvbmx5IHdoYXQncyBuZWVkZWQgKEFydGljbGUgMTApLioqIEEgYm9va2luZyBmb3JtIGFza2luZyBmb3IgSUQgZG9jdW1lbnRzIGFuZCBmYW1pbHkgZGV0YWlscyB3aGVuIGl0IG9ubHkgbmVlZHMgYSBuYW1lIGFuZCBwaG9uZSBudW1iZXIgaXMgY29sbGVjdGluZyBtb3JlIHRoYW4gdGhlIGxhdyBhbGxvd3MuICpGaXg6KiByZXZpZXcgZXZlcnkgQ1JNIGZpZWxkIGFuZCBhc2sgd2hhdCBidXNpbmVzcyBwdXJwb3NlIGl0IGFjdHVhbGx5IHNlcnZlcy5cblxuKipBbiBvcGVyYXRpb25hbCBwcm9jZXNzLCBub3QganVzdCBhIHBvbGljeSAoQXJ0aWNsZSAxMSkuKiogSGF2aW5nIGEgcHJpdmFjeSBwb2xpY3kgbWVhbnMgbm90aGluZyBpZiBubyBlbXBsb3llZSBrbm93cyB3aGF0IHRvIGRvIHdoZW4gYSBjdXN0b21lciBhc2tzIGZvciB0aGVpciBkYXRhIHRvIGJlIGRlbGV0ZWQuICpGaXg6KiBhc3NpZ24gcmVhbCBvd25lcnMgZm9yIGNvbXBsYWludHMsIGFjY2VzcyByZXF1ZXN0cywgcHJvY2Vzc29yIG9uYm9hcmRpbmcgYW5kIHN0YWZmIHRyYWluaW5nLlxuXG4qKlNoYXJpbmcgZGF0YSB3aXRoIHByb2Nlc3NvcnMgKEFydGljbGUgMTIpLioqIENvbm5lY3RpbmcgYSBDUk0gdG8gYSBtYXJrZXRpbmcgdG9vbCB3aXRob3V0IGNoZWNraW5nIHdoYXQgZGF0YSBtb3ZlcyBpcyBhIGNvbW1vbiwgcXVpZXQgbWlzdGFrZS4gKkZpeDoqIGFuIGludGVncmF0aW9uIHJlZ2lzdGVyIGxpc3RpbmcgZXZlcnkgY29ubmVjdGVkIHRvb2wsIHdoYXQgaXQgcmVjZWl2ZXMgYW5kIHdoeS5cblxuKipTZWN1cml0eSBhbmQgYnJlYWNoIHJlc3BvbnNlIChBcnRpY2xlcyAxMyBhbmQgMTQpLioqIEEgbG9zdCBsYXB0b3Agb3IgYW4gZXhwb3NlZCBBUEkga2V5IGlzIGEgc2VjdXJpdHkgcHJvYmxlbSB1bnRpbCBzb21lb25lIGhhcyB0byBkZWNpZGUgd2hldGhlciB0byB0ZWxsIHRoZSByZWd1bGF0b3IgYW5kIGFmZmVjdGVkIGN1c3RvbWVycywgYW5kIGJ5IHdoZW4uIE5DU0EgZ3VpZGFuY2UgcG9pbnRzIHRvIG5vdGlmeWluZyBzZXJpb3VzIGJyZWFjaGVzIHF1aWNrbHksIGNvbW1vbmx5IGNpdGVkIGFzIHdpdGhpbiA3MiBob3VycywgdGhvdWdoIHRoaXMgc2hvdWxkIGJlIGNvbmZpcm1lZCBhZ2FpbnN0IGN1cnJlbnQgZ3VpZGFuY2UgcmF0aGVyIHRoYW4gYXNzdW1lZC4gKkZpeDoqIGVuY3J5cHRpb24sIE1GQSwgYXVkaXQgbG9ncyBhbmQgYSB3cml0dGVuIGluY2lkZW50LXJlc3BvbnNlIHBsYW4gd2l0aCBhIG5hbWVkIG93bmVyLCBwcmVwYXJlZCBiZWZvcmUgYW4gaW5jaWRlbnQgaGFwcGVucywgbm90IGR1cmluZyBvbmUuXG5cbioqQ3Jvc3MtYm9yZGVyIGRhdGEgKEFydGljbGUgMTUpLioqIEEgY29tbW9uIG15dGggaXMgdGhhdCBhIENSTSBob3N0ZWQgb3V0c2lkZSBRYXRhciBpcyBhdXRvbWF0aWNhbGx5IGFnYWluc3QgdGhlIGxhdy4gSXQgaXNuJ3QuIEFydGljbGUgMTUgcmVzdHJpY3RzIG1lYXN1cmVzIHRoYXQgd291bGQgbGltaXQgY3Jvc3MtYm9yZGVyIGZsb3dzLCB3aXRoIGV4Y2VwdGlvbnMgd2hlcmUgcHJvY2Vzc2luZyBicmVhY2hlcyB0aGUgbGF3LiAqRml4OiogYXNzZXNzIHdoZXJlIHRoZSBkYXRhYmFzZSwgYmFja3VwcywgYW5kIGFueSBBSSBvciBhbmFseXRpY3MgcHJvdmlkZXJzIGFjdHVhbGx5IHNpdCwgcmF0aGVyIHRoYW4gcGlja2luZyBhIGhvc3RpbmcgbG9jYXRpb24gYmFzZWQgb24gYSBzbG9nYW4uXG5cbioqU3BlY2lhbC1uYXR1cmUgZGF0YSAoQXJ0aWNsZSAxNikuKiogSGVhbHRoIHJlY29yZHMsIHJlbGlnaW91cyBiZWxpZWYsIGV0aG5pYyBvcmlnaW4sIGNyaW1pbmFsIGhpc3RvcnkgYW5kIGNoaWxkcmVuJ3MgZGF0YSBuZWVkIHNwZWNpZmljIHBlcm1pc3Npb24gYmVmb3JlIHByb2Nlc3NpbmcsIG5vdCBqdXN0IGEgc3RhbmRhcmQgY29uc2VudCBjaGVja2JveC4gVGhpcyBtYXR0ZXJzIG1vc3QgZm9yIGNsaW5pY3MsIHNjaG9vbHMgYW5kIEhSIHN5c3RlbXMuICpGaXg6KiBrZWVwIHRoaXMgZGF0YSBvdXQgb2YgdGhlIG9yZGluYXJ5IHNhbGVzIHBpcGVsaW5lLCBiZWhpbmQgaXRzIG93biBwZXJtaXNzaW9ucyBhbmQgbW9uaXRvcmluZy5cblxuKipEaXJlY3QgbWFya2V0aW5nIChBcnRpY2xlIDIyKS4qKiBBIGN1c3RvbWVyIHdobyBhc2tzIGZvciBhIHByb3BlcnR5IHZpZXdpbmcgaXNuJ3QgYXV0b21hdGljYWxseSBvcHRlZCBpbnRvIGV2ZXJ5IGZ1dHVyZSBXaGF0c0FwcCBwcm9tb3Rpb24uICpGaXg6KiBzZXBhcmF0ZSB0cmFuc2FjdGlvbmFsIG1lc3NhZ2VzIGZyb20gbWFya2V0aW5nIG1lc3NhZ2VzLCBhbmQga2VlcCBhIGNvbnNlbnQgcmVjb3JkIGZvciBlYWNoIG1hcmtldGluZyBjaGFubmVsIChkYXRlLCBzb3VyY2UsIHdvcmRpbmcgdmVyc2lvbiwgb3B0LW91dCBzdGF0dXMpLlxuXG4qKlBlbmFsdGllcyAoQXJ0aWNsZXMgMjMgdG8gMjUpLioqIEZpbmVzIHJ1biB1cCB0byBRQVIgMSwwMDAsMDAwIGZvciBjb3JlIHZpb2xhdGlvbnMgbGlrZSB1bmxhd2Z1bCBwcm9jZXNzaW5nIG9yIG1pc3NlZCBicmVhY2ggbm90aWZpY2F0aW9uLCBhbmQgdXAgdG8gUUFSIDUsMDAwLDAwMCBmb3Igc2VyaW91cyBvbmVzIHN1Y2ggYXMgbWlzaGFuZGxpbmcgc3BlY2lhbC1uYXR1cmUgZGF0YSBvciBmYWlsaW5nIHRvIHByb3RlY3QgY2hpbGRyZW4ncyBkYXRhIG9ubGluZS4gQSBsZWdhbCBwZXJzb24gY2FuIHNlcGFyYXRlbHkgYmUgZmluZWQgdXAgdG8gUUFSIDEsMDAwLDAwMCB3aGVuIHRoZSB2aW9sYXRpb24gaXMgY29tbWl0dGVkIGluIGl0cyBuYW1lLlxuXG5UaGlzIGlzIGdlbmVyYWwgaW5mb3JtYXRpb24sIG5vdCBsZWdhbCBhZHZpY2UuIEEgYnVzaW5lc3MncyBleGFjdCBvYmxpZ2F0aW9ucyBkZXBlbmQgb24gaXRzIHNlY3RvciwgcmVnaXN0cmF0aW9uIGFuZCBjdXN0b21lciBiYXNlLCBzbyBjb25maXJtIHNwZWNpZmljcyB3aXRoIE5DU0EgZ3VpZGFuY2Ugb3IgcXVhbGlmaWVkIFFhdGFyIGxlZ2FsIGNvdW5zZWwgYmVmb3JlIGxhdW5jaC5cblxuIyMgVGhlIEVpZ2h0IENSTSBDb250cm9scyBUaGF0IEFjdHVhbGx5IFN1cHBvcnQgUERQUExcblxufCBDb250cm9sIHwgV2hhdCBpdCBkb2VzIHwgUmlzayBpdCByZWR1Y2VzIHxcbnwgLS0tIHwgLS0tIHwgLS0tIHxcbnwgQ29uc2VudCBhbmQgcHVycG9zZSByZWNvcmRzIHwgU3RvcmVzIHdoZW4sIGhvdyBhbmQgd2h5IHNvbWVvbmUgYWdyZWVkLCBhbmQgdG8gd2hhdCB8IENvbnRhY3RpbmcgcGVvcGxlIHdpdGhvdXQgcGVybWlzc2lvbiB8XG58IFJvbGUtYmFzZWQgYWNjZXNzIHwgTGltaXRzIHdobyBjYW4gc2VlIHdoaWNoIHJlY29yZHMgfCBTdGFmZiB2aWV3aW5nIGRhdGEgdGhleSBkb24ndCBuZWVkIHxcbnwgQXVkaXQgbG9ncyB8IFJlY29yZHMgdmlld3MsIGV4cG9ydHMgYW5kIGVkaXRzIHwgTm8gd2F5IHRvIHNob3cgd2hvIGFjY2Vzc2VkIHdoYXQgfFxufCBFbmNyeXB0aW9uIHwgUHJvdGVjdHMgZGF0YSBpbiB0cmFuc2l0IGFuZCBhdCByZXN0IHwgRXhwb3N1cmUgaWYgZGF0YSBpcyBpbnRlcmNlcHRlZCBvciBsb3N0IHxcbnwgUmV0ZW50aW9uIGFuZCBkZWxldGlvbiBydWxlcyB8IFNldHMgcmV2aWV3IGRhdGVzIGFuZCByZW1vdmVzIG9sZCBkYXRhIHwgSG9sZGluZyBkYXRhIHdpdGggbm8gcmVtYWluaW5nIHJlYXNvbiB8XG58IEV4cG9ydCBsaW1pdHMgfCBSZXN0cmljdHMgYW5kIG1vbml0b3JzIGJ1bGsgZG93bmxvYWRzIHwgQ3VzdG9tZXIgbGlzdHMgbGVhdmluZyB0aGUgc3lzdGVtIHVubm90aWNlZCB8XG58IEluY2lkZW50IHJlc3BvbnNlIHwgQWxlcnRzLCBlc2NhbGF0aW9uIHN0ZXBzIGFuZCBhIG5hbWVkIG93bmVyIHwgQSBzbG93LCBjb25mdXNlZCByZWFjdGlvbiB0byBhIGJyZWFjaCB8XG58IERvY3VtZW50YXRpb24gfCBSZWNvcmRzIGRhdGEgZmxvd3MsIHB1cnBvc2VzIGFuZCBkZWNpc2lvbnMgfCBObyBldmlkZW5jZSBvZiBob3cgdGhlIHN5c3RlbSBhY3R1YWxseSB3b3JrcyB8XG5cbkhlcmUncyBob3cgYSBjb25zZW50IHJlY29yZCBzaG91bGQgbW92ZSB0aHJvdWdoIHRoZSBzeXN0ZW0gaW4gcHJhY3RpY2U6XG5cbmBgYFxuQ3VzdG9tZXIgc2hhcmVzIGRhdGEgKHdlYiBmb3JtIC8gV2hhdHNBcHAgLyBpbiBwZXJzb24pXG4gICAtPiBQdXJwb3NlIGFuZCBjb25zZW50IHdvcmRpbmcgc2hvd25cbiAgIC0+IENSTSBzdG9yZXM6IHRpbWUsIHNvdXJjZSwgcHVycG9zZSwgd29yZGluZyB2ZXJzaW9uXG4gICAtPiBTdGFmZiBzZWUgb25seSB0aGUgcGVybWl0dGVkIHB1cnBvc2Ugb24gdGhlIHJlY29yZFxuICAgLT4gTWFya2V0aW5nIGNvbnRhY3QgYWxsb3dlZCBvbmx5IHdoZXJlIGNvbnNlbnQgZXhpc3RzXG4gICAtPiBPcHQtb3V0IHJlY29yZGVkOyB0aGF0IHVzZSBzdG9wcyBpbW1lZGlhdGVseVxuICAgLT4gUmV2aWV3IGRhdGUgdHJpZ2dlcnMgYSByZXRlbnRpb24gY2hlY2tcbiAgIC0+IEV2ZXJ5IHZpZXcsIGV4cG9ydCBhbmQgY2hhbmdlIGlzIGxvZ2dlZFxuYGBgXG5cbiMjIEFJLCBXaGF0c0FwcCBhbmQgQ2xvdWQgQ1JNOiBXaGVyZSB0aGUgTmV3IFJpc2sgU2l0c1xuXG5Nb3N0IFFhdGFyIGJ1c2luZXNzZXMgYXJlbid0IGJ1aWxkaW5nIHRoZWlyIG93biBDUk0gZnJvbSBzY3JhdGNoLiBUaGV5J3JlIGNvbm5lY3RpbmcgV2hhdHNBcHAsIGNsb3VkIHBsYXRmb3JtcyBhbmQgaW5jcmVhc2luZ2x5IEFJIGFzc2lzdGFudHMgdG8gb25lIHRoZXkgYWxyZWFkeSBoYXZlLCBhbmQgZWFjaCBjb25uZWN0aW9uIGlzIGl0cyBvd24gcHJvY2Vzc2luZyBhY3Rpdml0eS5cblxuKipBSSBhc3Npc3RhbnRzLioqIEFuIEFJIHRvb2wgdGhhdCBkcmFmdHMgcmVwbGllcyBvciBzdW1tYXJpc2VzIGNvbnZlcnNhdGlvbnMgc2hvdWxkIG9ubHkgcmVjZWl2ZSB0aGUgZmllbGRzIGl0cyB0YXNrIGFjdHVhbGx5IG5lZWRzLCBub3QgdGhlIGZ1bGwgY3VzdG9tZXIgcmVjb3JkLiBBIHJlc3BvbnNlIHRvIGEgcHJvcGVydHkgZW5xdWlyeSBuZWVkcyB0aGUgcXVlc3Rpb24sIHRoZSBwcm9wZXJ0eSBhbmQgdGhlIGF2YWlsYWJsZSBzbG90cywgbm90IHRoZSBjdXN0b21lcidzIGVudGlyZSBoaXN0b3J5LiBLZWVwIHNlbnNpdGl2ZSBhY3Rpb25zIGJlaGluZCBodW1hbiByZXZpZXcgYW5kIGxvZyB3aGF0IHRoZSBBSSByZXRyaWV2ZWQuXG5cbioqV2hhdHNBcHAgaW50ZWdyYXRpb24uKiogVHJlYXQgYSBXaGF0c0FwcCBlbnF1aXJ5IGxpa2UgYW55IG90aGVyIENSTSBlbnRyeSBwb2ludDogaWRlbnRpZnkgdGhlIHB1cnBvc2UsIHJlc3RyaWN0IGFjY2VzcywgYW5kIGRvbid0IGxldCBhIGN1c3RvbWVyJ3MgZmlyc3QgbWVzc2FnZSBkb3VibGUgYXMgcGVybWlzc2lvbiBmb3IgdW5saW1pdGVkIGZ1dHVyZSBtYXJrZXRpbmcuXG5cbioqQ2xvdWQgQ1JNIHZlbmRvcnMuKiogQmVmb3JlIHBpY2tpbmcgYSBwbGF0Zm9ybSwgYXNrIHdoZXJlIHRoZSBkYXRhYmFzZSBhbmQgYmFja3VwcyBhcmUgaG9zdGVkLCB3aGljaCBjb3VudHJpZXMgc3VwcG9ydCBzdGFmZiBjYW4gYWNjZXNzIHJlY29yZHMgZnJvbSwgd2hldGhlciB0aGUgdmVuZG9yIHVzZXMgc3VicHJvY2Vzc29ycywgYW5kIHdoYXQgaGFwcGVucyB0byB0aGUgZGF0YSB3aGVuIHRoZSBjb250cmFjdCBlbmRzLiBBIHZlbmRvcidzIElTTyAyNzAwMSBvciBTT0MgMiBjZXJ0aWZpY2F0ZSBpcyB1c2VmdWwgZXZpZGVuY2UsIGJ1dCBpdCBkb2Vzbid0IGJ5IGl0c2VsZiBtYWtlIHlvdXIgb3duIENSTSBzZXR1cCBQRFBQTC1jb21wbGlhbnQuIFRoYXQgc3RpbGwgZGVwZW5kcyBvbiBob3cgeW91ciBidXNpbmVzcyBjb25maWd1cmVzIGFuZCB1c2VzIGl0LlxuXG4jIyBBIFByYWN0aWNhbCBFeGFtcGxlOiBBIERvaGEgUHJvcGVydHkgQWdlbmN5J3MgQ1JNIEZpeFxuXG5BIHJlYWwgZXN0YXRlIGFnZW5jeSB0YWtlcyBlbnF1aXJpZXMgdGhyb3VnaCBpdHMgd2Vic2l0ZSwgV2hhdHNBcHAgYW5kIHByb3BlcnR5IHBvcnRhbHMuIEl0cyBDUk0gaG9sZHMgYnV5ZXIgZGV0YWlscywgcmVudGFsIGVucXVpcmllcywgYnVkZ2V0cyBhbmQgZnVsbCBzYWxlcyBjb252ZXJzYXRpb25zLlxuXG5UaGUgcHJvYmxlbTogbWFya2V0aW5nIHN0YWZmIGNhbiBleHBvcnQgZXZlcnkgY3VzdG9tZXIgcmVjb3JkLCBzYWxlcyByZXBzIGNhbiBzZWUgZW5xdWlyaWVzIHRoYXQgYXJlbid0IHRoZWlycywgYW5kIG5vYm9keSB0cmFja3MgbWFya2V0aW5nIGNvbnNlbnQuIFRoZSBhZ2VuY3kgYWxzbyBjYW4ndCBzYXkgd2hpY2ggb3V0c2lkZSB0b29scyByZWNlaXZlIGl0cyBjdXN0b21lciBkYXRhLlxuXG5UaGUgZml4OiB3ZWJzaXRlIGFuZCBXaGF0c0FwcCBlbnF1aXJpZXMgZW50ZXIgdGhyb3VnaCBhdXRoZW50aWNhdGVkIGludGVncmF0aW9ucyB0aWVkIHRvIGEgZG9jdW1lbnRlZCBwdXJwb3NlLiBTYWxlcyByZXBzIHNlZSBvbmx5IHRoZWlyIG93biBhc3NpZ25lZCByZWNvcmRzLiBNYXJrZXRpbmcgYWNjZXNzIGlzIHJlc3RyaWN0ZWQgYW5kIGNvbnNlbnQtZ2F0ZWQuIEV2ZXJ5IGNvbm5lY3RlZCB0b29sIGlzIHJldmlld2VkIGFuZCBsb2dnZWQuIFJlY29yZCBjaGFuZ2VzIGFuZCBleHBvcnRzIGFyZSB0cmFja2VkLiBSZXRlbnRpb24gcnVsZXMgYXBwbHkgYnkgZGF0YSB0eXBlLlxuXG5UaGUgcmVzdWx0OiB0aGUgYWdlbmN5IGNhbiBmaW5hbGx5IHNheSB3aGVyZSBjdXN0b21lciBkYXRhIGdvZXMsIHdobyBjYW4gc2VlIGl0IGFuZCBob3cgbWFya2V0aW5nIHBlcm1pc3Npb24gaXMgdHJhY2tlZC4gVGhpcyBpcyBhbiBpbGx1c3RyYXRpdmUgc2NlbmFyaW8sIG5vdCBhIGNsYWltIGFib3V0IGEgc3BlY2lmaWMgY2xpZW50IHByb2plY3QuXG5cbiMjIEEgU2V2ZW4tU3RlcCBSb2FkbWFwIHRvIGEgUERQUEwtUmVhZHkgQ1JNXG5cbjEuICoqQ29uZmlybSB0aGUgbGVnYWwgZnJhbWV3b3JrLioqIERlY2lkZSB3aGV0aGVyIHRoZSBidXNpbmVzcyBzaXRzIHVuZGVyIHRoZSBuYXRpb25hbCBQRFBQTCwgdGhlIFFGQyByZWd1bGF0aW9ucywgb3IgYm90aCBmb3IgZGlmZmVyZW50IGFjdGl2aXRpZXMuXG4yLiAqKk1hcCB0aGUgZGF0YS4qKiBMaXN0IGV2ZXJ5IHNvdXJjZSBvZiBjdXN0b21lciBkYXRhLCBpdHMgcHVycG9zZSwgd2hlcmUgaXQncyBzdG9yZWQgYW5kIHdobyBjYW4gYWNjZXNzIGl0LCBpbmNsdWRpbmcgc3ByZWFkc2hlZXRzIGFuZCBXaGF0c0FwcC5cbjMuICoqRml4IGNvbnNlbnQgYW5kIGNvbGxlY3Rpb24uKiogVXBkYXRlIHByaXZhY3kgbm90aWNlcyBhbmQgY29sbGVjdGlvbiBwb2ludHMgc28gdGhleSBtYXRjaCB3aGF0IHRoZSBDUk0gYWN0dWFsbHkgZG9lcy5cbjQuICoqU2V0IGFjY2VzcyBieSByb2xlLioqIEdpdmUgZWFjaCByb2xlIG9ubHkgdGhlIGZpZWxkcyBpdHMgam9iIG5lZWRzLCBhbmQgcmVtb3ZlIHN0YW5kaW5nIGFjY2VzcyBub2JvZHkgdXNlcy5cbjUuICoqUmV2aWV3IGV2ZXJ5IHZlbmRvciBhbmQgaW50ZWdyYXRpb24uKiogTGlzdCBDUk0gaG9zdGluZywgbWVzc2FnaW5nLCBlbWFpbCwgYW5hbHl0aWNzIGFuZCBBSSB0b29scywgYW5kIHdoYXQgZWFjaCBvbmUgcmVjZWl2ZXMuXG42LiAqKkJ1aWxkIHJldGVudGlvbiBhbmQgaW5jaWRlbnQgcHJvY2VkdXJlcy4qKiBTZXQgZGVsZXRpb24gdGltZWxpbmVzIHBlciBkYXRhIHR5cGUgYW5kIHdyaXRlIGEgYnJlYWNoLXJlc3BvbnNlIHBsYW4gd2l0aCBhIG5hbWVkIG93bmVyLlxuNy4gKipUZXN0IHRoZSB3aG9sZSBzeXN0ZW0sIGluY2x1ZGluZyBmYWlsdXJlLioqIFRlc3QgZXhwb3J0cywgY29uc2VudCB3aXRoZHJhd2FsLCBjb3JyZWN0aW9uIHJlcXVlc3RzIGFuZCB0aGUgaW5jaWRlbnQgcGxhbiBpdHNlbGYsIG5vdCBqdXN0IHRoZSBub3JtYWwgY3VzdG9tZXIgam91cm5leS5cblxuIyMgV2hhdCBhIFNlY3VyZSBDUk0gQWN0dWFsbHkgQ29zdHNcblxuVGhlcmUncyBubyBzaW5nbGUgcHJpY2UsIGJlY2F1c2UgY29zdCBkZXBlbmRzIG9uIHRoZSBleGlzdGluZyBzeXN0ZW0sIHRoZSBudW1iZXIgb2YgaW50ZWdyYXRpb25zLCBkYXRhIHNlbnNpdGl2aXR5IGFuZCBob3cgbXVjaCBjdXN0b20gd29yayBpcyBuZWVkZWQuXG5cbkEgYnVzaW5lc3Mgd2l0aCBhIHJlYXNvbmFibHkgd2VsbC1jb25maWd1cmVkIENSTSBtaWdodCBvbmx5IG5lZWQgYW4gYWNjZXNzIHJldmlldywgYmV0dGVyIGxvZ2dpbmcgYW5kIHVwZGF0ZWQgY29uc2VudCB3b3JrZmxvd3MuIEEgYnVzaW5lc3MgcnVubmluZyBzZXZlcmFsIGRpc2Nvbm5lY3RlZCB0b29scyBtYXkgbmVlZCBhIHNlY3VyZSBpbnRlZ3JhdGlvbiBsYXllciBvciBhIGN1c3RvbSBidWlsZC5cblxuQnVkZ2V0IGZvciB0aGUgY29zdHMgdGhhdCBhcmUgZWFzeSB0byBtaXNzOiBsZWdhbCByZXZpZXcsIGRhdGEgY2xlYW51cCwgc3RhZmYgdHJhaW5pbmcsIGFuZCBhbiBhbm51YWwgYWNjZXNzIHJldmlldywgb24gdG9wIG9mIHdoYXRldmVyIHRoZSBwbGF0Zm9ybSBvciBidWlsZCBpdHNlbGYgY29zdHMuXG5cbiMjIENvbW1vbiBNaXN0YWtlcyBCdXNpbmVzc2VzIE1ha2UgV2l0aCBDdXN0b21lciBEYXRhXG5cbi0gKipUcnVzdGluZyBhIHZlbmRvcidzIGNvbXBsaWFuY2UgYmFkZ2UuKiogVGhlIGxhdyBwbGFjZXMgdGhlIGR1dHkgb24geW91ciBidXNpbmVzcywgbm90IHRoZSBzb2Z0d2FyZSB5b3UgYm91Z2h0LlxuLSAqKk9uZSBjb25zZW50IGNoZWNrYm94IGZvciBldmVyeXRoaW5nLioqIEEgY29udGFjdCBmb3JtIHN1Ym1pc3Npb24gaXNuJ3QgcGVybWlzc2lvbiBmb3IgZXZlcnkgZnV0dXJlIG1hcmtldGluZyBjYW1wYWlnbi5cbi0gKipHaXZpbmcgZXZlcnkgZW1wbG95ZWUgYWRtaW4gYWNjZXNzLioqIE1vcmUgYWNjZXNzIG1lYW5zIG1vcmUgZXhwb3N1cmUgaWYgc29tZXRoaW5nIGdvZXMgd3JvbmcuXG4tICoqU2VuZGluZyBmdWxsIHJlY29yZHMgdG8gQUkgdG9vbHMuKiogTW9zdCBBSSB0YXNrcyBvbmx5IG5lZWQgYSBmZXcgZmllbGRzLCBub3QgdGhlIGVudGlyZSBjdXN0b21lciBoaXN0b3J5LlxuLSAqKlRyZWF0aW5nIHRoZSBwcml2YWN5IHBvbGljeSBhcyB0aGUgd2hvbGUgcHJvZ3JhbW1lLioqIEEgZG9jdW1lbnQgZG9lc24ndCByZXBsYWNlIGFjY2VzcyBjb250cm9scywgdHJhaW5pbmcgYW5kIGEgdGVzdGVkIHJlcXVlc3QgcHJvY2Vzcy5cbi0gKipJZ25vcmluZyBvbGQgYmFja3VwcyBhbmQgZXhwb3J0cy4qKiBEZWxldGluZyBhIHJlY29yZCBmcm9tIHRoZSBDUk0gZG9lc24ndCBkZWxldGUgaXQgZnJvbSBsYXN0IHllYXIncyBzcHJlYWRzaGVldCBleHBvcnQuXG5cbiMjIFdoZXJlIHRvIFN0YXJ0XG5cbk1vc3QgYnVzaW5lc3NlcyBkb24ndCBuZWVkIHRvIHJlYnVpbGQgdGhlaXIgQ1JNIGZyb20gc2NyYXRjaC4gVGhlIGZhc3Rlc3Qgd2lucyBhcmUgdXN1YWxseSBhIGRhdGEgbWFwIGFuZCBhbiBhY2Nlc3MgcmV2aWV3LCBib3RoIGRvYWJsZSBpbiBhIHdlZWsgb3IgdHdvIHdpdGhvdXQgdG91Y2hpbmcgdGhlIHBsYXRmb3JtIGl0c2VsZi5cblxuT3VyIFtjdXN0b20gc29mdHdhcmUgdGVhbV0oL2N1c3RvbS1zb2Z0d2FyZSkgYnVpbGRzIENSTXMgd2l0aCB0aGlzIGtpbmQgb2YgcHJpdmFjeS1hd2FyZSBhcmNoaXRlY3R1cmUgZnJvbSB0aGUgc3RhcnQsIGFuZCBvdXIgW0FJIGFnZW50IGRldmVsb3BtZW50XSgvYWktYWdlbnQtZGV2ZWxvcG1lbnQpIHdvcmsgZm9sbG93cyB0aGUgc2FtZSBhY2Nlc3MgcnVsZXMgd2hlbiBhbiBhc3Npc3RhbnQgaXMgYWRkZWQgb24gdG9wLiBTZWUgb3VyIFtRYXRhciBtYXJrZXQgcGFnZV0oL3FhdGFyLW1hcmtldCkgZm9yIGhvdyB3ZSB3b3JrIHdpdGggYnVzaW5lc3NlcyB0aGVyZSwgb3IgW2dldCBpbiB0b3VjaF0oL2NvbnRhY3QpIGZvciBhIENSTSBkYXRhLWZsb3cgcmV2aWV3LlxuXG5JZiB5b3VyIGJ1c2luZXNzIGFsc28gb3BlcmF0ZXMgZWxzZXdoZXJlIGluIHRoZSBHdWxmLCB0aGUgc2FtZSBhcHByb2FjaCBhcHBsaWVzIHRvIGhvdyBbU2F1ZGkgYnVzaW5lc3NlcyBhcmUgaW50ZWdyYXRpbmcgWkFUQ0EtcmVhZHkgc3lzdGVtc10oL2Jsb2cvemF0Y2EtZXJwLWludGVncmF0aW9uLXNhdWRpLWFyYWJpYSkgYW5kIFtob3cgVUFFIHN0YXJ0dXBzIGNob29zZSBhbiBvZmZzaG9yZSBkZXZlbG9wbWVudCBwYXJ0bmVyXSgvYmxvZy9ob3ctdWFlLXN0YXJ0dXBzLWNob29zZS1vZmZzaG9yZS1haS1hZ2VudC1wYXJ0bmVyKS4gTW9yZSBmcm9tIG91ciBbUWF0YXIgbWFya2V0IHBhZ2VdKC9xYXRhci1tYXJrZXQpIGFuZCB0aGUgW0FidVFpdG1pckxhYnMgYmxvZ10oL2Jsb2cpLlxuXG4jIyBGQVFzXG5cbiMjIyAxLiBXaGF0IGlzIGEgUERQUEwtY29tcGxpYW50IENSTT9cbkl0J3Mgbm90IGEgcHJvZHVjdCB5b3UgY2FuIGJ1eSBvZmYgdGhlIHNoZWxmLiBJdCdzIGEgQ1JNIGNvbmZpZ3VyZWQgYW5kIHJ1biB0byBzdXBwb3J0IFFhdGFyJ3MgTGF3IE5vLiAxMyBvZiAyMDE2OiBjb25zZW50IGFuZCBwdXJwb3NlIHJlY29yZHMsIHJvbGUtYmFzZWQgYWNjZXNzLCBhdWRpdCBsb2dzLCBzZWN1cml0eSBjb250cm9scyBhbmQgYSB0ZXN0ZWQgYnJlYWNoLXJlc3BvbnNlIHByb2Nlc3MuIFRoZSBzb2Z0d2FyZSBoZWxwcywgYnV0IHRoZSBidXNpbmVzcyBzdGF5cyByZXNwb25zaWJsZSBmb3IgbGF3ZnVsIHVzZSBvZiB0aGUgZGF0YS5cblxuIyMjIDIuIERvZXMgUWF0YXIgcmVxdWlyZSBldmVyeSBDUk0gZGF0YWJhc2UgdG8gYmUgaG9zdGVkIGluc2lkZSB0aGUgY291bnRyeT9cbk5vLiBBcnRpY2xlIDE1IGFkZHJlc3NlcyBjcm9zcy1ib3JkZXIgZGF0YSBmbG93cyBhbmQgZG9lc24ndCBzZXQgYSBibGFua2V0IHJlcXVpcmVtZW50IHRvIGhvc3QgZXZlcnl0aGluZyBpbnNpZGUgUWF0YXIuIFdoYXQgbWF0dGVycyBpcyB0aGUgcHJvY2Vzc2luZyBhcnJhbmdlbWVudDogd2hlcmUgZGF0YSBnb2VzLCB3aG8gY2FuIGFjY2VzcyBpdCBhbmQgd2hhdCBzYWZlZ3VhcmRzIGFwcGx5LlxuXG4jIyMgMy4gSXMgY3VzdG9tZXIgY29uc2VudCBhbHdheXMgcmVxdWlyZWQgZm9yIENSTSBwcm9jZXNzaW5nP1xuTm90IGFsd2F5cy4gQXJ0aWNsZSA0IGFsbG93cyBwcm9jZXNzaW5nIHdpdGhvdXQgY29uc2VudCB3aGVuIGl0J3MgbmVjZXNzYXJ5IGZvciBhIGxhd2Z1bCBwdXJwb3NlLiBEaXJlY3QgZWxlY3Ryb25pYyBtYXJrZXRpbmcgaXMgdGhlIGV4Y2VwdGlvbiB0aGF0IGFsd2F5cyBuZWVkcyBwcmlvciBjb25zZW50LCB1bmRlciBBcnRpY2xlIDIyLlxuXG4jIyMgNC4gQ2FuIGEgUWF0YXIgYnVzaW5lc3MgdXNlIGFuIGludGVybmF0aW9uYWwgQ1JNIGxpa2UgU2FsZXNmb3JjZSBvciBIdWJTcG90P1xuWWVzLCBhbiBpbnRlcm5hdGlvbmFsIENSTSBpc24ndCBhdXRvbWF0aWNhbGx5IHByb2hpYml0ZWQuIFRoZSBidXNpbmVzcyBzdGlsbCBuZWVkcyB0byBhc3Nlc3MgdGhlIHByb3ZpZGVyJ3MgaG9zdGluZywgc3VicHJvY2Vzc29ycywgc2VjdXJpdHkgY29udHJvbHMgYW5kIGNvbnRyYWN0IHRlcm1zIGFnYWluc3Qgd2hpY2hldmVyIGZyYW1ld29yayBhcHBsaWVzLCBuYXRpb25hbCBvciBRRkMuXG5cbiMjIyA1LiBXaGF0IGFyZSB0aGUgcGVuYWx0aWVzIGZvciBub24tY29tcGxpYW5jZT9cbkZpbmVzIHJlYWNoIHVwIHRvIFFBUiAxLDAwMCwwMDAgZm9yIGNvcmUgdmlvbGF0aW9ucyBzdWNoIGFzIHVubGF3ZnVsIHByb2Nlc3Npbmcgb3IgbWlzc2VkIGJyZWFjaCBub3RpZmljYXRpb24gKEFydGljbGUgMjMpLCBhbmQgdXAgdG8gUUFSIDUsMDAwLDAwMCBmb3Igc2VyaW91cyB2aW9sYXRpb25zIGxpa2UgbWlzaGFuZGxpbmcgc3BlY2lhbC1uYXR1cmUgZGF0YSAoQXJ0aWNsZSAyNCkuIEEgbGVnYWwgcGVyc29uIGNhbiBiZSBzZXBhcmF0ZWx5IGZpbmVkIHVwIHRvIFFBUiAxLDAwMCwwMDAgKEFydGljbGUgMjUpLlxuXG4jIyMgNi4gSXMgYSBjdXN0b20gQ1JNIGJldHRlciB0aGFuIGEgcGFja2FnZWQgb25lIGZvciBwcml2YWN5P1xuTmVpdGhlciB3aW5zIGJ5IGRlZmF1bHQuIEEgcGFja2FnZWQgQ1JNIHdvcmtzIGZpbmUgaWYgaXQgZ2VudWluZWx5IG9mZmVycyByb2xlcywgY29uc2VudCBmaWVsZHMsIGxvZ3MgYW5kIHN1aXRhYmxlIGhvc3RpbmcuIEEgY3VzdG9tIENSTSBtYWtlcyBtb3JlIHNlbnNlIGZvciBzZW5zaXRpdmUgZGF0YSwgdW51c3VhbCB3b3JrZmxvd3Mgb3Igc3RyaWN0IGFjY2VzcyBydWxlcyBhIHBhY2thZ2VkIHRvb2wgY2FuJ3QgYWNjb21tb2RhdGUuXG5cbiMjIyA3LiBDYW4gQUkgYXNzaXN0YW50cyBhY2Nlc3MgQ1JNIGN1c3RvbWVyIGRhdGE/XG5ZZXMsIGJ1dCBvbmx5IHRoZSBmaWVsZHMgbmVlZGVkIGZvciB0aGUgc3BlY2lmaWMgdGFzaywgd2l0aCBwZXJtaXNzaW9ucyBhbmQgbG9nZ2luZywgYW5kIHNlbnNpdGl2ZSBhY3Rpb25zIGtlcHQgYmVoaW5kIGh1bWFuIHJldmlldy4gRnVsbCwgdW5yZXN0cmljdGVkIGFjY2VzcyB0byBhIGN1c3RvbWVyIGRhdGFiYXNlIGlzIHJhcmVseSBuZWNlc3NhcnkgZm9yIGFueSBzaW5nbGUgQUkgdGFzay5cblxuIyMjIDguIERvZXMgdGhlIG5hdGlvbmFsIFBEUFBMIGFwcGx5IHRvIFFGQy1yZWdpc3RlcmVkIGNvbXBhbmllcz9cbkdlbmVyYWxseSBuby4gUUZDIGVudGl0aWVzIGFzc2VzcyB0aGUgc2VwYXJhdGUgUUZDIERhdGEgUHJvdGVjdGlvbiBSZWd1bGF0aW9ucyAyMDIxLCBhZG1pbmlzdGVyZWQgYnkgdGhlIFFGQyBEYXRhIFByb3RlY3Rpb24gT2ZmaWNlLCByYXRoZXIgdGhhbiB0aGUgbmF0aW9uYWwgbGF3LlxuXG4tLS1cblxuKldoaWNoIHBhcnQgb2YgeW91ciBDUk0gd291bGQgc3RydWdnbGUgbW9zdCB1bmRlciBhIFBEUFBMIHJldmlldzogY29uc2VudCByZWNvcmRzLCBlbXBsb3llZSBhY2Nlc3MsIGhvc3RpbmcsIFdoYXRzQXBwIGludGVncmF0aW9uLCBvciBBSSBhdXRvbWF0aW9uPypcblxuLS0tIiwiY292ZXJJbWFnZSI6Ii9pbWFnZXMvaGVyby1hYnVxaXRtaXJsYWJzLndlYnAiLCJjb3ZlckltYWdlQWx0IjoiQSBDUk0gdGhhdCBjYW4ndCBhbnN3ZXIgXCJ3aHkgd2FzIHRoaXMgY29sbGVjdGVkIGFuZCB3aG8gY2FuIHNlZSBpdD9cIiBpcyBhIGRhdGEgcHJvdGVjdGlvbiBwcm9ibGVtLiBBIFFhdGFyIFBEUFBMIGJ1aWxkIGd1aWRlLiIsImhlbHBlckltYWdlcyI6W10sInRhZ3MiOlsiUWF0YXIgUERQUEwgQ1JNIiwiUERQUEwgY29tcGxpYW50IENSTSIsIlFhdGFyIGRhdGEgcHJvdGVjdGlvbiIsIkNSTSBjb25zZW50IHJlY29yZHMiLCJyb2xlLWJhc2VkIGFjY2VzcyBDUk0iLCJDUk0gYXVkaXQgbG9ncyIsIlFhdGFyIGJyZWFjaCBub3RpZmljYXRpb24iLCJRRkMgZGF0YSBwcm90ZWN0aW9uIiwiTGF3IE5vIDEzIG9mIDIwMTYiLCJDUk0gUWF0YXIgY29tcGxpYW5jZSJdLCJhdXRob3IiOiJBYnUgUWl0bWlyIE1vaGFtbWFkIFNoaXJheiBBbC1NYWRhbmkiLCJjYXRlZ29yeSI6IlNvZnR3YXJlIiwiY3JlYXRlZEF0IjoiMjAyNi0xMi0xNiIsInVwZGF0ZWRBdE1zIjoxNzk3NDUwMTI1MDY5LCJjbXNVcGRhdGVkQXRNcyI6MTc5NzQ1MDEyNTA2OX0=</script>
+</body>
+</html>
