@@ -54,7 +54,7 @@ export default function BrandBuildingRealEstatePage() {
         },
         {
             q: "Do you design property advertising for the UAE?",
-            a: "We can design UAE-facing listing templates. For Dubai listings, advertising content must carry the mandatory Trakheesi permit number and Madmoun QR code; off-plan ads must include the escrow account number and expected completion date, subject to Dubai Land Department rules."
+            a: "We can design UAE-facing listing templates. For Dubai listings, advertising content must carry the mandatory Trakheesi permit number and Madmoun QR code; off-plan ads must include the escrow account number, developer name, and approved project details required by Dubai Land Department rules."
         }
     ];
 
@@ -286,7 +286,7 @@ export default function BrandBuildingRealEstatePage() {
                                 We do not write prices, returns, yields, completion dates or availability. Those facts come from the developer, owner or verified records, and the agency is responsible for their accuracy. Advertising content must also follow the rules of the relevant authority and the developer's approval process.
                             </p>
                             <p>
-                                <strong>Regulatory compliance requirements:</strong> For Dubai listings, advertising content must carry the mandatory Trakheesi permit number and Madmoun QR code; off-plan ads must include the escrow account number and expected completion date under Dubai Land Department rules. In Pakistan, advertising a project before SECP NOC, provincial authority approval (such as CDA or RDA) or project registration can attract Competition Commission of Pakistan (CCP) penalties for misleading claims regarding project location and approval status. Confirm all advertising copy with your legal adviser before publication.
+                                <strong>Regulatory compliance requirements:</strong> For Dubai listings, advertising content must carry the mandatory Trakheesi permit number and Madmoun QR code; off-plan ads must include the escrow account number, developer name, and approved project details under Dubai Land Department rules. In Pakistan, the SECP framework under the Companies Act 2017 requires a prior NOC before advertising a project, though that framework has remained in abeyance. Separately, the CCP actively penalises deceptive marketing — including false claims about a project’s location or approval status — with penalties up to PKR 75 million or 10% of annual turnover, alongside federal or provincial development authority approval (such as CDA, RDA or LDA). Confirm all advertising copy with your legal adviser before publication.
                             </p>
                         </section>
 
