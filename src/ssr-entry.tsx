@@ -73,6 +73,7 @@ import LuxuryBrandExperiencePage from './pages/LuxuryBrandExperiencePage';
 import BrandBuildingPage from './pages/BrandBuildingPage';
 import BrandBuildingRestaurantsPage from './pages/BrandBuildingRestaurantsPage';
 import BrandBuildingClinicsPage from './pages/BrandBuildingClinicsPage';
+import BrandBuildingRealEstatePage from './pages/BrandBuildingRealEstatePage';
 import SkillsAcademyPage from './pages/SkillsAcademyPage';
 import DigitalMarketingPage from './pages/DigitalMarketingPage';
 import EditorialPolicyPage from './pages/EditorialPolicyPage';
@@ -128,6 +129,7 @@ export function renderFullApp(url: string = '/') {
               <Route path="/brand-building" element={<BrandBuildingPage />} />
               <Route path="/brand-building/restaurants" element={<BrandBuildingRestaurantsPage />} />
               <Route path="/brand-building/clinics" element={<BrandBuildingClinicsPage />} />
+              <Route path="/brand-building/real-estate" element={<BrandBuildingRealEstatePage />} />
               <Route path="/skills-academy" element={<SkillsAcademyPage />} />
               <Route path="/content-writing" element={<ContentWritingPage />} />
               <Route path="/contact" element={<ContactPage />} />

@@ -832,6 +832,80 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
       ]
     }
   },
+  "/brand-building/real-estate": {
+    title: "Real Estate Branding Package Pakistan | AbuQitmirLabs",
+    description: "Real estate branding in Pakistan: agency identity, bilingual listing templates, agent profiles, brochures, signage and a property website with enquiry capture. Quote-based.",
+    canonical: "https://www.abuqitmirlabs.tech/brand-building/real-estate",
+    keywords: "real estate branding package Pakistan, property agency branding, real estate agent profile design, property brochure design, real estate website Pakistan, property listing templates",
+    ogTitle: "Real Estate Branding Package Pakistan | AbuQitmirLabs",
+    ogDescription: "Real estate branding in Pakistan: agency identity, bilingual listing templates, agent profiles, brochures, signage and a property website with enquiry capture. Quote-based.",
+    ogImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
+    ogType: "article",
+    twitterCard: "summary_large_image",
+    twitterTitle: "Real Estate Branding Package Pakistan | AbuQitmirLabs",
+    twitterDescription: "Real estate branding in Pakistan: agency identity, bilingual listing templates, agent profiles, brochures, signage and a property website with enquiry capture. Quote-based.",
+    twitterImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
+    h1: "Real Estate Branding for Property Agencies and Developers",
+    schemaJsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.abuqitmirlabs.tech/#organization",
+          "name": "AbuQitmirLabs",
+          "url": "https://www.abuqitmirlabs.tech",
+          "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+          "sameAs": [
+            "https://www.facebook.com/profile.php?id=61583768706452",
+            "https://www.instagram.com/abuqitmirlabs/",
+            "https://x.com/AbuQitmir",
+            "https://www.linkedin.com/company/abuqitmirlabs/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/real-estate#webpage",
+          "url": "https://www.abuqitmirlabs.tech/brand-building/real-estate",
+          "name": "Real Estate Branding Package Pakistan | AbuQitmirLabs",
+          "description": "Real estate branding in Pakistan: agency identity, bilingual listing templates, agent profiles, brochures, signage and a property website with enquiry capture. Quote-based.",
+          "inLanguage": "en-PK",
+          "isPartOf": { "@type": "WebSite", "url": "https://www.abuqitmirlabs.tech/", "name": "AbuQitmirLabs" },
+          "breadcrumb": { "@id": "https://www.abuqitmirlabs.tech/brand-building/real-estate#breadcrumb" }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/real-estate#service",
+          "name": "Real Estate Branding Package",
+          "serviceType": "Real estate branding and property website design",
+          "provider": { "@id": "https://www.abuqitmirlabs.tech/#organization" },
+          "areaServed": ["Pakistan", "United Arab Emirates"],
+          "description": "Agency brand identity, bilingual listing templates, agent profile kit, brochure and signage design, property microsite with enquiry capture and a property website. Quote-based pricing."
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/real-estate#faq",
+          "mainEntity": [
+            { "@type": "Question", "name": "What does a real estate branding package include?", "acceptedAnswer": { "@type": "Answer", "text": "An agency identity system, bilingual English and Urdu listing templates, an agent profile kit, brochure and signage design, a property microsite with an enquiry form, and a property website built on the same identity." } },
+            { "@type": "Question", "name": "Is the property website included?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every real estate package includes a website. Page count, listing structure and enquiry routes are agreed on the discovery call before the quote is issued." } },
+            { "@type": "Question", "name": "Why is there no price on this page?", "acceptedAnswer": { "@type": "Answer", "text": "The number of agents, listing formats, languages and website scope change the work. A written quote after a discovery call matches the scope to your agency." } },
+            { "@type": "Question", "name": "Do you design bilingual English and Urdu listings?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Listing templates carry matching property facts in both languages, and a fluent reader checks the Urdu before use." } },
+            { "@type": "Question", "name": "Can you guarantee property prices or returns in listings?", "acceptedAnswer": { "@type": "Answer", "text": "No. We design listing layouts and copy structure. Prices, areas, availability and any return or yield figure must come from the owner, developer or verified records, and the agency is responsible for their accuracy." } },
+            { "@type": "Question", "name": "How do enquiries from the property website reach the team?", "acceptedAnswer": { "@type": "Answer", "text": "Enquiry forms can send messages to a shared inbox, a WhatsApp route or a CRM, depending on your setup. Routing rules and any CRM integration are scoped separately." } },
+            { "@type": "Question", "name": "Do you design property advertising for the UAE?", "acceptedAnswer": { "@type": "Answer", "text": "We can design UAE-facing listing templates. Advertising content must follow the rules of the relevant UAE authority and the developer's approval requirements, which the agency should confirm before publication." } }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/real-estate#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.abuqitmirlabs.tech/" },
+            { "@type": "ListItem", "position": 2, "name": "Brand Building", "item": "https://www.abuqitmirlabs.tech/brand-building" },
+            { "@type": "ListItem", "position": 3, "name": "Real Estate", "item": "https://www.abuqitmirlabs.tech/brand-building/real-estate" }
+          ]
+        }
+      ]
+    }
+  },
   "/skills-academy": {
     title: "Learn to Build a Brand & Business Online | AbuQitmirLabs",
     description: "Pakistan's AI-powered course in Urdu teaching brand building, Next.js web development, and international client acquisition.",

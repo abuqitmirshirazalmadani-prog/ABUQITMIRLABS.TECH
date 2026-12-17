@@ -249,6 +249,12 @@ const BrandBuildingPage: React.FC = () => {
       desc: 'Pakistani clinics and medical practices need patient trust, professional signage, intake forms, appointment booking templates, and a responsive website.',
       link: '/brand-building/clinics',
       stat: 'Patient Trust & Signage'
+    },
+    {
+      name: 'Real Estate Branding Packages',
+      desc: 'Property agencies and developers need professional agency identity, bilingual English and Urdu listing templates, agent profiles, brochures, signage, and a property website with enquiry capture.',
+      link: '/brand-building/real-estate',
+      stat: 'Bilingual Listings & Website'
     }
   ];
 
