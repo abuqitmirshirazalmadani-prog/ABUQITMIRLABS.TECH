@@ -21991,5 +21991,91 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
         }
       ]
     }
-  }
+  },
+  "/blog/b2b-branding-pakistan": {
+    "title": "B2B Branding Pakistan: Why Big Buyers Can’t Verify You | AbuQitmirLabs",
+    "description": "Pakistani B2B buyers check SECP, FBR NTN and PSEB status before reading your pitch. Here’s how to make your company verifiable in 30 seconds.",
+    "canonical": "https://www.abuqitmirlabs.tech/blog/b2b-branding-pakistan",
+    "keywords": "B2B branding, B2B branding Pakistan, corporate branding, business credibility, SECP registration, capability statement, procurement, SME branding Pakistan, brand building, Karachi, Abuqitmirlabs",
+    "ogTitle": "B2B Branding Pakistan: Why Big Buyers Can’t Verify You | AbuQitmirLabs",
+    "ogDescription": "Pakistani B2B buyers check SECP, FBR NTN and PSEB status before reading your pitch. Here’s how to make your company verifiable in 30 seconds.",
+    "ogImage": "https://www.abuqitmirlabs.tech/images/blog-covers/b2b-branding-pakistan.webp",
+    "ogImageAlt": "A Pakistani procurement officer reviewing a company’s SECP registration and one-page capability statement before approving a vendor",
+    "ogType": "article",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "B2B Branding Pakistan: Why Big Buyers Can’t Verify You | AbuQitmirLabs",
+    "twitterDescription": "Pakistani B2B buyers check SECP, FBR NTN and PSEB status before reading your pitch. Here’s how to make your company verifiable in 30 seconds.",
+    "twitterImage": "https://www.abuqitmirlabs.tech/images/blog-covers/b2b-branding-pakistan.webp",
+    "h1": "B2B Branding Pakistan: Why Big Buyers Can’t Verify You",
+    "schemaJsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.abuqitmirlabs.tech/blog/b2b-branding-pakistan#webpage",
+          "url": "https://www.abuqitmirlabs.tech/blog/b2b-branding-pakistan",
+          "name": "B2B Branding Pakistan: Why Big Buyers Can’t Verify You | AbuQitmirLabs",
+          "description": "Pakistani B2B buyers check SECP, FBR NTN and PSEB status before reading your pitch. Here’s how to make your company verifiable in 30 seconds.",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/b2b-branding-pakistan#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.abuqitmirlabs.tech/blog/b2b-branding-pakistan#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.abuqitmirlabs.tech/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.abuqitmirlabs.tech/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "B2B Branding Pakistan: Why Big Buyers Can’t Verify You",
+              "item": "https://www.abuqitmirlabs.tech/blog/b2b-branding-pakistan"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "@id": "https://www.abuqitmirlabs.tech/blog/b2b-branding-pakistan#article",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/b2b-branding-pakistan#webpage"
+          },
+          "headline": "B2B Branding Pakistan: Why Big Buyers Can’t Verify You",
+          "description": "Pakistani B2B buyers check SECP, FBR NTN and PSEB status before reading your pitch. Here’s how to make your company verifiable in 30 seconds.",
+          "image": "https://www.abuqitmirlabs.tech/images/blog-covers/b2b-branding-pakistan.webp",
+          "author": {
+            "@type": "Person",
+            "name": "Abu Qitmir Mohammad Shiraz Al-Madani",
+            "jobTitle": "Founder & Lead Systems Architect",
+            "url": "https://www.abuqitmirlabs.tech/about/our-team",
+            "sameAs": [
+              "https://www.linkedin.com/in/abu-qitmir-697423390/",
+              "https://x.com/AbuQitmir"
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.abuqitmirlabs.tech/#organization"
+          },
+          "mainEntityOfPage": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/b2b-branding-pakistan#webpage"
+          },
+          "datePublished": "2026-12-17T00:00:00+05:00",
+          "dateModified": "2026-12-17T00:00:00+05:00"
+        }
+      ]
+    }
+  },
 };

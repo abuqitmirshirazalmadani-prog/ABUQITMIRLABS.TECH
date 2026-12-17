@@ -525,6 +525,32 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Arabic UX design RTL problem solving guide for GCC websites"
   },
   {
+    "slug": "b2b-branding-pakistan",
+    "title": "B2B Branding Pakistan: Why Big Buyers Can’t Verify You",
+    "excerpt": "A Lahore manufacturer loses a bigger contract, not on price, but because procurement couldn’t verify the company. This guide covers exactly what a Pakistani B2B buyer checks (SECP, FBR, PSEB, LinkedIn) before reading your pitch, and the fixes that make your company forwardable. Get in touch for a credibility audit.",
+    "metaDescription": "Pakistani B2B buyers check SECP, FBR NTN and PSEB status before reading your pitch. Here’s how to make your company verifiable in 30 seconds.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "B2B branding",
+      "B2B branding Pakistan",
+      "corporate branding",
+      "business credibility",
+      "SECP registration",
+      "capability statement",
+      "procurement",
+      "SME branding Pakistan",
+      "brand building",
+      "Karachi",
+      "Abuqitmirlabs"
+    ],
+    "publishedAt": "2026-12-17",
+    "createdAt": "2026-12-17",
+    "cmsUpdatedAt": "2026-12-17T21:20:07.357Z",
+    "coverImage": "/images/blog-covers/b2b-branding-pakistan.webp",
+    "coverImageAlt": "A Pakistani procurement officer reviewing a company’s SECP registration and one-page capability statement before approving a vendor"
+  },
+  {
     "slug": "bespoke-saas-development-build-vs-buy-decision-guide",
     "title": "Bespoke SaaS Development: Build vs Buy Decision Guide",
     "excerpt": "Should you build custom software or buy off-the-shelf SaaS? This 2026 guide provides a practical framework to decide, with real cost benchmarks showing that SaaS's total cost of ownership often runs 2.5x–4x the headline subscription price. Learn when bespoke development actually makes sense, how hybrid 'buy-to-build' approaches are transforming the landscape, and exactly what custom SaaS development costs in 2026—from $5,000 for a narrow tool to $400,000+ for enterprise platforms.",
