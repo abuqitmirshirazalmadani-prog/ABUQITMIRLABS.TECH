@@ -64,11 +64,11 @@ A private limited company is registered with the Securities and Exchange Commiss
 
 ### 2. Is This Company a Valid Taxpayer? (FBR NTN and Active Status)
 
-The National Tax Number (NTN) is issued by the Federal Board of Revenue (FBR), and FBR runs an online verification service where anyone can check whether an NTN is active, suspended or non-existent without logging in. For a B2B buyer this isn’t a formality: if a supplier isn’t on the active taxpayer list, the buyer’s own input tax credit can be disallowed, a financial risk procurement teams won’t accept. State the NTN clearly and keep active-taxpayer status current.
+The National Tax Number (NTN) is issued by the Federal Board of Revenue (FBR), and FBR runs an online verification service where anyone can check whether an NTN is active, suspended or non-existent without logging in. For a B2B buyer this isn’t a formality: if a supplier isn’t on the active taxpayer list at the time of the transaction, the buyer’s own input tax credit can be disallowed, a financial risk procurement teams won’t accept. State the NTN clearly and keep active-taxpayer status current.
 
 ### 3. Is This Company a Registered IT Exporter? (PSEB, for Tech Firms)
 
-For software houses and IT-enabled service companies, Pakistan Software Export Board (PSEB) registration is the next check. It’s not just a certificate: PSEB-registered exporters pay a 0.25% final tax on export proceeds (deducted at the banking channel under Section 154A) against 1% for everyone else, a difference P@SHA and the IT sector have been vocal about protecting. A buyer evaluating a Pakistani software firm will often ask whether it’s PSEB-registered, since the sector counts over 20,000 registered IT and ITeS companies and registration signals registration with Pakistan's national IT promotion body, the Pakistan Software Export Board.
+For software houses and IT-enabled service companies, Pakistan Software Export Board (PSEB) registration is the next check. It’s not just a certificate: PSEB-registered exporters pay a 0.25% final tax on export proceeds (deducted at the banking channel under Section 154A) against 1% for everyone else, a difference P@SHA and the IT sector have been vocal about protecting. A buyer evaluating a Pakistani software firm will often ask whether it’s PSEB-registered, since PSEB-registered IT and ITeS companies exceed 20,000 and registration signals good standing with Pakistan's national IT promotion body, the Pakistan Software Export Board.
 
 ### 4. Can the Buyer See Proof of Delivery? (Case Studies With Numbers)
 
