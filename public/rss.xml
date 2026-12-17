@@ -8,6 +8,34 @@
     <lastBuildDate>Sat, 27 Sep 2026 06:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.abuqitmirlabs.tech/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+      <title>Fix URL Fragmentation in Headless SPAs</title>
+      <link>https://www.abuqitmirlabs.tech/blog/url-fragmentation-headless-spa</link>
+      <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/url-fragmentation-headless-spa</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Eliminate duplicate indexing across headless SPAs, GA4, and RSS feeds with a 5-layer self-healing architecture. Includes code for Next.js, React, and edge CDNs.</description>
+    </item>
+    <item>
+      <title>The 5-Minute Technical Audit: 2026 Guide</title>
+      <link>https://www.abuqitmirlabs.tech/blog/the-5-minute-technical-audit-what-every-founder-should-check-before-hiring-a-developer-in-2026</link>
+      <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/the-5-minute-technical-audit-what-every-founder-should-check-before-hiring-a-developer-in-2026</guid>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Most founders cannot read code. That does not mean they cannot vet a developer. This five-minute technical audit checklist gives non-technical founders ten specific checks that expose bad developers before a contract is signed. It covers portfolio verification, Git history review, security basics, communication process, contract IP terms, and handover readiness. Each check takes under thirty seconds and requires zero engineering background. The guide includes real red flags that should end a conversation, green flags that confirm you found the right partner, a ten-point audit checklist table, and a real founder scenario where the framework saved a $40,000 mistake. Written by AbuQitmirLabs, a Karachi-based software studio that vets engineering teams on behalf of client founders across the US, UK, Canada, and Australia.</description>
+    </item>
+    <item>
+      <title>Brand Identity vs Logo Design: What Startups Need First</title>
+      <link>https://www.abuqitmirlabs.tech/blog/brand-identity-vs-logo-design</link>
+      <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/brand-identity-vs-logo-design</guid>
+      <pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Most startups spend $500 on a logo and then pay double to reverse-engineer a brand identity around it later. This guide breaks down the exact difference between a logo and a brand identity system, covering the 5 essential components of a brand identity, a side-by-side cost and timeline comparison, and why web developers and marketers need the system first. Includes the "Startup Brand Sprint" method used by AbuQitmirLabs to deliver foundational brand guidelines in under two weeks, and the 5 most expensive mistakes founders make when building a brand from scratch.</description>
+    </item>
+    <item>
+      <title>AI Automation for Regulated Industries</title>
+      <link>https://www.abuqitmirlabs.tech/blog/ai-automation-for-regulated-industries-abuqitmirlabs</link>
+      <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/ai-automation-for-regulated-industries-abuqitmirlabs</guid>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Regulators do not care how fast your AI model runs. They care whether you can explain exactly why it made a decision. Learn the 5-stage AI compliance framework for building automation in fintech and healthcare without violating regulatory requirements.</description>
+    </item>
+    <item>
       <title>How to Build a CRM in Qatar That Actually Meets PDPPL Rules</title>
       <link>https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm</link>
       <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/qatar-pdppl-compliant-crm</guid>

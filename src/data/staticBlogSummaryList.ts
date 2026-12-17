@@ -3827,7 +3827,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "slug": "url-fragmentation-headless-spa",
     "title": "Fix URL Fragmentation in Headless SPAs",
     "excerpt": "Eliminate duplicate indexing across headless SPAs, GA4, and RSS feeds with a 5-layer self-healing architecture. Includes code for Next.js, React, and edge CDNs.",
-    "metaDescription": "Eliminate duplicate indexing across headless SPAs, GA4, and RSS feeds with a 5-layer self-healing architecture. Includes code for Next.js, React, and edge ",
+    "metaDescription": "Eliminate duplicate indexing across headless SPAs, GA4, and RSS feeds with a 5-layer self-healing architecture. Includes code for Next.js, React, and edge",
     "category": "Web Development",
     "author": "Engineering Architecture Team",
     "tags": [

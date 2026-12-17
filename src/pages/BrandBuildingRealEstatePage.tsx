@@ -54,7 +54,7 @@ export default function BrandBuildingRealEstatePage() {
         },
         {
             q: "Do you design property advertising for the UAE?",
-            a: "We can design UAE-facing listing templates. Advertising content must follow the rules of the relevant UAE authority and the developer's approval requirements, which the agency should confirm before publication."
+            a: "We can design UAE-facing listing templates. For Dubai listings, advertising content must carry the mandatory Trakheesi permit number and Madmoun QR code; off-plan ads must include the escrow account number and expected completion date, subject to Dubai Land Department rules."
         }
     ];
 
@@ -84,7 +84,7 @@ export default function BrandBuildingRealEstatePage() {
                 "@type": "WebPage",
                 "@id": "https://www.abuqitmirlabs.tech/brand-building/real-estate#webpage",
                 "url": "https://www.abuqitmirlabs.tech/brand-building/real-estate",
-                "name": "Real Estate Branding Package Pakistan | AbuQitmirLabs",
+                "name": "Real Estate Branding Package Pakistan",
                 "description": "Real estate branding in Pakistan: agency identity, bilingual listing templates, agent profiles, brochures, signage and a property website with enquiry capture. Quote-based.",
                 "inLanguage": "en-PK",
                 "isPartOf": { "@type": "WebSite", "url": "https://www.abuqitmirlabs.tech/", "name": "AbuQitmirLabs" },
@@ -123,16 +123,16 @@ export default function BrandBuildingRealEstatePage() {
     return (
         <div className="min-h-screen bg-[#070707] text-neutral-100 font-sans selection:bg-[#ccff00] selection:text-black">
             <SEO
-                title="Real Estate Branding Package Pakistan | AbuQitmirLabs"
+                title="Real Estate Branding Package Pakistan"
                 description="Real estate branding in Pakistan: agency identity, bilingual listing templates, agent profiles, brochures, signage and a property website with enquiry capture. Quote-based."
                 canonical="https://www.abuqitmirlabs.tech/brand-building/real-estate"
                 keywords="real estate branding package Pakistan, property agency branding, real estate agent profile design, property brochure design, real estate website Pakistan, property listing templates"
-                ogTitle="Real Estate Branding Package Pakistan | AbuQitmirLabs"
+                ogTitle="Real Estate Branding Package Pakistan"
                 ogDescription="Real estate branding in Pakistan: agency identity, bilingual listing templates, agent profiles, brochures, signage and a property website with enquiry capture. Quote-based."
                 ogImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
                 ogType="article"
                 twitterCard="summary_large_image"
-                twitterTitle="Real Estate Branding Package Pakistan | AbuQitmirLabs"
+                twitterTitle="Real Estate Branding Package Pakistan"
                 twitterDescription="Real estate branding in Pakistan: agency identity, bilingual listing templates, agent profiles, brochures, signage and a property website with enquiry capture. Quote-based."
                 twitterImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
                 schema={schemaData}
@@ -284,6 +284,9 @@ export default function BrandBuildingRealEstatePage() {
                             </h2>
                             <p>
                                 We do not write prices, returns, yields, completion dates or availability. Those facts come from the developer, owner or verified records, and the agency is responsible for their accuracy. Advertising content must also follow the rules of the relevant authority and the developer's approval process.
+                            </p>
+                            <p>
+                                <strong>Regulatory compliance requirements:</strong> For Dubai listings, advertising content must carry the mandatory Trakheesi permit number and Madmoun QR code; off-plan ads must include the escrow account number and expected completion date under Dubai Land Department rules. In Pakistan, advertising a project before SECP NOC, provincial authority approval (such as CDA or RDA) or project registration can attract Competition Commission of Pakistan (CCP) penalties for misleading claims regarding project location and approval status. Confirm all advertising copy with your legal adviser before publication.
                             </p>
                         </section>
 
