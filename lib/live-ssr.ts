@@ -575,6 +575,9 @@ export function readAllMarkdownPosts(): BlogRecord[] {
 
 export function resolveLocalBlogCover(inputUrl: string, slug: string): string {
   const trimmed = String(inputUrl || '').trim();
+  if (trimmed && (trimmed.startsWith('http://') || trimmed.startsWith('https://')) && !trimmed.includes('logo.png')) {
+    return trimmed;
+  }
   if (trimmed && KNOWN_COVER_MAP[trimmed]) {
     return KNOWN_COVER_MAP[trimmed];
   }
@@ -614,7 +617,7 @@ export function resolveLocalBlogCover(inputUrl: string, slug: string): string {
     }
     return '/images/hero-abuqitmirlabs.webp';
   }
-  if (trimmed && !trimmed.includes('postimg.cc') && !trimmed.includes('logo.png')) {
+  if (trimmed && !trimmed.includes('logo.png')) {
     return trimmed;
   }
   if (trimmed.startsWith('/images/')) return trimmed;
