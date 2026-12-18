@@ -8,7 +8,7 @@ metaDescription: "Explore AI CPQ software in 2027. Learn how generative AI and a
 category: "AI"
 author: "Abu Qitmir Mohammad Shiraz Al-Madani"
 published: true
-publishedAt: "2026-12-18T00:00:00+05:00"
+publishedAt: "2026-12-19T00:00:00+05:00"
 coverImage: "https://i.postimg.cc/mDjMJdW2/AI-CPQ-The-Complete-Sales-Guide.png"
 coverImageAlt: "AI CPQ Software 2027 The Complete Sales Guide by AbuQitmirLabs"
 tags: ["AI CPQ", "Sales Automation", "B2B Sales", "Custom Software", "AbuQitmirLabs"]
