@@ -343,6 +343,26 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Google’s 2026 AI content and SEO guide infographic showing E-E-A-T, human-in-the-loop workflow, and AI content optimization strategies."
   },
   {
+    "slug": "ai-cpq-software-2027",
+    "title": "AI CPQ Software 2027: The Complete Sales Guide | AbuQitmirLabs",
+    "excerpt": "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+    "metaDescription": "Explore AI CPQ software in 2027. Learn how generative AI and autonomous pricing agents accelerate enterprise B2B sales pipelines and eliminate quote errors.",
+    "category": "AI",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "AI CPQ",
+      "Sales Automation",
+      "B2B Sales",
+      "Custom Software",
+      "AbuQitmirLabs"
+    ],
+    "publishedAt": "2026-11-20",
+    "createdAt": "2026-11-20",
+    "cmsUpdatedAt": "2026-11-20T00:00:00.000Z",
+    "coverImage": "https://i.postimg.cc/mDjMJdW2/AI-CPQ-The-Complete-Sales-Guide.png",
+    "coverImageAlt": "AI CPQ Software 2027 The Complete Sales Guide by AbuQitmirLabs"
+  },
+  {
     "slug": "ai-integration-with-legacy-systems-the-complete-2026-guide",
     "title": "AI Integration with Legacy Systems: The Complete 2026 Guide",
     "excerpt": "How to connect LLM agents to your ERP, CRM, or SQL database without rebuilding. 7 middleware strategies tested in real enterprise deployments.",

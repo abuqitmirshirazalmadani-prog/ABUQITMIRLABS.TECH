@@ -174,6 +174,72 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     ogType: "website",
     twitterCard: "summary_large_image"
   },
+  '/blog/ai-cpq-software-2027': {
+    title: "AI CPQ Software 2027: The Complete Sales Guide | AbuQitmirLabs",
+    description: "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+    canonical: 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027',
+    ogTitle: "AI CPQ Software 2027: The Complete Sales Guide | AbuQitmirLabs",
+    ogDescription: "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+    ogImage: "https://i.postimg.cc/mDjMJdW2/AI-CPQ-The-Complete-Sales-Guide.png",
+    ogType: 'article',
+    twitterCard: 'summary_large_image',
+    twitterTitle: "AI CPQ Software 2027: The Complete Sales Guide | AbuQitmirLabs",
+    twitterDescription: "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+    twitterImage: "https://i.postimg.cc/mDjMJdW2/AI-CPQ-The-Complete-Sales-Guide.png",
+    schemaJsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': 'https://www.abuqitmirlabs.tech/#organization',
+          name: 'AbuQitmirLabs',
+          url: 'https://www.abuqitmirlabs.tech/',
+          logo: 'https://www.abuqitmirlabs.tech/logo.png'
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://www.abuqitmirlabs.tech/#website',
+          url: 'https://www.abuqitmirlabs.tech/',
+          name: 'AbuQitmirLabs',
+          publisher: { '@id': 'https://www.abuqitmirlabs.tech/#organization' }
+        },
+        {
+          '@type': 'WebPage',
+          '@id': 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027#webpage',
+          url: 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027',
+          name: "AI CPQ Software 2027: The Complete Sales Guide | AbuQitmirLabs",
+          description: "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+          isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' }
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027#breadcrumb',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.abuqitmirlabs.tech/' },
+            { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.abuqitmirlabs.tech/blog' },
+            { '@type': 'ListItem', position: 3, name: "AI CPQ Software 2027: The Complete Sales Guide", item: 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027' }
+          ]
+        },
+        {
+          '@type': 'Article',
+          '@id': 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027#article',
+          isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027#webpage' },
+          headline: "AI CPQ Software 2027: The Complete Sales Guide",
+          description: "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+          image: "https://i.postimg.cc/mDjMJdW2/AI-CPQ-The-Complete-Sales-Guide.png",
+          author: {
+            '@type': 'Person',
+            name: "Abu Qitmir Mohammad Shiraz Al-Madani",
+            url: 'https://www.abuqitmirlabs.tech/about/our-team'
+          },
+          publisher: { '@id': 'https://www.abuqitmirlabs.tech/#organization' },
+          mainEntityOfPage: { '@id': 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027#webpage' },
+          datePublished: "2026-11-20T00:00:00+00:00",
+          dateModified: "2026-11-20T00:00:00+00:00"
+        }
+      ]
+    }
+  },
   '/blog/enterprise-software-engineering-what-changes-at-scale': {
     title: "Enterprise Software Engineering | AbuQitmirLabs",
     description: "Enterprise software engineering isn't a bigger version of building a web app it's a separate discipline. At scale, the same architectural decisions that worke",
