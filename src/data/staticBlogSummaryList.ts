@@ -363,6 +363,31 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "AI CPQ Software 2027 The Complete Sales Guide by AbuQitmirLabs"
   },
   {
+    "slug": "ai-cpq-software-buyers-guide",
+    "title": "What Is AI CPQ Software? A Complete Buyer’s Guide 2027",
+    "excerpt": "AI CPQ layers machine learning and generative AI on top of a traditional configure-price-quote engine to speed up guided selling, margin analysis, and proposal drafting but the rules engine still decides what a valid, approved quote is. This buyer's guide explains what AI CPQ fixes, why rollouts fail, and how to evaluate it before you sign.",
+    "metaDescription": "Most CPQ rollouts fail from UX and integration gaps not missing AI. A buyer's guide to evaluating AI CPQ before you sign.",
+    "category": "AI",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "AI CPQ software",
+      "CPQ software",
+      "configure price quote",
+      "sales quoting software",
+      "AI-powered CPQ",
+      "CPQ buyers guide",
+      "CPQ implementation",
+      "quote-to-cash",
+      "sales operations",
+      "AbuQitmirLabs"
+    ],
+    "publishedAt": "2026-12-18",
+    "createdAt": "2026-12-18",
+    "cmsUpdatedAt": "2026-12-18T23:06:10.210Z",
+    "coverImage": "https://i.postimg.cc/gk4XVGC6/Gemini-Generated-Image-9a0905f9af949b6a.jpg",
+    "coverImageAlt": "A sales ops team reviewing a quoting workflow on a laptop, with a rules engine panel and an AI suggestion side panel visible on screen no readable data, no logos."
+  },
+  {
     "slug": "ai-integration-with-legacy-systems-the-complete-2026-guide",
     "title": "AI Integration with Legacy Systems: The Complete 2026 Guide",
     "excerpt": "How to connect LLM agents to your ERP, CRM, or SQL database without rebuilding. 7 middleware strategies tested in real enterprise deployments.",
