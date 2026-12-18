@@ -1259,9 +1259,13 @@ export async function resolveBestBlogPost(
   bypassCache = false
 ): Promise<{ post: BlogRecord | null; hasUnpublishedDraft: boolean; mdMtimeMs: number }> {
   const mdPost = readMarkdownPostBySlug(canonicalSlug);
-  const fsPost = await fetchFirestorePostBySlug(canonicalSlug, bypassCache);
-
   const mdMtimeMs = mdPost?.updatedAtMs || 0;
+
+  if (mdPost && mdPost.published !== false) {
+    return { post: mdPost, hasUnpublishedDraft: false, mdMtimeMs };
+  }
+
+  const fsPost = await fetchFirestorePostBySlug(canonicalSlug, bypassCache);
 
   if (fsPost && fsPost.published === false && (!mdPost || fsPost.updatedAtMs >= mdMtimeMs)) {
     return { post: null, hasUnpublishedDraft: true, mdMtimeMs };
@@ -1277,8 +1281,6 @@ export async function resolveBestBlogPost(
     return { post: mdPost, hasUnpublishedDraft: false, mdMtimeMs };
   }
   if (mdPost && fsPost && fsPost.published !== false) {
-    // Respect AGENTS_md Rule 9: curated markdown is preferred over legacy Firestore docs,
-    // UNLESS Firestore carries an explicit post-curation CMS edit timestamp strictly newer than markdown.
     const fsIsNewerCmsEdit =
       fsPost.cmsUpdatedAtMs > 0 &&
       fsPost.cmsUpdatedAtMs > mdMtimeMs + 2000 &&
