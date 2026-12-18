@@ -364,9 +364,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
   },
   {
     "slug": "ai-cpq-software-buyers-guide",
-    "title": "What Is AI CPQ Software? A Complete Buyer’s Guide 2027",
-    "excerpt": "AI CPQ layers machine learning and generative AI on top of a traditional configure-price-quote engine to speed up guided selling, margin analysis, and proposal drafting but the rules engine still decides what a valid, approved quote is. This buyer's guide explains what AI CPQ fixes, why rollouts fail, and how to evaluate it before you sign.",
-    "metaDescription": "Most CPQ rollouts fail from UX and integration gaps not missing AI. A buyer's guide to evaluating AI CPQ before you sign.",
+    "title": "What Is AI CPQ Software? A Complete Buyer’s Guide (2026–2027)",
+    "excerpt": "AI CPQ layers machine learning and generative AI on top of a traditional configure-price-quote engine to speed up guided selling, margin analysis, and proposal drafting. Based on industry benchmarks from Gartner, Conga, and ServicePath, this buyer's guide explains what AI CPQ fixes, why rollouts fail, and how to evaluate it before you sign.",
+    "metaDescription": "Most CPQ rollouts fail from UX and integration gaps not missing AI. A buyer's guide to evaluating AI CPQ before you sign, with external benchmarks and integration tips.",
     "category": "AI",
     "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
     "tags": [
@@ -381,11 +381,11 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
       "sales operations",
       "AbuQitmirLabs"
     ],
-    "publishedAt": "2026-12-18",
-    "createdAt": "2026-12-18",
+    "publishedAt": "2026-12-19",
+    "createdAt": "2026-12-19",
     "cmsUpdatedAt": "2026-12-18T23:06:10.210Z",
     "coverImage": "https://i.postimg.cc/gk4XVGC6/Gemini-Generated-Image-9a0905f9af949b6a.jpg",
-    "coverImageAlt": "A sales ops team reviewing a quoting workflow on a laptop, with a rules engine panel and an AI suggestion side panel visible on screen no readable data, no logos."
+    "coverImageAlt": "A sales ops team reviewing a quoting workflow on a laptop, with a rules engine panel and an AI suggestion side panel visible on screen."
   },
   {
     "slug": "ai-integration-with-legacy-systems-the-complete-2026-guide",
