@@ -50,6 +50,7 @@ const Header = () => {
                 { name: '  ↳ Restaurant Branding', href: '/brand-building/restaurants' },
                 { name: '  ↳ Clinic Branding', href: '/brand-building/clinics' },
                 { name: '  ↳ Real Estate Branding', href: '/brand-building/real-estate' },
+                { name: '  ↳ COD Ecommerce Branding', href: '/brand-building/ecommerce-cod' },
                 { name: 'Skills Academy (AI Course)', href: '/skills-academy' },
                 { name: 'Graphic & UI/UX Design', href: '/graphic-design' },
                 { name: 'Professional Content Writing', href: '/content-writing' },
