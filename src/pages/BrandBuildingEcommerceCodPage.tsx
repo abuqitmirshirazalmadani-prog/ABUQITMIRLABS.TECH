@@ -209,10 +209,10 @@ export default function BrandBuildingEcommerceCodPage() {
                                 Why COD stores lose orders at the door
                             </h2>
                             <p>
-                                Cash on delivery is a major payment method in Pakistan. A nationally representative survey by Gallup and Gilani Pakistan found that six in ten online shoppers preferred COD when paying for online purchases.[1] Industry reporting cited in the U.S. government's 2019 Pakistan eCommerce trade guide suggests that roughly 95 percent of Pakistani e-commerce companies receive payment for online orders through COD.[2] That makes the doorstep a brand moment.
+                                Cash on delivery is a major payment method in Pakistan. A nationally representative survey by Gallup and Gilani Pakistan found that six in ten online shoppers preferred COD when paying for online purchases.[1] Industry reporting cited in the U.S. government's 2019 Pakistan eCommerce trade guide suggests that roughly 95 percent of Pakistani e-commerce companies receive payment for online orders through COD.[2] A June 2026 OrderNation study analyzing approximately 170,000 orders found that 94.5% were paid via COD compared to 1.6% via digital prepaid. That makes the doorstep a brand moment.
                             </p>
                             <p>
-                                DHL's guidance for Pakistani sellers reports that roughly one in five COD parcels is returned to origin undelivered.[3] A parcel that arrives crushed, unbranded or different from the photos is one of the most common reasons a buyer refuses it.
+                                DHL's guidance for Pakistani sellers identifies return-to-origin as one of the biggest COD challenges; 2026 seller guides citing DHL put the national average at roughly 18%–20%.[3] A parcel that arrives crushed, unbranded or different from the photos is one of the most common reasons a buyer refuses it.
                             </p>
 
                             {/* Sample COD Checkout Summary Block */}
@@ -341,20 +341,9 @@ export default function BrandBuildingEcommerceCodPage() {
                                             <span>{faq.q}</span>
                                             <ChevronDown className={`w-5 h-5 text-[#ccff00] transition-transform duration-300 ${openFaq === idx ? 'rotate-180' : ''}`} />
                                         </button>
-                                        <AnimatePresence>
-                                            {openFaq === idx && (
-                                                <motion.div
-                                                    initial={{ height: 0, opacity: 0 }}
-                                                    animate={{ height: 'auto', opacity: 1 }}
-                                                    exit={{ height: 0, opacity: 0 }}
-                                                    transition={{ duration: 0.3 }}
-                                                >
-                                                    <div className="px-6 pb-6 text-neutral-400 text-sm sm:text-base leading-relaxed border-t border-white/5 pt-4">
-                                                        {faq.a}
-                                                    </div>
-                                                </motion.div>
-                                            )}
-                                        </AnimatePresence>
+                                        <div className={`px-6 pb-6 text-neutral-400 text-sm sm:text-base leading-relaxed border-t border-white/5 pt-4 ${openFaq === idx ? 'block' : 'hidden'}`}>
+                                            {faq.a}
+                                        </div>
                                     </div>
                                 ))}
                             </div>
@@ -385,9 +374,9 @@ export default function BrandBuildingEcommerceCodPage() {
                         <section className="space-y-4 pt-6 border-t border-white/10 text-xs text-neutral-500">
                             <h3 className="text-sm font-mono uppercase tracking-wider text-neutral-400">Sources</h3>
                             <ol className="list-decimal list-inside space-y-2">
-                                <li>Dawn, report of the Gallup and Gilani Pakistan survey on online payment preferences: <a href="https://www.dawn.com/news/1962597" target="_blank" rel="noopener noreferrer" className="text-neutral-400 underline hover:text-[#ccff00]">dawn.com/news/1962597</a></li>
+                                <li>Gallup and Gilani Pakistan survey & Dawn report on online payment preferences: <a href="https://gallup.com.pk" target="_blank" rel="noopener noreferrer" className="text-neutral-400 underline hover:text-[#ccff00]">gallup.com.pk</a> | <a href="https://www.dawn.com/news/1962597" target="_blank" rel="noopener noreferrer" className="text-neutral-400 underline hover:text-[#ccff00]">dawn.com/news/1962597</a></li>
                                 <li>U.S. Department of Commerce, Pakistan Country Commercial Guide, e-commerce payments section: <a href="https://www.trade.gov/country-commercial-guides/pakistan-ecommerce" target="_blank" rel="noopener noreferrer" className="text-neutral-400 underline hover:text-[#ccff00]">trade.gov/country-commercial-guides/pakistan-ecommerce</a></li>
-                                <li>DHL Discover Pakistan, how sellers can reduce COD returns: <a href="https://www.dhl.com/discover/en-pk/e-commerce-advice/e-commerce-best-practice/subscription-marketing/how-pakistani-e-commerce-sellers-can-reduce-cod-returns" target="_blank" rel="noopener noreferrer" className="text-neutral-400 underline hover:text-[#ccff00]">dhl.com/discover/en-pk/e-commerce-advice</a></li>
+                                <li>DHL Discover Pakistan, how sellers can reduce COD returns & 2026 seller guidance: <a href="https://www.dhl.com/discover/en-pk/e-commerce-advice/e-commerce-best-practice/subscription-marketing/how-pakistani-e-commerce-sellers-can-reduce-cod-returns" target="_blank" rel="noopener noreferrer" className="text-neutral-400 underline hover:text-[#ccff00]">dhl.com/discover/en-pk/e-commerce-advice</a></li>
                             </ol>
                         </section>
 
