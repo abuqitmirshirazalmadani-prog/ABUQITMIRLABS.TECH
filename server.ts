@@ -1422,15 +1422,18 @@ if (process.env.NODE_ENV !== "production") {
       const rootIndexPath = path.join(distPath, "index.html");
       const spaShellPath = path.join(distPath, "spa-shell.html");
       const getProdShellHtml = () => {
+        let raw = "";
         if (fs.existsSync(spaShellPath)) {
-          return fs
-            .readFileSync(spaShellPath, "utf-8")
-            .replace(/<div id="ssr-home-fallback"[\s\S]*?<\/main>\s*<\/div>/i, "");
+          raw = fs.readFileSync(spaShellPath, "utf-8");
+        } else if (fs.existsSync(rootIndexPath)) {
+          raw = fs.readFileSync(rootIndexPath, "utf-8");
+        } else {
+          raw = fs.readFileSync(path.resolve(__dirname, "index.html"), "utf-8");
         }
-        if (fs.existsSync(rootIndexPath)) {
-          return fs.readFileSync(rootIndexPath, "utf-8");
+        if (cleanPath !== "/") {
+          return raw.replace(/<div id="ssr-home-fallback"[\s\S]*?<\/main>\s*<\/div>/i, "");
         }
-        return fs.readFileSync(path.resolve(__dirname, "index.html"), "utf-8");
+        return raw;
       };
 
             const isPrivateRoute = isPrivateNoIndexRoute(cleanPath);
