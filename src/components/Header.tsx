@@ -161,6 +161,16 @@ const Header = () => {
                                                     animate={{ opacity: 1, y: 0 }}
                                                     exit={{ opacity: 0, y: 10 }}
                                                     className="absolute top-full left-0 w-72 max-h-[75vh] overflow-y-auto hide-scrollbar bg-black/95 backdrop-blur-xl border border-white/10 rounded-xl shadow-2xl py-2 mt-[-5px] z-50"
+                                                    onWheel={(e) => {
+                                                        const el = e.currentTarget;
+                                                        const { scrollTop, scrollHeight, clientHeight } = el;
+                                                        const isAtTop = scrollTop === 0;
+                                                        const isAtBottom = scrollTop + clientHeight >= scrollHeight - 1;
+                                                        if ((isAtTop && e.deltaY < 0) || (isAtBottom && e.deltaY > 0)) {
+                                                            e.preventDefault();
+                                                        }
+                                                        e.stopPropagation();
+                                                    }}
                                                 >
                                                     {link.dropdown.map((sub: any) => {
                                                         if (sub.isDivider) {
