@@ -906,6 +906,80 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
       ]
     }
   },
+  "/brand-building/ecommerce-cod": {
+    title: "COD Ecommerce Branding Pakistan | AbuQitmirLabs",
+    description: "Ecommerce branding for Pakistani COD stores: store identity, packaging, labels, order messages, product pages and a store website. Quote-based pricing.",
+    canonical: "https://www.abuqitmirlabs.tech/brand-building/ecommerce-cod",
+    keywords: "ecommerce branding Pakistan COD, cash on delivery store branding, COD ecommerce website Pakistan, online store packaging Pakistan, ecommerce brand identity Pakistan, Shopify store design Pakistan",
+    ogTitle: "COD Ecommerce Branding Pakistan | AbuQitmirLabs",
+    ogDescription: "Ecommerce branding for Pakistani COD stores: store identity, packaging, labels, order messages, product pages and a store website. Quote-based pricing.",
+    ogImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
+    ogType: "article",
+    twitterCard: "summary_large_image",
+    twitterTitle: "COD Ecommerce Branding Pakistan | AbuQitmirLabs",
+    twitterDescription: "Ecommerce branding for Pakistani COD stores: store identity, packaging, labels, order messages, product pages and a store website. Quote-based pricing.",
+    twitterImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
+    h1: "Ecommerce Branding for Cash-on-Delivery Stores in Pakistan",
+    schemaJsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.abuqitmirlabs.tech/#organization",
+          "name": "AbuQitmirLabs",
+          "url": "https://www.abuqitmirlabs.tech",
+          "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+          "sameAs": [
+            "https://www.facebook.com/profile.php?id=61583768706452",
+            "https://www.instagram.com/abuqitmirlabs/",
+            "https://x.com/AbuQitmir",
+            "https://www.linkedin.com/company/abuqitmirlabs/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/ecommerce-cod#webpage",
+          "url": "https://www.abuqitmirlabs.tech/brand-building/ecommerce-cod",
+          "name": "COD Ecommerce Branding Pakistan | AbuQitmirLabs",
+          "description": "Ecommerce branding for Pakistani COD stores: store identity, packaging, labels, order messages, product pages and a store website. Quote-based pricing.",
+          "inLanguage": "en-PK",
+          "isPartOf": { "@type": "WebSite", "url": "https://www.abuqitmirlabs.tech/", "name": "AbuQitmirLabs" },
+          "breadcrumb": { "@id": "https://www.abuqitmirlabs.tech/brand-building/ecommerce-cod#breadcrumb" }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/ecommerce-cod#service",
+          "name": "COD Ecommerce Branding Package",
+          "serviceType": "Ecommerce branding and store website design",
+          "provider": { "@id": "https://www.abuqitmirlabs.tech/#organization" },
+          "areaServed": ["Pakistan"],
+          "description": "Store brand identity, product page structure, packaging and label design, insert cards, order-confirmation and dispatch message templates, and a COD-ready store website. Quote-based pricing."
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/ecommerce-cod#faq",
+          "mainEntity": [
+            { "@type": "Question", "name": "What does a COD ecommerce branding package include?", "acceptedAnswer": { "@type": "Answer", "text": "A store identity system, product page structure, packaging and label design, insert cards, order-confirmation and dispatch message templates, a store website with a COD checkout flow, and a short brand guideline." } },
+            { "@type": "Question", "name": "Is the store website included?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every COD ecommerce package includes a store website. Page count, product-page structure and checkout flow are agreed on the discovery call before the quote is issued." } },
+            { "@type": "Question", "name": "Why is there no price on this page?", "acceptedAnswer": { "@type": "Answer", "text": "The number of products, packaging SKUs, languages and store scope change the work. A written quote after a discovery call reflects your store." } },
+            { "@type": "Question", "name": "Why does packaging matter for COD orders?", "acceptedAnswer": { "@type": "Answer", "text": "Many Pakistani buyers pay cash at the door. A Gallup and Gilani survey reported six in ten respondents preferred cash on delivery for online purchases, so the parcel is often where the brand promise is confirmed or refused." } },
+            { "@type": "Question", "name": "Do you handle the COD checkout and order messages?", "acceptedAnswer": { "@type": "Answer", "text": "We design the checkout clarity, the total-cost display, the confirmation page and the order message templates. Courier integration and payment-provider setup are scoped separately." } },
+            { "@type": "Question", "name": "Can you design for Shopify or a custom store?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We design the brand layer for either. The platform choice depends on your product count, integrations and budget, and we advise on it during discovery." } },
+            { "@type": "Question", "name": "Do you handle product photography?", "acceptedAnswer": { "@type": "Answer", "text": "We provide photography direction and a shot list for product pages. The photography shoot itself is quoted separately." } }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.abuqitmirlabs.tech/brand-building/ecommerce-cod#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.abuqitmirlabs.tech/" },
+            { "@type": "ListItem", "position": 2, "name": "Brand Building", "item": "https://www.abuqitmirlabs.tech/brand-building" },
+            { "@type": "ListItem", "position": 3, "name": "COD Ecommerce", "item": "https://www.abuqitmirlabs.tech/brand-building/ecommerce-cod" }
+          ]
+        }
+      ]
+    }
+  },
   "/skills-academy": {
     title: "Learn to Build a Brand & Business Online | AbuQitmirLabs",
     description: "Pakistan's AI-powered course in Urdu teaching brand building, Next.js web development, and international client acquisition.",
