@@ -165,7 +165,7 @@ export default function BrandBuildingRealEstatePage() {
                                         An AbuQitmirLabs real estate branding package gives a property agency or developer one identity across its listings, agent profiles, brochures, signage and website, with bilingual English and Urdu templates and an enquiry route for every property. Every package includes a property website. Pricing is quoted after a discovery call, based on the number of agents, listing formats, languages and website scope.
                                     </p>
                                     <p className="text-neutral-400 text-sm">
-                                        Is page par diye gaye packages ke baare mein baaki tafseel, scope, aur custom zaroriyaat ke liye humse <Link to="/contact" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">rabta karein</Link>. Har project ka quote alag hota hai.
+                                        For further details, scope, and custom requirements regarding the packages on this page, please <Link to="/contact" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">contact us</Link>. Every project quote is tailored.
                                     </p>
                                 </div>
                             </div>

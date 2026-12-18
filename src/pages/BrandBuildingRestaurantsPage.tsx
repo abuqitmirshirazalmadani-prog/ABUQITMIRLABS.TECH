@@ -165,7 +165,7 @@ export default function BrandBuildingRestaurantsPage() {
                                         An AbuQitmirLabs restaurant branding package gives a Pakistani restaurant one connected identity across its menu, packaging, delivery listings, Google Business Profile, WhatsApp ordering, social profiles and website. Every package includes a restaurant website, and pricing is quoted after a short discovery call based on your menu size, packaging formats and languages.
                                     </p>
                                     <p className="text-neutral-400 text-sm mt-4">
-                                        Is page par diye gaye packages ke baare mein baaki tafseel, scope, aur custom zaroriyaat ke liye humse <Link to="/contact" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">rabta karein</Link>. Har project ka quote alag hota hai.
+                                        For further details, scope, and custom requirements regarding the packages on this page, please <Link to="/contact" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">contact us</Link>. Every project quote is tailored.
                                     </p>
                                 </div>
                             </div>

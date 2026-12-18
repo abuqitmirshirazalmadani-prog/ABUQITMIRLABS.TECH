@@ -165,7 +165,7 @@ export default function BrandBuildingClinicsPage() {
                                         An AbuQitmirLabs clinic branding package gives a Pakistani clinic one consistent identity across its reception, signage, patient forms, appointment messages and website, so patients can understand the clinic, find the right route to book and trust what they read. Every package includes a clinic website. Pricing is quoted after a discovery call, based on the clinic's specialties, branches and website scope.
                                     </p>
                                     <p className="text-neutral-400 text-sm">
-                                        Is page par diye gaye packages ke baare mein baaki tafseel, scope, aur custom zaroriyaat ke liye humse <Link to="/contact" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">rabta karein</Link>. Har project ka quote alag hota hai.
+                                        For further details, scope, and custom requirements regarding the packages on this page, please <Link to="/contact" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">contact us</Link>. Every project quote is tailored.
                                     </p>
                                 </div>
                             </div>

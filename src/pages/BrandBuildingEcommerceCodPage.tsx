@@ -165,7 +165,7 @@ export default function BrandBuildingEcommerceCodPage() {
                                         An AbuQitmirLabs COD ecommerce branding package gives a Pakistani online store one identity across its product pages, packaging, labels, order messages and website, with a checkout that shows the full cost before the customer confirms. Every package includes a store website. Pricing is quoted after a discovery call, based on your product count, packaging formats, languages and store scope.
                                     </p>
                                     <p className="text-neutral-400 text-sm">
-                                        Is page par diye gaye packages ke baare mein baaki tafseel ke liye humse <Link to="/contact" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">rabta karein</Link>. Har project ka quote alag hota hai.
+                                        For further details, scope, and custom requirements regarding the packages on this page, please <Link to="/contact" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">contact us</Link>. Every project quote is tailored.
                                     </p>
                                 </div>
                             </div>
@@ -209,7 +209,7 @@ export default function BrandBuildingEcommerceCodPage() {
                                 Why COD stores lose orders at the door
                             </h2>
                             <p>
-                                Cash on delivery is a major payment method in Pakistan. A nationally representative survey by Gallup and Gilani Pakistan found that six in ten respondents preferred COD when paying for online purchases.[1] Industry reporting cited in the U.S. government's trade guide suggests that roughly 95 percent of Pakistani e-commerce companies receive payment for online orders through COD.[2] That makes the doorstep a brand moment.
+                                Cash on delivery is a major payment method in Pakistan. A nationally representative survey by Gallup and Gilani Pakistan found that six in ten online shoppers preferred COD when paying for online purchases.[1] Industry reporting cited in the U.S. government's 2019 Pakistan eCommerce trade guide suggests that roughly 95 percent of Pakistani e-commerce companies receive payment for online orders through COD.[2] That makes the doorstep a brand moment.
                             </p>
                             <p>
                                 DHL's guidance for Pakistani sellers reports that roughly one in five COD parcels is returned to origin undelivered.[3] A parcel that arrives crushed, unbranded or different from the photos is one of the most common reasons a buyer refuses it.
