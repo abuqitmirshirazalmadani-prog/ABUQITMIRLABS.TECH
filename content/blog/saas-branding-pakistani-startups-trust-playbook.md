@@ -51,7 +51,7 @@ A homepage line like "AI-powered unified workflow platform" sounds impressive in
 
 **Direct Answer:** The root cause is usually sequencing. Teams build the logo and the website before they have written down who the buyer is, what problem the buyer recognises, and what outcome the product can honestly promise. Strategy done after design just gets retrofitted onto decisions that were never buyer-tested.
 
-A technology startup selling to Pakistani small businesses, local enterprises, and overseas customers at once faces audiences with different budgets, buying processes, vocabulary, and expectations of proof. A single generic message rarely serves all of them. Before writing a word of homepage copy, five questions need answers: who is the priority audience, what costly problem do they recognise in their own words, what outcome can the product credibly support, what must a cautious buyer confirm before the next step, and what is that next step.
+A technology startup selling to Pakistani small businesses, local enterprises, and overseas customers at once faces audiences with different budgets, buying processes, vocabulary, and expectations of proof. A single generic message may not serve all of them equally well. Before writing a word of homepage copy, five questions need answers: who is the priority audience, what costly problem do they recognise in their own words, what outcome can the product credibly support, what must a cautious buyer confirm before the next step, and what is that next step.
 
 This is the same sequencing failure covered in [the complete brand-building guide](/blog/complete-brand-building-guide): strategy first, then visual identity, then the website. Skipping ahead produces a brand that looks fine but convinces no one.
 
