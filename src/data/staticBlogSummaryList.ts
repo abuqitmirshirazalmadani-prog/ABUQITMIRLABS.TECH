@@ -3386,7 +3386,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "title": "SaaS Branding for Pakistani Startups: A Trust Playbook",
     "excerpt": "A capable SaaS product gets passed over not because the product is weak, but because the homepage never answers the five questions a buyer actually has. This playbook covers the sequencing fix positioning before design a five-step messaging hierarchy, a claim register for security and compliance statements, and an eight-step roadmap to rebuild SaaS positioning around the buyer.",
     "metaDescription": "A capable SaaS product gets misunderstood when design comes before strategy. A positioning playbook for technical founders.",
-    "category": "Software",
+    "category": "Branding & Design",
     "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
     "tags": [
       "SaaS branding Pakistan",
@@ -3404,7 +3404,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "createdAt": "2026-12-19",
     "cmsUpdatedAt": "2026-12-19T19:04:44.594Z",
     "coverImage": "https://i.postimg.cc/xThs7pnC/Saa-S-Trust-Playbook-for-Pakistani-Startups.png",
-    "coverImageAlt": "A technical founder at a desk reviewing a one-page positioning canvas beside a laptop showing a SaaS homepage headline no readable text, no logos, no customer data."
+    "coverImageAlt": "Technical founder reviewing a positioning canvas beside a laptop displaying a SaaS homepage layout."
   },
   {
     "slug": "saas-pricing-page-optimization-7-structural-decisions",
