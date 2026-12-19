@@ -3384,8 +3384,8 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
   {
     "slug": "saas-branding-pakistani-startups-trust-playbook",
     "title": "SaaS Branding for Pakistani Startups: A Trust Playbook",
-    "excerpt": "A practical positioning playbook for Pakistani SaaS founders: clarify the buyer, explain product value, support claims with evidence, and choose a clear next step.",
-    "metaDescription": "A practical positioning playbook for Pakistani SaaS founders: clarify the buyer, explain product value, support claims with evidence, and choose a clear next step.",
+    "excerpt": "A positioning playbook for Pakistani SaaS founders: define the buyer, explain product value, back claims with evidence, and choose a CTA that matches buyer readiness.",
+    "metaDescription": "A positioning playbook for Pakistani SaaS founders: define the buyer, explain product value, back claims with evidence, and choose a CTA that matches buyer readiness.",
     "category": "Branding & Design",
     "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
     "tags": [
