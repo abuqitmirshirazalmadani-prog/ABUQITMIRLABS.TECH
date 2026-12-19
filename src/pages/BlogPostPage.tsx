@@ -3543,7 +3543,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
             <Header />
             <Breadcrumbs customItems={breadcrumbItems} disableSchema={true} />
             
-            <main className="pt-36 md:pt-44 pb-20 px-6 animate-enter">
+            <main id="main-content" className="pt-36 md:pt-44 pb-20 px-6 animate-enter">
                 <article className="max-w-7xl mx-auto" itemScope itemType="https://schema.org/BlogPosting">
                     <header className="mb-8">
                         <div className="mb-10">
