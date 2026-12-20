@@ -37,7 +37,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-08",
     "createdAt": "2026-10-08",
-    "cmsUpdatedAt": "2026-10-08T00:00:00.000Z",
+    "cmsUpdatedAt": "2026-10-08",
     "coverImage": "/images/blog-covers/the-5-minute-technical-audit-what-every-founder-should-check-459758ec.webp",
     "coverImageAlt": "Five-minute technical audit checklist infographic showing ten verification steps a founder can run before hiring a developer, with timer icon and red flag and green flag indicators"
   },
@@ -198,7 +198,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "slug": "ai-agents-cost-benefit-analysis",
     "title": "AI Agents Cost Benefit Analysis: 2026 Guide",
     "excerpt": "Every AI agent demo looks impressive. The invoice tells a different story. A 7-question framework to know when AI agents actually save money and when they don't.",
-    "metaDescription": "Every AI agent demo looks impressive. The invoice tells a different story. A 7-question framework to know when AI agents actually save money and when they",
+    "metaDescription": "Every AI agent demo looks impressive. The invoice tells a different story. A 7-question framework to know when AI agents actually save money and when they don't.",
     "category": "AI",
     "author": "ABUQITMIRLABS .TECH Shiraz Almadani",
     "tags": [
@@ -217,7 +217,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-02",
     "createdAt": "2026-10-02",
-    "cmsUpdatedAt": "2026-10-02T20:39:54.827Z",
+    "cmsUpdatedAt": "2026-10-02",
     "coverImage": "/images/blog-covers/ai-agents-cost-benefit-analysis-225b4bab.webp",
     "coverImageAlt": "A 7-question framework: AI Agents Cost Benefit Analysis by AbuQitmirLabs"
   },
@@ -266,29 +266,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "createdAt": "2026-10-31",
     "cmsUpdatedAt": "2026-10-31",
     "coverImage": "/images/blog-covers/ai-automation-compliance-79cfaf63.webp",
-    "coverImageAlt": "AI Automation for Regulated Industries"
-  },
-  {
-    "slug": "ai-automation-for-regulated-industries-abuqitmirlabs",
-    "title": "AI Automation for Regulated Industries",
-    "excerpt": "Regulators do not care how fast your AI model runs. They care whether you can explain exactly why it made a decision. Learn the 5-stage AI compliance framework for building automation in fintech and healthcare without violating regulatory requirements.",
-    "metaDescription": "A guide to AI automation in regulated industries. Learn what's allowed in fintech and healthcare, and how to build compliant AI systems.",
-    "category": "AI",
-    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
-    "tags": [
-      "AI automation compliance",
-      "AI in regulated industries",
-      "AI compliance framework",
-      "automation in fintech healthcare",
-      "explainable AI",
-      "AI audit trails",
-      "HIPAA compliant AI"
-    ],
-    "publishedAt": "2026-10-31",
-    "createdAt": "2026-10-31",
-    "cmsUpdatedAt": "2026-10-31",
-    "coverImage": "/images/blog-covers/ai-automation-for-regulated-industries-abuqitmirlabs-79cfaf63.webp",
-    "coverImageAlt": "AI automation compliance framework showing audit trails, data governance, and human-in-the-loop architecture for fintech and healthcare."
+    "coverImageAlt": "AI Automation for Regulated Industries | AbuQitmirLabs"
   },
   {
     "slug": "ai-coding-agents-secure-agentic-software-development",
@@ -313,7 +291,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-11-25",
     "createdAt": "2026-11-25",
-    "cmsUpdatedAt": "2026-11-25T12:15:00.000Z",
+    "cmsUpdatedAt": "2026-11-25",
     "coverImage": "/images/blog-covers/ai-coding-agents-secure-agentic-software-development.webp",
     "coverImageAlt": "AI coding agent pull request passing tests but flagged by a security scanner, illustrating the gap between code that runs and code that is safe."
   },
@@ -338,29 +316,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-26",
     "createdAt": "2026-10-26",
-    "cmsUpdatedAt": "2026-10-26T10:00:00.000Z",
+    "cmsUpdatedAt": "2026-10-26",
     "coverImage": "/images/blog-covers/ai-content-vs-human-content-23537d4c.webp",
     "coverImageAlt": "Google’s 2026 AI content and SEO guide infographic showing E-E-A-T, human-in-the-loop workflow, and AI content optimization strategies."
-  },
-  {
-    "slug": "ai-cpq-software-2027",
-    "title": "AI CPQ Software: The Complete Guide for Sales Teams | AbuQitmirLabs",
-    "excerpt": "AI CPQ software automates configuration, pricing, and quoting with machine learning and agentic workflows. Here’s how it works, what it actually fixes, and what to check before you buy.",
-    "metaDescription": "Explore AI CPQ software in 2027. Learn how generative AI and autonomous pricing agents accelerate enterprise B2B sales pipelines and eliminate quote errors.",
-    "category": "AI",
-    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
-    "tags": [
-      "AI CPQ",
-      "Sales Automation",
-      "B2B Sales",
-      "Custom Software",
-      "AbuQitmirLabs"
-    ],
-    "publishedAt": "2026-12-19",
-    "createdAt": "2026-12-19",
-    "cmsUpdatedAt": "2026-12-19T00:00:00.000Z",
-    "coverImage": "https://i.postimg.cc/mDjMJdW2/AI-CPQ-The-Complete-Sales-Guide.png",
-    "coverImageAlt": "AI CPQ Software The Complete Guide for Sales Teams by AbuQitmirLabs"
   },
   {
     "slug": "ai-cpq-software-buyers-guide",
@@ -477,7 +435,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-09-29",
     "createdAt": "2026-09-29",
-    "cmsUpdatedAt": "2026-09-29T21:19:50.020Z",
+    "cmsUpdatedAt": "2026-09-29",
     "coverImage": "/images/blog-covers/ai-overviews-killed-traffic-what-40-companies-did-next-eb108ed0.webp",
     "coverImageAlt": "AI Overviews traffic recovery case study showing 40 companies and 7 recovery tactics with specific metrics"
   },
@@ -503,6 +461,33 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "cmsUpdatedAt": "2026-11-16",
     "coverImage": "/images/blog-covers/ai-readiness-uae-gcc.webp",
     "coverImageAlt": "GCC AI readiness gap problem solving guide for UAE IT leaders"
+  },
+  {
+    "slug": "ai-software-rfp-rfq-responses",
+    "title": "AI for RFP and RFQ Responses: Where It Helps, Where Not",
+    "excerpt": "Most bid teams lose on compliance, not on proposal quality a mandatory attachment buried on page 40, a reused claim that no longer matches the product, or pricing that disagrees with the narrative. AI can extract requirements, retrieve approved evidence, and draft a first pass, but it should never set a price, invent a certification, or declare a bid compliant on its own. This guide maps the six-step workflow that keeps AI useful and accountable, including the Pakistan Public Procurement Rules 2026 and EPADS changes that affect federal bids.",
+    "metaDescription": "AI can draft RFP and RFQ responses fast, but a wrong price or invented certification can disqualify a bid. Here’s where to trust it and where not to.",
+    "category": "AI",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "AI for RFP responses",
+      "AI for RFQ responses",
+      "RFP automation",
+      "bid response workflow",
+      "proposal drafting AI",
+      "RFP compliance check",
+      "Pakistan procurement rules 2026",
+      "EPADS",
+      "bid management software",
+      "evidence library for bids",
+      "RFP requirements extraction",
+      "human approval for AI"
+    ],
+    "publishedAt": "2026-12-20",
+    "createdAt": "2026-12-20",
+    "cmsUpdatedAt": "2026-12-20T19:07:36.238Z",
+    "coverImage": "https://i.postimg.cc/gJbbcgvR/AI-Powered-RFP-Response-Strategy.png",
+    "coverImageAlt": "Bid manager reviewing an RFP requirements matrix beside a stack of tender documents and a laptop showing an evidence library with last-reviewed dates."
   },
   {
     "slug": "app-development-agency-uk-what-to-ask-before-you-sign-2026",
@@ -807,35 +792,6 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "One page brand guidelines checklist and style guide for small businesses in Pakistan"
   },
   {
-    "slug": "brand-identity-vs-logo-design",
-    "title": "Brand Identity vs Logo Design: What Startups Need First",
-    "excerpt": "Most startups spend $500 on a logo and then pay double to reverse-engineer a brand identity around it later. This guide breaks down the exact difference between a logo and a brand identity system, covering the 5 essential components of a brand identity, a side-by-side cost and timeline comparison, and why web developers and marketers need the system first. Includes the \"Startup Brand Sprint\" method used by AbuQitmirLabs to deliver foundational brand guidelines in under two weeks, and the 5 most expensive mistakes founders make when building a brand from scratch.",
-    "metaDescription": "Most startups spend $500 on a logo and then pay double to reverse-engineer a brand identity around it later. This guide breaks down the exact difference be",
-    "category": "Development",
-    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
-    "tags": [
-      "brand identity vs logo design",
-      "startup branding",
-      "logo design process",
-      "brand identity system",
-      "what is brand identity",
-      "logo vs brand identity",
-      "startup brand guidelines",
-      "cost of brand identity",
-      "brand guidelines template",
-      "startup brand sprint",
-      "visual identity design",
-      "typography and color palette",
-      "brand strategy for startups",
-      "AbuQitmirLabs"
-    ],
-    "publishedAt": "2026-10-17",
-    "createdAt": "2026-10-17",
-    "cmsUpdatedAt": "2026-10-17T21:27:19.970Z",
-    "coverImage": "/images/blog-covers/brand-identity-vs-logo-design-2f8e9a63.webp",
-    "coverImageAlt": "Brand Identity vs Logo Design: What Startups Need First"
-  },
-  {
     "slug": "brand-refresh-vs-rebrand",
     "title": "Brand Refresh vs Rebrand Pakistan",
     "excerpt": "Learn whether your Pakistani business needs a visual refresh, repositioning or full rebrand. Use this practical decision matrix before hiring a designer.",
@@ -879,7 +835,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-25",
     "createdAt": "2026-10-25",
-    "cmsUpdatedAt": "2026-10-25T20:11:55.641Z",
+    "cmsUpdatedAt": "2026-10-25",
     "coverImage": "/images/blog-covers/brand-strategy-vs-logo-design-pakistan-sme-b52ea078.webp",
     "coverImageAlt": "Brand Strategy vs Logo Design for Pakistani SMEs — PKR Pricing and Decision Matrix"
   },
@@ -1002,7 +958,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "publishedAt": "2026-12-15",
     "createdAt": "2026-12-15",
     "cmsUpdatedAt": "2026-12-15T20:45:21.420Z",
-    "coverImage": "/images/blog-covers/clinic-branding-pakistan.webp",
+    "coverImage": "https://www.abuqitmirlabs.tech/images/blog-covers/clinic-branding-pakistan.webp",
     "coverImageAlt": "Best doctor in Lahore\" can put a licence at risk. A practical guide to clinic branding that builds trust without overclaiming."
   },
   {
@@ -1054,7 +1010,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "publishedAt": "2026-12-12",
     "createdAt": "2026-12-12",
     "cmsUpdatedAt": "2026-12-12T19:25:57.426Z",
-    "coverImage": "/images/blog-covers/clothing-brand-identity-pakistan.webp",
+    "coverImage": "https://www.abuqitmirlabs.tech/images/blog-covers/clothing-brand-identity-pakistan.webp",
     "coverImageAlt": "Pakistani clothing brand swing tag, folded garment and a branded mailer on a neutral table"
   },
   {
@@ -1178,7 +1134,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "slug": "content-calendar-strategy",
     "title": "How to Build a Content Calendar That Gets Followed",
     "excerpt": "You spend hours building a beautiful, color-coded content calendar. Three weeks later, it is abandoned. You missed a week because a client emergency came up. You missed another because the writer quit. This is the reality for most founders. They treat the content calendar as a wishlist, not a production schedule. If you want a calendar that actually gets followed, you need to build a system. This guide breaks down the exact 6-step strategy we use at AbuQitmirLabs to build content engines that run on autopilot. It covers defining content pillars, setting a realistic cadence, assigning clear ownership, and building a backlog. Learn how to stop planning based on desire and start planning based on capacity.",
-    "metaDescription": "You spend hours building a beautiful, color-coded content calendar. Three weeks later, it is abandoned. You missed a week because a client emergency came u",
+    "metaDescription": "You spend hours building a beautiful, color-coded content calendar. Three weeks later, it is abandoned. You missed a week because a client emergency came up. You missed another because the writer quit. This is the reality for most founders. They treat the content calendar as a wishlist, not a production schedule. If you want a calendar that actually gets followed, you need to build a system. This guide breaks down the exact 6-step strategy we use at AbuQitmirLabs to build content engines that run on autopilot. It covers defining content pillars, setting a realistic cadence, assigning clear ownership, and building a backlog. Learn how to stop planning based on desire and start planning based on capacity.",
     "category": "Development",
     "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
     "tags": [
@@ -1196,9 +1152,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-25",
     "createdAt": "2026-10-25",
-    "cmsUpdatedAt": "2026-10-25T10:52:16.910Z",
+    "cmsUpdatedAt": "2026-10-25",
     "coverImage": "/images/blog-covers/content-calendar-strategy-c110168a.webp",
-    "coverImageAlt": "How to Build a Content Calendar That Gets Followed"
+    "coverImageAlt": "How to Build a Content Calendar That Gets Followed | AbuQitmirLabs"
   },
   {
     "slug": "content-writing-services-for-seo-ai-search-2026",
@@ -1337,7 +1293,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "createdAt": "2026-11-08",
     "cmsUpdatedAt": "2026-11-08",
     "coverImage": "/images/blog-covers/custom-software-development-qatar-06910d97.webp",
-    "coverImageAlt": "Custom Software Development Qatar: Data Protection Laws"
+    "coverImageAlt": "Custom Software Development Qatar: Data Protection Laws | AbuQitmirLabs"
   },
   {
     "slug": "custom-software-for-fintech-2026-financial-technology-development-guide",
@@ -1468,15 +1424,15 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-18",
     "createdAt": "2026-10-18",
-    "cmsUpdatedAt": "2026-10-18T20:23:44.169Z",
+    "cmsUpdatedAt": "2026-10-18",
     "coverImage": "/images/blog-covers/design-systems-for-startups-848e7249.webp",
-    "coverImageAlt": "Design Systems for Startups: Building a Visual Language"
+    "coverImageAlt": "Design Systems for Startups: Building a Visual Language | AbuQitmirLabs"
   },
   {
     "slug": "design-trends-2026",
     "title": "The 2026 Design Trends That Will Actually Last",
     "excerpt": "Every January, the design world gets hit with a wave of \"trends.\" Founders panic, spend thousands on a redesign, and implement whatever is trending on Dribbble. Six months later, the website is abandoned because it confuses users and destroys conversion rates. The truth is, most visual trends are just fashion. This guide breaks down the 8 design trends that will actually last in 2026 (like Purposeful Minimalism and Accessibility-First Design) and the 5 that are already dying (like Brutalism and Heavy Parallax). We analyze the psychology and technical metrics (Core Web Vitals) behind why certain trends survive, and provide a Trend Adoption Matrix to help you evaluate future design decisions.",
-    "metaDescription": "Every January, the design world gets hit with a wave of \"trends.\" Founders panic, spend thousands on a redesign, and implement whatever is trending on Drib",
+    "metaDescription": "Every January, the design world gets hit with a wave of \"trends.\" Founders panic, spend thousands on a redesign, and implement whatever is trending on Dribbble. Six months later, the website is abandoned because it confuses users and destroys conversion rates. The truth is, most visual trends are just fashion. This guide breaks down the 8 design trends that will actually last in 2026 (like Purposeful Minimalism and Accessibility-First Design) and the 5 that are already dying (like Brutalism and Heavy Parallax). We analyze the psychology and technical metrics (Core Web Vitals) behind why certain trends survive, and provide a Trend Adoption Matrix to help you evaluate future design decisions.",
     "category": "Development",
     "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
     "tags": [
@@ -1495,15 +1451,15 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-20",
     "createdAt": "2026-10-20",
-    "cmsUpdatedAt": "2026-10-20T19:27:34.034Z",
+    "cmsUpdatedAt": "2026-10-20",
     "coverImage": "/images/blog-covers/design-trends-2026-c38bcffb.webp",
-    "coverImageAlt": "The 2026 Design Trends That Will Actually Last"
+    "coverImageAlt": "The 2026 Design Trends That Will Actually Last | AbuQitmirLabs"
   },
   {
     "slug": "digital-marketing-stack-2026",
     "title": "The 2026 Digital Marketing Stack: What Moves Revenue",
     "excerpt": "The average marketing team runs 12 to 15 tools but fewer than half are integrated into a measurable revenue pipeline. This guide breaks down the 12 layers of a real digital marketing stack in 2026, covering analytics, CRO, CRM, email, paid acquisition, organic search, content, social, design, automation, attribution, and retention. Each layer includes what it does, which tools fit, and how it connects to revenue. Includes stack recommendations for startup, growth, and scale stages, plus four specific adjustments required for Saudi Arabia, UAE, Qatar, and Kuwait. Written by AbuQitmirLabs, a full-funnel marketing engineering studio serving clients across the US, UK, Canada, Australia, and the Middle East.",
-    "metaDescription": "The average marketing team runs 12 to 15 tools but fewer than half are integrated into a measurable revenue pipeline. This guide breaks down the 12 layers",
+    "metaDescription": "The average marketing team runs 12 to 15 tools but fewer than half are integrated into a measurable revenue pipeline. This guide breaks down the 12 layers of a real digital marketing stack in 2026, covering analytics, CRO, CRM, email, paid acquisition, organic search, content, social, design, automation, attribution, and retention. Each layer includes what it does, which tools fit, and how it connects to revenue. Includes stack recommendations for startup, growth, and scale stages, plus four specific adjustments required for Saudi Arabia, UAE, Qatar, and Kuwait. Written by AbuQitmirLabs, a full-funnel marketing engineering studio serving clients across the US, UK, Canada, Australia, and the Middle East.",
     "category": "Business",
     "author": "ABUQITMIRLABS .TECH Shiraz Almadani",
     "tags": [
@@ -1529,9 +1485,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-11",
     "createdAt": "2026-10-11",
-    "cmsUpdatedAt": "2026-10-11T20:12:03.825Z",
+    "cmsUpdatedAt": "2026-10-11",
     "coverImage": "/images/blog-covers/digital-marketing-stack-2026-f69ac6a2.webp",
-    "coverImageAlt": "The 2026 Digital Marketing Stack: What Moves Revenue"
+    "coverImageAlt": "The 2026 Digital Marketing Stack: What Moves Revenue | AbuQitmirLabs"
   },
   {
     "slug": "digital-transformation-strategy-2026-complete-business-framework-guide",
@@ -1621,7 +1577,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-09-20",
     "createdAt": "2026-09-20",
-    "cmsUpdatedAt": "2026-10-30T10:02:13.916Z",
+    "cmsUpdatedAt": "2026-09-20",
     "coverImage": "/images/blog-covers/edtech-software-development-80675541.webp",
     "coverImageAlt": "EdTech software development guide showing the 9 essential features of a modern learning management system (LMS)."
   },
@@ -1745,7 +1701,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "slug": "fix-url-fragmentation-in-headless-spas-abuqitmirlabs",
     "title": "Fix URL Fragmentation in Headless SPAs | AbuQitmirLabs",
     "excerpt": "URL fragmentation silently splits your analytics, dilutes domain authority, and poisons syndication feeds. It happens because modern headless stacks route traffic across four independent layers: CMS, static generator, edge CDN, and client-side SPA. When those layers fall out of sync, one article gets two or more URLs. GA4 logs both. Google indexes both. RSS feeds broadcast the wrong one. This guide breaks down the four failure vectors that cause duplicates and presents a 5-layer self-healing architecture that eliminates them permanently at build-time, edge-time, and client-run-time. Includes code samples for idempotent CMS writes, edge 301 redirects, client-side router replacement guards, GA4 canonical pipelines, and CI build auditors. Written by AbuQitmirLabs for teams building headless SPAs with Next.js, React, and headless CMS stacks.",
-    "metaDescription": "URL fragmentation silently splits your analytics, dilutes domain authority, and poisons syndication feeds. It happens because modern headless stacks route",
+    "metaDescription": "URL fragmentation silently splits your analytics, dilutes domain authority, and poisons syndication feeds. It happens because modern headless stacks route traffic across four independent layers: CMS, static generator, edge CDN, and client-side SPA. When those layers fall out of sync, one article gets two or more URLs. GA4 logs both. Google indexes both. RSS feeds broadcast the wrong one. This guide breaks down the four failure vectors that cause duplicates and presents a 5-layer self-healing architecture that eliminates them permanently at build-time, edge-time, and client-run-time. Includes code samples for idempotent CMS writes, edge 301 redirects, client-side router replacement guards, GA4 canonical pipelines, and CI build auditors. Written by AbuQitmirLabs for teams building headless SPAs with Next.js, React, and headless CMS stacks.",
     "category": "Development",
     "author": "ABUQITMIRLABS .TECH Shiraz Almadani",
     "tags": [
@@ -1769,9 +1725,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-03",
     "createdAt": "2026-10-03",
-    "cmsUpdatedAt": "2026-10-03T19:47:50.916Z",
+    "cmsUpdatedAt": "2026-10-03",
     "coverImage": "https://i.postimg.cc/0j4Xt7GP/Fix-URL-Fragmentation-in-Headless-SPAs.jpg",
-    "coverImageAlt": "Fix URL Fragmentation in Headless SPAs | AbuQitmirLabs"
+    "coverImageAlt": "Fix URL Fragmentation in Headless SPAs | AbuQitmirLabs | AbuQitmirLabs"
   },
   {
     "slug": "flutter-vs-native-mobile-app-development-2026",
@@ -2027,7 +1983,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-28",
     "createdAt": "2026-10-28",
-    "cmsUpdatedAt": "2026-10-28T19:21:28.831Z",
+    "cmsUpdatedAt": "2026-10-28",
     "coverImage": "/images/blog-covers/geo-content-writing-bea6b0bb.webp",
     "coverImageAlt": "A visual comparison of a traditional search result page versus an AI-generated answer citing a specific source."
   },
@@ -2035,7 +1991,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "slug": "guest-posting-in-2026-what-works-abuqitmirlabs",
     "title": "Guest Posting in 2026: What Works | AbuQitmirLabs",
     "excerpt": "Guest posting used to be simple. That playbook is dead. Google's 2026 spam policies have become aggressive against link schemes, and a single misstep can trigger a manual penalty. Yet guest posting remains one of the most effective ways to build authority when done correctly. This guide separates what still works from what gets penalized, with an 18-point safety checklist covering prospecting, outreach, content creation, link placement, and post-publication monitoring. You will also learn the 5 types of guest posts to avoid and how to measure ROI.",
-    "metaDescription": "Guest posting used to be simple. That playbook is dead. Google's 2026 spam policies have become aggressive against link schemes, and a single misstep can t",
+    "metaDescription": "Guest posting used to be simple. That playbook is dead. Google's 2026 spam policies have become aggressive against link schemes, and a single misstep can trigger a manual penalty. Yet guest posting remains one of the most effective ways to build authority when done correctly. This guide separates what still works from what gets penalized, with an 18-point safety checklist covering prospecting, outreach, content creation, link placement, and post-publication monitoring. You will also learn the 5 types of guest posts to avoid and how to measure ROI.",
     "category": "Development",
     "author": "ABUQITMIRLABS .TECH Shiraz Almadani",
     "tags": [
@@ -2047,9 +2003,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-12",
     "createdAt": "2026-10-12",
-    "cmsUpdatedAt": "2026-10-12T20:02:35.659Z",
+    "cmsUpdatedAt": "2026-10-12",
     "coverImage": "/images/blog-covers/guest-posting-in-2026-what-works-abuqitmirlabs-458d126e.webp",
-    "coverImageAlt": "Guest Posting in 2026: What Works | AbuQitmirLabs"
+    "coverImageAlt": "Guest Posting in 2026: What Works | AbuQitmirLabs | AbuQitmirLabs"
   },
   {
     "slug": "healthcare-software-development-hipaa-ready-from-day-one",
@@ -2270,31 +2226,6 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "How Startups Build MVP Software Products Fast (2026 Guide) by AbuQitmirLabs"
   },
   {
-    "slug": "how-to-brief-graphic-designer",
-    "title": "How to Brief a Graphic Designer: A Founder's Checklist",
-    "excerpt": "A founder-friendly checklist for briefing graphic designers. Includes a free brief template, 12 must-have sections, and common mistakes to avoid. Read now.",
-    "metaDescription": "A founder-friendly checklist for briefing graphic designers. Includes a free brief template, 12 must-have sections, and common mistakes to avoid. Read now.",
-    "category": "Development",
-    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
-    "tags": [
-      "how to brief a graphic designer",
-      "design brief template",
-      "graphic design brief",
-      "creative brief for designers",
-      "how to hire a graphic designer",
-      "design brief checklist",
-      "startup design project",
-      "brand identity brief",
-      "designer onboarding",
-      "AbuQitmirLabs"
-    ],
-    "publishedAt": "2026-10-21",
-    "createdAt": "2026-10-21",
-    "cmsUpdatedAt": "2026-10-21T19:47:49.618Z",
-    "coverImage": "https://www.abuqitmirlabs.tech/logo.png",
-    "coverImageAlt": "How to Brief a Graphic Designer: A Founder's Checklist"
-  },
-  {
     "slug": "how-to-build-a-flutter-app-in-2026-complete-startup-business-guide",
     "title": "How to Build a Flutter App in 2026",
     "excerpt": "Complete guide explaining how to build a Flutter app in 2026 using modern workflows, scalable architecture, AI tools, backend systems, UI/UX principles, and business-focused app development strategies.",
@@ -2338,7 +2269,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-11-01",
     "createdAt": "2026-11-01",
-    "cmsUpdatedAt": "2026-11-01T19:19:06.328Z",
+    "cmsUpdatedAt": "2026-11-01",
     "coverImage": "/images/blog-covers/how-to-build-personal-brand-online-1e2d72bb.webp",
     "coverImageAlt": "How to Build a Personal Brand Online: A Founder's Checklist — 12-Step Personal Branding Checklist by AbuQitmirLabs"
   },
@@ -2536,9 +2467,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-13",
     "createdAt": "2026-10-13",
-    "cmsUpdatedAt": "2026-10-13T20:29:49.595Z",
+    "cmsUpdatedAt": "2026-10-13",
     "coverImage": "/images/blog-covers/measure-marketing-roi-without-tracking-2f8e9a63.webp",
-    "coverImageAlt": "Measure Marketing ROI Without Tracking | AbuQitmirLabs"
+    "coverImageAlt": "Measure Marketing ROI Without Tracking | AbuQitmirLabs | AbuQitmirLabs"
   },
   {
     "slug": "mobile-app-development-arabic-rtl",
@@ -2802,7 +2733,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-08",
     "createdAt": "2026-10-08",
-    "cmsUpdatedAt": "2026-10-08T20:28:49.178Z",
+    "cmsUpdatedAt": "2026-10-08",
     "coverImage": "/images/blog-covers/mvp-to-scale-a-non-technical-founders-roadmap-for-version-20-b90cd424.webp",
     "coverImageAlt": "Seven-phase MVP to scale roadmap diagram showing Version 1.0 to Version 2.0 journey for non-technical founders"
   },
@@ -3038,7 +2969,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-10",
     "createdAt": "2026-10-10",
-    "cmsUpdatedAt": "2026-10-10T21:53:46.366Z",
+    "cmsUpdatedAt": "2026-10-10",
     "coverImage": "/images/blog-covers/performance-marketing-vs-brand-marketing-a-budget-allocation-ceb070fb.webp",
     "coverImageAlt": "Performance marketing vs brand marketing budget allocation framework showing 60/40 split for startups by AbuQitmirLabs"
   },
@@ -3078,7 +3009,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-09-28",
     "createdAt": "2026-09-28",
-    "cmsUpdatedAt": "2026-09-29T01:20:41.011Z",
+    "cmsUpdatedAt": "2026-09-28",
     "coverImage": "/images/blog-covers/programmatic-seo-how-we-scaled-tajweedpage-c823894c.webp",
     "coverImageAlt": "Programmatic SEO case study showing semantic hub-and-spoke architecture used to scale TajweedPage.com across 20+ country markets"
   },
@@ -3463,7 +3394,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "slug": "seo-content-vs-thought-leadership",
     "title": "SEO Content vs Thought Leadership: When to Write Which",
     "excerpt": "You have a blog. You are publishing articles every week. But your organic traffic is flat, and your sales team is complaining about a lack of qualified leads. This is the content strategy paradox. Founders are told to invest in content but rarely told what kind to write. In 2026, with Google's AI Overviews answering 60% of queries without a click, generic articles no longer work. You need a dual-engine strategy. This guide breaks down the exact difference between SEO content (designed to capture demand) and thought leadership (designed to build trust). It includes a stage-based decision matrix to help you allocate your resources whether you are at $1M ARR or $10M ARR. Learn how to combine both strategies to build topical authority and get cited by AI engines.",
-    "metaDescription": "You have a blog. You are publishing articles every week. But your organic traffic is flat, and your sales team is complaining about a lack of qualified lea",
+    "metaDescription": "You have a blog. You are publishing articles every week. But your organic traffic is flat, and your sales team is complaining about a lack of qualified leads. This is the content strategy paradox. Founders are told to invest in content but rarely told what kind to write. In 2026, with Google's AI Overviews answering 60% of queries without a click, generic articles no longer work. You need a dual-engine strategy. This guide breaks down the exact difference between SEO content (designed to capture demand) and thought leadership (designed to build trust). It includes a stage-based decision matrix to help you allocate your resources whether you are at $1M ARR or $10M ARR. Learn how to combine both strategies to build topical authority and get cited by AI engines.",
     "category": "Development",
     "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
     "tags": [
@@ -3481,9 +3412,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-22",
     "createdAt": "2026-10-22",
-    "cmsUpdatedAt": "2026-10-22T19:34:03.913Z",
+    "cmsUpdatedAt": "2026-10-22",
     "coverImage": "/images/blog-covers/seo-content-vs-thought-leadership-a066fe07.webp",
-    "coverImageAlt": "SEO Content vs Thought Leadership: When to Write Which"
+    "coverImageAlt": "SEO Content vs Thought Leadership: When to Write Which | AbuQitmirLabs"
   },
   {
     "slug": "small-business-branding-mistakes-pakistan",
@@ -3507,7 +3438,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-24",
     "createdAt": "2026-10-24",
-    "cmsUpdatedAt": "2026-10-24T10:00:54.433Z",
+    "cmsUpdatedAt": "2026-10-24",
     "coverImage": "/images/blog-covers/small-business-branding-mistakes-pakistan-6d2717c9.webp",
     "coverImageAlt": "The 9 Most Common Brand Building Mistakes Small Businesses Make in Pakistan — Infographic and Step-by-Step Brand Fix Checklist by AbuQitmirLabs"
   },
@@ -3633,7 +3564,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-27",
     "createdAt": "2026-10-27",
-    "cmsUpdatedAt": "2026-10-27T19:17:39.672Z",
+    "cmsUpdatedAt": "2026-10-27",
     "coverImage": "/images/blog-covers/startup-brand-identity-checklist-be48b842.webp",
     "coverImageAlt": "A startup founder reviewing a brand strategy document with color swatches and typography scales."
   },
@@ -3730,41 +3661,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-05",
     "createdAt": "2026-10-05",
-    "cmsUpdatedAt": "2026-10-05T19:55:04.534Z",
+    "cmsUpdatedAt": "2026-10-05",
     "coverImage": "/images/blog-covers/the-2026-static-site-comeback-why-jamstack-won-after-all-00f21f97.webp",
-    "coverImageAlt": "The 2026 Static Site Comeback: Why Jamstack Won After All"
-  },
-  {
-    "slug": "the-5-minute-technical-audit-what-every-founder-should-check-before-hiring-a-developer-in-2026",
-    "title": "The 5-Minute Technical Audit: 2026 Guide",
-    "excerpt": "Most founders cannot read code. That does not mean they cannot vet a developer. This five-minute technical audit checklist gives non-technical founders ten specific checks that expose bad developers before a contract is signed. It covers portfolio verification, Git history review, security basics, communication process, contract IP terms, and handover readiness. Each check takes under thirty seconds and requires zero engineering background. The guide includes real red flags that should end a conversation, green flags that confirm you found the right partner, a ten-point audit checklist table, and a real founder scenario where the framework saved a $40,000 mistake. Written by AbuQitmirLabs, a Karachi-based software studio that vets engineering teams on behalf of client founders across the US, UK, Canada, and Australia.",
-    "metaDescription": "Most founders cannot read code. That does not mean they cannot vet a developer. This five-minute technical audit checklist gives non-technical founders ten",
-    "category": "Business",
-    "author": "ABUQITMIRLABS .TECH Shiraz Almadani",
-    "tags": [
-      "technical audit checklist for founders",
-      "how to vet a developer",
-      "developer vetting checklist",
-      "questions to ask before hiring a developer",
-      "technical due diligence for founders",
-      "vetting a software development agency",
-      "developer portfolio review",
-      "code quality audit",
-      "red flags hiring developers",
-      "non-technical founder developer hiring",
-      "git history review",
-      "developer contract IP ownership",
-      "developer handover process",
-      "founder education",
-      "offshore development vetting",
-      "custom software development company Pakistan",
-      "AbuQitmirLabs"
-    ],
-    "publishedAt": "2026-10-07",
-    "createdAt": "2026-10-07",
-    "cmsUpdatedAt": "2026-10-07T21:12:53.773Z",
-    "coverImage": "/images/blog-covers/the-5-minute-technical-audit-what-every-founder-should-check-459758ec.webp",
-    "coverImageAlt": "Five-minute technical audit checklist infographic showing ten verification steps a founder can run before hiring a developer, with timer icon and red flag and green flag indicators"
+    "coverImageAlt": "The 2026 Static Site Comeback: Why Jamstack Won After All | AbuQitmirLabs"
   },
   {
     "slug": "the-hidden-cost-of-cheap-hosting-performance-seo-revenue-impact",
@@ -3792,15 +3691,15 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-04",
     "createdAt": "2026-10-04",
-    "cmsUpdatedAt": "2026-10-04T20:02:12.973Z",
+    "cmsUpdatedAt": "2026-10-04",
     "coverImage": "/images/blog-covers/the-hidden-cost-of-cheap-hosting-performance-seo-revenue-imp-63afd577.webp",
-    "coverImageAlt": "The Hidden Cost of Cheap Hosting"
+    "coverImageAlt": "The Hidden Cost of Cheap Hosting | AbuQitmirLabs"
   },
   {
     "slug": "the-non-technical-founders-guide-to-software-ownership-ip-2026",
     "title": "The Non-Technical Founder's Guide to Software Ownership",
     "excerpt": "You paid for the software. But do you own it? In most jurisdictions, the person who writes the code owns the copyright by default unless there is a written agreement transferring ownership. This guide gives non-technical founders a step-by-step checklist covering the 18 assets you must own, the IP assignment clauses to look for in every contract, the digital assets most founders forget to claim, and the exact questions to ask before signing anything. Includes a verification process for repositories, domains, cloud accounts, app store developer accounts, design files, and API credentials. Written by AbuQitmirLabs, a Karachi-based software studio that delivers 100% IP and source code ownership to every client.",
-    "metaDescription": "You paid for the software. But do you own it? In most jurisdictions, the person who writes the code owns the copyright by default unless there is a written",
+    "metaDescription": "You paid for the software. But do you own it? In most jurisdictions, the person who writes the code owns the copyright by default unless there is a written agreement transferring ownership. This guide gives non-technical founders a step-by-step checklist covering the 18 assets you must own, the IP assignment clauses to look for in every contract, the digital assets most founders forget to claim, and the exact questions to ask before signing anything. Includes a verification process for repositories, domains, cloud accounts, app store developer accounts, design files, and API credentials. Written by AbuQitmirLabs, a Karachi-based software studio that delivers 100% IP and source code ownership to every client.",
     "category": "Software",
     "author": "ABUQITMIRLABS .TECH Shiraz Almadani",
     "tags": [
@@ -3823,15 +3722,15 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-09",
     "createdAt": "2026-10-09",
-    "cmsUpdatedAt": "2026-10-09T19:59:11.250Z",
+    "cmsUpdatedAt": "2026-10-09",
     "coverImage": "/images/blog-covers/the-non-technical-founders-guide-to-software-ownership-ip-20-85a1300b.webp",
-    "coverImageAlt": "The Non-Technical Founder's Guide to Software Ownership"
+    "coverImageAlt": "The Non-Technical Founder's Guide to Software Ownership | AbuQitmirLabs"
   },
   {
     "slug": "the-pakistan-advantage-why-us-startups-are-moving-dev-teams-offshore-2026",
     "title": "The Pakistan Advantage: 2026 Guide",
     "excerpt": "Pakistan's IT exports reached a record $4.6 billion in FY2025-26, and the government has locked in reduced tax rates for the sector through 2029. That combination of export growth and policy stability is why more US founders are quietly adding Pakistan to their offshore shortlist alongside India and Eastern Europe. This article examines the real data behind the shift, including a four-market rate comparison across Pakistan, India, Philippines, and Poland, the honest trade-offs of a 9 to 10 hour timezone gap, and a five-step vetting framework for evaluating a Pakistan-based engineering partner.",
-    "metaDescription": "Pakistan's IT exports reached a record $4.6 billion in FY2025-26, and the government has locked in reduced tax rates for the sector through 2029. That comb",
+    "metaDescription": "Pakistan's IT exports reached a record $4.6 billion in FY2025-26, and the government has locked in reduced tax rates for the sector through 2029. That combination of export growth and policy stability is why more US founders are quietly adding Pakistan to their offshore shortlist alongside India and Eastern Europe. This article examines the real data behind the shift, including a four-market rate comparison across Pakistan, India, Philippines, and Poland, the honest trade-offs of a 9 to 10 hour timezone gap, and a five-step vetting framework for evaluating a Pakistan-based engineering partner.",
     "category": "Business",
     "author": "ABUQITMIRLABS .TECH Shiraz Almadani",
     "tags": [
@@ -3863,9 +3762,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-09-30",
     "createdAt": "2026-09-30",
-    "cmsUpdatedAt": "2026-09-30T21:00:16.176Z",
+    "cmsUpdatedAt": "2026-09-30",
     "coverImage": "/images/blog-covers/the-pakistan-advantage-why-us-startups-are-moving-dev-teams--21cc0e08.webp",
-    "coverImageAlt": "The Pakistan Advantage: 2026 Guide"
+    "coverImageAlt": "The Pakistan Advantage: 2026 Guide | AbuQitmirLabs"
   },
   {
     "slug": "uae-real-estate-crm-automation",
@@ -3896,7 +3795,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "slug": "ui-ux-design-conversion",
     "title": "UI/UX Design Principles That Convert | AbuQitmirLabs",
     "excerpt": "Most founders think a website conversion problem is a traffic problem. It is not. It is a friction problem. You are driving people to a page that confuses them, slows them down, or makes them think too hard. This guide breaks down 10 UI/UX design principles that measurably move conversion rates. It covers how to reduce cognitive load, design frictionless forms, use visual hierarchy to guide the eye, and deploy social proof correctly. You will learn how to use progressive disclosure to simplify complex interfaces and why A/B testing is the only way to settle a design debate. Includes real-world examples, a \"Conversion Design Audit\" checklist you can run on your own site today, and the specific metrics to watch.",
-    "metaDescription": "Most founders think a website conversion problem is a traffic problem. It is not. It is a friction problem. You are driving people to a page that confuses",
+    "metaDescription": "Most founders think a website conversion problem is a traffic problem. It is not. It is a friction problem. You are driving people to a page that confuses them, slows them down, or makes them think too hard. This guide breaks down 10 UI/UX design principles that measurably move conversion rates. It covers how to reduce cognitive load, design frictionless forms, use visual hierarchy to guide the eye, and deploy social proof correctly. You will learn how to use progressive disclosure to simplify complex interfaces and why A/B testing is the only way to settle a design debate. Includes real-world examples, a \"Conversion Design Audit\" checklist you can run on your own site today, and the specific metrics to watch.",
     "category": "Development",
     "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
     "tags": [
@@ -3915,33 +3814,9 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-20",
     "createdAt": "2026-10-20",
-    "cmsUpdatedAt": "2026-10-20T23:37:21.783Z",
+    "cmsUpdatedAt": "2026-10-20",
     "coverImage": "/images/blog-covers/ui-ux-design-conversion-e56a7379.webp",
-    "coverImageAlt": "UI/UX Design Principles That Convert | AbuQitmirLabs"
-  },
-  {
-    "slug": "url-fragmentation-headless-spa",
-    "title": "Fix URL Fragmentation in Headless SPAs",
-    "excerpt": "Eliminate duplicate indexing across headless SPAs, GA4, and RSS feeds with a 5-layer self-healing architecture. Includes code for Next.js, React, and edge CDNs.",
-    "metaDescription": "Eliminate duplicate indexing across headless SPAs, GA4, and RSS feeds with a 5-layer self-healing architecture. Includes code for Next.js, React, and edge",
-    "category": "Web Development",
-    "author": "Engineering Architecture Team",
-    "tags": [
-      "URL fragmentation headless SPA",
-      "duplicate URL indexing",
-      "GA4 duplicate pageviews",
-      "canonical URL SPA",
-      "edge redirect SPA",
-      "headless CMS URL management",
-      "Next.js canonical URL",
-      "React Router redirect",
-      "sitemap canonical fix"
-    ],
-    "publishedAt": "2026-12-04",
-    "createdAt": "2026-12-04",
-    "cmsUpdatedAt": "2026-12-04",
-    "coverImage": "https://www.abuqitmirlabs.tech/assets/blog/url-fragmentation-headless-spa-cover.png",
-    "coverImageAlt": "Diagram showing a headless SPA stack with URL fragmentation points across CMS, edge CDN, client router, and GA4"
+    "coverImageAlt": "UI/UX Design Principles That Convert | AbuQitmirLabs | AbuQitmirLabs"
   },
   {
     "slug": "usp-vs-brand-positioning",
@@ -4314,7 +4189,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "slug": "when-to-invest-in-ai-agent",
     "title": "When to Invest in AI Agent: 2026 Cost Guide | AbuQitmirLabs",
     "excerpt": "A five-question decision framework for founders evaluating whether an AI agent will pay for itself. Includes real 2026 cost data, failure rates, and build vs hire guidance.",
-    "metaDescription": "A five-question decision framework for founders evaluating whether an AI agent will pay for itself. Includes real 2026 cost data, failure rates, and build",
+    "metaDescription": "A five-question decision framework for founders evaluating whether an AI agent will pay for itself. Includes real 2026 cost data, failure rates, and build vs hire guidance.",
     "category": "AI",
     "author": "ABUQITMIRLABS .TECH Shiraz Almadani",
     "tags": [
@@ -4338,7 +4213,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     ],
     "publishedAt": "2026-10-06",
     "createdAt": "2026-10-06",
-    "cmsUpdatedAt": "2026-10-06T20:54:52.527Z",
+    "cmsUpdatedAt": "2026-10-06",
     "coverImage": "/images/blog-covers/when-to-invest-in-ai-agent-826c1e4f.webp",
     "coverImageAlt": "Decision funnel diagram showing five questions that determine whether an AI agent investment will pay for itself"
   },

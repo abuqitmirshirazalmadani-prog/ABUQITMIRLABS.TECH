@@ -19,6 +19,72 @@ export interface RouteSeoMetadata {
 }
 
 export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
+  '/blog/ai-software-rfp-rfq-responses': {
+    title: "AI for RFP and RFQ Responses: Where It Helps, Where Not | AbuQitmirLabs",
+    description: "AI can draft RFP and RFQ responses fast, but a wrong price or invented certification can disqualify a bid. Here’s where to trust it and where not to.",
+    canonical: 'https://www.abuqitmirlabs.tech/blog/ai-software-rfp-rfq-responses',
+    ogTitle: "AI for RFP and RFQ Responses: Where It Helps, Where Not | AbuQitmirLabs",
+    ogDescription: "AI can draft RFP and RFQ responses fast, but a wrong price or invented certification can disqualify a bid. Here’s where to trust it and where not to.",
+    ogImage: "https://i.postimg.cc/gJbbcgvR/AI-Powered-RFP-Response-Strategy.png",
+    ogType: 'article',
+    twitterCard: 'summary_large_image',
+    twitterTitle: "AI for RFP and RFQ Responses: Where It Helps, Where Not | AbuQitmirLabs",
+    twitterDescription: "AI can draft RFP and RFQ responses fast, but a wrong price or invented certification can disqualify a bid. Here’s where to trust it and where not to.",
+    twitterImage: "https://i.postimg.cc/gJbbcgvR/AI-Powered-RFP-Response-Strategy.png",
+    schemaJsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': 'https://www.abuqitmirlabs.tech/#organization',
+          name: 'AbuQitmirLabs',
+          url: 'https://www.abuqitmirlabs.tech/',
+          logo: 'https://www.abuqitmirlabs.tech/logo.png'
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://www.abuqitmirlabs.tech/#website',
+          url: 'https://www.abuqitmirlabs.tech/',
+          name: 'AbuQitmirLabs',
+          publisher: { '@id': 'https://www.abuqitmirlabs.tech/#organization' }
+        },
+        {
+          '@type': 'WebPage',
+          '@id': 'https://www.abuqitmirlabs.tech/blog/ai-software-rfp-rfq-responses#webpage',
+          url: 'https://www.abuqitmirlabs.tech/blog/ai-software-rfp-rfq-responses',
+          name: "AI for RFP and RFQ Responses: Where It Helps, Where Not | AbuQitmirLabs",
+          description: "AI can draft RFP and RFQ responses fast, but a wrong price or invented certification can disqualify a bid. Here’s where to trust it and where not to.",
+          isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' }
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': 'https://www.abuqitmirlabs.tech/blog/ai-software-rfp-rfq-responses#breadcrumb',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.abuqitmirlabs.tech/' },
+            { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.abuqitmirlabs.tech/blog' },
+            { '@type': 'ListItem', position: 3, name: "AI for RFP and RFQ Responses: Where It Helps, Where Not", item: 'https://www.abuqitmirlabs.tech/blog/ai-software-rfp-rfq-responses' }
+          ]
+        },
+        {
+          '@type': 'Article',
+          '@id': 'https://www.abuqitmirlabs.tech/blog/ai-software-rfp-rfq-responses#article',
+          isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/blog/ai-software-rfp-rfq-responses#webpage' },
+          headline: "AI for RFP and RFQ Responses: Where It Helps, Where Not",
+          description: "AI can draft RFP and RFQ responses fast, but a wrong price or invented certification can disqualify a bid. Here’s where to trust it and where not to.",
+          image: "https://i.postimg.cc/gJbbcgvR/AI-Powered-RFP-Response-Strategy.png",
+          author: {
+            '@type': 'Person',
+            name: "Abu Qitmir Mohammad Shiraz Al-Madani",
+            url: 'https://www.abuqitmirlabs.tech/about/our-team'
+          },
+          publisher: { '@id': 'https://www.abuqitmirlabs.tech/#organization' },
+          mainEntityOfPage: { '@id': 'https://www.abuqitmirlabs.tech/blog/ai-software-rfp-rfq-responses#webpage' },
+          datePublished: "2026-12-20T00:00:00+00:00",
+          dateModified: "2026-12-20T00:00:00+00:00"
+        }
+      ]
+    }
+  },
   "/": {
     title: "Custom Software, AI Agents & Technical SEO | AbuQitmirLabs",
     description: "Growth Engineering Firm for US, UK & global B2B companies. Custom software, AI agents & technical SEO as one revenue system. Free technical audit.",
