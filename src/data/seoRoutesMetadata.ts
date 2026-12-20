@@ -175,16 +175,16 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     twitterCard: "summary_large_image"
   },
   '/blog/ai-cpq-software-2027': {
-    title: "AI CPQ Software 2027: The Complete Sales Guide | AbuQitmirLabs",
-    description: "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+    title: "AI CPQ Software: The Complete Guide for Sales Teams | AbuQitmirLabs",
+    description: "Explore AI CPQ software in 2027. Learn how generative AI and autonomous pricing agents accelerate enterprise B2B sales pipelines and eliminate quote errors.",
     canonical: 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027',
-    ogTitle: "AI CPQ Software 2027: The Complete Sales Guide | AbuQitmirLabs",
-    ogDescription: "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+    ogTitle: "AI CPQ Software: The Complete Guide for Sales Teams | AbuQitmirLabs",
+    ogDescription: "Explore AI CPQ software in 2027. Learn how generative AI and autonomous pricing agents accelerate enterprise B2B sales pipelines and eliminate quote errors.",
     ogImage: "https://i.postimg.cc/mDjMJdW2/AI-CPQ-The-Complete-Sales-Guide.png",
     ogType: 'article',
     twitterCard: 'summary_large_image',
-    twitterTitle: "AI CPQ Software 2027: The Complete Sales Guide | AbuQitmirLabs",
-    twitterDescription: "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+    twitterTitle: "AI CPQ Software: The Complete Guide for Sales Teams | AbuQitmirLabs",
+    twitterDescription: "Explore AI CPQ software in 2027. Learn how generative AI and autonomous pricing agents accelerate enterprise B2B sales pipelines and eliminate quote errors.",
     twitterImage: "https://i.postimg.cc/mDjMJdW2/AI-CPQ-The-Complete-Sales-Guide.png",
     schemaJsonLd: {
       '@context': 'https://schema.org',
@@ -207,8 +207,8 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           '@type': 'WebPage',
           '@id': 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027#webpage',
           url: 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027',
-          name: "AI CPQ Software 2027: The Complete Sales Guide | AbuQitmirLabs",
-          description: "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+          name: "AI CPQ Software: The Complete Guide for Sales Teams | AbuQitmirLabs",
+          description: "Explore AI CPQ software in 2027. Learn how generative AI and autonomous pricing agents accelerate enterprise B2B sales pipelines and eliminate quote errors.",
           isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' }
         },
         {
@@ -217,15 +217,15 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.abuqitmirlabs.tech/' },
             { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.abuqitmirlabs.tech/blog' },
-            { '@type': 'ListItem', position: 3, name: "AI CPQ Software 2027: The Complete Sales Guide", item: 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027' }
+            { '@type': 'ListItem', position: 3, name: "AI CPQ Software: The Complete Guide for Sales Teams", item: 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027' }
           ]
         },
         {
           '@type': 'Article',
           '@id': 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027#article',
           isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027#webpage' },
-          headline: "AI CPQ Software 2027: The Complete Sales Guide",
-          description: "Discover how AI-powered Configure, Price, Quote (CPQ) software transforms B2B sales cycles in 2027 by automating complex product bundling, dynamic pricing, and proposal generation.",
+          headline: "AI CPQ Software: The Complete Guide for Sales Teams",
+          description: "Explore AI CPQ software in 2027. Learn how generative AI and autonomous pricing agents accelerate enterprise B2B sales pipelines and eliminate quote errors.",
           image: "https://i.postimg.cc/mDjMJdW2/AI-CPQ-The-Complete-Sales-Guide.png",
           author: {
             '@type': 'Person',
@@ -234,8 +234,8 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           },
           publisher: { '@id': 'https://www.abuqitmirlabs.tech/#organization' },
           mainEntityOfPage: { '@id': 'https://www.abuqitmirlabs.tech/blog/ai-cpq-software-2027#webpage' },
-          datePublished: "2026-11-20T00:00:00+00:00",
-          dateModified: "2026-11-20T00:00:00+00:00"
+          datePublished: "2026-12-19T00:00:00+00:00",
+          dateModified: "2026-12-19T00:00:00+00:00"
         }
       ]
     }
