@@ -486,7 +486,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "publishedAt": "2026-12-20",
     "createdAt": "2026-12-20",
     "cmsUpdatedAt": "2026-12-20T19:07:36.238Z",
-    "coverImage": "https://i.postimg.cc/gJbbcgvR/AI-Powered-RFP-Response-Strategy.png",
+    "coverImage": "/images/blog-covers/ai-software-rfp-rfq-responses.webp",
     "coverImageAlt": "Bid manager reviewing an RFP requirements matrix beside a stack of tender documents and a laptop showing an evidence library with last-reviewed dates."
   },
   {
@@ -2288,6 +2288,33 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "cmsUpdatedAt": "2026-08-03",
     "coverImage": "/images/blog-covers/how-to-choose-a-mobile-app-development-company-2026-34e2b42a.webp",
     "coverImageAlt": "mobile app development company"
+  },
+  {
+    "slug": "inventory-management-software-kuwait",
+    "title": "Kuwait Inventory Management Software",
+    "excerpt": "The system says 120 cartons are in the warehouse. The shelf count says 96. Nobody knows where the other 24 went. This guide explains how Kuwait importers, distributors and retailers can choose between spreadsheets, a packaged system, or custom inventory software with a weekly cycle-count routine, a requirements matrix, and a ten-step rollout that starts with one product list and ends with measurable stock accuracy.",
+    "metaDescription": "Reduce stock errors in Kuwait with inventory software. Track branches, barcodes, purchase orders and warehouse stock in Arabic and English.",
+    "category": "Software",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "Kuwait inventory management software",
+      "inventory software Kuwait",
+      "Arabic English inventory system",
+      "Kuwait warehouse software",
+      "retail stock management Kuwait",
+      "distributor inventory system Kuwait",
+      "cycle count inventory",
+      "stock accuracy Kuwait",
+      "multi-location inventory Kuwait",
+      "inventory ERP Kuwait",
+      "barcode inventory Kuwait",
+      "Arabic inventory system"
+    ],
+    "publishedAt": "2026-12-21",
+    "createdAt": "2026-12-21",
+    "cmsUpdatedAt": "2026-12-21T19:13:55.384Z",
+    "coverImage": "https://i.postimg.cc/mDcKBYSz/Kuwait-Inventory-Software-Dashboard.png",
+    "coverImageAlt": "Warehouse supervisor in Kuwait scanning a barcode on a stock carton while a tablet shows current inventory levels by location."
   },
   {
     "slug": "inventory-management-software-saudi-arabia",
