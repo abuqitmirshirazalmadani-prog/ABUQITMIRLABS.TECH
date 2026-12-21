@@ -486,7 +486,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "publishedAt": "2026-12-20",
     "createdAt": "2026-12-20",
     "cmsUpdatedAt": "2026-12-20T19:07:36.238Z",
-    "coverImage": "/images/blog-covers/ai-software-rfp-rfq-responses.webp",
+    "coverImage": "https://i.postimg.cc/gJbbcgvR/AI-Powered-RFP-Response-Strategy.png",
     "coverImageAlt": "Bid manager reviewing an RFP requirements matrix beside a stack of tender documents and a laptop showing an evidence library with last-reviewed dates."
   },
   {
