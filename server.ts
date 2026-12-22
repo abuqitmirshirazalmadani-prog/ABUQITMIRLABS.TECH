@@ -1304,7 +1304,7 @@ app.use((req, res, next) => {
   next();
 });
 
-if (process.env.NODE_ENV !== "production") {
+if (process.env.NODE_ENV !== "production" || !fs.existsSync(path.join(distPath, "index.html"))) {
   let viteInst: any = null;
   let vitePromise: Promise<any> | null = null;
   const ensureVite = async () => {
