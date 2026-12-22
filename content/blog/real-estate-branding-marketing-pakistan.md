@@ -52,6 +52,15 @@ AbuQitmirLabs approaches real estate branding as a connected system of positioni
 - Marketing performance should be measured through qualified enquiries, viewing requests, response times and CRM outcomes, not impressions alone.
 - Testimonials, project photographs, approvals and sales figures should only be published when they are genuine, current and authorised for use.
 
+### By the Numbers: Real Estate Enforcement & Regulatory Context (2026)
+
+| Data Point | Figure | Source |
+|---|---|---|
+| CCP penalty on Kingdom Valley (original order, May 2025) | Rs 150 million | CCP press release |
+| Penalty upheld by Competition Appellate Tribunal (April 2026) | Rs 35 million | CCP / CAT |
+| Violation provision | Section 10(2)(b), Competition Act 2010 | CAT judgment |
+| Section 456 framework status | "Remained in abeyance" per SECP October 2025 consultation | SECP |
+
 ## What Is Proof-First Real Estate Branding?
 
 Proof-first real estate branding is a marketing approach in which a property business supports its important claims with accessible, accurate and relevant evidence.
@@ -72,6 +81,17 @@ For example:
 The distinction is important: a marketing claim is not proof simply because it appears on a website.
 
 A useful rule is straightforward: **if a business cannot substantiate a claim, it should rewrite the claim rather than make it louder.**
+
+## What Buyers Actually Verify
+
+While developers focus on what they want to publish, buyers typically run a parallel checklist before committing funds or booking meetings:
+
+1. **Approval Status:** Checking whether the housing society or commercial project holds an NOC from the relevant development authority (such as RDA, LDA, MDA, SBCA, or provincial housing authorities).
+2. **Location Accuracy:** Comparing promotional maps against actual geographic coordinates and approach roads.
+3. **Certified Land Ownership:** Inspecting certified Fard and registry documents from provincial land revenue offices rather than relying on digital portals alone.
+4. **Payment Schedule & Escrow Terms:** Reviewing whether instalment plans specify clear milestone-based construction phases and transparent fee structures.
+
+For further insights into buyer verification and building credibility, read our guide on [B2B brand credibility and buyer verification](/blog/b2b-branding-pakistan).
 
 ## Why Real Estate Marketing Often Loses Buyer Trust
 
@@ -315,7 +335,7 @@ Read the [Companies Act, 2017 published by SECP](https://www.secp.gov.pk/documen
 
 A marketing team should never treat a promotional brochure or a screenshot as conclusive proof of ownership.
 
-Use the appropriate official land-record and registration channels, and arrange professional verification of the documents relevant to the transaction.
+Use the appropriate official land-record and registration channels, and arrange professional verification of the documents relevant to the transaction. Online records are a screening tool, not legal proof; a certified Fard from the relevant land-records office is required for transfer or court purposes.
 
 Examples include:
 
@@ -519,11 +539,11 @@ A real estate website should include business information, property or project d
 
 ### How can a buyer verify a real estate project in Pakistan?
 
-The buyer should identify the competent authority for the specific project and location, request relevant approval and ownership documents, and verify them through official channels. Online records can be useful starting points, but they may not replace certified documents or legal due diligence.
+**The buyer should identify the competent authority for the specific project and location, request relevant approval and ownership documents, and verify them through official channels.** Online records can be useful starting points, but they may not replace certified documents or legal due diligence.
 
 ### Can a real estate company advertise a project before receiving its approvals?
 
-The answer depends on the applicable laws, project type, jurisdiction and business structure. Certain requirements under Section 456 of the Companies Act, 2017 apply to companies engaged in real estate projects that invite advances from the public. Provincial and local rules may also apply. The developer should obtain legal advice and verify all required permissions before advertising or accepting bookings.
+**The answer depends on the applicable laws, project type, jurisdiction and business structure.** Certain requirements under Section 456 of the Companies Act, 2017 apply to companies engaged in real estate projects that invite advances from the public. Provincial and local rules may also apply. The developer should obtain legal advice and verify all required permissions before advertising or accepting bookings.
 
 ### How much does real estate branding and marketing cost in Pakistan?
 
