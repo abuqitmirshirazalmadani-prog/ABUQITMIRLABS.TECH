@@ -1422,18 +1422,23 @@ if (process.env.NODE_ENV !== "production" || !fs.existsSync(path.join(distPath, 
       const rootIndexPath = path.join(distPath, "index.html");
       const spaShellPath = path.join(distPath, "spa-shell.html");
       const getProdShellHtml = () => {
-        let raw = "";
-        if (fs.existsSync(spaShellPath)) {
-          raw = fs.readFileSync(spaShellPath, "utf-8");
-        } else if (fs.existsSync(rootIndexPath)) {
-          raw = fs.readFileSync(rootIndexPath, "utf-8");
-        } else {
-          raw = fs.readFileSync(path.resolve(__dirname, "index.html"), "utf-8");
-        }
-        if (cleanPath !== "/") {
-          return raw.replace(/<div id="ssr-home-fallback"[\s\S]*?<\/main>\s*<\/div>/i, "");
-        }
-        return raw;
+        try {
+          if (fs.existsSync(spaShellPath)) {
+            return fs.readFileSync(spaShellPath, "utf-8");
+          }
+          if (fs.existsSync(rootIndexPath)) {
+            return fs.readFileSync(rootIndexPath, "utf-8");
+          }
+          const localIndex1 = path.resolve(__dirname, "index.html");
+          if (fs.existsSync(localIndex1)) {
+            return fs.readFileSync(localIndex1, "utf-8");
+          }
+          const localIndex2 = path.resolve(process.cwd(), "index.html");
+          if (fs.existsSync(localIndex2)) {
+            return fs.readFileSync(localIndex2, "utf-8");
+          }
+        } catch {}
+        return `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Admin Dashboard | AbuQitmirLabs</title><meta name="robots" content="noindex, nofollow" /></head><body style="background:#070707;color:#fff;"><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>`;
       };
 
             const isPrivateRoute = isPrivateNoIndexRoute(cleanPath);
