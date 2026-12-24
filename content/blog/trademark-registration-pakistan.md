@@ -34,7 +34,7 @@ Most of this could have been caught before the design budget was spent. A tradem
 > **Quick Takeaways**
 > - Search before you design. A logo built on a name that is already registered in the same field is expensive to replace.
 > - A company name, a domain and a trademark are three different checks. Passing one does not clear the others.
-> - Registration is the main route to exclusive rights. UK government guidance describes Pakistan as a first-to-file system, so do not rely on informal use alone.
+> - Registration is the main route to exclusive rights. Practitioner sources describe Pakistan's trade mark system as first-to-file (while UK government IP guidance states the first-to-file principle for patents), so do not rely on informal use alone.
 > - A logo can be registered if it can be shown in graphical form and distinguishes your goods or services. File the name and the logo separately when both matter.
 > - Get advice from a qualified Pakistani IP adviser before you file, especially for the classes you choose and any conflicting marks.
 
@@ -52,11 +52,11 @@ Trademarks in Pakistan are governed primarily by the Trade Marks Ordinance, 2001
 
 The Ordinance defines a trade mark as a mark capable of graphical representation and of distinguishing the goods or services of one undertaking from another.[3] That definition has two practical tests. The mark must be shown in a form that can be reproduced on paper, and it must distinguish your business from others in the market. A logo that is only a photograph, or a sound without a clear representation, may not meet the first test.
 
-Other rules matter as well. The Ordinance restricts registration of certain marks, including national flags, state emblems and official hallmarks, unless the proper authorisation is obtained.[3] It also provides collective and certification marks under separate sections. Geographical indications are governed by a separate law, the Geographical Indications Ordinance, 2020, so a place name may need a different analysis.
+Other rules matter as well. The Ordinance restricts registration of certain marks, including national flags, state emblems and official hallmarks, unless the proper authorisation is obtained.[3] It also provides collective and certification marks under separate sections. Geographical indications are governed by a separate law, the Geographical Indications (Registration and Protection) Act, 2020 (Act No. XVIII of 2020), so a place name may need a different analysis.
 
 ## How do you search IPO-Pakistan's register?
 
-IPO-Pakistan provides a public online trademark database, and the organisation also offers search services through its office.[4] A useful search covers more than the exact name you have chosen.
+IPO-Pakistan publishes its Trade Marks Journal (E-Journal) and offers an official search service via Form TM-55; confirm whether the public online search is live at the time you search.[4] A useful search covers more than the exact name you have chosen.
 
 Search these forms:
 
@@ -96,7 +96,7 @@ Some well-known marks have additional protection. Section 86 of the Ordinance pr
 
 ## Is Pakistan first-to-file or first-to-use?
 
-This question matters, and sources differ in how they describe it. Official guidance from the UK government describes Pakistan as a first-to-file system, where the first person to file generally gets the registration.[7] Some commercial summaries describe a first-to-use system in which a prior user can be preferred. The practical answer is to treat registration as the main route to exclusive rights, and to get advice on any earlier use, conflicting filings and the position in your specific case.
+This question matters, and sources differ in how they describe it. Practitioner sources describe Pakistan's trade mark system as first-to-file (though UK government IP guidance states the first-to-file principle for patents in Pakistan), where the first person to file generally gets the registration.[7] Some commercial summaries describe a first-to-use system in which a prior user can be preferred. The practical answer is to treat registration as the main route to exclusive rights, and to get advice on any earlier use, conflicting filings and the position in your specific case.
 
 Do not assume that months of informal use will protect a brand from a later registration by someone else. If you already use a name widely, take advice on your position before you file a conflicting application.
 
@@ -104,7 +104,7 @@ Do not assume that months of informal use will protect a brand from a later regi
 
 If you sell only in Pakistan, a direct national application may be enough. If you export, sell through international platforms or plan to build a brand that crosses borders, consider the international route.
 
-Pakistan is a party to the Madrid Protocol, and the 2023 amendment added a chapter on international registration.[1][8] Sources give different accession dates, so check Pakistan's status on WIPO's Madrid system pages before filing. An international filing designates the countries you choose, and each designated office examines the application under its own law.
+Pakistan is a party to the Madrid Protocol, and the 2023 amendment added a chapter on international registration.[1][8] Pakistan deposited its instrument of accession to the Madrid Protocol on February 24, 2021, and the Protocol entered into force for Pakistan on May 24, 2021. An international filing designates the countries you choose, and each designated office examines the application under its own law.
 
 ## What should a brand check before the design budget is spent?
 
@@ -177,7 +177,7 @@ Yes, if the logo can be shown in graphical form and distinguishes your goods or 
 
 ### How do I search for an existing trademark in Pakistan?
 
-IPO-Pakistan provides a public online trademark database, and searches can be requested through its office. Search the name, spelling variants, Urdu and Roman Urdu forms and similar logos in the relevant classes. A clear search does not guarantee registration, because the examiner makes the final decision.
+IPO-Pakistan publishes its Trade Marks Journal (E-Journal) and offers an official search service via Form TM-55; confirm whether the public online search is live at the time you search.[4] Search the name, spelling variants, Urdu and Roman Urdu forms and similar logos in the relevant classes. A clear search does not guarantee registration, because the examiner makes the final decision.
 
 ### Is company-name approval the same as trademark registration?
 
@@ -185,15 +185,15 @@ No. Company-name screening concerns corporate registration. A trademark protects
 
 ### Does Pakistan use first-to-file or first-to-use for trademarks?
 
-UK government guidance describes Pakistan as a first-to-file system, and registration is the main route to exclusive rights. Prior use can still matter in disputes, so get advice on any earlier use and conflicting filings before you invest in a brand.
+Practitioner sources describe Pakistan's trade mark system as first-to-file (though UK government IP guidance states the first-to-file principle for patents in Pakistan), and registration is the main route to exclusive rights. Prior use can still matter in disputes, so get advice on any earlier use and conflicting filings before you invest in a brand.
 
-### What rights does a registered trademark give? (Frequently asked questions)
+### What rights does a registered trademark give?
 
 Under Section 39 of the Trade Marks Ordinance, a registered proprietor has exclusive rights to use the mark for the registered goods or services and can restrain unauthorised use. Since the 2023 amendment, infringement suits fall under the IP Tribunal.
 
 ### Can I file a trademark for Pakistan from abroad?
 
-Yes. Pakistan is a party to the Madrid Protocol, and the 2023 amendment added provisions for applications under the Madrid system. Sources give different accession dates, so confirm Pakistan's status on WIPO's Madrid system pages before you file.
+Yes. Pakistan is a party to the Madrid Protocol, and the 2023 amendment added provisions for applications under the Madrid system. Pakistan deposited its instrument of accession to the Madrid Protocol on February 24, 2021, and the Protocol entered into force for Pakistan on May 24, 2021.
 
 ## Conclusion: search first, design second
 
@@ -211,8 +211,8 @@ What is the one name or logo you are not yet sure about, and which class would i
 4. IPO-Pakistan, Trade Marks Registry introduction and search services: https://ipo.gov.pk/trademark_intro
 5. IPO-Pakistan, Nice Classification, Class 25 (clothing, footwear and headwear), 2024 edition: https://ipo.gov.pk/system/files/20240101-en-class-flat-25.pdf
 6. Sindh High Court, judgment noting that Section 117 of the Trade Marks Ordinance, as amended by Act No. LVIII of 2023, gives the IP Tribunal exclusive jurisdiction over trademark infringement suits: https://caselaw.shc.gov.pk/caselaw/view-file/MjI0OTI3Y2Ztcy1kYzgz
-7. UK Government, "IP in Pakistan" guidance, describing Pakistan's trade mark system and its first-to-file principle: https://www.gov.uk/guidance/ip-in-pakistan (note that other summaries describe a first-to-use system, so take advice on your position)
-8. Dawn, report on the Trade Marks Ordinance amendments required under the Madrid Protocol, which Pakistan joined in 2021: https://www.dawn.com/news/1741008 (confirm the accession dates on WIPO's Madrid system pages)
+7. UK Government, "IP in Pakistan" guidance, noting first-to-file principles for patents: https://www.gov.uk/guidance/ip-in-pakistan
+8. Dawn, report on the Trade Marks Ordinance amendments required under the Madrid Protocol, which Pakistan joined in 2021: https://www.dawn.com/news/1741008 (WIPO record: deposited 24 February 2021, in force 24 May 2021)
 
 **Legal note:** This article is general educational information, not legal advice. Fees, forms and procedure can change, and some sources differ on dates and on the priority system. Check IPO-Pakistan's current requirements on the day you file, and obtain advice from a qualified Pakistani IP adviser before relying on any search result or filing decision.
 
