@@ -2364,6 +2364,33 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Software development Kuwait guide showing an offshore partner evaluation matrix and compliance architecture."
   },
   {
+    "slug": "kuwait-pos-erp-integration",
+    "title": "POS ERP Integration in Kuwait: Sync Sales and Stock Data",
+    "excerpt": "Every evening, someone exports the day's sales from the POS and types them into the accounts. Every morning, the stock numbers are already wrong. This guide explains how Kuwait retailers, restaurants and multi-branch businesses can connect their POS to their ERP with three connection options, four data flows that need owners, offline sales handling, daily reconciliation, and a ten-step rollout that can be tested on one branch before go-live.",
+    "metaDescription": "Connect your POS to your ERP in Kuwait. Sync sales, returns, stock and payments, handle offline sales and reconcile every day without retyping.",
+    "category": "Software",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "POS ERP integration Kuwait",
+      "POS system integration Kuwait",
+      "ERP sales synchronization",
+      "POS inventory integration",
+      "retail ERP Kuwait",
+      "restaurant POS ERP integration",
+      "offline POS sales",
+      "daily reconciliation",
+      "POS data ownership",
+      "Kuwait retail technology",
+      "barcode POS Kuwait",
+      "multi-branch POS integration"
+    ],
+    "publishedAt": "2026-12-23",
+    "createdAt": "2026-12-23",
+    "cmsUpdatedAt": "2026-12-23T15:05:51.486Z",
+    "coverImage": "https://i.postimg.cc/gJkcR3wn/POS-ERP-Integration-in-Kuwait.jpg",
+    "coverImageAlt": "Retail point-of-sale terminal at a Kuwait store counter with a screen showing sales data flowing to a cloud ERP dashboard."
+  },
+  {
     "slug": "lead-generation-content-strategy-google-meta",
     "title": "B2B Lead Generation Content Strategy: Google + Meta",
     "excerpt": "A practical B2B lead generation content strategy using Google Search, Meta distribution, original proof, internal links and qualified-lead tracking.",
@@ -3186,6 +3213,33 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "React vs Next.js for Business Websites: Which Saves More Development Cost in 2026? by AbuQitmirLabs"
   },
   {
+    "slug": "real-estate-branding-marketing-pakistan",
+    "title": "Real Estate Branding & Marketing in Pakistan A Guidebook",
+    "excerpt": "A property can look impressive in photographs and still leave a buyer with unanswered questions. This proof-first real estate branding guide explains what buyers actually need to verify, why most property advertising loses trust, the six connected parts of a credible brand system, and the Pakistan-specific verification and compliance checks to run before promoting a project.",
+    "metaDescription": "Proof-first real estate branding for Pakistan: what buyers need to verify, and the compliance checks before you advertise a project.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "real estate branding Pakistan",
+      "real estate marketing Pakistan",
+      "property developer branding",
+      "real estate agency marketing",
+      "proof-first branding",
+      "property marketing compliance Pakistan",
+      "Section 456 Companies Act",
+      "CCP real estate advertising",
+      "Sindh Zameen",
+      "Punjab Zameen",
+      "real estate website Pakistan",
+      "real estate lead management"
+    ],
+    "publishedAt": "2026-12-22",
+    "createdAt": "2026-12-22",
+    "cmsUpdatedAt": "2026-12-22T15:19:49.990Z",
+    "coverImage": "https://i.postimg.cc/gctj6JGN/Trusted-Real-Estate-Branding-in-Pakistan.png",
+    "coverImageAlt": "A real estate marketing team reviewing a property verification checklist with an approval reference document, an accurate map location and a dated site photograph laid on a desk."
+  },
+  {
     "slug": "rebranding-checklist-pakistan",
     "title": "Rebranding Checklist Pakistan: Before, During and After",
     "excerpt": "Customers will not see your new logo first. They will see your old invoice. Most rebrand launches fail in the rollout, not the design. Use this 4-phase checklist and 30-day launch sequence to keep every touchpoint in sync.",
@@ -3792,6 +3846,27 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "cmsUpdatedAt": "2026-09-30",
     "coverImage": "/images/blog-covers/the-pakistan-advantage-why-us-startups-are-moving-dev-teams--21cc0e08.webp",
     "coverImageAlt": "The Pakistan Advantage: 2026 Guide | AbuQitmirLabs"
+  },
+  {
+    "slug": "trademark-registration-pakistan",
+    "title": "How to Register a Trademark in Pakistan Before You Brand",
+    "excerpt": "A founder spends three weeks and a good part of the budget on a logo, a shop sign and printed packaging. Then a lawyer's letter arrives, or a supplier points out that a similar brand has been registered for years. The name cannot be used, the stock is printed, and the rebrand costs more than the original design.",
+    "metaDescription": "Learn how to register a trademark in Pakistan, search IPO-Pakistan's register, check whether your logo can be protected, and avoid rebranding costs.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "trademark search IPO Pakistan",
+      "can I trademark my logo",
+      "trademark registration Pakistan",
+      "IPO Pakistan trademark",
+      "Trade Marks Ordinance 2001",
+      "Abuqitmirlabs"
+    ],
+    "publishedAt": "2026-12-24",
+    "createdAt": "2026-12-24",
+    "cmsUpdatedAt": "2026-12-24T10:42:33.139Z",
+    "coverImage": "https://i.postimg.cc/SN6wvqGf/Trademark-Registration-in-Pakistan.png",
+    "coverImageAlt": "Business owner comparing a logo design with a trademark search result on a laptop"
   },
   {
     "slug": "uae-real-estate-crm-automation",
