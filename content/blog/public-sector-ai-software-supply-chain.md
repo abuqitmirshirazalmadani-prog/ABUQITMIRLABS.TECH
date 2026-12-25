@@ -93,7 +93,7 @@ Public sector AI sits under several overlapping rules. The rules differ by count
 
 **United States (federal agencies).** OMB memorandum M-25-22, Driving Efficient Acquisition of Artificial Intelligence in Government, sets acquisition expectations for AI. OMB memorandum M-26-04, Increasing Public Trust in Artificial Intelligence Through Unbiased AI Principles, issued on 11 December 2025, applies to federal procurement of large language models and asks vendors for documentation of risk management at the model, system and application levels.[3][4] These rules apply to US federal agencies. Also note that M-26-05, issued on 23 January 2026, is about risk-based software and hardware security, not AI specifically.[5]
 
-**Security standards.** The NIST AI Risk Management Framework is voluntary guidance for managing AI risk. NIST SP 800-218, the Secure Software Development Framework, covers secure build practices that apply to AI pipelines as well.[6][7]
+**Security standards.** The NIST AI Risk Management Framework is voluntary guidance for managing AI risk. NIST SP 800-218, the Secure Software Development Framework, along with its AI-specific profile SP 800-218A, covers secure build practices that apply to AI pipelines as well.[6][7]
 
 **Pakistan (federal procurement).** The Public Procurement Rules, 2026 were notified under SRO 1658(I)/2026 on 28 September 2026 and replaced the 2004 rules. They make EPADS mandatory for federal procuring agencies, require procurement cells, and treat procurement outside EPADS as a form of mis-procurement.[8][9] The rules are general, not AI-specific. Ask your procurement cell how they apply to an AI contract, and confirm the current text with the PPRA before writing tender documents.
 
@@ -188,7 +188,7 @@ What part of your current AI system do you know least about: the model version, 
 4. Lawfare, analysis of OMB memorandum M-26-04 and its vendor documentation requirements: https://www.lawfaremedia.org/article/white-house-takes-aim-at-biased-ai-in-government--leaves-key-gaps
 5. The White House, OMB memoranda index, entry for M-26-05 (Adopting a Risk-based Approach to Software and Hardware Security, 23 January 2026): https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/
 6. NIST, AI Risk Management Framework: https://www.nist.gov/itl/ai-risk-management-framework
-7. NIST, Secure Software Development Framework (SP 800-218): https://csrc.nist.gov/pubs/sp/800/218/final
+7. NIST, Secure Software Development Framework (SP 800-218) and AI profile (SP 800-218A): https://csrc.nist.gov/pubs/sp/800/218/final
 8. Public Procurement Rules, 2026, SRO 1658(I)/2026, text published by PPRA: https://epms.ppra.gov.pk/public/procurement-rules
 9. PPRA, announcements and clarification on the Public Procurement Rules, 2026: https://ppra.gov.pk/announcements
 
