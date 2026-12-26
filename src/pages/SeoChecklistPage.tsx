@@ -117,19 +117,16 @@ export const SeoChecklistPage: React.FC = () => {
       primary_goal: formData.goal
     });
 
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 6000);
     try {
       // Attempt serverless / API route first
-      const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 6000);
-
       const response = await fetch('/api/seo-checklist', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
         signal: controller.signal
       });
-
-      clearTimeout(timeoutId);
 
       const contentType = response.headers.get('content-type') || '';
       if (response.ok && contentType.includes('application/json')) {
@@ -143,8 +140,12 @@ export const SeoChecklistPage: React.FC = () => {
           return;
         }
       }
-    } catch (err) {
-      console.info('Using high-performance algorithmic checklist engine fallback');
+    } catch (err: any) {
+      if (err?.name !== 'AbortError') {
+        console.info('Using high-performance algorithmic checklist engine fallback');
+      }
+    } finally {
+      clearTimeout(timeoutId);
     }
 
     // High-performance algorithmic engine fallback

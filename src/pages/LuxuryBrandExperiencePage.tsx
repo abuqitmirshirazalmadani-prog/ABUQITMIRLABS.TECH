@@ -165,7 +165,11 @@ export default function LuxuryBrandExperiencePage() {
     return () => {
       isMounted = false;
       if (scrollInstance) {
-        scrollInstance.destroy();
+        try {
+          scrollInstance.destroy();
+        } catch {
+          // ignore cleanup errors during unmount
+        }
       }
     };
   }, []);

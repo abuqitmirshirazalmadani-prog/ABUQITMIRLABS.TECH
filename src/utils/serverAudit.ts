@@ -95,6 +95,8 @@ function parsePsiLabCwv(psiJson: any, fallbackTtfb: number): CoreWebVitals | nul
 }
 
 async function fetchPsiForStrategy(targetUrl: string, strategy: 'mobile' | 'desktop'): Promise<any | null> {
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 9500);
   try {
     const psiUrl = new URL('https://www.googleapis.com/pagespeedonline/v5/runPagespeed');
     psiUrl.searchParams.set('url', targetUrl);
@@ -106,15 +108,14 @@ async function fetchPsiForStrategy(targetUrl: string, strategy: 'mobile' | 'desk
       psiUrl.searchParams.append('category', c)
     );
 
-    const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 9500);
     const res = await fetch(psiUrl.toString(), { signal: controller.signal });
-    clearTimeout(timeoutId);
     if (res.ok) {
       return await res.json();
     }
   } catch {
     // Gracefully return null when PSI times out or is rate-limited
+  } finally {
+    clearTimeout(timeoutId);
   }
   return null;
 }

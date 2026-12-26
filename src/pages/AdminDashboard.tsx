@@ -366,9 +366,14 @@ const AdminDashboard = () => {
             // non-blocking
         }
 
+        let postsTimer: ReturnType<typeof setTimeout> | undefined;
         try {
-            const timeoutPromise = new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 3000));
-            const querySnapshot = await Promise.race([getDocs(collection(db, 'posts')), timeoutPromise]) as any;
+            const queryPromise = getDocs(collection(db, 'posts'));
+            queryPromise.catch(() => {});
+            const timeoutPromise = new Promise((_, reject) => {
+                postsTimer = setTimeout(() => reject(new Error('timeout')), 3000);
+            });
+            const querySnapshot = await Promise.race([queryPromise, timeoutPromise]) as any;
             if (querySnapshot && !querySnapshot.empty) {
                 querySnapshot.docs.forEach((docSnap: any) => {
                     const rawData: any = docSnap.data();
@@ -406,6 +411,7 @@ const AdminDashboard = () => {
         } catch (error) {
             console.warn("Fetch Posts timeout/error, using merged static list:", error);
         } finally {
+            if (postsTimer) clearTimeout(postsTimer);
             const finalMerged = Array.from(mergedBySlug.values()).sort((a, b) => {
                 const tsB = Math.max(
                     parsePostTimestamp(b.cmsUpdatedAt),
@@ -426,9 +432,14 @@ const AdminDashboard = () => {
 
     const fetchNewsItems = async () => {
         setFetchingNews(true);
+        let newsTimer: ReturnType<typeof setTimeout> | undefined;
         try {
-            const timeoutPromise = new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 3000));
-            const querySnapshot = await Promise.race([getDocs(collection(db, 'news_items')), timeoutPromise]) as any;
+            const newsPromise = getDocs(collection(db, 'news_items'));
+            newsPromise.catch(() => {});
+            const timeoutPromise = new Promise((_, reject) => {
+                newsTimer = setTimeout(() => reject(new Error('timeout')), 3000);
+            });
+            const querySnapshot = await Promise.race([newsPromise, timeoutPromise]) as any;
             if (querySnapshot && !querySnapshot.empty) {
                 const n = querySnapshot.docs.map((doc: any) => ({ id: doc.id, ...doc.data() }));
                 setNewsItems(n);
@@ -437,6 +448,7 @@ const AdminDashboard = () => {
         } catch (error) {
             console.warn("Fetch News timeout/error, using default fallback:", error);
         } finally {
+            if (newsTimer) clearTimeout(newsTimer);
             setFetchingNews(false);
         }
         setNewsItems(DEFAULT_NEWS_SEED);

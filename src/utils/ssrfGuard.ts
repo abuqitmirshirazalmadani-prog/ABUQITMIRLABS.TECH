@@ -57,15 +57,19 @@ export async function assertSafeExternalUrlWithDns(rawUrl: string): Promise<{
 
   // Perform DNS lookup with timeout
   let records: dns.LookupAddress[] = [];
+  let dnsTimer: ReturnType<typeof setTimeout> | undefined;
   try {
     const lookupPromise = dns.promises.lookup(cleanHost, { all: true, verbatim: true });
-    const timeoutPromise = new Promise<never>((_, reject) =>
-      setTimeout(() => reject(new Error('DNS lookup timed out')), 4000)
-    );
+    lookupPromise.catch(() => {});
+    const timeoutPromise = new Promise<never>((_, reject) => {
+      dnsTimer = setTimeout(() => reject(new Error('DNS lookup timed out')), 4000);
+    });
     records = await Promise.race([lookupPromise, timeoutPromise]);
   } catch (err: any) {
     // If DNS cannot resolve the domain at all, throw a clear error
     throw new Error(`Unable to resolve domain "${cleanHost}" (${err?.message || 'DNS lookup failed'}).`);
+  } finally {
+    if (dnsTimer) clearTimeout(dnsTimer);
   }
 
   if (!records || records.length === 0) {
@@ -213,6 +217,11 @@ export async function safeFetchWithRedirects(
         redirect: 'manual',
         signal: controller.signal
       });
+    } catch (fetchErr: any) {
+      if (fetchErr?.name === 'AbortError') {
+        throw new Error(`Request to "${currentUrl}" timed out after ${Math.round(timeoutMs / 1000)} seconds.`);
+      }
+      throw fetchErr;
     } finally {
       clearTimeout(timer);
     }

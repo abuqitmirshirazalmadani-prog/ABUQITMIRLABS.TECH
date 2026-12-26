@@ -22,37 +22,46 @@ export default function AnalyticsShieldCard() {
   const [savedBanner, setSavedBanner] = useState<string | null>(null);
 
   useEffect(() => {
+    let active = true;
     // Automatically tag any browser visiting Admin Dashboard as internal team traffic
     markBrowserAsInternalTraffic(true);
     setIsInternalDevice(isBrowserMarkedInternal());
     setTeamIps(getConfiguredTeamIps());
     setUnwantedReferrals(getConfiguredUnwantedReferrals());
 
-    detectClientIpAndVerifyTeamFilter().then(({ ip }) => {
-      if (ip) {
-        setDetectedIp(ip);
-        setTeamIps(getConfiguredTeamIps());
-        setUnwantedReferrals(getConfiguredUnwantedReferrals());
-      }
-    });
+    detectClientIpAndVerifyTeamFilter()
+      .then(({ ip }) => {
+        if (active && ip) {
+          setDetectedIp(ip);
+          setTeamIps(getConfiguredTeamIps());
+          setUnwantedReferrals(getConfiguredUnwantedReferrals());
+        }
+      })
+      .catch(() => {});
 
-    getAdminAuthHeaders({ Accept: 'application/json' }).then((headers) => {
-      if (!headers['Authorization']) return;
-      fetch('/api/client-ip', { method: 'GET', headers })
-        .then((r) => (r.ok ? r.json() : null))
-        .then((data) => {
-          if (data?.ip) setDetectedIp(String(data.ip).trim());
-          if (Array.isArray(data?.teamIps)) {
-            saveConfiguredTeamIps(data.teamIps);
-            setTeamIps(getConfiguredTeamIps());
-          }
-          if (Array.isArray(data?.unwantedReferrals)) {
-            saveConfiguredUnwantedReferrals(data.unwantedReferrals);
-            setUnwantedReferrals(getConfiguredUnwantedReferrals());
-          }
-        })
-        .catch(() => {});
-    });
+    getAdminAuthHeaders({ Accept: 'application/json' })
+      .then((headers) => {
+        if (!active || !headers['Authorization']) return;
+        return fetch('/api/client-ip', { method: 'GET', headers })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {
+            if (!active || !data) return;
+            if (data?.ip) setDetectedIp(String(data.ip).trim());
+            if (Array.isArray(data?.teamIps)) {
+              saveConfiguredTeamIps(data.teamIps);
+              setTeamIps(getConfiguredTeamIps());
+            }
+            if (Array.isArray(data?.unwantedReferrals)) {
+              saveConfiguredUnwantedReferrals(data.unwantedReferrals);
+              setUnwantedReferrals(getConfiguredUnwantedReferrals());
+            }
+          });
+      })
+      .catch(() => {});
+
+    return () => {
+      active = false;
+    };
   }, []);
 
   const syncWithBackend = async (nextIps: string[], nextReferrals: string[], message: string) => {

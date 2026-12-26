@@ -194,16 +194,20 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                 }
 
                 let foundPost: Post | null = null;
-                // Generous 12-second timeout so mobile or cold connections never falsely abort to 404
-                const timeoutPromise = new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 12000));
-
+                // Generous 12-second timeout per lookup so mobile or cold connections never falsely abort to 404
                 for (const s of slugsToTry) {
+                    let queryTimer: ReturnType<typeof setTimeout> | undefined;
                     try {
                         const q = query(
                             collection(db, 'posts'), 
                             where('slug', '==', s)
                         );
-                        const snapshot = await Promise.race([getDocs(q), timeoutPromise]) as any;
+                        const docsPromise = getDocs(q);
+                        docsPromise.catch(() => {});
+                        const timeoutPromise = new Promise((_, reject) => {
+                            queryTimer = setTimeout(() => reject(new Error('timeout')), 12000);
+                        });
+                        const snapshot = await Promise.race([docsPromise, timeoutPromise]) as any;
                         if (snapshot && !snapshot.empty) {
                             const docData = snapshot.docs[0].data() as Post;
                             if ((docData as any).published !== false) {
@@ -211,8 +215,10 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                                 break;
                             }
                         }
-                    } catch (subErr) {
+                    } catch {
                         // ignore and try next slug variant
+                    } finally {
+                        if (queryTimer) clearTimeout(queryTimer);
                     }
                 }
 

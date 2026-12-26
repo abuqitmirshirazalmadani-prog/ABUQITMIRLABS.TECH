@@ -54,6 +54,8 @@ export async function generateClientAuditResult(
 
   // Attempt direct browser fetch to public Google PageSpeed Insights API (CORS-enabled)
   let psiData: any = null;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
   try {
     const psiUrl = new URL('https://www.googleapis.com/pagespeedonline/v5/runPagespeed');
     psiUrl.searchParams.set('url', targetUrl);
@@ -61,15 +63,14 @@ export async function generateClientAuditResult(
     ['performance', 'seo', 'accessibility', 'best-practices'].forEach((c) =>
       psiUrl.searchParams.append('category', c)
     );
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 8000);
     const res = await fetch(psiUrl.toString(), { signal: controller.signal });
-    clearTimeout(timer);
     if (res.ok) {
       psiData = await res.json();
     }
   } catch {
-    // PSI unreachable from client
+    // PSI unreachable or timed out from client
+  } finally {
+    clearTimeout(timer);
   }
 
   const isAbuQitmir = hostname.includes('abuqitmir');

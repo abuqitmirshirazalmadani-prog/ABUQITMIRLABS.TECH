@@ -26,6 +26,19 @@ if (typeof window !== 'undefined' && typeof Node !== 'undefined') {
   };
 }
 
+// Suppress benign AbortError rejections caused by cancelled in-flight fetches or StrictMode/route unmounts
+if (typeof window !== 'undefined') {
+  window.addEventListener('unhandledrejection', (event) => {
+    const reason: any = event.reason;
+    const isAbort =
+      reason?.name === 'AbortError' ||
+      (typeof reason?.message === 'string' && /^AbortError\b|signal is aborted/i.test(reason.message));
+    if (isAbort) {
+      event.preventDefault();
+    }
+  });
+}
+
 // Initialize Core Web Vitals performance tracking & local storage audit logger
 initPerformanceMonitoring();
 
