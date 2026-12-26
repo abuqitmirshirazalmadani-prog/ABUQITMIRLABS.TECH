@@ -23072,4 +23072,292 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
       ]
     }
   },
+  "/blog/public-sector-ai-software-supply-chain": {
+    "title": "AI Supply Chain for Public Sector: Models and Vendors | AbuQitmirLabs",
+    "description": "A simple guide for government and GovTech teams on securing AI models, data, agents and vendors, with AI-BOMs and four must-have procurement clauses.",
+    "canonical": "https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain",
+    "keywords": "AI bill of materials, AI-BOM, secure AI procurement, government AI vendor security, MCP agent security, AI RFP clauses, Abuqitmirlabs",
+    "ogTitle": "AI Supply Chain for Public Sector: Models and Vendors | AbuQitmirLabs",
+    "ogDescription": "A simple guide for government and GovTech teams on securing AI models, data, agents and vendors, with AI-BOMs and four must-have procurement clauses.",
+    "ogImage": "https://i.postimg.cc/XvN9Yswg/AI-Supply-Chain-for-Government.png",
+    "ogImageAlt": "Public sector IT team reviewing an AI bill of materials on a laptop",
+    "ogType": "article",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "AI Supply Chain for Public Sector: Models and Vendors | AbuQitmirLabs",
+    "twitterDescription": "A simple guide for government and GovTech teams on securing AI models, data, agents and vendors, with AI-BOMs and four must-have procurement clauses.",
+    "twitterImage": "https://i.postimg.cc/XvN9Yswg/AI-Supply-Chain-for-Government.png",
+    "h1": "AI Supply Chain for Public Sector: Models and Vendors",
+    "schemaJsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain#webpage",
+          "url": "https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain",
+          "name": "AI Supply Chain for Public Sector: Models and Vendors | AbuQitmirLabs",
+          "description": "A simple guide for government and GovTech teams on securing AI models, data, agents and vendors, with AI-BOMs and four must-have procurement clauses.",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.abuqitmirlabs.tech/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.abuqitmirlabs.tech/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "AI Supply Chain for Public Sector: Models and Vendors",
+              "item": "https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "@id": "https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain#article",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain#webpage"
+          },
+          "headline": "AI Supply Chain for Public Sector: Models and Vendors",
+          "description": "A simple guide for government and GovTech teams on securing AI models, data, agents and vendors, with AI-BOMs and four must-have procurement clauses.",
+          "image": "https://i.postimg.cc/XvN9Yswg/AI-Supply-Chain-for-Government.png",
+          "author": {
+            "@type": "Person",
+            "name": "Abu Qitmir Mohammad Shiraz Al-Madani",
+            "jobTitle": "Founder & Lead Systems Architect",
+            "url": "https://www.abuqitmirlabs.tech/about/our-team",
+            "sameAs": [
+              "https://www.linkedin.com/in/abu-qitmir-697423390/",
+              "https://x.com/AbuQitmir"
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.abuqitmirlabs.tech/#organization"
+          },
+          "mainEntityOfPage": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain#webpage"
+          },
+          "datePublished": "2026-12-25T00:00:00+05:00",
+          "dateModified": "2026-12-25T00:00:00+05:00"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is an AI Bill of Materials (AI-BOM)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An AI-BOM is a structured, machine-readable list of every part of an AI system. It covers the base model and its version, the datasets, the software libraries and the external tools. It gives a buyer written proof of what runs inside a vendor's product."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why is a normal SBOM not enough for AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A normal SBOM covers code packages and their versions. It does not describe model weights, the history of training data, vector database permissions, or the tools an agent calls at runtime. Those parts can change behaviour without a code change."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do agencies avoid vendor lock-in on custom AI software?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Write ownership and handover terms into the contract. These should cover source code, prompt logic, deployment scripts and documentation. Use standard, portable parts where you can, and agree the terms for each project."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you secure an AI agent that reads internal databases?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Give the agent only the access the current user needs, for one session. Check each outside tool before adding it. Filter inputs and outputs for prompt injection. Require human approval for any action that changes records, moves money or issues official notices."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is OMB memorandum M-26-04?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is a US federal memorandum, issued on 11 December 2025, on unbiased AI principles for federal procurement of large language models. It asks vendors for documentation of risk management. It does not apply to Pakistani agencies."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Pakistan's new procurement rule cover AI software?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Public Procurement Rules, 2026 replaced the 2004 rules and make EPADS mandatory for federal procurement. They are not written only for AI. Check with your procurement cell how they apply to an AI contract, and confirm the current text with the PPRA."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "/blog/scalable-web-development-pakistan-sme": {
+    "title": "Scalable Web Development for SMEs in Pakistan: Go Custom | AbuQitmirLabs",
+    "description": "Scalable web development for Pakistani SMEs: plan traffic spikes, connect orders and stock, and keep control of your website code.",
+    "canonical": "https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme",
+    "keywords": "Business, AbuQitmirLabs",
+    "ogTitle": "Scalable Web Development for SMEs in Pakistan: Go Custom | AbuQitmirLabs",
+    "ogDescription": "Scalable web development for Pakistani SMEs: plan traffic spikes, connect orders and stock, and keep control of your website code.",
+    "ogImage": "https://i.postimg.cc/026y2JXk/Scalable-Web-Development-in-Pakistan.png",
+    "ogImageAlt": "Pakistani SME team reviewing an e-commerce sales dashboard and website performance metrics",
+    "ogType": "article",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Scalable Web Development for SMEs in Pakistan: Go Custom | AbuQitmirLabs",
+    "twitterDescription": "Scalable web development for Pakistani SMEs: plan traffic spikes, connect orders and stock, and keep control of your website code.",
+    "twitterImage": "https://i.postimg.cc/026y2JXk/Scalable-Web-Development-in-Pakistan.png",
+    "h1": "Scalable Web Development for SMEs in Pakistan: Go Custom",
+    "schemaJsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme#webpage",
+          "url": "https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme",
+          "name": "Scalable Web Development for SMEs in Pakistan: Go Custom | AbuQitmirLabs",
+          "description": "Scalable web development for Pakistani SMEs: plan traffic spikes, connect orders and stock, and keep control of your website code.",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.abuqitmirlabs.tech/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.abuqitmirlabs.tech/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Scalable Web Development for SMEs in Pakistan: Go Custom",
+              "item": "https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "@id": "https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme#article",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme#webpage"
+          },
+          "headline": "Scalable Web Development for SMEs in Pakistan: Go Custom",
+          "description": "Scalable web development for Pakistani SMEs: plan traffic spikes, connect orders and stock, and keep control of your website code.",
+          "image": "https://i.postimg.cc/026y2JXk/Scalable-Web-Development-in-Pakistan.png",
+          "author": {
+            "@type": "Person",
+            "name": "Abu Qitmir Mohammad Shiraz Al-Madani",
+            "jobTitle": "Founder & Lead Systems Architect",
+            "url": "https://www.abuqitmirlabs.tech/about/our-team",
+            "sameAs": [
+              "https://www.linkedin.com/in/abu-qitmir-697423390/",
+              "https://x.com/AbuQitmir"
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.abuqitmirlabs.tech/#organization"
+          },
+          "mainEntityOfPage": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme#webpage"
+          },
+          "datePublished": "2026-12-26T00:00:00+05:00",
+          "dateModified": "2026-12-26T00:00:00+05:00"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is custom web development always better than WordPress or Shopify?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. WordPress can suit content-led websites, while Shopify or another managed commerce platform can suit stores with standard requirements. Custom development becomes more useful when a business needs specific workflows, deeper integrations, custom permissions or control over an experience that existing platforms cannot support cleanly. Compare total ownership and maintenance costs before deciding."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Next.js suitable for a Pakistani SME website?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It can be. Next.js supports several rendering and data-fetching approaches, so teams can pre-render suitable pages and use server-side or dynamic requests where live data is needed. It is not automatically faster or cheaper than every CMS. The architecture, implementation quality, hosting and maintenance plan matter more than the framework name."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can my website connect with an existing POS or ERP?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Often, yes, if the existing system exposes a usable API, webhook, connector or export process and the vendor permits the integration. The project should define which system owns products, stock, orders, invoices and customer records. It should also include duplicate protection, error handling and reconciliation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can a website accept Raast payments?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Merchant acceptance is enabled through the merchant's bank or payment service provider according to SBP guidance. Confirm the payment method, merchant eligibility and technical integration route with that provider before adding it to a project scope."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do Pakistani businesses have to integrate FBR digital invoicing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The FBR's published FAQs describe mandatory e-invoicing for corporate and non-corporate registered persons under S.R.O. 709 and integration through a licensed integrator for notified registered persons. A business should confirm its current registration category, notification status and applicable requirements directly with FBR or a qualified tax adviser."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who should own the website source code?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The contract should state who owns bespoke code and identify the deliverables being transferred. The client should have clear access to the domain, hosting, repository, data backups and documentation. Third-party software and open-source licences should be listed separately because they may have their own terms."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I tell whether my website is ready for a sales campaign?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Test the key mobile journeys under realistic traffic, including product browsing, cart, checkout, payment confirmation and order creation. Check server and database limits, external API dependencies, monitoring, backups and rollback procedures. A passing homepage speed test alone is not enough."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
 };

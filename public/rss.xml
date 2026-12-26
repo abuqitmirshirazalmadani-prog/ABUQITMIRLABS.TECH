@@ -8,6 +8,20 @@
     <lastBuildDate>Sat, 27 Sep 2026 06:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.abuqitmirlabs.tech/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+      <title>Scalable Web Development for SMEs in Pakistan: Go Custom</title>
+      <link>https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme</link>
+      <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/scalable-web-development-pakistan-sme</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Scalable web development means building a website and its supporting systems so they can handle changing traffic, more content, additional users and new business workflows without requiring a full rebuild every time the company grows. For a Pakistani SME, that may mean a lightweight CMS, a managed e-commerce platform, a custom Next.js storefront, or a hybrid solution connected to existing POS, ERP, CRM and payment systems. The right choice depends on the business problem, not the popularity of a framework.</description>
+    </item>
+    <item>
+      <title>AI Supply Chain for Public Sector: Models and Vendors</title>
+      <link>https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain</link>
+      <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/public-sector-ai-software-supply-chain</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The public sector AI software supply chain is every part that goes into a government AI system: the base model, the training and retrieval data, open-source libraries, container images, agent tools, and the vendors who host or integrate them. Securing it means knowing what is inside (an AI-BOM), controlling what each part can access, and writing contract terms that let the agency verify changes before they reach citizens.</description>
+    </item>
+    <item>
       <title>How to Register a Trademark in Pakistan Before You Brand</title>
       <link>https://www.abuqitmirlabs.tech/blog/trademark-registration-pakistan</link>
       <guid isPermaLink="true">https://www.abuqitmirlabs.tech/blog/trademark-registration-pakistan</guid>

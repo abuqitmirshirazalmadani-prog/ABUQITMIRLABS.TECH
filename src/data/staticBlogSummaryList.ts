@@ -3068,6 +3068,28 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Programmatic SEO case study showing semantic hub-and-spoke architecture used to scale TajweedPage.com across 20+ country markets"
   },
   {
+    "slug": "public-sector-ai-software-supply-chain",
+    "title": "AI Supply Chain for Public Sector: Models and Vendors",
+    "excerpt": "The public sector AI software supply chain is every part that goes into a government AI system: the base model, the training and retrieval data, open-source libraries, container images, agent tools, and the vendors who host or integrate them. Securing it means knowing what is inside (an AI-BOM), controlling what each part can access, and writing contract terms that let the agency verify changes before they reach citizens.",
+    "metaDescription": "A simple guide for government and GovTech teams on securing AI models, data, agents and vendors, with AI-BOMs and four must-have procurement clauses.",
+    "category": "Software",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "AI bill of materials",
+      "AI-BOM",
+      "secure AI procurement",
+      "government AI vendor security",
+      "MCP agent security",
+      "AI RFP clauses",
+      "Abuqitmirlabs"
+    ],
+    "publishedAt": "2026-12-25",
+    "createdAt": "2026-12-25",
+    "cmsUpdatedAt": "2026-12-25T10:18:06.028Z",
+    "coverImage": "https://i.postimg.cc/XvN9Yswg/AI-Supply-Chain-for-Government.png",
+    "coverImageAlt": "Public sector IT team reviewing an AI bill of materials on a laptop"
+  },
+  {
     "slug": "qatar-pdppl-compliant-crm",
     "title": "How to Build a CRM in Qatar That Actually Meets PDPPL Rules",
     "excerpt": "A CRM in Qatar is not just a sales tool it is a data protection system. This guide explains what the PDPPL actually requires of a CRM (consent records, role-based access, audit logs, retention, breach response), how the mainland PDPPL differs from the QFC regime, and the eight controls to build in from day one rather than patch in later.",
@@ -3454,6 +3476,23 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "cmsUpdatedAt": "2026-05-28",
     "coverImage": "/images/blog-covers/saas-software-development-guide-for-startups-2026-cbbb1483.webp",
     "coverImageAlt": "SaaS Software Development Guide for Startups (2026) by AbuQitmirLabs"
+  },
+  {
+    "slug": "scalable-web-development-pakistan-sme",
+    "title": "Scalable Web Development for SMEs in Pakistan: Go Custom",
+    "excerpt": "Scalable web development means building a website and its supporting systems so they can handle changing traffic, more content, additional users and new business workflows without requiring a full rebuild every time the company grows. For a Pakistani SME, that may mean a lightweight CMS, a managed e-commerce platform, a custom Next.js storefront, or a hybrid solution connected to existing POS, ERP, CRM and payment systems. The right choice depends on the business problem, not the popularity of a framework.",
+    "metaDescription": "Scalable web development for Pakistani SMEs: plan traffic spikes, connect orders and stock, and keep control of your website code.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "Business",
+      "AbuQitmirLabs"
+    ],
+    "publishedAt": "2026-12-26",
+    "createdAt": "2026-12-26",
+    "cmsUpdatedAt": "2026-12-26T15:03:48.066Z",
+    "coverImage": "https://i.postimg.cc/026y2JXk/Scalable-Web-Development-in-Pakistan.png",
+    "coverImageAlt": "Pakistani SME team reviewing an e-commerce sales dashboard and website performance metrics"
   },
   {
     "slug": "semantic-seo-strategy-the-complete-2026-framework-abuqitmirlabs",
