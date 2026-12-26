@@ -270,7 +270,7 @@ export default function WebHostingPricing() {
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/[0.01] border border-white/5 rounded-full">
             <ShieldCheck className="w-4 h-4 text-fuchsia-400" />
             <span className="text-[10px] font-mono text-neutral-400 uppercase tracking-widest leading-none">
-              99.9% Uptime Commitment Backed by Cloud Providers
+              Cloud hosting infrastructure aligned with provider SLA baselines
             </span>
           </div>
         </div>

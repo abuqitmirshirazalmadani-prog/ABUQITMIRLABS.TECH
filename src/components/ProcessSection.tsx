@@ -31,7 +31,7 @@ const steps = [
         num: "05",
         title: "Launch & Code Handover",
         desc: "We deploy your live app, hand over 100% of your GitHub code, and stay ready to help you scale.",
-        label: "Step 5: 99.9% Uptime & Handover."
+        label: "Step 5: Production Deployment & Handover."
     }
 ];
 
