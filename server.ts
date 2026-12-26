@@ -1373,7 +1373,7 @@ if (process.env.NODE_ENV !== "production" || !fs.existsSync(path.join(distPath, 
   const httpServer = http.createServer(app);
 
   httpServer.on("upgrade", (req, socket, head) => {
-    if (viteInst && viteInst.ws) {
+    if (viteInst && typeof viteInst.ws?.handleUpgrade === "function") {
       viteInst.ws.handleUpgrade(req, socket, head);
     } else {
       socket.destroy();
