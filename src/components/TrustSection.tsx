@@ -11,20 +11,20 @@ const TrustSection = () => {
                         <div className="border border-white/10 rounded-2xl bg-zinc-950 p-7 flex flex-col justify-between space-y-6">
                             <div className="grid grid-cols-2 gap-3">
                                 <div className="bg-black/60 rounded-xl p-3 border border-white/10">
-                                    <p className="text-xl font-black text-white">410+</p>
-                                    <p className="text-[10px] text-neutral-400 uppercase tracking-widest font-bold">Projects Delivered</p>
+                                    <p className="text-base font-black text-white">Founded 2021</p>
+                                    <p className="text-[10px] text-neutral-400 uppercase tracking-widest font-bold">Karachi, Pakistan</p>
                                 </div>
                                 <div className="bg-black/60 rounded-xl p-3 border border-white/10">
-                                    <p className="text-xl font-black text-white">98%</p>
-                                    <p className="text-[10px] text-neutral-400 uppercase tracking-widest font-bold">Client Retention</p>
+                                    <p className="text-base font-black text-white">Written Scope</p>
+                                    <p className="text-[10px] text-neutral-400 uppercase tracking-widest font-bold">For every project</p>
                                 </div>
                                 <div className="bg-black/60 rounded-xl p-3 border border-white/10">
-                                    <p className="text-xl font-black text-white">100%</p>
-                                    <p className="text-[10px] text-neutral-400 uppercase tracking-widest font-bold">Code Ownership</p>
+                                    <p className="text-base font-black text-white">Source Code</p>
+                                    <p className="text-[10px] text-neutral-400 uppercase tracking-widest font-bold">Handed over at milestones</p>
                                 </div>
                                 <div className="bg-black/60 rounded-xl p-3 border border-white/10">
-                                    <p className="text-xl font-black text-white">10+</p>
-                                    <p className="text-[10px] text-neutral-400 uppercase tracking-widest font-bold">Countries Served</p>
+                                    <p className="text-base font-black text-white">Remote Delivery</p>
+                                    <p className="text-[10px] text-neutral-400 uppercase tracking-widest font-bold">US, UK, Gulf &amp; Pakistan time zones</p>
                                 </div>
                             </div>
 
@@ -33,7 +33,7 @@ const TrustSection = () => {
                                     Project Governance.
                                 </p>
                                 <p className="text-xs text-neutral-300 leading-relaxed">
-                                    Every project starts with a written scope of work, clear milestone checks, and full GitHub code ownership from day one.
+                                    Every project starts with a written scope of work, clear milestone checks, and code ownership agreed in writing for each project.
                                 </p>
                             </div>
                         </div>
@@ -48,10 +48,10 @@ const TrustSection = () => {
                             </h3>
 
                             <div className="mt-5 space-y-3 text-xs sm:text-sm text-neutral-300">
-                                <p><strong className="text-white">1. 100% IP &amp; Code Ownership:</strong> You get full GitHub repos, cloud setup scripts, and docs at every milestone.</p>
+                                <p><strong className="text-white">1. Code Ownership Agreed in Writing:</strong> Ownership and handover terms are agreed in writing for each project, including code repositories, deployment scripts, and documentation.</p>
                                 <p><strong className="text-white">2. Clear 5-Step Process:</strong> We run steady two-week sprints from planning to launch. <Link to="/about/our-process" className="text-[#ccff00] underline hover:text-white">See our 5-step plan</Link>.</p>
                                 <p><strong className="text-white">3. Senior Engineers Only:</strong> You talk directly with lead software architects. There are no middle managers slowing you down.</p>
-                                <p><strong className="text-white">4. Daily Timezone Overlap:</strong> We overlap work hours with US, UK, Europe, and Gulf teams and share weekly live demos.</p>
+                                <p><strong className="text-white">4. Daily Timezone Overlap:</strong> We overlap work hours with US, UK, Gulf, and Pakistan teams and share weekly live demos.</p>
                                 <p><strong className="text-white">5. Safe &amp; Tested Code:</strong> We use strict access rules, encrypted data flows, and automated quality checks.</p>
                             </div>
                         </div>
@@ -76,7 +76,7 @@ const TrustSection = () => {
                                     <li className="flex justify-between"><span>Technical &amp; Local SEO.</span><strong className="text-[#ccff00]">Core Practice.</strong></li>
                                 </ul>
                                 <p className="mt-4 pt-3 border-t border-white/10 text-[11px] text-neutral-300 font-mono">
-                                    ✓ Verified on Clutch, GoodFirms &amp; Google Business Profile.
+                                    Client references shared on request, with written client consent.
                                 </p>
                             </div>
                         </div>

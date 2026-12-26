@@ -37,7 +37,7 @@ const teamAvatars = [
 ];
 
 const stats = [
-  { label: "Full Repository & IP Transfer", value: "100% IP & Source Code Ownership" },
+  { label: "Agreed in Writing Per Project", value: "Code Ownership Agreed in Writing" },
   { label: "Scoping to Launch Governance", value: "Structured 5-Step Delivery Process" },
   { label: "Direct Architect Collaboration", value: "Senior-Led Engineering" },
   { label: "US, UK, Europe & GCC", value: "Global Remote Delivery" },
@@ -109,7 +109,7 @@ export function HeroSection({ onTrialClick, onDemoClick }: HeroSectionProps) {
                 Founded in 2021. +5 Years Experience.
               </span>
               <span className="text-[10px] tracking-wider text-neutral-400 font-mono uppercase block mt-0.5">
-                Senior-Led Team. Listed on Clutch &amp; GoodFirms.
+                Senior-Led Team. Karachi, Pakistan.
               </span>
             </div>
           </div>

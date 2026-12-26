@@ -115,10 +115,6 @@ const Footer = () => {
                         </div>
                         <div className="pt-2 flex flex-wrap gap-2 text-xs">
                             <a href="https://www.linkedin.com/in/abu-qitmir-697423390/" target="_blank" rel="noopener noreferrer" className="underline font-black">LinkedIn</a>
-                            <span>•</span>
-                            <a href="https://clutch.co/profile/abuqitmirlabstech" target="_blank" rel="noopener noreferrer" className="underline font-black">Clutch</a>
-                            <span>•</span>
-                            <a href="https://www.goodfirms.co/company/abuqitmirlabs-tech" target="_blank" rel="noopener noreferrer" className="underline font-black">GoodFirms</a>
                         </div>
                     </div>
                 </div>
@@ -135,7 +131,7 @@ const Footer = () => {
                         <a href="https://www.linkedin.com/in/abu-qitmir-697423390/" rel="author noopener noreferrer" target="_blank" className="underline font-bold">
                             Abu Qitmir Mohammad Shiraz Al-Madani
                         </a>{' '}
-                        (Founder &amp; Lead Systems Architect, M.B.A. Commerce, 2010, +5 Years Experience). Verified 4.9/5 rating on Google, Clutch, and GoodFirms.
+                        (Founder &amp; Lead Systems Architect, M.B.A. Commerce, 2010, +5 Years Experience). Client references shared on request with written consent.
                     </p>
                     <p className="disclaimer">
                         <strong>Disclaimer:</strong> All cost estimates, timelines, and case study metrics on this site are for general informational purposes only and do not constitute legal, financial, or regulatory advice. Project results vary by scope and market conditions.

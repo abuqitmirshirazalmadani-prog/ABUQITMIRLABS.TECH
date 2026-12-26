@@ -298,13 +298,6 @@ export default function HomePage() {
         "openingHours": "Mo-Fr 09:00-18:00",
         "description": "Karachi software studio building custom software, web apps, mobile apps and AI agents for B2B businesses. Discuss your project with our senior team.",
         "slogan": "We build revenue systems, not just software.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "48",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "8/15, 37-A/3, Shah Khalid Colony, Sector 37-A, Landhi Town",
@@ -542,7 +535,7 @@ export default function HomePage() {
                 Custom Software, Web &amp; Mobile Engineering
               </h3>
               <p className="text-neutral-300 font-sans leading-relaxed text-sm font-light">
-                We build custom SaaS products, fast Next.js web apps, and iOS or Android mobile apps. Every line of code is clean and tested. You get 100% source code and IP ownership on day one.
+                We build custom SaaS products, fast Next.js web apps, and iOS or Android mobile apps. Every line of code is clean and tested. Code ownership is agreed in writing for each project.
               </p>
               <div className="pt-2 space-y-2 text-xs font-mono">
                 <Link to="/custom-software" className="text-[#ccff00] hover:underline uppercase tracking-wider font-semibold block">
@@ -639,7 +632,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="lg:col-span-4 bg-zinc-950 border border-white/10 rounded-xl p-6 space-y-2">
-              <p className="text-xs font-mono text-[#ccff00] font-bold uppercase tracking-wider">100% IP &amp; Source Code Ownership.</p>
+              <p className="text-xs font-mono text-[#ccff00] font-bold uppercase tracking-wider">Code Ownership Agreed in Writing.</p>
               <p className="text-sm font-sans text-white font-semibold">Zero Vendor Lock-In.</p>
               <p className="text-xs text-neutral-400 leading-relaxed font-light">
                 You receive full GitHub repos, cloud setup files, and database schemas when each milestone finishes.
@@ -826,7 +819,7 @@ export default function HomePage() {
                 {' '}— <span itemProp="jobTitle" className="author-credentials">Founder &amp; Lead Systems Architect, M.B.A. Commerce, 2010, +5 Years Experience</span>.
               </div>
               <p className="text-sm text-neutral-300 leading-relaxed" itemProp="description">
-                <strong>About the Author:</strong> Abu Qitmir is a senior software architect and growth engineer based in Karachi, Pakistan. Since founding AbuQitmirLabs in 2021, he has led custom web, mobile, AI agent, and technical SEO builds for B2B teams in the US, UK, Saudi Arabia, UAE, and Pakistan. He personally checks all system designs, code security standards, and technical guides published on this site.
+                <strong>About the Author:</strong> Abu Qitmir is a senior software architect and growth engineer based in Karachi, Pakistan. Since founding AbuQitmirLabs in 2021, the team has built custom web, mobile, AI agent and SEO systems for clients in several countries. He personally checks all system designs, code security standards, and technical guides published on this site.
               </p>
               <p className="text-xs text-neutral-400 font-mono">
                 Last fact-checked and updated: <time dateTime="2026-11-10">November 10, 2026</time> &bull; <Link to="/editorial-policy" className="text-[#ccff00] underline">Read Our Editorial Policy</Link> &bull; <Link to="/about/our-team" className="text-[#ccff00] underline">Meet Our Engineering Team</Link>.
@@ -838,9 +831,9 @@ export default function HomePage() {
                 Verified Trust Signals &amp; Reviews
               </h3>
               <ul className="space-y-2.5 text-xs sm:text-sm text-neutral-300">
-                <li><strong>4.9 / 5.0 Client Rating:</strong> Verified across 48 client reviews on Google Business Profile, Clutch.co, and GoodFirms.</li>
-                <li><strong>Security &amp; Compliance Ready:</strong> Engineered with OWASP, SOC 2 Type II, HIPAA, GDPR, and Saudi PDPL best practices.</li>
-                <li><strong>100% Client IP Guarantee:</strong> Written legal contract and full GitHub source code handover on every milestone.</li>
+                <li><strong>Client references:</strong> We share case studies and client references on request, with the client&apos;s written consent.</li>
+                <li><strong>Security practices:</strong> Strict access rules, encrypted data flows and automated quality checks on every project. We do not claim certifications we do not hold.</li>
+                <li><strong>Code ownership:</strong> Ownership and handover terms are agreed in writing for each project, including code repositories and documentation.</li>
                 <li><strong>Verified Entity:</strong> Registered studio at 8/15, 37-A/3, Shah Khalid Colony, Sector 37-A, Landhi Town, Karachi, 75160, Pakistan (+92 323 3260859).</li>
               </ul>
             </div>
