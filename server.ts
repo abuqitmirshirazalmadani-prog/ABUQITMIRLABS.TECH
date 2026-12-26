@@ -1345,6 +1345,7 @@ if (process.env.NODE_ENV !== "production" || !fs.existsSync(path.join(distPath, 
         server: {
           middlewareMode: true,
           hmr: false,
+          ws: false,
           watch: {
             ignored: ["**/dist/**", "**/public/**", "**/content/**", "**/.git/**"],
           },

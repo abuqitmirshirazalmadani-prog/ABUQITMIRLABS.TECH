@@ -1721,6 +1721,7 @@ export default defineConfig(({ mode }) => {
     },
     server: {
       hmr: false,
+      ws: false,
       watch: {
         ignored: ['**/dist/**', '**/public/**', '**/content/**', '**/.git/**'],
       },
