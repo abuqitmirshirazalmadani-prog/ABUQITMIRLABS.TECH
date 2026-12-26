@@ -1,37 +1,38 @@
 "use client";
 
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const steps = [
     {
         num: "01",
-        title: "Discovery & Planning",
-        desc: "We meet with your team to learn your business goals, map out user needs, and write a clear technical plan.",
-        label: "Step 1: Scope & Architecture."
+        title: "Discovery and scope",
+        desc: "We agree the goals, users, systems and a written scope.",
+        label: "Step 1: Discovery and scope."
     },
     {
         num: "02",
-        title: "UI/UX Design Prototyping",
-        desc: "We design clean Figma wireframes and clickable screens so you can see and test your product before we write code.",
-        label: "Step 2: Interactive Wireframes."
+        title: "Design",
+        desc: "Clickable screens or wireframes, so you see the product before code is written.",
+        label: "Step 2: Design."
     },
     {
         num: "03",
-        title: "Clean Sprint Development",
-        desc: "Our senior engineers write fast, modular code in two-week sprints. You get live staging links every week.",
-        label: "Step 3: Agile Coding Sprints."
+        title: "Build in sprints",
+        desc: "Two-week sprints with a staging link you can test each week.",
+        label: "Step 3: Build in sprints."
     },
     {
         num: "04",
-        title: "Testing & Security QA",
-        desc: "We test speed, mobile layout, and data safety across real devices so your launch goes smoothly.",
-        label: "Step 4: Full Quality Checks."
+        title: "Test",
+        desc: "Speed, mobile layout, data handling and access rules are checked on real devices.",
+        label: "Step 4: Test."
     },
     {
         num: "05",
-        title: "Launch & Code Handover",
-        desc: "We deploy your live app, hand over 100% of your GitHub code, and stay ready to help you scale.",
-        label: "Step 5: Production Deployment & Handover."
+        title: "Launch and handover",
+        desc: "Deployment, the code repository, documentation and the handover items agreed in the contract.",
+        label: "Step 5: Launch and handover."
     }
 ];
 
@@ -41,13 +42,13 @@ const ProcessSection = () => {
             <div className="max-w-7xl mx-auto">
                 <div className="text-center max-w-3xl mx-auto mb-16">
                     <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#ccff00] mb-3 font-mono">
-                        The Development Process.
+                        How we deliver
                     </p>
                     <h2 className="text-3xl sm:text-5xl font-serif italic text-white mb-4">
-                        Our 5-Step Agile Software &amp; Web Development Process
+                        How we deliver
                     </h2>
                     <p className="text-base sm:text-lg text-zinc-400 leading-relaxed font-light">
-                        We follow a simple five-step plan so you always know what we are building, when it ships, and what it costs.
+                        Five steps from written scope to launch and handover.
                     </p>
                 </div>
 
@@ -62,6 +63,15 @@ const ProcessSection = () => {
                             <p className="text-[11px] font-mono text-zinc-400 pt-3 border-t border-white/10">{step.label}</p>
                         </div>
                     ))}
+                </div>
+
+                <div className="text-center mt-10">
+                    <Link
+                        to="/about/our-process"
+                        className="inline-flex items-center justify-center px-6 py-3 rounded-full border border-white/20 hover:border-[#ccff00] text-xs font-mono font-bold uppercase tracking-wider text-white hover:text-[#ccff00] transition-colors"
+                    >
+                        Read our full process →
+                    </Link>
                 </div>
             </div>
         </section>

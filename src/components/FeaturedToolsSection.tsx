@@ -13,45 +13,45 @@ interface ToolCardData {
 const FEATURED_TOOLS: ToolCardData[] = [
   {
     slug: '/tools/project-cost-estimator',
-    title: 'Project Cost Estimator.',
-    description: 'Check your custom software, mobile app, or web build cost in under two minutes.',
-    badge: '100% Free.',
-    metric: 'Instant Budget Guide.'
+    title: 'Project cost estimator',
+    description: 'An estimate range for a custom software, web or mobile build.',
+    badge: 'Free',
+    metric: 'Budget Range'
   },
   {
     slug: '/tools/website-audit',
-    title: 'Website Audit Tool.',
-    description: 'Run a fast check on your page speed, mobile layout, and search health.',
-    badge: 'Live Report.',
-    metric: 'Speed & SEO Check.'
+    title: 'Website audit',
+    description: 'A check of speed, mobile layout and search basics.',
+    badge: 'Free',
+    metric: 'Site Check'
   },
   {
     slug: '/tools/seo-checklist',
-    title: 'SEO Launch Checklist.',
-    description: 'Use our 45-step checklist to fix your site before and after launch.',
-    badge: 'Step-by-Step.',
-    metric: 'Search Ranking Plan.'
+    title: 'SEO launch checklist',
+    description: 'A checklist to run before and after a site launch.',
+    badge: 'Free',
+    metric: 'Launch Check'
   },
   {
     slug: '/tools/ai-readiness-score',
-    title: 'AI Readiness Score.',
-    description: 'See how ready your team and data are for custom AI agents and automation.',
-    badge: 'Quick Score.',
-    metric: 'AI Action Roadmap.'
+    title: 'AI readiness score',
+    description: 'A quick view of data and process readiness for AI.',
+    badge: 'Free',
+    metric: 'AI Readiness'
   },
   {
     slug: '/tools/tech-stack-recommender',
-    title: 'Tech Stack Recommender.',
-    description: 'Pick the best front-end, back-end, and cloud tools for your next build.',
-    badge: 'Smart Match.',
-    metric: 'Web, App & Cloud.'
+    title: 'Tech stack recommender',
+    description: 'Suggested tools for a new build.',
+    badge: 'Free',
+    metric: 'Stack Guide'
   },
   {
     slug: '/tools/website-authority-analyzer',
-    title: 'Website Authority Analyzer.',
-    description: 'Check your domain rank, site age, and security headers in seconds.',
-    badge: 'Domain Trust.',
-    metric: 'Rank & Trust Check.'
+    title: 'Website authority analyzer',
+    description: 'A check of domain and site signals.',
+    badge: 'Free',
+    metric: 'Domain Signals'
   }
 ];
 
@@ -65,13 +65,13 @@ export const FeaturedToolsSection: React.FC = () => {
       <div className="container max-w-7xl mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-12 space-y-3">
           <p className="text-[#ccff00] text-xs font-mono uppercase tracking-[0.2em] font-bold">
-            Free Interactive Tools.
+            Free tools
           </p>
           <h3 className="text-3xl sm:text-5xl font-serif italic text-white tracking-tight leading-tight">
-            Six Free Tools for Modern Digital Businesses
+            Free tools
           </h3>
           <p className="text-neutral-300 font-sans text-base sm:text-lg font-light leading-relaxed">
-            Plan your budget, audit your website, and test your AI readiness for free. You do not need a credit card or login.
+            The tools below are free to use, and none needs a login.
           </p>
         </div>
 
@@ -108,7 +108,7 @@ export const FeaturedToolsSection: React.FC = () => {
             to="/tools"
             className="inline-flex items-center px-8 py-4 rounded-xl bg-[#ccff00] hover:bg-white text-black font-extrabold text-sm font-mono tracking-wider transition-all"
           >
-            View All 6 Free Tools →
+            All tools →
           </Link>
         </div>
       </div>

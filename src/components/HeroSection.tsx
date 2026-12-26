@@ -135,22 +135,29 @@ export function HeroSection({ onTrialClick, onDemoClick }: HeroSectionProps) {
             </span>
 
             <h1 id="homepage-h1" itemProp="headline" className="font-serif text-white font-light text-3xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.1] tracking-tight">
-              Growth Engineering Firm: Custom Software, AI &amp; Technical SEO
+              Custom Software, Web Development &amp; Digital Growth
             </h1>
 
-            <p className="text-base sm:text-lg md:text-xl text-[#C8EB5F] font-mono tracking-wide font-medium">
-              We build revenue systems, not just software.
-            </p>
+            <h2 className="text-base sm:text-lg md:text-xl text-[#C8EB5F] font-mono tracking-wide font-medium">
+              Build Better Digital Systems. Improve How Your Business Works.
+            </h2>
 
             <div className="text-neutral-300 text-sm sm:text-base md:text-lg max-w-2xl leading-relaxed font-light space-y-4 animate-enter-delay-2">
               <p>
-                We are a Karachi software studio for US, UK, GCC, and global B2B teams. We unite <Link to="/custom-software" className="text-[#C8EB5F] underline hover:text-white">custom software development</Link>, <Link to="/ai-agent-development" className="text-[#C8EB5F] underline hover:text-white">AI agents</Link>, and <Link to="/seo-mastery" className="text-[#C8EB5F] underline hover:text-white">technical SEO</Link> into one system.
+                AbuQitmirLabs is a software studio in Karachi, Pakistan. We build <Link to="/custom-software" className="text-[#C8EB5F] underline hover:text-white">custom software</Link>, <Link to="/web-development" className="text-[#C8EB5F] underline hover:text-white">web applications</Link>, <Link to="/mobile-app-development" className="text-[#C8EB5F] underline hover:text-white">mobile apps</Link> and <Link to="/ai-agent-development" className="text-[#C8EB5F] underline hover:text-white">AI agents</Link> for businesses in the US, UK, Gulf and Pakistan. Each project has a written scope, and the code and repositories are handed over to the client.
               </p>
               <p>
-                We serve founders in the <Link to="/us-market" className="text-white/90 underline hover:text-[#C8EB5F]">US</Link>, <Link to="/uk-market" className="text-white/90 underline hover:text-[#C8EB5F]">UK</Link>, <Link to="/canada-market" className="text-white/90 underline hover:text-[#C8EB5F]">Canada</Link>, <Link to="/australia-market" className="text-white/90 underline hover:text-[#C8EB5F]">Australia</Link>, <Link to="/saudi-arabia-market" className="text-white/90 underline hover:text-[#C8EB5F]">Saudi Arabia</Link>, <Link to="/uae-market" className="text-white/90 underline hover:text-[#C8EB5F]">UAE</Link>, and <Link to="/pakistan-market" className="text-white/90 underline hover:text-[#C8EB5F]">Pakistan</Link>. You get 100% code ownership. You work directly with senior leads.
-              </p>
-              <p>
-                We grew GhastlyPages to 2,500+ followers in 90 days. We also built <Link to="/case-studies/tajweedpage" className="text-[#C8EB5F] underline hover:text-white">TajweedPage.com</Link>, which ranked in 20+ countries in 10 days.
+                We work with businesses in the{" "}
+                <Link to="/us-market" className="text-white/90 underline hover:text-[#C8EB5F]">United States</Link>,{" "}
+                <Link to="/uk-market" className="text-white/90 underline hover:text-[#C8EB5F]">United Kingdom</Link>,{" "}
+                <Link to="/saudi-arabia-market" className="text-white/90 underline hover:text-[#C8EB5F]">Saudi Arabia</Link>,{" "}
+                <Link to="/uae-market" className="text-white/90 underline hover:text-[#C8EB5F]">UAE</Link>,{" "}
+                <Link to="/canada-market" className="text-white/90 underline hover:text-[#C8EB5F]">Canada</Link>,{" "}
+                <Link to="/australia-market" className="text-white/90 underline hover:text-[#C8EB5F]">Australia</Link>,{" "}
+                <Link to="/poland-market" className="text-white/90 underline hover:text-[#C8EB5F]">Poland</Link>,{" "}
+                <Link to="/kuwait-market" className="text-white/90 underline hover:text-[#C8EB5F]">Kuwait</Link>,{" "}
+                <Link to="/qatar-market" className="text-white/90 underline hover:text-[#C8EB5F]">Qatar</Link>{" "}
+                and <Link to="/pakistan-market" className="text-white/90 underline hover:text-[#C8EB5F]">Pakistan</Link>.
               </p>
             </div>
 
@@ -161,7 +168,7 @@ export function HeroSection({ onTrialClick, onDemoClick }: HeroSectionProps) {
                   onClick={onTrialClick}
                   className="bg-[#C8EB5F] text-black hover:bg-white text-xs sm:text-sm font-bold tracking-wider px-8 py-4 font-mono uppercase rounded-none transition-all duration-300 shadow-[0_0_30px_rgba(200,235,95,0.2)] flex items-center gap-3 group cursor-pointer"
                 >
-                  Request Technical Audit
+                  Discuss Your Project
                   <ArrowRight
                     size={16}
                     className="group-hover:translate-x-1.5 transition-transform"
@@ -172,7 +179,7 @@ export function HeroSection({ onTrialClick, onDemoClick }: HeroSectionProps) {
                   to="/contact"
                   className="bg-[#C8EB5F] text-black hover:bg-white text-xs sm:text-sm font-bold tracking-wider px-8 py-4 font-mono uppercase rounded-none transition-all duration-300 shadow-[0_0_30px_rgba(200,235,95,0.2)] flex items-center gap-3 group"
                 >
-                  Request Technical Audit
+                  Discuss Your Project
                   <ArrowRight
                     size={16}
                     className="group-hover:translate-x-1.5 transition-transform"
@@ -185,25 +192,18 @@ export function HeroSection({ onTrialClick, onDemoClick }: HeroSectionProps) {
                   onClick={onDemoClick}
                   className="border border-white/20 hover:border-[#C8EB5F] text-white hover:text-[#C8EB5F] text-xs sm:text-sm font-bold tracking-wider px-6 py-4 font-mono uppercase rounded-none transition-colors duration-300 flex items-center gap-2 cursor-pointer"
                 >
-                  View Case Studies
+                  Explore Our Services
                   <ArrowRight size={14} />
                 </button>
               ) : (
-                <Link
-                  to="/case-studies"
+                <a
+                  href="#services"
                   className="border border-white/20 hover:border-[#C8EB5F] text-white hover:text-[#C8EB5F] text-xs sm:text-sm font-bold tracking-wider px-6 py-4 font-mono uppercase rounded-none transition-colors duration-300 flex items-center gap-2"
                 >
-                  View Case Studies
+                  Explore Our Services
                   <ArrowRight size={14} />
-                </Link>
+                </a>
               )}
-
-              <Link
-                to="/tools/project-cost-estimator"
-                className="border border-white/20 hover:border-[#C8EB5F] text-neutral-300 hover:text-[#C8EB5F] text-xs sm:text-sm font-bold tracking-wider px-6 py-4 font-mono uppercase rounded-none transition-colors duration-300 flex items-center gap-2"
-              >
-                Estimate Project Cost
-              </Link>
             </div>
 
             {/* Secondary Quick Email Callback Capture */}
@@ -245,7 +245,7 @@ export function HeroSection({ onTrialClick, onDemoClick }: HeroSectionProps) {
           <div className="lg:col-span-4 lg:pl-6 pt-4 lg:pt-0">
             <div className="p-4 sm:p-5 rounded-none border-l-2 border-[#C8EB5F]/40 bg-zinc-950/40 backdrop-blur-sm">
               <p className="text-xs sm:text-sm md:text-base text-neutral-300 italic font-serif leading-relaxed font-light">
-                &ldquo;AbuQitmirLabs is a Karachi-based growth engineering firm uniting bespoke software architecture, autonomous AI workflows, and semantic search engineering into one measurable B2B revenue system.&rdquo;
+                &ldquo;Each project has a written scope, and the code and repositories are handed over to the client.&rdquo;
               </p>
             </div>
           </div>

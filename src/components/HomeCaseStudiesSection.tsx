@@ -18,43 +18,17 @@ export default function HomeCaseStudiesSection() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-6">
               <p className="text-xs text-[#ccff00] font-mono uppercase tracking-wider font-bold">
-                Featured Project &bull; EdTech Platform, RAG AI &amp; Global SEO.
+                Proof
               </p>
 
               <div className="space-y-2">
                 <h3 className="font-serif italic text-3xl sm:text-4xl text-white tracking-tight">
-                  TajweedPage.com — Pakistan to 20+ Countries
+                  TajweedPage.com
                 </h3>
-                <p className="text-xl font-bold text-[#ccff00]">
-                  World&apos;s First AI-Powered Quran Learning Platform.
-                </p>
               </div>
 
               <p className="text-neutral-300 text-sm md:text-base font-light leading-relaxed">
-                We built a fast Next.js learning platform for TajweedPage Online Academy. The build includes 15 core pages, 7 course pages, local landing pages for over 20 countries, and an AI Tajweed Teacher trained on trusted Islamic books.
-              </p>
-
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-5 rounded-2xl bg-black border border-white/10">
-                <div>
-                  <p className="font-mono text-xl text-white font-black">10 Days.</p>
-                  <p className="text-[10px] uppercase tracking-wider text-[#B9FF66] font-bold">Launch Time.</p>
-                </div>
-                <div>
-                  <p className="font-mono text-xl text-white font-black">20+ Markets.</p>
-                  <p className="text-[10px] uppercase tracking-wider text-[#B9FF66] font-bold">Countries Reached.</p>
-                </div>
-                <div>
-                  <p className="font-mono text-xl text-white font-black">400+ Homes.</p>
-                  <p className="text-[10px] uppercase tracking-wider text-[#B9FF66] font-bold">Active Students.</p>
-                </div>
-                <div>
-                  <p className="font-mono text-xl text-white font-black">RAG AI.</p>
-                  <p className="text-[10px] uppercase tracking-wider text-[#B9FF66] font-bold">24/7 AI Tutor.</p>
-                </div>
-              </div>
-
-              <p className="text-xs text-zinc-400 leading-relaxed">
-                <strong className="text-[#ccff00]">Verified Live Platform:</strong> Built and maintained by AbuQitmirLabs. Stack: Next.js, RAG AI, TypeScript, Tailwind CSS, Vercel, and Firebase.
+                <strong>TajweedPage.com:</strong> an online Quran learning platform built with Next.js and RAG-based AI features for students in more than 20 countries.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">
@@ -62,7 +36,7 @@ export default function HomeCaseStudiesSection() {
                   to="/case-studies/tajweedpage"
                   className="inline-flex items-center bg-[#ccff00] text-black font-black uppercase text-xs tracking-widest px-7 py-3.5 rounded-full hover:bg-white transition-all"
                 >
-                  Read Full Case Study →
+                  Read the case study →
                 </Link>
                 <a
                   href="https://www.tajweedpage.com"

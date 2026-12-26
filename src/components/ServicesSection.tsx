@@ -17,76 +17,84 @@ interface Service {
 
 const services: Service[] = [
     {
-        number: "00",
-        title: "Growth Engineering",
-        fullTitle: "Software, AI, and SEO as One System.",
-        tagline: "Build software, automate tasks, and grow search demand.",
-        description: "We combine custom software, AI agents, and search marketing into one connected B2B system. You do not need separate dev shops and ad agencies.",
-        tags: ["Software + AI.", "Search Growth.", "Revenue System."],
-        href: "/growth-engineering"
-    },
-    {
         number: "01",
         title: "Custom Software",
-        fullTitle: "Custom Software Development.",
-        tagline: "Cloud apps built around your business rules.",
-        description: "We turn your product ideas into fast, secure cloud software. We build MVPs for startups and core systems for growing companies. You own 100% of the code.",
-        tags: ["Cloud Apps.", "MVP Build.", "SaaS."],
+        fullTitle: "Custom software development",
+        tagline: "Cloud applications and business systems.",
+        description: "Cloud applications and business systems built around your rules, from MVP to core platform.",
+        tags: ["Cloud Apps.", "MVP Build.", "Core Platform."],
         href: "/custom-software"
     },
     {
         number: "02",
         title: "Web Development",
-        fullTitle: "Web Development Services.",
-        tagline: "Fast Next.js websites built to convert visitors.",
-        description: "We build modern React and Next.js websites that load in under two seconds. Fast pages rank higher on Google and turn more visitors into buyers.",
-        tags: ["Next.js.", "Headless CMS.", "Fast Load."],
+        fullTitle: "Web development",
+        tagline: "Fast Next.js and React websites.",
+        description: "Fast Next.js and React websites and web applications, with a content system your team can edit.",
+        tags: ["Next.js.", "React.", "CMS."],
         href: "/web-development"
     },
     {
         number: "03",
-        title: "AI Agents",
-        fullTitle: "AI Agent Development Services.",
-        tagline: "Smart AI agents that answer questions and run tasks.",
-        description: "We build custom AI agents and private RAG tools that connect to your data. They handle support, qualify leads, and save your team hours every day.",
-        tags: ["Custom LLM.", "Private RAG.", "Workflows."],
-        href: "/ai-agent-development"
-    },
-    {
-        number: "04",
         title: "Mobile Apps",
-        fullTitle: "Mobile App Development.",
-        tagline: "iOS and Android apps from one clean codebase.",
-        description: "We build smooth mobile apps using Flutter and React Native. Your app works on both iPhone and Android with secure login and offline support.",
-        tags: ["Flutter.", "React Native.", "iOS & Android."],
+        fullTitle: "Mobile app development",
+        tagline: "iOS and Android from one codebase.",
+        description: "iOS and Android apps from one codebase, with secure login and offline support where needed.",
+        tags: ["iOS & Android.", "Secure Login.", "Offline."],
         href: "/mobile-app-development"
     },
     {
+        number: "04",
+        title: "AI Agents",
+        fullTitle: "AI agent development",
+        tagline: "Agents and private search (RAG) tools.",
+        description: "Agents and private search (RAG) tools that answer questions from your own data, with human approval for high-impact actions.",
+        tags: ["AI Agents.", "Private RAG.", "Human Approval."],
+        href: "/ai-agent-development"
+    },
+    {
         number: "05",
-        title: "SEO Mastery",
-        fullTitle: "SEO and Local Search Services.",
-        tagline: "Rank on Google Search, Maps, and AI answers.",
-        description: "We fix technical site issues, add clean Schema data, and build local authority. Your brand shows up when buyers search on Google or ask AI tools.",
-        tags: ["Technical SEO.", "Google Maps.", "Schema Data."],
+        title: "Search Growth",
+        fullTitle: "Technical SEO",
+        tagline: "Technical fixes, structured data and local search.",
+        description: "Technical fixes, structured data and local search, so your site is easier for Google and AI tools to read.",
+        tags: ["Technical SEO.", "Structured Data.", "Local Search."],
         href: "/seo-mastery"
+    }
+];
+
+const industries = [
+    { label: "Healthcare and clinics", linkText: "healthcare solutions", href: "/solutions/healthcare" },
+    { label: "E-commerce and retail", linkText: "e-commerce solutions", href: "/solutions/e-commerce" },
+    { label: "Fintech and payments", linkText: "fintech solutions", href: "/solutions/fintech" },
+    { label: "EdTech and training", linkText: "EdTech solutions", href: "/solutions/edtech" },
+    { label: "Restaurants, real estate and B2B services", linkText: "brand building", href: "/brand-building" }
+];
+
+const solutions = [
+    {
+        problem: "Our system does not connect to our website or CRM.",
+        answer: "We connect orders, leads and stock across systems, with clear data ownership.",
+        linkText: "Custom software",
+        href: "/custom-software"
     },
     {
-        number: "06",
-        title: "Design",
-        fullTitle: "Brand Identity and UI/UX Design.",
-        tagline: "Clear, modern design that builds instant buyer trust.",
-        description: "We design clean logos, brand guides, and product screens in Figma. Good design makes your product easy to use and helps close more sales.",
-        tags: ["UI/UX.", "Brand Guide.", "Figma."],
-        href: "/graphic-design"
+        problem: "Our site is slow or fails during campaigns.",
+        answer: "We build for traffic peaks, measure speed on mobile and load-test before launch.",
+        linkText: "Web development",
+        href: "/web-development"
     },
     {
-        number: "07",
-        title: "Content",
-        fullTitle: "Technical Content Writing.",
-        tagline: "Expert guides and articles written by real engineers.",
-        description: "We write clear, helpful guides and case studies backed by real project data. Our content builds buyer trust and ranks well in search results.",
-        tags: ["E-E-A-T.", "Case Studies.", "Tech Guides."],
-        href: "/content-writing"
+        problem: "Our team spends hours on repeated tasks.",
+        answer: "We build AI agents with clear permissions and human approval.",
+        linkText: "AI agents",
+        href: "/ai-agent-development"
+    },
+    {
+        problem: "Our business is hard to find on Google.",
+        answer: "We fix technical SEO and local search basics first.",
+        linkText: "SEO",
+        href: "/seo-mastery"
     }
 ];
 
@@ -101,15 +109,15 @@ const ServicesSection = () => {
                 className="max-w-7xl mx-auto mb-16 text-center"
             >
                 <span className="inline-block mb-6 text-xs font-bold uppercase tracking-widest text-violet-400 px-4 py-2 bg-violet-500/10 border border-violet-500/20 rounded-full">
-                    Core Engineering Services.
+                    Services
                 </span>
                 <AnimatedShinyText 
-                    text="Custom Software Development, Web & AI Agent Services" 
+                    text="Services" 
                     textClassName="text-2xl sm:text-4xl md:text-6xl"
                     className="mb-6"
                 />
                 <p className="mt-4 text-gray-300 text-lg max-w-2xl mx-auto font-light leading-relaxed">
-                    Generic agency work wastes your budget. We build fast software, smart AI tools, and clear search systems that help your business grow every month.
+                    One outcome per service across software, web, mobile, AI agents and technical search.
                 </p>
             </motion.div>
 
@@ -138,7 +146,9 @@ const ServicesSection = () => {
                         </div>
                         <div className="flex-1 max-w-xl">
                             <p className="text-sm font-bold text-white mb-1 uppercase tracking-wider">
-                                {service.fullTitle}
+                                <Link to={service.href} className="hover:text-[#ccff00] transition-colors">
+                                    {service.fullTitle}
+                                </Link>
                             </p>
                             <p className="text-sm text-zinc-300 leading-relaxed">
                                 {service.description}
@@ -152,12 +162,46 @@ const ServicesSection = () => {
                             ))}
                         </div>
                         <div className="lg:ml-auto">
-                            <Link to={service.href} aria-label={`Explore ${service.title} services`} className="inline-flex items-center justify-center px-5 py-3 rounded-full text-xs font-mono font-bold uppercase tracking-wider text-black bg-[#ccff00] hover:bg-white group-hover:scale-105 transition-all">
+                            <Link to={service.href} aria-label={`Explore ${service.fullTitle}`} className="inline-flex items-center justify-center px-5 py-3 rounded-full text-xs font-mono font-bold uppercase tracking-wider text-black bg-[#ccff00] hover:bg-white group-hover:scale-105 transition-all">
                                 Explore →
                             </Link>
                         </div>
                     </motion.div>
                 ))}
+            </div>
+
+            {/* Industries & Solutions */}
+            <div className="w-full max-w-7xl mx-auto mt-12 grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div id="industries" className="lg:col-span-5 border border-white/10 rounded-[32px] bg-[#050508] p-8 space-y-5">
+                    <h3 className="text-2xl sm:text-3xl font-serif italic text-white">Industries</h3>
+                    <ul className="space-y-3 text-sm text-zinc-300">
+                        {industries.map((item) => (
+                            <li key={item.href} className="flex flex-wrap items-center justify-between gap-2 border-b border-white/5 pb-3 last:border-b-0 last:pb-0">
+                                <span>{item.label}</span>
+                                <Link to={item.href} className="text-xs font-mono font-bold text-[#ccff00] hover:underline">
+                                    {item.linkText} →
+                                </Link>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+
+                <div id="solutions" className="lg:col-span-7 border border-white/10 rounded-[32px] bg-[#050508] p-8 space-y-5">
+                    <h3 className="text-2xl sm:text-3xl font-serif italic text-white">Solutions</h3>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        {solutions.map((item) => (
+                            <div key={item.problem} className="rounded-2xl border border-white/10 bg-zinc-900/40 p-5 flex flex-col justify-between space-y-3">
+                                <div className="space-y-2">
+                                    <p className="text-sm font-bold text-white">&ldquo;{item.problem}&rdquo;</p>
+                                    <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-light">{item.answer}</p>
+                                </div>
+                                <Link to={item.href} className="text-xs font-mono font-bold text-[#ccff00] hover:underline">
+                                    {item.linkText} →
+                                </Link>
+                            </div>
+                        ))}
+                    </div>
+                </div>
             </div>
         </section>
     );

@@ -296,7 +296,7 @@ export default function HomePage() {
         "telephone": "+923233260859",
         "priceRange": "$$",
         "openingHours": "Mo-Fr 09:00-18:00",
-        "description": "Karachi-based growth engineering firm for US, UK & global B2B companies. Custom software, AI agents & technical SEO — one revenue system.",
+        "description": "Karachi software studio building custom software, web apps, mobile apps and AI agents for B2B businesses. Discuss your project with our senior team.",
         "slogan": "We build revenue systems, not just software.",
         "aggregateRating": {
           "@type": "AggregateRating",
@@ -357,8 +357,8 @@ export default function HomePage() {
         "@type": "WebPage",
         "@id": "https://www.abuqitmirlabs.tech/#webpage",
         "url": "https://www.abuqitmirlabs.tech/",
-        "name": "Custom Software, AI & SEO Engineering | AbuQitmirLabs",
-        "description": "Karachi-based growth engineering firm for US, UK & global B2B companies. Custom software, AI agents & technical SEO — one revenue system. Request technical audit.",
+        "name": "Custom Software, Web & AI Development | AbuQitmirLabs",
+        "description": "Karachi software studio building custom software, web apps, mobile apps and AI agents for B2B businesses. Discuss your project with our senior team.",
         "author": {
           "@type": "Person",
           "name": "Abu Qitmir Mohammad Shiraz Al-Madani",
@@ -484,17 +484,17 @@ export default function HomePage() {
   return (
     <main id="main-content" className="min-h-screen bg-[#0a0a0a] text-white font-sans selection:bg-white/20 selection:text-white">
       <SEO
-        title="Custom Software, AI & SEO Engineering | AbuQitmirLabs"
-        description="Growth Engineering Firm for US, UK & global B2B companies. Custom software, AI agents & technical SEO as one revenue system. Request technical audit."
+        title="Custom Software, Web & AI Development | AbuQitmirLabs"
+        description="Karachi software studio building custom software, web apps, mobile apps and AI agents for B2B businesses. Discuss your project with our senior team."
         canonical="https://www.abuqitmirlabs.tech/"
-        ogTitle="Custom Software, AI & SEO Engineering | AbuQitmirLabs"
-        ogDescription="Growth Engineering Firm for US, UK & global B2B companies. Custom software, AI agents & technical SEO as one revenue system. Request technical audit."
+        ogTitle="Custom Software, Web & AI Development | AbuQitmirLabs"
+        ogDescription="Karachi software studio building custom software, web apps, mobile apps and AI agents for B2B businesses. Discuss your project with our senior team."
         ogImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
-        ogImageAlt="AbuQitmirLabs Growth Engineering Firm — Custom Software, AI & Technical SEO"
+        ogImageAlt="AbuQitmirLabs — Custom Software, Web & AI Development"
         ogType="website"
         twitterCard="summary_large_image"
-        twitterTitle="Custom Software, AI & SEO Engineering | AbuQitmirLabs"
-        twitterDescription="Growth Engineering Firm for US, UK & global B2B companies. Custom software, AI agents & technical SEO as one revenue system. Request technical audit."
+        twitterTitle="Custom Software, Web & AI Development | AbuQitmirLabs"
+        twitterDescription="Karachi software studio building custom software, web apps, mobile apps and AI agents for B2B businesses. Discuss your project with our senior team."
         twitterImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
         schema={growthEngineeringSchema}
       />
@@ -865,35 +865,23 @@ export default function HomePage() {
           className="max-w-4xl mx-auto relative z-10"
         >
           <h3 className="text-3xl md:text-5xl font-serif text-white mb-4 italic tracking-tight">
-            Book a Technical Discovery Call
+            Ready to build your next software or AI system?
           </h3>
           <p className="text-zinc-400 mb-10 text-sm md:text-base font-sans">
-            Book a free 30-minute call with our senior engineering leads. We reply within 24 business hours.
+            Tell us what you want to build, and we will reply with the questions we need for a written scope.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center">
             <Link
               to="/contact"
               className="w-full sm:w-auto inline-flex items-center justify-center bg-[#ccff00] text-black hover:bg-white hover:scale-105 font-mono text-xs font-bold tracking-[0.14em] uppercase px-8 py-4 rounded-full transition-all duration-300 h-14 shadow-[0_0_25px_rgba(204,255,0,0.2)]"
             >
-              Book a Discovery Call
+              Discuss Your Project
             </Link>
             <a
-              id="cta-whatsapp-link"
-              href="https://wa.me/923233260859"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center bg-[#25d366]/10 text-[#25d366] hover:bg-[#25d366]/20 font-sans text-xs tracking-[0.14em] uppercase border border-[#25d366]/20 px-8 py-4 rounded-full transition-all duration-300 h-14"
-              aria-label="Message AbuQitmirLabs on WhatsApp"
+              href="#services"
+              className="w-full sm:w-auto inline-flex items-center justify-center bg-white/5 text-zinc-200 hover:bg-white/10 font-mono text-xs font-bold tracking-[0.14em] uppercase border border-white/20 px-8 py-4 rounded-full transition-all duration-300 h-14"
             >
-              <span className="normal-case">WhatsApp (+92 323 3260859)</span>
-            </a>
-            <a
-              id="cta-email-link-corporate"
-              href="mailto:hello@abuqitmirlabs.tech"
-              className="w-full sm:w-auto inline-flex items-center justify-center bg-white/5 text-zinc-200 hover:bg-white/10 font-sans text-xs tracking-[0.14em] uppercase border border-white/20 px-8 py-3.5 rounded-full transition-all duration-300"
-              aria-label="Send email to hello@abuqitmirlabs.tech"
-            >
-              <span className="normal-case font-mono font-medium tracking-tight">hello@abuqitmirlabs.tech</span>
+              Explore Our Services
             </a>
           </div>
         </motion.div>
