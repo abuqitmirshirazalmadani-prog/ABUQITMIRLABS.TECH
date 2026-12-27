@@ -239,6 +239,8 @@ const TITLE_OVERRIDES: Record<string, string> = {
     'WhatsApp Business Branding Pakistan | AbuQitmirLabs',
   '/blog/ai-coding-agents-secure-agentic-software-development':
     'How to Secure AI Coding Agents | AbuQitmirLabs',
+  '/blog/digital-transformation-roadmap-pakistan-smes':
+    'Digital Transformation Roadmap for Pakistani SMEs: A Guide',
 };
 
 const DESCRIPTION_OVERRIDES: Record<string, string> = {

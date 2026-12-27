@@ -1490,6 +1490,28 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "The 2026 Digital Marketing Stack: What Moves Revenue | AbuQitmirLabs"
   },
   {
+    "slug": "digital-transformation-roadmap-pakistan-smes",
+    "title": "Digital Transformation Roadmap for Pakistani SMEs: A Guide",
+    "excerpt": "A practical 6-phase roadmap for Pakistani SMEs moving from spreadsheets and disconnected tools to an integrated system with real costs, timelines, and mistakes to avoid.",
+    "metaDescription": "A step-by-step digital transformation roadmap for small and mid-sized businesses in Pakistan, with real costs, timelines, and mistakes to avoid in 2026.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "digital transformation roadmap for SMEs",
+      "SME digital transformation Pakistan",
+      "digital transformation steps",
+      "SME digital transformation checklist",
+      "custom software Pakistan",
+      "business automation Pakistan",
+      "AI automation for SMEs"
+    ],
+    "publishedAt": "2026-12-27",
+    "createdAt": "2026-12-27",
+    "cmsUpdatedAt": "2026-12-27T15:30:42.775Z",
+    "coverImage": "https://i.postimg.cc/VkJ5BBh2/Digital-Transformation-Roadmap-for-Pakistani-SMEs-A-Guide.jpg",
+    "coverImageAlt": "Digital transformation roadmap diagram for Pakistani SMEs showing six phases from process audit to measurement"
+  },
+  {
     "slug": "digital-transformation-strategy-2026-complete-business-framework-guide",
     "title": "Digital Transformation Strategy 2026",
     "excerpt": "Most digital transformation strategies are written backwards. They begin with a technology selection a new platform, a cloud migration, an AI tool and then build a strategic narrative around the technology that was already chosen. The result looks like a strategy and behaves like a procurement decision. This guide is about writing the strategy the right way around starting with the business outcome and working backwards to the technology, rather than starting with the technology and hoping the outcome follows.",

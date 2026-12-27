@@ -43,6 +43,7 @@ export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
   "https://i.postimg.cc/cHQRwnLJ/Logo-vs-Brand-Identity-Guide.png": "/images/blog-covers/brand-identity-vs-logo-design-2f8e9a63.webp",
   "https://i.postimg.cc/nc6WzMjj/AI-Coding-Agents-and-Secure-Agentic-Software-Development.jpg": "/images/blog-covers/ai-coding-agents-secure-agentic-software-development.webp",
   "https://i.postimg.cc/NMD7yDL5/Qatar-PDPPL-Compliant-CRM.jpg": "https://i.postimg.cc/NMD7yDL5/Qatar-PDPPL-Compliant-CRM.jpg",
+  "https://i.postimg.cc/VkJ5BBh2/Digital-Transformation-Roadmap-for-Pakistani-SMEs-A-Guide.jpg": "https://i.postimg.cc/VkJ5BBh2/Digital-Transformation-Roadmap-for-Pakistani-SMEs-A-Guide.jpg",
   "/images/blog-covers/lead-generation-content-strategy-google-meta-1576aa01.webp": "/images/blog-covers/lead-generation-content-strategy-google-meta-v2.webp",
   "/images/blog-covers/rebranding-checklist-pakistan-9252c088.webp": "/images/blog-covers/rebranding-checklist-pakistan-v2.webp",
   "/images/blog-covers/kuwait-digital-transformation-866e51c6.webp": "/images/blog-covers/kuwait-cybersecurity-partner-evaluation.webp"
@@ -52,6 +53,7 @@ export const SLUG_TO_LOCAL_COVER_MAP: Record<string, string> = {
   "ai-software-rfp-rfq-responses": "https://i.postimg.cc/gJbbcgvR/AI-Powered-RFP-Response-Strategy.png",
   "b2b-branding-pakistan": "/images/blog-covers/b2b-branding-pakistan.webp",
   "qatar-pdppl-compliant-crm": "https://i.postimg.cc/NMD7yDL5/Qatar-PDPPL-Compliant-CRM.jpg",
+  "digital-transformation-roadmap-pakistan-smes": "https://i.postimg.cc/VkJ5BBh2/Digital-Transformation-Roadmap-for-Pakistani-SMEs-A-Guide.jpg",
   "clinic-branding-pakistan": "/images/blog-covers/clinic-branding-pakistan.webp",
   "ai-agent-safety-human-approval": "/images/blog-covers/ai-agent-safety-human-approval.webp",
   "whatsapp-appointment-booking-qatar": "/images/blog-covers/whatsapp-appointment-booking-qatar.webp",
@@ -289,7 +291,8 @@ export const SLUG_TO_REMOTE_COVER_MAP: Record<string, string> = {
   "lead-generation-content-strategy-google-meta": "https://i.postimg.cc/vBhWpH0q/Lead-Generation-Content-Strategy-That-Works.jpg",
   "build-brand-on-social-media": "https://i.postimg.cc/sXy5NLHN/Gemini-Generated-Image-wwjsrzwwjsrzwwjs.jpg",
   "custom-software-development-qatar": "https://i.postimg.cc/L5RsMkbN/Qatar-Custom-Software-Development-Guide.png",
-  "usp-vs-brand-positioning": "https://i.postimg.cc/R0CbFJyZ/USP-vs-Positioning-Small-Business-Branding.png"
+  "usp-vs-brand-positioning": "https://i.postimg.cc/R0CbFJyZ/USP-vs-Positioning-Small-Business-Branding.png",
+  "digital-transformation-roadmap-pakistan-smes": "https://i.postimg.cc/VkJ5BBh2/Digital-Transformation-Roadmap-for-Pakistani-SMEs-A-Guide.jpg"
 };
 
 export function getRemoteCoverFallback(url?: string, slug?: string): string {

@@ -185,6 +185,9 @@ export function formatConciseSeoTitle(rawTitle?: string, slug?: string, siteName
   if (slug === 'what-are-healthcare-ai-agents-complete-guide-2026' || (rawTitle && /Healthcare AI Agents/i.test(rawTitle))) {
     return 'Healthcare AI Agents: Uses, RAG, EHRs & Costs | AbuQitmirLabs';
   }
+  if (slug === 'digital-transformation-roadmap-pakistan-smes' || (rawTitle && /Digital Transformation Roadmap for Pakistani SMEs/i.test(rawTitle))) {
+    return 'Digital Transformation Roadmap for Pakistani SMEs: A Guide';
+  }
   const cleaned = stripSurroundingQuotes(rawTitle || '')
     .replace(/&amp;/gi, '&')
     .replace(/\s+/g, ' ')
@@ -328,7 +331,12 @@ export function generateBlogPostMeta(
         "name": "AbuQitmirLabs",
         "alternateName": siteName,
         "url": `${siteUrl}/`,
-        "logo": defaultImage,
+        "logo": {
+          "@type": "ImageObject",
+          "@id": `${siteUrl}/#logo`,
+          "url": `${siteUrl}/logo.png`,
+          "caption": "AbuQitmirLabs Logo"
+        },
         "description": "AbuQitmirLabs is a custom software, mobile app, AI agent, web development, SEO, graphics, and content writing studio serving startups, SMEs, and enterprises globally.",
         "sameAs": [
           "https://www.linkedin.com/in/abu-qitmir-697423390/",

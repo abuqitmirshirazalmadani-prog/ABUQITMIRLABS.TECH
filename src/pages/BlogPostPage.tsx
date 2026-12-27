@@ -3042,6 +3042,10 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                 ogImageAlt={post.coverImageAlt || post.title}
                 ogType="article"
                 twitterCard="summary_large_image"
+                twitterTitle={seoData.twitterTitle}
+                twitterDescription={seoData.twitterDescription}
+                publishedTime={seoData.articlePublishedTime}
+                modifiedTime={seoData.articleModifiedTime}
                 keywords={seoData.keywordsString}
                 author={seoData.articleAuthor}
                 robots="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
