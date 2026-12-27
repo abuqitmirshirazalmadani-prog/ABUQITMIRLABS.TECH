@@ -23,7 +23,7 @@ import {
 
 // Core entry page loaded directly; secondary routes lazy-loaded with automatic retry
 import HomePage from './pages/HomePage';
-import AdminDashboard from './pages/AdminDashboard';
+const AdminDashboard = lazyWithRetry(() => import('./pages/AdminDashboard'));
 
 const BlogPostPage = lazyWithRetry(() => import('./pages/BlogPostPage'));
 const GrowthEngineeringPage = lazyWithRetry(() => import('./pages/GrowthEngineeringPage'));

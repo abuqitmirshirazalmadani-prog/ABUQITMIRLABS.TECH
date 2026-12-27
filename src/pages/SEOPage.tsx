@@ -81,7 +81,12 @@ const SEOPage = () => {
         "@id": "https://www.abuqitmirlabs.tech/#organization",
         "name": "AbuQitmirLabs",
         "url": "https://www.abuqitmirlabs.tech",
-        "logo": "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://www.abuqitmirlabs.tech/#logo",
+          "url": "https://www.abuqitmirlabs.tech/logo.png",
+          "caption": "AbuQitmirLabs Logo"
+        },
         "telephone": "+923233260859",
         "email": "hello@abuqitmirlabs.tech",
         "address": {
@@ -122,6 +127,16 @@ const SEOPage = () => {
         }
       },
       {
+        "@type": "WebPage",
+        "@id": "https://www.abuqitmirlabs.tech/seo-mastery#webpage",
+        "url": "https://www.abuqitmirlabs.tech/seo-mastery",
+        "name": "Technical SEO Services for Business Websites | AbuQitmirLabs",
+        "description": "Technical SEO audits, Core Web Vitals optimization, structured data markup, and AI search optimization (AEO/GEO) for B2B and local businesses.",
+        "isPartOf": { "@id": "https://www.abuqitmirlabs.tech/#website" },
+        "about": { "@id": "https://www.abuqitmirlabs.tech/seo-mastery#service" },
+        "breadcrumb": { "@id": "https://www.abuqitmirlabs.tech/seo-mastery#breadcrumb" }
+      },
+      {
         "@type": "BreadcrumbList",
         "@id": "https://www.abuqitmirlabs.tech/seo-mastery#breadcrumb",
         "itemListElement": [
@@ -134,7 +149,7 @@ const SEOPage = () => {
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Technical SEO Agency",
+            "name": "Technical SEO Services",
             "item": "https://www.abuqitmirlabs.tech/seo-mastery"
           }
         ]

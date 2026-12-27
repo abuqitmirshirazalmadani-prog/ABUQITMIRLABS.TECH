@@ -276,7 +276,6 @@
 @keyframes draw-right { 100% { transform: rotate(0deg) scaleY(1); } }
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "@fontsource-variable/geist";
 
 @custom-variant dark (&:is(.dark *));
 

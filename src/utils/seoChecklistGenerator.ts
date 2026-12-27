@@ -360,12 +360,12 @@ export function generateAlgorithmicChecklist(
       },
       {
         id: 'ecom-reviews-schema',
-        title: 'Deploy AggregateRating & Product Review Stars Schema',
-        description: 'Display golden review stars and live stock availability in organic Google search listings.',
+        title: 'Deploy Verified Product Review & AggregateRating Schema',
+        description: 'Display review ratings and live stock availability only when backed by real, verified customer reviews.',
         priority: 'high',
         estimatedTime: '2 hours',
         impact: 'High',
-        howTo: 'Integrate reviews provider (Judge.me, Yotpo, stamped.io) with valid JSON-LD Product & AggregateRating structured microdata.',
+        howTo: 'Connect a verified reviews provider (Judge.me, Yotpo, stamped.io) with valid JSON-LD Product & AggregateRating markup. Never invent ratings or review counts.',
         tools: ['Judge.me', 'Rich Results Test']
       }
     );

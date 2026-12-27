@@ -5,8 +5,6 @@ AbuQitmirLabs is a custom software, AI agent, and web development studio based i
 
 Website: https://www.abuqitmirlabs.tech/
 Contact: https://www.abuqitmirlabs.tech/contact
-Clutch: https://www.clutch.co/profile/abuqitmirlabs
-GoodFirms: https://www.goodfirms.co/company/abuqitmirlabs
 
 ## Core Services
 - Custom Software Development: https://www.abuqitmirlabs.tech/custom-software

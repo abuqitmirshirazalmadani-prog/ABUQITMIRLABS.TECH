@@ -1170,16 +1170,16 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
   },
   "/solutions/ai-automation/custom-software": {
     title: "AI Automation Software in NYC | AbuQitmirLabs",
-    description: "Custom AI agent and workflow automation software in New York City. SOC 2 compliant autonomous systems that accelerate B2B revenue velocity.",
+    description: "Custom AI agent and workflow automation software for New York businesses. Engineered with strict access rules, encrypted data flows, and clear audit logs.",
     canonical: "https://www.abuqitmirlabs.tech/solutions/ai-automation/custom-software",
-    keywords: "ai automation software nyc, new york ai agents, enterprise ai workflow automation, soc2 ai development, custom autonomous agents nyc",
+    keywords: "ai automation software nyc, new york ai agents, enterprise ai workflow automation, secure ai development, custom autonomous agents nyc",
     ogTitle: "AI Automation Software in NYC | AbuQitmirLabs",
-    ogDescription: "Custom AI agent and workflow automation software in New York City. SOC2 compliant, enterprise-grade autonomous systems that accelerate revenue velocity.",
+    ogDescription: "Custom AI agent and workflow automation software for New York businesses with strict access controls and encrypted data flows.",
     ogImage: "https://www.abuqitmirlabs.tech/images/blog-covers/content-brief-template-fcc385c7.webp",
     ogType: "website",
     twitterCard: "summary_large_image",
     twitterTitle: "AI Automation Software in NYC | AbuQitmirLabs",
-    twitterDescription: "Custom AI agent and workflow automation software in New York City. SOC2 compliant, enterprise-grade autonomous systems that accelerate revenue velocity.",
+    twitterDescription: "Custom AI agent and workflow automation software for New York businesses with strict access controls and encrypted data flows.",
     twitterImage: "https://www.abuqitmirlabs.tech/images/blog-covers/content-brief-template-fcc385c7.webp"
   },
   "/solutions/edtech/web-development": {
@@ -1929,14 +1929,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           name: 'AI Agent Development Services | RAG & LLM | AbuQitmirLabs',
           description: 'Build custom AI agents for sales, support, and operations with RAG pipelines and LLM integration.',
           isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' },
-          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/ai-agent-development#breadcrumb' },
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: '4.9',
-            reviewCount: '48',
-            bestRating: '5',
-            worstRating: '1'
-          }
+          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/ai-agent-development#breadcrumb' }
         },
         {
           '@type': 'BreadcrumbList',
@@ -2013,14 +2006,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           name: 'AI Video Creation Services | AbuQitmirLabs',
           description: 'Cinematic AI video production agency combining human direction with generative AI starting from $99 USD.',
           isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' },
-          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/ai-video-creation#breadcrumb' },
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: '4.9',
-            reviewCount: '34',
-            bestRating: '5',
-            worstRating: '1'
-          }
+          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/ai-video-creation#breadcrumb' }
         },
         {
           '@type': 'BreadcrumbList',
@@ -2116,14 +2102,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           name: 'B2B Digital Marketing Agency Pakistan | AbuQitmirLabs',
           description: 'Organic digital marketing for B2B software and SaaS companies focusing on technical SEO and E-E-A-T content (excluding paid ads).',
           isPartOf: { '@id': 'https://www.abuqitmirlabs.tech/#website' },
-          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/digital-marketing#breadcrumb' },
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: '4.9',
-            reviewCount: '52',
-            bestRating: '5',
-            worstRating: '1'
-          }
+          breadcrumb: { '@id': 'https://www.abuqitmirlabs.tech/digital-marketing#breadcrumb' }
         },
         {
           '@type': 'BreadcrumbList',
@@ -2223,10 +2202,10 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
   },
   '/solutions/healthcare': {
     title: 'Healthcare Software Development Pakistan | AbuQitmirLabs',
-    description: 'Healthcare software development company Pakistan building HIPAA-ready EHR, clinic management software, patient portals, and telemedicine apps from Karachi.',
+    description: 'Healthcare software development in Karachi building clinic management systems, patient portals, and telemedicine apps with encrypted data flows and strict access controls.',
     canonical: 'https://www.abuqitmirlabs.tech/solutions/healthcare',
     ogTitle: 'Healthcare Software Development Pakistan | AbuQitmirLabs',
-    ogDescription: 'Healthcare software development company Pakistan building HIPAA-ready EHR, clinic management software, patient portals, and telemedicine apps from Karachi.',
+    ogDescription: 'Healthcare software development in Karachi building clinic management systems, patient portals, and telemedicine apps with encrypted data flows and strict access controls.',
     ogImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
     twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp'
   },
@@ -2259,7 +2238,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
   },
   '/us-market': {
     title: 'Software Development for US Startups | AbuQitmirLabs',
-    description: 'Dedicated software engineering squads for US enterprises with EST timezone overlap, CCPA/HIPAA compliance, and senior systems architecture.',
+    description: 'Dedicated software engineering for US startups and B2B teams with EST workday overlap, privacy-conscious architecture, and written project scope.',
     canonical: 'https://www.abuqitmirlabs.tech/us-market',
     ogTitle: 'Software Development for US Startups | AbuQitmirLabs',
     ogDescription: 'Dedicated software engineering squads for US tech enterprises with real-time EST overlap.',
@@ -2703,11 +2682,11 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     ogType: 'article'
   },
   '/news/article/hipaa-cloud-certification': {
-    title: 'AbuQitmirLabs Achieves Full HIPAA & ISO | AbuQitmirLabs',
-    description: 'Independent security validation confirms AbuQitmirLabs healthcare software architectures meet strict HIPAA, HITECH, and ISO 27001 controls.',
+    title: 'Healthcare Cloud Security Practices | AbuQitmirLabs',
+    description: 'How AbuQitmirLabs engineers healthcare software with strict role-based access rules, encrypted data flows, and automated quality checks.',
     canonical: 'https://www.abuqitmirlabs.tech/news/article/hipaa-cloud-certification',
-    ogTitle: 'AbuQitmirLabs Achieves Full HIPAA & ISO | AbuQitmirLabs',
-    ogDescription: 'Official security audit confirms custom medical software platforms meet strict HIPAA & ISO 27001 standards.',
+    ogTitle: 'Healthcare Cloud Security Practices | AbuQitmirLabs',
+    ogDescription: 'Strict access controls, encrypted data flows, and automated quality checks applied across custom healthcare software builds.',
     ogImage: 'https://www.abuqitmirlabs.tech/images/blog-covers/measure-marketing-roi-without-tracking-2f8e9a63.webp',
     ogType: 'article'
   },

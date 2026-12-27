@@ -8,7 +8,12 @@ export const growthEngineeringPageSchema = {
       "@id": "https://www.abuqitmirlabs.tech/#organization",
       "name": "AbuQitmirLabs",
       "url": "https://www.abuqitmirlabs.tech",
-      "logo": "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.abuqitmirlabs.tech/#logo",
+        "url": "https://www.abuqitmirlabs.tech/logo.png",
+        "caption": "AbuQitmirLabs Logo"
+      },
       "description": "B2B growth strategy agency and revenue engineering firm combining custom software, AI automation, and technical SEO for B2B companies.",
       "telephone": "+923233260859",
       "email": "hello@abuqitmirlabs.tech",

@@ -420,7 +420,12 @@ const BrandBuildingPage: React.FC = () => {
         "@id": "https://www.abuqitmirlabs.tech/#organization",
         "name": "AbuQitmirLabs",
         "url": "https://www.abuqitmirlabs.tech",
-        "logo": "https://www.abuqitmirlabs.tech/logo.png",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://www.abuqitmirlabs.tech/#logo",
+          "url": "https://www.abuqitmirlabs.tech/logo.png",
+          "caption": "AbuQitmirLabs Logo"
+        },
         "telephone": "+923233260859",
         "email": "hello@abuqitmirlabs.tech",
         "address": {
@@ -495,6 +500,16 @@ const BrandBuildingPage: React.FC = () => {
             "text": item.a
           }
         }))
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.abuqitmirlabs.tech/brand-building#webpage",
+        "url": "https://www.abuqitmirlabs.tech/brand-building",
+        "name": "Brand Strategy & Identity Services | AbuQitmirLabs",
+        "description": "Brand strategy, visual identity, brand guidelines, and messaging for businesses that need a clear, memorable presence across web and content.",
+        "isPartOf": { "@id": "https://www.abuqitmirlabs.tech/#website" },
+        "about": { "@id": "https://www.abuqitmirlabs.tech/brand-building#service" },
+        "breadcrumb": { "@id": "https://www.abuqitmirlabs.tech/brand-building#breadcrumb" }
       },
       {
         "@type": "BreadcrumbList",

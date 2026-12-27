@@ -99,7 +99,7 @@ export function HeroSection({ onTrialClick, onDemoClick }: HeroSectionProps) {
                   src={member.src}
                   width={56}
                   height={56}
-                  priority
+                  loading="eager"
                   className="object-cover w-full h-full"
                 />
               </div>
