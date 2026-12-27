@@ -702,7 +702,7 @@ Source: [State Bank of Pakistan - Payment Systems Quarterly Review Q3 FY26](http
 
 ### What Does This Mean for Small Businesses?
 
-It means SMEs should prepare their systems to support customers who increasingly use digital payment methods.
+It means SMEs should prepare their systems to support customers who increasingly use digital payment methods. Many Pakistani MSMEs still operate largely in cash with little or no formal digital footprint — which means the payment infrastructure is moving faster than the businesses that need to use it.
 
 Practical improvements include:
 
