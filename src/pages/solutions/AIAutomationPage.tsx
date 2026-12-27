@@ -1100,7 +1100,7 @@ const AIAutomationPage = () => {
                 <h2 id="eeat-title" className="text-2xl md:text-3xl font-extrabold text-white mb-3">Technical Authorship &amp; Engineering Standards</h2>
                 <p className="text-xs font-mono text-gray-400 mb-4">Reviewed &amp; Updated: February 2026</p>
                 <p className="text-sm md:text-base text-gray-300 leading-relaxed mb-6 font-light">
-                  Authored by <strong>Abu Qitmir</strong>, Lead Technical Architect at AbuQitmirLabs. Our engineering practice delivers production-grade AI agent systems, custom RAG architectures, and enterprise software solutions. We have successfully deployed <strong>410+ custom software and AI systems</strong> for over <strong>350+ global clients</strong> across the US, UK, Canada, Australia, Poland, and Pakistan.
+                  Authored by <strong>Abu Qitmir</strong>, Lead Technical Architect at AbuQitmirLabs. Founded in Karachi in 2021, our engineering practice builds custom AI agent systems, RAG architectures, and business software with written scopes and repository handover terms agreed per project.
                 </p>
                 <div className="flex flex-wrap gap-4 text-xs font-mono">
                   <Link to="/about/our-company" className="text-[#ccff00] underline font-medium hover:text-white">About Our Company</Link>

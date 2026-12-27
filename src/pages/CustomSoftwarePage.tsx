@@ -95,32 +95,28 @@ const CustomSoftwarePage: React.FC = () => {
 
   const faqs = [
     {
-      q: "What technologies do you use for custom software development?",
-      a: "We use technologies selected for the problem, not the other way around. Common choices include React, Next.js, Node.js, Python, PostgreSQL, and cloud platforms (AWS, GCP, Azure). For AI-integrated systems we work with LangChain, vector databases, and RAG pipelines. We document the full stack in your project specification before development begins."
+      q: "When is custom software better than an off-the-shelf tool?",
+      a: "When your process has rules or steps that the tool cannot model, or when you pay for many features you do not use. A short trial of the tool on your real process helps decide."
     },
     {
-      q: "Do you work with startups or only established businesses?",
-      a: "Both. We've worked with early-stage founders building their first product and with established businesses replacing legacy systems. The discovery process is the same either way — we scope to your requirements, not your company size."
+      q: "How do you avoid building the wrong thing?",
+      a: "We map the process and agree the data model before any build. A pilot with one team shows problems early."
     },
     {
-      q: "Can you take over a project another development team started?",
-      a: "Yes. We conduct a codebase audit first to assess what's worth preserving and what needs to be rebuilt. We don't inherit someone else's technical debt blindly — we tell you what we find before we agree to take it on."
+      q: "Can it connect to our accounting or stock system?",
+      a: "Often yes. Each connection is scoped separately, because it depends on the other system's access rules."
     },
     {
-      q: "What happens after the software is launched?",
-      a: "We provide structured post-launch support covering bug resolution, minor enhancements, and monitoring. Longer-term maintenance and feature development can be scoped as a separate ongoing engagement."
-    },
-    {
-      q: "Will I be able to modify the software myself after the project?",
-      a: "If your team has developers, yes — the codebase is documented and fully yours. If not, we can provide a retainer for ongoing changes, or we can help you hire developers who can maintain it independently."
+      q: "Who owns the software?",
+      a: "Ownership and handover terms are agreed in writing for each project."
     }
   ];
 
   return (
     <div className="min-h-screen bg-[#050505] text-white selection:bg-[#ccff00] selection:text-black font-sans antialiased">
       <SEO
-        title="Custom Software Development Pakistan | AbuQitmirLabs"
-        description="Custom software built for your workflows by senior engineers in Karachi. Full IP ownership, 100% source code transfer, zero vendor lock-in. Book a call."
+        title="Custom Software Development for Business Processes | AbuQitmirLabs"
+        description="Replace spreadsheets and manual approvals with software built around your roles, records and reports."
         canonical="https://www.abuqitmirlabs.tech/custom-software"
         ogImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
         twitterImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
@@ -157,36 +153,36 @@ const CustomSoftwarePage: React.FC = () => {
             </div>
 
             <h1 id="custom-software-hero-title" className="text-4xl md:text-7xl font-extrabold tracking-tight leading-[1.05] mb-8 max-w-5xl text-white">
-              Custom Software Development for Startups &amp; SaaS Companies
+              Custom Software Development for Your Business Processes
             </h1>
 
             {/* Direct Answer Block for AEO/GEO */}
             <div className="bg-zinc-900/90 border-l-4 border-[#ccff00] p-6 rounded-r-2xl max-w-4xl mb-8 shadow-2xl backdrop-blur-md">
               <p className="text-sm md:text-base text-gray-200 leading-relaxed font-mono">
-                <strong className="text-[#ccff00]">Direct Answer:</strong> Custom software development is the engineering of bespoke applications designed around your exact workflows, integrations, and security rules. From our Karachi studio, AbuQitmirLabs operates as a custom software development company in Pakistan delivering SaaS platforms, ERPs, and AI-powered systems with 100% source code ownership and zero vendor lock-in.
+                <strong className="text-[#ccff00]">The Problem:</strong> Spreadsheets, shared inboxes, and off-the-shelf tools handle some of the work but not all of it. Orders are copied from one system to another, approvals are done by message, and managers cannot see the current state of the business in one place. We build software that matches your roles, approvals, records, and reports, paired with <Link to="/web-development" className="text-[#ccff00] underline">web development</Link> and <Link to="/ai-agent-development" className="text-[#ccff00] underline">AI agents</Link> where needed.
               </p>
             </div>
 
             {/* E-E-A-T Inline Trust Signal Bar */}
             <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-zinc-300 py-3 px-4 bg-zinc-900/80 border border-[#ccff00]/30 rounded-xl mb-8 max-w-3xl">
-              <span className="text-[#ccff00] font-bold">⭐ TajweedPage.com — Delivered</span>
+              <span className="text-[#ccff00] font-bold">Written Process Map &amp; Data Model</span>
               <span className="text-zinc-600">•</span>
-              <span>🔒 100% IP &amp; Source Code Ownership</span>
+              <span>Role-Based Access &amp; Audit Logs</span>
               <span className="text-zinc-600">•</span>
-              <span>⚡ Custom MVPs from $5,000</span>
+              <span>Ownership Agreed in Writing</span>
             </div>
 
             <p className="text-xl md:text-2xl text-gray-400 max-w-3xl leading-relaxed mb-10 font-light">
-              Generic tools force your team into rigid workflows and ongoing subscription fees. Our senior Karachi engineering team builds resilient, custom software systems that solve your exact operational bottlenecks and scale with your revenue.
+              Common stack choices include Node.js or Next.js for the application, PostgreSQL or Firebase for data, and cloud hosting — chosen for your data, users, and integrations.
             </p>
 
             <div className="flex flex-wrap items-center gap-6">
               <Link 
                 to="/contact" 
-                aria-label="Talk to AbuQitmirLabs about your custom software project"
+                aria-label="Start a software scoping discussion"
                 className="px-8 py-4 bg-[#ccff00] text-black font-extrabold rounded-xl hover:scale-105 transition-all text-sm uppercase tracking-wider flex items-center gap-3 shadow-[0_0_30px_rgba(204,255,0,0.3)]"
               >
-                Talk to AbuQitmirLabs About Your Project
+                Start a software scoping discussion
                 <svg className="w-5 h-5" aria-hidden="true"><use href="/sprite.svg#icon-arrow-right" /></svg>
               </Link>
               <Link 
@@ -302,15 +298,15 @@ const CustomSoftwarePage: React.FC = () => {
         <section className="py-20 md:py-28 max-w-7xl mx-auto px-6 border-b border-white/10" aria-labelledby="what-you-own-h2">
           <div className="max-w-4xl mx-auto">
             <div className="p-8 md:p-12 rounded-3xl bg-zinc-900/80 border border-[#ccff00]/40 shadow-2xl backdrop-blur-md">
-              <span className="text-[#ccff00] text-xs font-mono uppercase tracking-widest block mb-3">Intellectual Property Guarantee</span>
+              <span className="text-[#ccff00] text-xs font-mono uppercase tracking-widest block mb-3">Ownership &amp; Handover</span>
               <h2 id="what-you-own-h2" className="text-3xl md:text-4xl font-extrabold tracking-tight mb-6 text-white">
-                Enterprise Software Development Karachi &amp; 100% IP Ownership
+                Code Ownership Agreed in Writing
               </h2>
               <p className="text-gray-200 text-lg leading-relaxed mb-6 font-light">
-                Every line of code we write belongs to you. AbuQitmirLabs transfers full intellectual property and source code ownership at project completion — no licensing fees, no vendor lock-in, no ongoing dependency on us to access your own system.
+                Ownership and handover terms are agreed in writing for each project. Typical handover items include the code repository, documentation, and an admin guide for your team.
               </p>
               <p className="text-gray-300 text-base leading-relaxed font-light">
-                This matters more than most buyers realise. Many development firms retain a license to the components they build, meaning you're renting your own software. We don't operate that way.
+                Access rules and audit logs are designed in from the start, and fixes, training, and rollout support are documented in the project scope.
               </p>
             </div>
           </div>
@@ -408,38 +404,30 @@ const CustomSoftwarePage: React.FC = () => {
                 How Long Does It Take?
               </h2>
               <p className="text-gray-300 text-lg leading-relaxed mb-6 font-light">
-                Timelines depend on scope. A focused single-workflow tool can be in production in six to ten weeks. A full SaaS platform with multiple user roles, billing integration, and custom reporting typically takes four to eight months. Enterprise systems with legacy migration components run longer.
+                Timelines depend on the number of modules, data migration requirements, and third-party integrations. We agree milestones and pilot dates in writing after mapping your process and data model.
               </p>
               <p className="text-gray-300 text-lg leading-relaxed font-light">
-                What we control is communication. You'll never be left wondering where the project stands.
+                Illustrative examples of workflows we scope: a distributor tracking orders from quote to delivery in one system; a multi-branch shop managing stock and sales records per branch; or a professional firm handling client intake, document approval, and reporting.
               </p>
             </div>
           </div>
         </section>
 
-        {/* Section 8: Why AbuQitmirLabs? */}
+        {/* Section 8: Proof */}
         <section className="py-20 md:py-28 max-w-7xl mx-auto px-6 border-b border-white/10" aria-labelledby="why-abuqitmirlabs-h2">
           <div className="max-w-4xl">
-            <span className="text-[#ccff00] text-xs font-mono uppercase tracking-widest block mb-3">Proven Track Record</span>
+            <span className="text-[#ccff00] text-xs font-mono uppercase tracking-widest block mb-3">Proof</span>
             <h2 id="why-abuqitmirlabs-h2" className="text-3xl md:text-5xl font-extrabold tracking-tight mb-8 text-white">
-              Why AbuQitmirLabs?
+              Illustrative Use Cases &amp; Case Study Status
             </h2>
-            <p className="text-gray-300 text-lg leading-relaxed mb-8 font-light">
-              AbuQitmirLabs engineers systems where standard tools don't reach.
-            </p>
-
-            <div className="p-8 rounded-2xl bg-zinc-900/80 border border-[#ccff00]/40 mb-8 shadow-xl">
-              <h3 className="text-2xl font-bold text-white mb-3">TajweedPage.com — Case Study In Custom Engineering</h3>
-              <p className="text-gray-300 text-base leading-relaxed mb-4 font-light">
-                Our most documented build is <Link to="/case-studies/tajweedpage" className="text-[#ccff00] hover:underline font-semibold" aria-label="Read TajweedPage custom AI case study">TajweedPage.com</Link> — the world's first RAG-based AI Tajweed teacher. We engineered the complete AI system: the retrieval-augmented generation pipeline, the programmatic content architecture, and the real-time Quranic recitation guidance layer. It's an EdTech platform that required a custom AI stack from scratch, because no off-the-shelf solution existed for what it needed to do.
-              </p>
-              <p className="text-[#ccff00] font-mono text-sm">
-                That's the kind of problem we're built for.
+            <div className="p-8 rounded-2xl bg-zinc-900/80 border border-white/15 mb-8 shadow-xl">
+              <p className="text-gray-300 text-base leading-relaxed font-light">
+                No client software case study is published on this page yet. We add client case studies only after written permission and verified results.
               </p>
             </div>
 
             <p className="text-gray-300 text-base leading-relaxed font-light">
-              We also bring a full-stack discipline to every engagement: custom <Link to="/web-development" className="text-[#ccff00] hover:underline font-medium" aria-label="Explore our custom web development services">web development</Link>, mobile, AI integration, and SEO — so the software we ship isn't isolated from your broader digital infrastructure.
+              Explore related capabilities: <Link to="/web-development" className="text-[#ccff00] hover:underline font-medium">web development</Link> and <Link to="/ai-agent-development" className="text-[#ccff00] hover:underline font-medium">AI agents</Link>.
             </p>
           </div>
         </section>
@@ -545,21 +533,18 @@ const CustomSoftwarePage: React.FC = () => {
         <section className="py-20 md:py-28 text-center bg-gradient-to-b from-zinc-900 to-black border-t border-white/10" aria-labelledby="cta-section-h2">
           <div className="max-w-4xl mx-auto px-6">
             <h2 id="cta-section-h2" className="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 text-white">
-              Start Your Custom Software Project
+              Describe the process you want to improve.
             </h2>
             <p className="text-gray-400 text-lg mb-6 max-w-2xl mx-auto font-light leading-relaxed">
-              If you have a business process that generic software doesn't cover — or a product idea that needs a technical team to build it — start the conversation with AbuQitmirLabs.
-            </p>
-            <p className="text-gray-400 text-sm mb-10 max-w-xl mx-auto font-light">
-              We scope projects honestly, build in structured sprints, and hand over full IP ownership at the end. No lock-in. No surprises.
+              We map your workflow, agree the data model before any build, and confirm ownership and handover terms in writing.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-6">
               <Link 
                 to="/contact" 
-                aria-label="Start the conversation with AbuQitmirLabs about your project"
+                aria-label="Start a software scoping discussion"
                 className="inline-flex items-center gap-3 px-10 py-5 bg-[#ccff00] text-black font-extrabold text-sm uppercase tracking-wider rounded-xl hover:scale-105 transition-all shadow-[0_0_40px_rgba(204,255,0,0.4)]"
               >
-                Start the Conversation with AbuQitmirLabs
+                Start a software scoping discussion
                 <svg className="w-5 h-5" aria-hidden="true"><use href="/sprite.svg#icon-arrow-right" /></svg>
               </Link>
               <Link 

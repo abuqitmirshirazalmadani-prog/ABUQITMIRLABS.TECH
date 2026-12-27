@@ -45,28 +45,20 @@ const SEOPage = () => {
 
   const faqData = [
     {
-      q: "What is search engine optimization (SEO), and why is it important?",
-      a: "Search engine optimization is the practice of improving your website's visibility in organic (non-paid) search results. When users search for products or services you offer, you want your website to appear at the top. Professional SEO services ensure your website is optimized to rank for relevant search terms, driving targeted traffic and generating leads."
+      q: "What is included in a technical SEO audit?",
+      a: "You receive a written audit covering crawlability, indexing, canonicals, redirects, XML sitemaps, structured data, and Core Web Vitals, paired with a prioritised fix list your engineering team—or ours—can work through."
     },
     {
-      q: "How long does SEO take to show results?",
-      a: "SEO is a long-term strategy. While you may see some improvements within 1–3 months, meaningful results typically take 4–6 months. Sustainable rankings and authority often develop over 6–12 months of consistent effort. We provide regular progress updates and manage expectations throughout the process."
+      q: "Do you guarantee #1 rankings or fixed traffic gains?",
+      a: "No. Search engines control rankings and market competition changes constantly. We focus on verifiable technical health, clean markup, and clear content structure so Google and AI search tools can read your site accurately."
     },
     {
-      q: "How much do professional SEO services cost?",
-      a: "Our professional SEO services start at $250/month for local SEO and $1,000+/month for comprehensive organic growth. We provide transparent pricing with clear deliverables and no hidden fees."
+      q: "How long does it take to see changes after technical fixes?",
+      a: "Crawl, canonical, and indexing fixes are typically re-evaluated by search engines after deployment and recrawling, while broader organic visibility develops over months depending on site authority, content, and competition. We track actual movement directly in Google Search Console."
     },
     {
-      q: "Do you guarantee #1 rankings?",
-      a: "No legitimate SEO company can guarantee #1 rankings. Search engines use complex algorithms that are constantly evolving. We guarantee transparent work, data-driven strategies, and continuous improvement—but we cannot guarantee specific rankings due to external market factors."
-    },
-    {
-      q: "How do you measure SEO success?",
-      a: "We measure success through a combination of: organic traffic growth, keyword ranking improvements, lead and conversion increases, revenue attribution from organic search, and competitive positioning improvements."
-    },
-    {
-      q: "Can you help a small business with SEO?",
-      a: "Yes! We have specific strategies and packages designed for small businesses and startups. Our SEO services scale to meet any budget and business size, with a focus on delivering maximum ROI from your investment."
+      q: "Can small businesses and lean teams work with you on technical SEO?",
+      a: "Yes. We scope technical SEO work around the pages that matter most to your business—either as a one-time audit and fix list or as ongoing implementation alongside your web team."
     }
   ];
 
@@ -150,13 +142,13 @@ const SEOPage = () => {
       {
         "@type": "Service",
         "@id": "https://www.abuqitmirlabs.tech/seo-mastery#service",
-        "name": "Technical SEO Agency for B2B Companies",
-        "serviceType": "Technical SEO, Schema Markup Implementation & GEO Optimization",
+        "name": "Technical SEO Services for Business Websites",
+        "serviceType": "Technical SEO Audits, Schema Markup Implementation & GEO Optimization",
         "url": "https://www.abuqitmirlabs.tech/seo-mastery",
         "provider": {
           "@id": "https://www.abuqitmirlabs.tech/#organization"
         },
-        "description": "Technical SEO agency for B2B and SaaS companies offering Core Web Vitals optimization, JSON-LD schema markup implementation, Generative Engine Optimization (GEO), and local SEO.",
+        "description": "Find and fix crawl, indexing and speed issues with a written audit and a prioritised fix list.",
         "areaServed": [
           { "@type": "Country", "name": "Pakistan" },
           { "@type": "Country", "name": "United States" },
@@ -221,10 +213,14 @@ const SEOPage = () => {
   return (
     <div className="bg-[#000000] text-slate-100 font-sans antialiased overflow-x-hidden min-h-screen relative selection:bg-[#ccff00]/30 selection:text-white">
       <SEO
-        title="Technical SEO Agency for B2B Companies | AbuQitmirLabs"
-        description="Technical SEO agency for B2B and SaaS companies. Core Web Vitals, schema markup, Generative Engine Optimization (GEO), and local SEO from Karachi. Request an audit."
+        title="Technical SEO Services for Business Websites | AbuQitmirLabs"
+        description="Find and fix crawl, indexing and speed issues with a written audit and a prioritised fix list."
         canonical="https://www.abuqitmirlabs.tech/seo-mastery"
+        ogTitle="Technical SEO Services for Business Websites | AbuQitmirLabs"
+        ogDescription="Find and fix crawl, indexing and speed issues with a written audit and a prioritised fix list."
         ogImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
+        twitterTitle="Technical SEO Services for Business Websites | AbuQitmirLabs"
+        twitterDescription="Find and fix crawl, indexing and speed issues with a written audit and a prioritised fix list."
         twitterImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
         schema={seoPageSchema}
       />
@@ -240,17 +236,17 @@ const SEOPage = () => {
 
         <div className="inline-flex items-center gap-2 bg-zinc-900/90 border border-white/10 px-6 py-2 rounded-full font-mono text-xs uppercase tracking-widest text-[#ccff00] mb-8 backdrop-blur-md">
           <span className="w-2 h-2 rounded-full bg-[#ccff00] animate-pulse" />
-          Technical SEO Agency Pakistan &amp; Global B2B
+          Technical SEO Services — Written Audit &amp; Fix List
         </div>
 
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter text-white text-center mb-8 leading-[0.98] max-w-6xl uppercase">
-          Technical SEO Services for B2B and SaaS Companies in 2026
+          Technical SEO Services: Make Your Site Easy for Search Engines to Read
         </h1>
 
         {/* 40-60 Word Direct Answer Block (GEO / AEO) */}
         <div className="max-w-4xl mx-auto mb-8 p-6 md:p-8 bg-zinc-900/80 border-l-4 border-[#ccff00] border-y border-r border-white/10 rounded-r-2xl text-left">
           <p className="text-base md:text-lg text-white leading-relaxed font-sans font-normal m-0">
-            A <strong>technical SEO agency for B2B SaaS companies</strong> engineers crawlability, Core Web Vitals, and structured JSON-LD schema so Google and AI engines index and cite your pages accurately. Unlike <Link to="/digital-marketing" className="text-[#ccff00] underline">paid acquisition campaigns</Link> or standalone <Link to="/content-writing" className="text-[#ccff00] underline">editorial writing</Link>, SEO mastery focuses on organic search architecture, GEO optimization, and technical ranking authority.
+            Find and fix crawl, indexing, canonical, schema, and Core Web Vitals issues with a written audit and a prioritised fix list. Unlike <Link to="/digital-marketing" className="text-[#ccff00] underline">paid acquisition campaigns</Link> or standalone <Link to="/content-writing" className="text-[#ccff00] underline">editorial writing</Link>, technical SEO ensures Google and AI search tools can reliably discover, render, and cite your pages—especially when paired with our <Link to="/web-development" className="text-[#ccff00] underline">web development</Link> team.
           </p>
         </div>
 
@@ -914,6 +910,66 @@ const SEOPage = () => {
       {/* Country Marquee Component */}
       <CountryMarquee />
 
+      {/* Verified Own-Project Proof: GhastlyPages */}
+      <section id="ghastlypages-proof" className="py-24 bg-black border-t border-white/10 relative z-10 px-6">
+        <div className="container mx-auto max-w-4xl">
+          <div className="p-8 md:p-10 rounded-3xl bg-zinc-900/70 border border-white/10">
+            <span className="text-xs font-mono text-[#ccff00] uppercase tracking-[0.3em] font-bold block mb-3">
+              // OWN STUDIO PROJECT — PUBLICLY VERIFIABLE
+            </span>
+            <h2 className="text-2xl md:text-4xl font-black text-white tracking-tight uppercase mb-4">
+              GhastlyPages (Own Project)
+            </h2>
+            <p className="text-sm md:text-base text-zinc-300 font-sans leading-relaxed mb-6">
+              We run our own content publishing site,{' '}
+              <a
+                href="https://www.ghastlypages.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#ccff00] underline hover:text-white inline-flex items-center gap-1"
+              >
+                ghastlypages.com
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+              , and its companion Facebook page{' '}
+              <a
+                href="https://www.facebook.com/profile.php?id=61592127200984"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#ccff00] underline hover:text-white inline-flex items-center gap-1"
+              >
+                Ghastlypagesstories
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>{' '}
+              (a separate creator page from the AbuQitmirLabs company page).
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+              <div className="p-4 rounded-2xl bg-black/60 border border-white/10">
+                <span className="text-xs font-mono text-zinc-400 uppercase block mb-1">Sitemap URLs</span>
+                <span className="text-lg font-bold text-white">79 URLs</span>
+                <span className="text-xs text-zinc-400 block mt-1">Checked 27 Dec 2026</span>
+              </div>
+              <div className="p-4 rounded-2xl bg-black/60 border border-white/10">
+                <span className="text-xs font-mono text-zinc-400 uppercase block mb-1">Facebook Page</span>
+                <span className="text-lg font-bold text-white">2.7K followers</span>
+                <span className="text-xs text-zinc-400 block mt-1">0 following · 27 Dec 2026</span>
+              </div>
+              <div className="p-4 rounded-2xl bg-black/60 border border-white/10">
+                <span className="text-xs font-mono text-zinc-400 uppercase block mb-1">Related Service</span>
+                <Link to="/web-development" className="text-base font-bold text-[#ccff00] hover:underline inline-flex items-center gap-1">
+                  Web Development
+                  <ArrowUpRight className="w-4 h-4" />
+                </Link>
+                <span className="text-xs text-zinc-400 block mt-1">Structure &amp; indexing</span>
+              </div>
+            </div>
+            <p className="text-xs font-sans text-zinc-400 leading-relaxed">
+              Note: Historical starting follower count, paid ad-spend statement, and Google Search Console impression/click exports are not claimed here until separately exported and verified.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Section 7: Frequently Asked Questions */}
       <section className="py-32 bg-[#090909] border-t border-white/10 relative z-10 px-6">
         <div className="container mx-auto max-w-4xl">
@@ -949,39 +1005,35 @@ const SEOPage = () => {
         <div className="max-w-4xl mx-auto relative z-10">
           <span className="text-xs font-mono text-[#ccff00] block mb-4 font-bold uppercase tracking-[0.3em]">// SECTION 8: LAUNCH PROJECT</span>
           <h2 className="text-5xl md:text-7xl lg:text-8xl font-black text-white tracking-tighter mb-8 leading-[0.85] uppercase">
-            Ready to <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ccff00] to-emerald-400">Actually Rank?</span>
+            Send us your <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ccff00] to-emerald-400">Search Console access request.</span>
           </h2>
           
           <p className="text-lg md:text-xl text-zinc-300 font-sans max-w-2xl mx-auto mb-16 leading-relaxed">
-            If your site is indexed but invisible in search results, the underlying cause is almost always fixable — usually a combination of thin content, weak internal linking, or a Google Business Profile that isn't being actively managed. Our team can audit exactly where the gaps are before recommending a strategy.
+            If your site is live but pages are missing from search, showing duplicate canonicals, or failing Core Web Vitals, we start with a written diagnostic rather than a vague retainer pitch.
           </p>
 
           <div className="bg-zinc-900/80 border border-white/10 p-8 md:p-10 rounded-3xl max-w-2xl mx-auto mb-16 text-left backdrop-blur-sm">
-            <h3 className="text-xl md:text-2xl font-black uppercase text-white mb-2">Request Technical SEO Audit</h3>
+            <h3 className="text-xl md:text-2xl font-black uppercase text-white mb-2">What You Receive</h3>
             <p className="text-sm text-zinc-400 font-sans mb-6">
-              Our engineers will audit your crawl budget, Core Web Vitals, schema markup, and organic ranking gaps and deliver an actionable technical roadmap.
+              A written technical SEO audit covering crawl status, redirects, canonicals, sitemaps, schema markup, and page speed—paired with a prioritised fix list you can assign to your developers or ours.
             </p>
             <div className="flex border-t border-white/10 pt-4 justify-between items-center text-xs font-mono text-zinc-400 tracking-widest uppercase">
-              <span>Avg. Discovery Phase: 2 Weeks</span>
+              <span>Written Scope &amp; Deliverables</span>
               <span>·</span>
-              <span>Current Lead Time: 4 Weeks</span>
+              <span>Timeline Agreed After Review</span>
             </div>
           </div>
 
-          <p className="text-base text-zinc-400 font-sans max-w-xl mx-auto mb-10 leading-relaxed">
-            Schedule a technical SEO discovery call with our Karachi engineering team to review your B2B search architecture.
-          </p>
-          
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center max-w-xl mx-auto">
             <Link 
               to="/contact"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#ccff00] text-black text-xl font-black px-12 py-6 rounded-2xl hover:scale-105 transition-all uppercase shrink-0 shadow-[0_0_30px_rgba(204,255,0,0.2)]"
             >
-              Request Technical SEO Audit
+              Request a technical SEO audit →
             </Link>
             
-            <div className="text-zinc-400 font-mono text-xs uppercase tracking-widest max-w-[200px] text-left border-l border-white/20 pl-6 py-2">
-               ESTABLISHED COGNITIVE SYSTEMS CO.
+            <div className="text-zinc-400 font-mono text-xs uppercase tracking-widest max-w-[220px] text-left border-l border-white/20 pl-6 py-2">
+               Karachi, Pakistan · Remote Delivery
             </div>
           </div>
         </div>

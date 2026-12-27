@@ -476,7 +476,7 @@ export const localSEOSmallBusinessInitialHtml = `
       <div class="p-6 rounded-2xl bg-zinc-900 border border-white/10">
         <h3 class="text-lg font-bold text-white mb-2">Technical Authorship &amp; Methodology</h3>
         <p class="text-sm text-zinc-300 leading-relaxed mb-4">
-          Authored by <strong>Abu Qitmir</strong>, Lead Technical Architect at AbuQitmirLabs. Our implementations adhere strictly to Google Search Essentials and Webmaster Guidelines. Verified track record of 410+ digital engineering and search optimization deployments worldwide.
+          Authored by <strong>Abu Qitmir</strong>, Lead Technical Architect at AbuQitmirLabs. Our implementations adhere strictly to Google Search Essentials and Webmaster Guidelines, built from our Karachi studio since 2021.
         </p>
         <div class="flex flex-wrap gap-4 text-xs font-mono">
           <a href="/about/our-company" class="text-[#ccff00] underline">About Our Company</a>

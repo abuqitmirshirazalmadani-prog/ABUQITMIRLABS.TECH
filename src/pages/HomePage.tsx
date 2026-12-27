@@ -372,14 +372,14 @@ export default function HomePage() {
         "serviceType": "Growth Engineering",
         "name": "B2B Growth Engineering & Technical Infrastructure Audit",
         "provider": { "@id": "https://www.abuqitmirlabs.tech/#organization" },
-        "description": "Free 30-minute technical audit of your software, AI tools, and search traffic delivered as a clear action plan.",
+        "description": "Initial technical review of your software, AI tools, and search visibility delivered as a written scope outline.",
         "url": "https://www.abuqitmirlabs.tech/growth-engineering",
         "areaServed": ["US", "GB", "CA", "AU", "SA", "AE", "QA", "KW", "PL", "PK"],
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD",
-          "description": "Free 30-minute technical and growth audit",
+          "description": "Initial project scoping inquiry",
           "availability": "https://schema.org/InStock"
         }
       },
@@ -389,7 +389,7 @@ export default function HomePage() {
         "serviceType": "Custom Software Development",
         "name": "Custom Software Development & Cloud Systems",
         "provider": { "@id": "https://www.abuqitmirlabs.tech/#organization" },
-        "description": "Custom B2B SaaS apps, cloud ERP tools, and secure API backends with 100% client code ownership.",
+        "description": "Custom B2B SaaS apps, cloud ERP tools, and secure API backends with code ownership agreed in writing.",
         "url": "https://www.abuqitmirlabs.tech/custom-software",
         "areaServed": ["US", "GB", "CA", "AU", "SA", "AE", "PK"]
       },
@@ -399,7 +399,7 @@ export default function HomePage() {
         "serviceType": "Web Development",
         "name": "Full-Stack Web Application Development (Next.js & React)",
         "provider": { "@id": "https://www.abuqitmirlabs.tech/#organization" },
-        "description": "Fast Next.js and React web apps built for sub-second page loads and high buyer conversion.",
+        "description": "Fast Next.js and React websites and web applications with Core Web Vitals checked via PageSpeed Insights.",
         "url": "https://www.abuqitmirlabs.tech/web-development",
         "areaServed": ["US", "GB", "CA", "AU", "SA", "AE", "PK"]
       },

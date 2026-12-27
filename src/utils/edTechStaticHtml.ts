@@ -35,9 +35,7 @@ export const edTechSchema = {
         "https://www.linkedin.com/in/abu-qitmir-697423390/",
         "https://x.com/AbuQitmir",
         "https://www.pinterest.com/abuqitmir",
-        "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani",
-        "https://www.goodfirms.co/company/abuqitmirlabs-tech",
-        "https://clutch.co/profile/abuqitmirlabstech"
+        "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani"
       ],
       "contactPoint": {
         "@type": "ContactPoint",
@@ -76,9 +74,7 @@ export const edTechSchema = {
         "https://www.linkedin.com/in/abu-qitmir-697423390/",
         "https://x.com/AbuQitmir",
         "https://www.pinterest.com/abuqitmir",
-        "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani",
-        "https://www.goodfirms.co/company/abuqitmirlabs-tech",
-        "https://clutch.co/profile/abuqitmirlabstech"
+        "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani"
       ]
     },
     {
@@ -393,9 +389,9 @@ export const edTechInitialHtml = `
     <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-zinc-200 py-3 px-4 bg-zinc-900/80 border border-[#ccff00]/30 rounded-xl mb-8 max-w-3xl">
       <span class="text-[#ccff00] font-bold">Custom LMS Starting at $10,000 USD</span>
       <span class="text-zinc-600">&bull;</span>
-      <span>TajweedPage.com: 400+ Students, 20+ Countries</span>
+      <span>TajweedPage.com: Live Across 20+ Countries</span>
       <span class="text-zinc-600">&bull;</span>
-      <span>Arabic/Urdu RTL &amp; 100% IP Ownership</span>
+      <span>Arabic/Urdu RTL &amp; Written Code Ownership</span>
     </div>
 
     <p class="text-xl md:text-2xl text-gray-400 max-w-3xl leading-relaxed mb-10 font-light">

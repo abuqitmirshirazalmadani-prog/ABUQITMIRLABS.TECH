@@ -109,7 +109,7 @@ export default function AIAgentDevelopmentPage() {
     },
     {
       q: "How long does healthcare AI agent development take?",
-      a: "A focused healthcare AI agent prototype or standalone workflow assistant takes approximately 3 to 5 weeks. A custom integrated agent connected to patient portals and CRMs takes 6 to 10 weeks, while a full enterprise healthcare agent ecosystem with custom EHR/FHIR connectors and audit infrastructure takes 10 to 16 weeks."
+      a: "Timelines depend on the number of workflows, data quality, required integrations, and review steps. After a written scoping phase, we set realistic milestones for the prototype, integration, and testing stages rather than quoting fixed durations upfront."
     },
     {
       q: "Can AI agents automate patient intake?",
@@ -139,7 +139,7 @@ export default function AIAgentDevelopmentPage() {
       whoUsesIt: "Primary care practices, urgent care centers, multi-specialty clinics, and ambulatory surgical centers.",
       commonWorkflow: "Patient initiates booking → agent collects symptoms & medical history → evaluates protocol urgency → books calendar slot → prepares structured intake brief for physician.",
       integrations: "Patient portals, electronic calendars (Google Calendar, Outlook), SMS gateways, and EHR intake queues.",
-      businessBenefit: "Reduces pre-consultation waiting room times by 40%, lowers patient no-shows via automated reminders, and gives doctors structured patient briefings.",
+      businessBenefit: "Helps reduce manual pre-consultation intake work and provides doctors with structured patient briefings before appointments.",
       safetyConsiderations: "Deterministic triage boundaries; severe red-flag symptoms immediately alert clinical staff and advise emergency care."
     },
     {
@@ -150,7 +150,7 @@ export default function AIAgentDevelopmentPage() {
       whoUsesIt: "Outpatient clinics, regional hospital networks, dental practices, and specialized telehealth providers.",
       commonWorkflow: "Patient visits website or portal → queries clinic requirements → agent retrieves verified clinic SOP → provides instant response → offers automated calendar booking link.",
       integrations: "Web chat widgets, mobile apps, WhatsApp Business API, SMS gateways, and clinic CRM/ticketing platforms.",
-      businessBenefit: "Resolves 70%+ of front-desk inquiries instantly, reduces telephone wait queues, and captures patient inquiries outside normal business hours.",
+      businessBenefit: "Handles common front-desk questions around the clock and captures patient inquiries outside normal business hours.",
       safetyConsiderations: "Explicit non-emergency disclaimers, immediate emergency escalation triggers, and strict exclusion of unsupervised clinical diagnoses."
     },
     {
@@ -172,7 +172,7 @@ export default function AIAgentDevelopmentPage() {
       whoUsesIt: "Hospital operations directors, practice managers, clinical coordinators, and medical billing teams.",
       commonWorkflow: "Diagnostic lab result arrives → agent extracts abnormal flags → updates EHR record → creates task for attending doctor → drafts patient follow-up message.",
       integrations: "EHR APIs, LIS interfaces, HL7 message brokers, Twilio, and secure hospital Slack/Teams channels.",
-      businessBenefit: "Cuts administrative turnaround times by up to 80%, eliminates manual data re-entry errors, and accelerates critical patient handoffs.",
+      businessBenefit: "Streamlines routine handoffs between systems, reduces manual data re-entry, and keeps staff notified of pending tasks.",
       safetyConsiderations: "Scoped API permissions; sensitive data writes require clinical staff confirmation before committing to production databases."
     },
     {
@@ -183,7 +183,7 @@ export default function AIAgentDevelopmentPage() {
       whoUsesIt: "Front-desk supervisors, insurance billing coordinators, revenue cycle management (RCM) teams, and clinic administrators.",
       commonWorkflow: "Procedure scheduled → agent queries payer clearinghouse API → verifies coverage limits & co-pays → drafts prior-authorization form → alerts billing coordinator.",
       integrations: "Insurance payer gateways, practice management systems, document OCR scanners, and billing databases.",
-      businessBenefit: "Reduces claim denial rates by up to 35%, accelerates prior-authorization submissions, and saves dozens of hours of staff phone calls.",
+      businessBenefit: "Assists billing teams with coverage verification and prior-authorization paperwork so staff spend less time on repetitive lookups.",
       safetyConsiderations: "Encrypted token vaults, financial data masking, and comprehensive audit logs of all insurance queries."
     },
     {
@@ -484,9 +484,7 @@ export default function AIAgentDevelopmentPage() {
           "https://www.linkedin.com/in/abu-qitmir-697423390/",
           "https://x.com/AbuQitmir",
           "https://www.pinterest.com/abuqitmir",
-          "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani",
-          "https://www.goodfirms.co/company/abuqitmirlabs-tech",
-          "https://clutch.co/profile/abuqitmirlabstech"
+          "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
@@ -532,8 +530,8 @@ export default function AIAgentDevelopmentPage() {
         "@type": "WebPage",
         "@id": "https://www.abuqitmirlabs.tech/ai-agent-development#webpage",
         "url": "https://www.abuqitmirlabs.tech/ai-agent-development",
-        "name": "AI Agent Development Services | RAG & LLM | AbuQitmirLabs",
-        "description": "Build custom AI agents for sales, support, and operations. RAG pipelines, LLM integration, 24/7 automation. Senior-led delivery from Karachi since 2021.",
+        "name": "AI Agent Development for Business Workflows | AbuQitmirLabs",
+        "description": "Build AI agents that answer from your documents and act only within approved limits, with logs and human review.",
         "primaryImageOfPage": {
           "@type": "ImageObject",
           "url": "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
@@ -591,7 +589,7 @@ export default function AIAgentDevelopmentPage() {
               "itemOffered": {
                 "@type": "Service",
                 "name": "Custom AI Agent Development for B2B Companies",
-                "description": "Autonomous sales, support, and operations agents built from scratch with 100% client IP ownership."
+                "description": "Autonomous sales, support, and operations agents built from scratch with code ownership agreed in writing."
               }
             },
             {
@@ -659,15 +657,15 @@ export default function AIAgentDevelopmentPage() {
       </a>
 
       <SEO
-        title="AI Agent Development Services | RAG & LLM | AbuQitmirLabs"
-        description="Build custom AI agents for sales, support, and operations. RAG pipelines, LLM integration, 24/7 automation. Senior-led delivery from Karachi since 2021."
+        title="AI Agent Development for Business Workflows | AbuQitmirLabs"
+        description="Build AI agents that answer from your documents and act only within approved limits, with logs and human review."
         canonical="https://www.abuqitmirlabs.tech/ai-agent-development"
         keywords="custom AI agent development for B2B companies, AI agent development for startups, RAG pipeline development services, LLM integration services for business, autonomous AI agent development company, AI workflow automation development"
-        ogTitle="AI Agent Development Services | RAG & LLM | AbuQitmirLabs"
-        ogDescription="Build custom AI agents for sales, support, and operations. RAG pipelines, LLM integration, 24/7 automation. Senior-led delivery from Karachi since 2021."
+        ogTitle="AI Agent Development for Business Workflows | AbuQitmirLabs"
+        ogDescription="Build AI agents that answer from your documents and act only within approved limits, with logs and human review."
         ogImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
-        twitterTitle="AI Agent Development Services | RAG & LLM | AbuQitmirLabs"
-        twitterDescription="Build custom AI agents for sales, support, and operations. RAG pipelines, LLM integration, 24/7 automation. Senior-led delivery from Karachi since 2021."
+        twitterTitle="AI Agent Development for Business Workflows | AbuQitmirLabs"
+        twitterDescription="Build AI agents that answer from your documents and act only within approved limits, with logs and human review."
         twitterImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
         schema={aiAgentPageSchema}
       />
@@ -694,19 +692,21 @@ export default function AIAgentDevelopmentPage() {
               </div>
 
               <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-light tracking-tight text-white mb-8 leading-[1.1]">
-                AI Agent Development Services for{' '}
-                <span className="italic font-serif text-[#ccff00] font-normal">Business Workflow Automation</span>
+                AI Agent Development for{' '}
+                <span className="italic font-serif text-[#ccff00] font-normal">Business Automation</span>
               </h1>
               
               {/* 40-60 Word Direct Answer Block */}
               <div className="mx-auto mt-6 max-w-3xl p-6 rounded-2xl bg-white/[0.03] border border-[#ccff00]/30 text-left">
                 <p className="text-base md:text-lg leading-relaxed text-white font-normal font-sans">
-                  <strong>AbuQitmirLabs</strong> delivers custom AI agent development for B2B companies, startups, and regulated teams—building production RAG pipelines, LLM tool-calling backends, and autonomous sales, support, and operations agents from scratch with 100% source code ownership. MVP agents start at <strong>$3,500 USD</strong> (or <strong>PKR 350,000+</strong> for Pakistan startups).
+                  <strong>AbuQitmirLabs</strong> builds custom AI agents that answer from your own documents and act only within approved limits—with full action logs, human approval for high-impact steps, and code ownership agreed in writing for each project. Need the surrounding backend or portal? Pair this with <Link to="/custom-software" className="text-[#ccff00] hover:underline">custom software development</Link>.
                 </p>
               </div>
 
               <p className="mx-auto mt-5 max-w-3xl text-sm md:text-base leading-relaxed text-slate-400 font-light font-sans">
-                Building a new custom AI agent from scratch? Start here. Looking to connect and automate existing business workflows using AI tools instead? Explore our <Link to="/solutions/ai-automation" className="text-[#ccff00] hover:underline font-medium">AI Workflow Automation Solutions</Link>.
+                Live production example: see the AI Center and Ask Tajweed AI assistant on{' '}
+                <a href="https://www.tajweedpage.com/" target="_blank" rel="noopener noreferrer" className="text-[#ccff00] hover:underline font-medium">TajweedPage.com</a>{' '}
+                (<Link to="/case-studies/tajweedpage" className="text-slate-300 hover:text-white underline">read the case study</Link>), serving learners across 20+ countries. Looking to connect existing tools instead? Explore <Link to="/solutions/ai-automation" className="text-[#ccff00] hover:underline font-medium">AI Workflow Automation Solutions</Link>.
               </p>
 
               {/* Core Deliverables Quick-Bar */}
@@ -716,9 +716,9 @@ export default function AIAgentDevelopmentPage() {
                     "Custom B2B Sales & Support Agents",
                     "RAG Pipelines (Pinecone / pgvector)",
                     "LLM Integration (Gemini / Claude / GPT)",
-                    "Deterministic Guardrails & RBAC",
+                    "Human Approval & Audit Logs",
                     "EHR, CRM & ERP API Connectors",
-                    "100% Client Codebase & IP Ownership"
+                    "Code Ownership Agreed in Writing"
                   ].map((item, idx) => (
                     <div key={idx} className="flex items-center gap-2.5">
                       <Check className="w-4 h-4 text-[#ccff00] shrink-0" />
@@ -1533,37 +1533,37 @@ export default function AIAgentDevelopmentPage() {
                 How Long Does Healthcare AI Agent Development Take?
               </h2>
 
-              {/* Direct AEO / GEO Answer Block (40-70 words) */}
+              {/* Direct AEO / GEO Answer Block */}
               <div className="p-6 md:p-8 rounded-2xl bg-white/[0.02] border border-blue-400/40 shadow-[0_0_30px_rgba(59,130,246,0.04)] mb-8">
                 <p className="text-base md:text-lg text-white font-sans font-normal leading-relaxed">
-                  <strong>Healthcare AI agent development timelines</strong> typically require 3 to 5 weeks for a focused single-workflow assistant or clinical RAG prototype, 6 to 10 weeks for a custom integrated agent connected to patient portals and CRM databases, and 10 to 16 weeks for a fully integrated enterprise multi-agent system with bidirectional EHR/FHIR interoperability and comprehensive audit infrastructure.
+                  <strong>Delivery schedules depend on integration scope, data readiness, and approval requirements.</strong> We do not publish fixed week guarantees before reading your documents and APIs; instead, every engagement starts with a written milestone plan agreed before engineering begins.
                 </p>
               </div>
 
               <p className="text-slate-300 font-light text-base md:text-lg leading-relaxed font-sans mb-6">
-                Our structured milestone delivery ensures continuous visibility. You receive clickable prototypes by week 2, functional agent sandbox builds by week 4, and complete deployment with staff training by project completion.
+                Each milestone ships working software you can inspect—from retrieval evaluation and guardrails through sandbox testing and staff handoff.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
                 {
-                  phase: "Tier 1 // Prototype / MVP",
-                  time: "3 – 5 Weeks",
+                  phase: "Phase 1 // Prototype / MVP",
+                  time: "Scoped by Workflow",
                   desc: "Focused patient intake, appointment scheduling, or clinical RAG knowledge assistant with basic web widget integration.",
                   points: ["Knowledge base ingestion", "Prompt scaffolding & guardrails", "Web widget & testing sandbox"]
                 },
                 {
-                  phase: "Tier 2 // Custom Integrated Agent",
-                  time: "6 – 10 Weeks",
-                  desc: "Production-ready healthcare agent integrated with patient portals, custom databases, CRM systems, and appointment calendars.",
-                  points: ["Bidirectional calendar & CRM sync", "Multi-turn context memory", "Automated intake & triage routing"]
+                  phase: "Phase 2 // Custom Integrated Agent",
+                  time: "Scoped by APIs",
+                  desc: "Production-ready agent integrated with portals, custom databases, CRM systems, and appointment calendars.",
+                  points: ["Bidirectional calendar & CRM sync", "Multi-turn context memory", "Human approval checkpoints"]
                 },
                 {
-                  phase: "Tier 3 // Enterprise EHR Multi-Agent",
-                  time: "10 – 16 Weeks",
-                  desc: "Full-scale multi-agent clinical ecosystem with FHIR EHR integration, multi-department orchestration, and zero-trust VPC deployment.",
-                  points: ["Epic / Cerner FHIR integration", "Multi-agent supervisor swarms", "Full audit logging & compliance audits"]
+                  phase: "Phase 3 // Enterprise Multi-Agent",
+                  time: "Scoped by Governance",
+                  desc: "Multi-agent ecosystem with FHIR/API integration, multi-department orchestration, and dedicated cloud deployment.",
+                  points: ["EHR / FHIR connector scoping", "Role-based access control", "Action logs & review workflows"]
                 }
               ].map((tier, idx) => (
                 <div key={idx} className="p-8 rounded-3xl bg-white/[0.015] border border-white/10 flex flex-col justify-between hover:border-white/20 transition-colors">
@@ -1645,10 +1645,10 @@ export default function AIAgentDevelopmentPage() {
                 
                 <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/10">
                   <h3 className="text-base font-bold text-white uppercase tracking-tight mb-2 font-sans">
-                    100% Source Code &amp; Intellectual Property Ownership
+                    Code Ownership Agreed in Writing
                   </h3>
                   <p className="text-xs text-slate-400 font-light font-sans leading-relaxed">
-                    Upon project completion, all source code, API middleware, prompt schemas, vector indexing scripts, and intellectual property transfer completely to you. No recurring platform lock-in or proprietary vendor licensing barriers.
+                    Repository access, API middleware, prompt schemas, and vector indexing scripts are handed over under the ownership terms set out in your written project agreement. We do not claim certifications we do not hold.
                   </p>
                 </div>
               </div>
@@ -1717,7 +1717,7 @@ export default function AIAgentDevelopmentPage() {
               {[
                 {
                   title: "What Are Healthcare AI Agents? Complete 2026 Guide",
-                  desc: "Autonomous cognitive architectures, EHR integration, RAG clinical triage, HIPAA-aligned security, and engineering workflows.",
+                  desc: "Autonomous cognitive architectures, EHR integration, RAG clinical triage, role-based access control, audit logging, and engineering workflows.",
                   link: "/blog/what-are-healthcare-ai-agents-complete-guide-2026",
                   tag: "COMPLETE GUIDE"
                 },
@@ -1891,28 +1891,27 @@ export default function AIAgentDevelopmentPage() {
             </span>
             
             <h2 className="text-3xl md:text-5xl font-serif font-light text-white leading-tight mb-6">
-              Ready to automate healthcare operations <br />
-              <span className="font-serif italic text-[#ccff00]">with secure, production-grade AI agents?</span>
+              Name the task you would like <br />
+              <span className="font-serif italic text-[#ccff00]">an agent to handle.</span>
             </h2>
             
             <p className="text-base md:text-lg text-slate-300 font-light max-w-2xl mx-auto mb-12 leading-relaxed font-sans">
-              Schedule a technical discovery consultation with AbuQitmirLabs. We will review your clinic or healthtech workflows, identify high-ROI automation opportunities, and architect a secure healthcare AI agent roadmap.
+              Share your workflow, the documents the agent needs to read, and where human approval is required. We will reply with a clear scope recommendation.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-5 justify-center max-w-lg mx-auto mb-10">
+            <div className="flex flex-col sm:flex-row gap-5 justify-center max-w-xl mx-auto mb-10">
               <Link
                 to="/contact"
-                className="flex-1 inline-flex items-center justify-center gap-2 h-14 bg-white hover:bg-slate-200 text-black font-bold uppercase rounded-xl tracking-wider text-xs transition duration-200 shadow-[0_0_25px_rgba(255,255,255,0.15)]"
+                className="flex-1 inline-flex items-center justify-center gap-2 h-14 px-6 bg-white hover:bg-slate-200 text-black font-bold uppercase rounded-xl tracking-wider text-xs transition duration-200 shadow-[0_0_25px_rgba(255,255,255,0.15)]"
               >
-                <span>Discuss Your Healthcare AI Agent</span>
-                <ArrowRight className="w-4 h-4" />
+                <span>Discuss an AI agent for your workflow →</span>
               </Link>
               
               <Link
-                to="/solutions/healthcare"
-                className="flex-1 inline-flex items-center justify-center gap-2 h-14 bg-white/5 hover:bg-white/10 text-white font-bold uppercase rounded-xl tracking-wider text-xs border border-white/10 transition duration-200"
+                to="/custom-software"
+                className="flex-1 inline-flex items-center justify-center gap-2 h-14 px-6 bg-white/5 hover:bg-white/10 text-white font-bold uppercase rounded-xl tracking-wider text-xs border border-white/10 transition duration-200"
               >
-                <span>Explore Healthcare Software</span>
+                <span>Explore Custom Software</span>
               </Link>
             </div>
 

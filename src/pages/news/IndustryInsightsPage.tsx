@@ -420,10 +420,6 @@ const IndustryInsightsPage = () => {
                 <a href="https://python.langchain.com/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
                   LangChain Docs <ExternalLink className="w-3 h-3" />
                 </a>
-                <span>•</span>
-                <a href="https://clutch.co/profile/abuqitmirlabstech" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
-                  Clutch Directory <ExternalLink className="w-3 h-3" />
-                </a>
               </div>
             </div>
           </div>

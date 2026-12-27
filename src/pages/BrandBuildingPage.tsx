@@ -80,7 +80,7 @@ const BrandBuildingPage: React.FC = () => {
       desc: 'Ultra-fast, mobile-responsive, and SEO-engineered web application built on Next.js / React. Every page is tailored specifically to your brand strategy — never adapted from cheap templates.',
       deliverables: [
         'Custom Tailored Next.js / React Web Architecture',
-        'Sub-Second Page Loads & 95+ Core Web Vitals',
+        'Performance-Focused Core Web Vitals Setup',
         'Interactive Motion & Cinematic Micro-interactions',
         'High-Converting Funnels & Lead Generation Forms'
       ],
@@ -216,15 +216,15 @@ const BrandBuildingPage: React.FC = () => {
     },
     {
       name: 'Healthcare & Telehealth',
-      desc: 'Clinics, digital health platforms, and diagnostic services need a brand voice that is empathetic, transparent, HIPAA/NDMO compliant, and reassuring.',
+      desc: 'Clinics, digital health platforms, and diagnostic services need a brand voice that is empathetic, clear, and trustworthy, paired with careful privacy practices.',
       link: '/solutions/healthcare',
-      stat: 'Empathetic & Compliant'
+      stat: 'Clear & Trustworthy'
     },
     {
       name: 'E-Commerce & DTC Brands',
-      desc: 'Online stores need more than a generic storefront. They require an unforgettable brand story and high-speed checkout that transforms visitors into loyal repeat buyers.',
+      desc: 'Online stores need more than a generic storefront. They require a clear brand story and fast checkout experience built to convert repeat buyers.',
       link: '/solutions/e-commerce',
-      stat: 'Sub-Second Conversion'
+      stat: 'Fast Checkout UX'
     },
     {
       name: 'EdTech & Learning',
@@ -276,7 +276,7 @@ const BrandBuildingPage: React.FC = () => {
     {
       step: '03',
       title: 'Custom Next.js Web Development',
-      desc: 'We build your digital home from scratch on Next.js and React. Clean code, sub-second latency, responsive layouts, and interactive animations that reflect your prestige.',
+      desc: 'We build your digital home on Next.js and React with clean code, responsive layouts, and performance checks verified via PageSpeed Insights.',
       linkText: 'Our Web Development Services',
       linkUrl: '/web-development'
     },
@@ -376,7 +376,7 @@ const BrandBuildingPage: React.FC = () => {
   const faqData = [
     {
       q: 'How long does a complete brand build take from start to finish?',
-      a: 'A complete brand build typically takes 2 to 4 weeks depending on the exact project scope and custom requirements. During our free 15-minute discovery call, we outline an exact milestone timeline with guaranteed delivery dates.'
+      a: 'Timelines depend on whether you need strategy and identity only or a full website and content launch as well. After reviewing your brief, we share a written milestone schedule before any work begins.'
     },
     {
       q: 'Can I commission just a logo without the complete package?',
@@ -408,7 +408,7 @@ const BrandBuildingPage: React.FC = () => {
     },
     {
       q: 'Where can I inspect your past brand building work and client outcomes?',
-      a: 'You can explore our verified case studies — including our full-spectrum build for TajweedPage — or download our official brand assets to see our design standards and craftsmanship in action.'
+      a: 'You can inspect our live product build TajweedPage (full web and AI implementation) in our case studies. Standalone client brand-identity case studies will be added once published with client consent.'
     }
   ];
 
@@ -520,15 +520,15 @@ const BrandBuildingPage: React.FC = () => {
   return (
     <div className="bg-[#050505] text-neutral-300 font-sans antialiased overflow-x-hidden min-h-screen relative selection:bg-[#ccff00] selection:text-black">
       <SEO
-        title="Brand Identity Design for Startups Pakistan | AbuQitmirLabs"
-        description="Brand strategy agency in Pakistan offering startup brand identity design, brand voice development, brand guidelines, Next.js web builds, and SEO from $1,200."
+        title="Brand Strategy & Identity Services | AbuQitmirLabs"
+        description="Brand strategy, visual identity, brand guidelines, and messaging for businesses that need a clear, memorable presence across web and content."
         canonical="https://www.abuqitmirlabs.tech/brand-building"
         keywords="brand strategy agency Pakistan, startup brand identity design, brand voice development service, brand guidelines creation for startups, B2B brand positioning agency"
-        ogTitle="Brand Identity Design for Startups Pakistan | AbuQitmirLabs"
-        ogDescription="Brand strategy agency in Pakistan offering startup brand identity design, brand voice development, brand guidelines, Next.js web builds, and SEO from $1,200."
+        ogTitle="Brand Strategy & Identity Services | AbuQitmirLabs"
+        ogDescription="Brand strategy, visual identity, brand guidelines, and messaging for businesses that need a clear, memorable presence across web and content."
         ogImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
-        twitterTitle="Brand Identity Design for Startups Pakistan | AbuQitmirLabs"
-        twitterDescription="Brand strategy agency in Pakistan offering startup brand identity design, brand voice development, brand guidelines, Next.js web builds, and SEO from $1,200."
+        twitterTitle="Brand Strategy & Identity Services | AbuQitmirLabs"
+        twitterDescription="Brand strategy, visual identity, brand guidelines, and messaging for businesses that need a clear, memorable presence across web and content."
         twitterImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
         schema={brandBuildingSchema}
       />
@@ -551,25 +551,25 @@ const BrandBuildingPage: React.FC = () => {
             </div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-medium tracking-tight text-white leading-[1.08] mb-8">
-              Brand Identity and Brand Strategy Services for{' '}
+              Brand Strategy and Identity for Businesses That Need to Be{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-neutral-200 to-neutral-400">
-                Tech Startups
+                Remembered
               </span>
             </h1>
 
             <p className="text-xl sm:text-2xl font-light text-[#ccff00] font-mono tracking-wide mb-6 uppercase">
-              Strategy. Identity. Voice. Next.js Website. SEO.
+              Strategy. Identity. Voice. Website. SEO.
             </p>
 
             {/* 40-60 Word Direct Answer Block */}
             <div className="p-6 rounded-2xl bg-white/[0.03] border border-[#ccff00]/30 text-left max-w-3xl mx-auto mb-6">
               <p className="text-base sm:text-lg font-normal text-white leading-relaxed">
-                <strong>AbuQitmirLabs</strong> is a B2B brand positioning and brand strategy agency in Pakistan delivering startup brand identity design, brand voice development services, brand guidelines creation for startups, custom Next.js websites, and technical SEO under one roof—starting from <strong>$1,200 USD</strong> (or PKR equivalents) in 2 to 4 weeks.
+                <strong>AbuQitmirLabs</strong> helps businesses clarify positioning, design a cohesive visual identity, write consistent brand messaging, and roll it out across your website and content—all scoped in writing with deliverable ownership agreed up front.
               </p>
             </div>
 
             <p className="text-sm sm:text-base font-light text-neutral-400 max-w-3xl mx-auto leading-relaxed mb-10">
-              Need only standalone design assets (logos, Figma UI screens, or pitch decks) without a full strategy and web launch? Visit our <Link to="/graphic-design" className="text-[#ccff00] hover:underline font-medium">Graphic Design &amp; UI/UX studio</Link>.
+              Need only standalone design assets (logos, UI screens, or pitch decks)? Visit our <Link to="/graphic-design" className="text-[#ccff00] hover:underline font-medium">Graphic Design &amp; UI/UX studio</Link>. Need messaging and articles? Explore <Link to="/content-writing" className="text-[#ccff00] hover:underline font-medium">Content Writing</Link>.
             </p>
 
             {/* Action Buttons */}
@@ -593,20 +593,20 @@ const BrandBuildingPage: React.FC = () => {
             {/* Trust Highlights */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-2xl bg-white/[0.02] border border-white/5 backdrop-blur-sm">
               <div className="flex flex-col items-center justify-center p-3">
-                <span className="text-xl sm:text-2xl font-bold text-white font-mono">From $1,200</span>
-                <span className="text-xs text-neutral-500 uppercase tracking-wider mt-1">Complete Brand Systems</span>
+                <span className="text-xl sm:text-2xl font-bold text-white font-mono">Written Scope</span>
+                <span className="text-xs text-neutral-500 uppercase tracking-wider mt-1">Clear Deliverables</span>
               </div>
               <div className="flex flex-col items-center justify-center p-3">
-                <span className="text-xl sm:text-2xl font-bold text-[#ccff00] font-mono">2-4 Weeks</span>
-                <span className="text-xs text-neutral-500 uppercase tracking-wider mt-1">Rapid Delivery</span>
+                <span className="text-xl sm:text-2xl font-bold text-[#ccff00] font-mono">Milestones</span>
+                <span className="text-xs text-neutral-500 uppercase tracking-wider mt-1">Agreed After Brief</span>
               </div>
               <div className="flex flex-col items-center justify-center p-3">
                 <span className="text-xl sm:text-2xl font-bold text-white font-mono">30 Days</span>
                 <span className="text-xs text-neutral-500 uppercase tracking-wider mt-1">Post-Launch Support</span>
               </div>
               <div className="flex flex-col items-center justify-center p-3">
-                <span className="text-xl sm:text-2xl font-bold text-white font-mono">100% IP</span>
-                <span className="text-xs text-neutral-500 uppercase tracking-wider mt-1">Master Vector Ownership</span>
+                <span className="text-xl sm:text-2xl font-bold text-white font-mono">Written Terms</span>
+                <span className="text-xs text-neutral-500 uppercase tracking-wider mt-1">Asset &amp; Code Ownership</span>
               </div>
             </div>
           </div>
@@ -1314,10 +1314,10 @@ const BrandBuildingPage: React.FC = () => {
             Begin Your Transformation
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif font-medium text-white tracking-tight leading-tight mb-8">
-            Ready to Build a Brand That Gets Found and Chosen?
+            Tell us what you do and who you serve.
           </h2>
           <p className="text-base sm:text-lg md:text-xl font-light text-neutral-300 max-w-2xl mx-auto leading-relaxed mb-10">
-            Book a 15-minute discovery consultation. Zero sales pressure, no generic pitches—just an honest review of where your business stands and what a complete brand architecture unlocks.
+            Share a short summary of your business, current site, and audience. We will reply with a clear written scope for strategy, identity, and rollout.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
@@ -1325,24 +1325,23 @@ const BrandBuildingPage: React.FC = () => {
               to="/contact"
               className="w-full sm:w-auto px-8 py-4 rounded-xl bg-[#ccff00] text-black font-semibold tracking-wide text-sm uppercase hover:bg-[#b8e600] transition-all duration-300 hover:shadow-[0_0_30px_rgba(204,255,0,0.3)] flex items-center justify-center gap-2"
             >
-              Book Brand Strategy Call
-              <ArrowRight className="w-4 h-4" />
+              Start a brand brief →
             </Link>
             <Link 
-              to="/skills-academy"
+              to="/content-writing"
               className="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/[0.04] text-white border border-white/10 font-semibold tracking-wide text-sm uppercase hover:bg-white/[0.08] transition-colors flex items-center justify-center gap-2"
             >
-              Explore Brand Banao Course
+              Explore Content Writing
               <ArrowUpRight className="w-4 h-4 text-neutral-400" />
             </Link>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-6 text-xs font-mono text-neutral-500 uppercase tracking-wider">
-            <span>Fast 2-4 Week Delivery</span>
+            <span>Written Scope &amp; Milestones</span>
             <span>·</span>
             <span>30-Day Post-Launch Support</span>
             <span>·</span>
-            <span>100% Vector IP Transfer</span>
+            <span>Ownership Agreed in Writing</span>
           </div>
 
           <p className="mt-8 text-sm md:text-base text-neutral-300">

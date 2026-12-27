@@ -254,14 +254,6 @@ const PrivacyPage = () => {
                 <a href="https://www.oaic.gov.au/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
                   OAIC Australia <ExternalLink className="w-3 h-3" />
                 </a>
-                <span>•</span>
-                <a href="https://clutch.co/profile/abuqitmirlabstech" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
-                  Listed on Clutch <ExternalLink className="w-3 h-3" />
-                </a>
-                <span>•</span>
-                <a href="https://www.goodfirms.co/company/abuqitmirlabs-tech" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
-                  GoodFirms Profile <ExternalLink className="w-3 h-3" />
-                </a>
               </div>
             </div>
           </div>

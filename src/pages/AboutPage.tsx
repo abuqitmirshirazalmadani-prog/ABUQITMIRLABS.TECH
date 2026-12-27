@@ -149,9 +149,7 @@ const AboutPage = () => {
               "https://www.instagram.com/abuqitmirshirazalmadani/",
               "https://www.youtube.com/@AbuQitmir",
               "https://www.pinterest.com/abuqitmir",
-              "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani",
-              "https://www.goodfirms.co/company/abuqitmirlabs-tech",
-              "https://clutch.co/profile/abuqitmirlabstech"
+              "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani"
             ]
           }
         ]}
@@ -268,7 +266,7 @@ const AboutPage = () => {
                         Under Abu Qitmir Mohammad Shiraz Al- Madani’s technical direction, our Karachi studio has pioneered our proprietary methodology: <strong className="text-white font-medium">The Revenue Velocity Engine</strong> — connecting marketing channels, sales funnels, and data infrastructure into one predictable, measurable growth system. Combining an <span className="text-white font-medium">M.B.A. in Commerce from Karachi University (Graduated 2010)</span> with deep technical stack expertise and verified engineering certifications, Abu Qitmir Mohammad Shiraz Al- Madani blends business intelligence with production-grade engineering.
                     </p>
                     <p>
-                        Backed by verified engineering certifications, extensive tech stack expertise (React, TypeScript, Node.js, Python AI models, and cloud infrastructure), and a <strong className="text-white font-medium">98% client retention</strong> rate across global enterprises, our mission remains absolute: delivering high-performance systems engineered to scale revenue.
+                        Backed by our core engineering stack (React, TypeScript, Node.js, Python AI models, and cloud infrastructure), every project is scoped in writing and handed over with repository access agreed upfront. Client references are shared on request with written client consent.
                     </p>
                 </div>
             </div>

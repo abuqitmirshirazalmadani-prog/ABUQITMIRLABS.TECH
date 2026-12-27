@@ -1,0 +1,988 @@
+# Developer Handoff: AbuQitmirLabs Website Copy and SEO Plan
+
+**One file, four parts. Read this page first.**
+
+## 0. Read first: rules for applying this file
+
+1. **Change only what is written in each part.** Every part states which blocks it replaces. Any block
+   not named in a part stays exactly as it is today: layout, design, navigation, header, footer,
+   related links, forms and any section not mentioned.
+2. **Do not publish any item marked [CONFIRM] or DRAFT.** These need evidence first (see Part E).
+3. **Do not add numbers, certifications, reviews or timelines that are not in this file.** Several
+   claims on the live site were removed because they could not be verified. Do not restore them.
+4. **Skill identifiers in the source notes (for example `/content-engine`, `/pos-erp-content-writing`) are
+   internal tools, not website pages.** Do not create links to them.
+
+## Index
+
+- **Part A:** Homepage copy (Hero, Services, Industries, Solutions, Process, Case study, Tools, FAQ, Final CTA)
+- **Part B:** Six service pages, each with nine sections, plus the draft case study placement
+- **Part C:** Case study draft (own project), with the verification list
+- **Part D:** Search Console CTR, internal linking and cannibalisation playbook (steps 9 to 11)
+- **Part E:** Pre-publish checklist and open items
+
+---
+
+# Part A: Homepage copy
+
+*Source file: homepage-copy-revised.md*
+
+## Homepage Copy: AbuQitmirLabs (copy only, design unchanged)
+
+**Developer ko yeh line zaroor dikhayein:** Is copy mein sirf upar ke blocks ka text badla jaye ga. Baqi tamam sections (Our Core Commitments, Project Governance, Video Briefings, Verified Client Reviews, Trust Signals, Engineering Hub, blog feed, contact directory, project form, editorial attribution, newsletter aur footer) waise hi rahenge, bina kisi tabdeeli ke.
+
+Scope: text, headings, links and FAQ on https://www.abuqitmirlabs.tech/. Layout, colours, images
+and components stay as they are. Each block below replaces the text of the matching block.
+
+## 0. Scope note (read first)
+
+This file only replaces the text of the blocks listed in sections 1 to 10 (Hero, Services, Industries, Solutions, Process, Case study, Tools, FAQ and Final CTA). Every other section on the live homepage stays exactly as it is: Our Core Commitments, Project Governance, Video Briefings, Verified Client Reviews, Trust Signals, Engineering Hub, the blog feed, the contact directory and project form, the editorial attribution and lead architect block, the newsletter block, and all footer links. Do not change those sections when applying this copy.
+
+## 1. Meta
+
+- **Title tag (53 characters):** Custom Software, Web & AI Development | AbuQitmirLabs
+- **Meta description (148 characters):** Karachi software studio building custom software, web apps, mobile apps and AI agents for B2B businesses. Discuss your project with our senior team.
+- **H1:** Custom Software, Web Development & Digital Growth
+- **H2 (supporting):** Build Better Digital Systems. Improve How Your Business Works.
+
+## 2. Hero
+
+**Direct answer (first paragraph, for search and AI engines):**
+AbuQitmirLabs is a software studio in Karachi, Pakistan. We build custom software, web applications, mobile apps and AI agents for businesses in the US, UK, Gulf and Pakistan. Each project has a written scope, and the code and repositories are handed over to the client.
+
+**Hero buttons:**
+- Discuss Your Project → /contact
+- Explore Our Services → #services
+
+**Hero links (plain text, not a list):** We work with businesses in the [United States](/us-market), [United Kingdom](/uk-market), [Saudi Arabia](/saudi-arabia-market), [UAE](/uae-market), [Canada](/canada-market), [Australia](/australia-market), [Poland](/poland-market), [Kuwait](/kuwait-market), [Qatar](/qatar-market) and [Pakistan](/pakistan-market).
+
+## 3. Services (one outcome per service)
+
+- **Custom Software** → [Custom software development](/custom-software): Cloud applications and business systems built around your rules, from MVP to core platform.
+- **Web Development** → [Web development](/web-development): Fast Next.js and React websites and web applications, with a content system your team can edit.
+- **Mobile Apps** → [Mobile app development](/mobile-app-development): iOS and Android apps from one codebase, with secure login and offline support where needed.
+- **AI Agents** → [AI agent development](/ai-agent-development): Agents and private search (RAG) tools that answer questions from your own data, with human approval for high-impact actions.
+- **Search Growth** → [Technical SEO](/seo-mastery): Technical fixes, structured data and local search, so your site is easier for Google and AI tools to read.
+
+## 4. Industries
+
+Short lines, one per sector, each linking to the sector page where one exists:
+- Healthcare and clinics → [healthcare solutions](/solutions/healthcare)
+- E-commerce and retail → [e-commerce solutions](/solutions/e-commerce)
+- Fintech and payments → [fintech solutions](/solutions/fintech)
+- EdTech and training → [EdTech solutions](/solutions/edtech)
+- Restaurants, real estate and B2B services → [brand building](/brand-building)
+
+## 5. Solutions (business problems)
+
+- **"Our system does not connect to our website or CRM."** We connect orders, leads and stock across systems, with clear data ownership. → [Custom software](/custom-software)
+- **"Our site is slow or fails during campaigns."** We build for traffic peaks, measure speed on mobile and load-test before launch. → [Web development](/web-development)
+- **"Our team spends hours on repeated tasks."** We build AI agents with clear permissions and human approval. → [AI agents](/ai-agent-development)
+- **"Our business is hard to find on Google."** We fix technical SEO and local search basics first. → [SEO](/seo-mastery)
+
+## 6. How we deliver (five steps)
+
+1. **Discovery and scope.** We agree the goals, users, systems and a written scope.
+2. **Design.** Clickable screens or wireframes, so you see the product before code is written.
+3. **Build in sprints.** Two-week sprints with a staging link you can test each week.
+4. **Test.** Speed, mobile layout, data handling and access rules are checked on real devices.
+5. **Launch and handover.** Deployment, the code repository, documentation and the handover items agreed in the contract.
+
+Link: [Read our full process](/about/our-process)
+
+## 7. Proof (case study)
+
+**TajweedPage.com:** an online Quran learning platform built with Next.js and RAG-based AI features for students in more than 20 countries. [Read the case study](/case-studies/tajweedpage)
+
+Do not add other numbers here until each one is confirmed (see section 9).
+
+## 8. Free tools
+
+- [Project cost estimator](/tools/project-cost-estimator): an estimate range for a custom software, web or mobile build.
+- [Website audit](/tools/website-audit): a check of speed, mobile layout and search basics.
+- [SEO launch checklist](/tools/seo-checklist): a checklist to run before and after a site launch.
+- [AI readiness score](/tools/ai-readiness-score): a quick view of data and process readiness for AI.
+- [Tech stack recommender](/tools/tech-stack-recommender): suggested tools for a new build.
+- [Website authority analyzer](/tools/website-authority-analyzer): a check of domain and site signals.
+
+Link: [All tools](/tools)
+
+## 9. FAQ (direct answers, no unverified numbers)
+
+**What does AbuQitmirLabs do?**
+We build custom software, web applications, mobile apps and AI agents, and we improve how these systems are found through search. Each project starts with a written scope.
+
+**Which businesses do you work with?**
+Founders, operations teams and B2B companies, mainly in the US, UK, Gulf and Pakistan. Our sector work includes healthcare, e-commerce, fintech and EdTech.
+
+**How long does a project take?**
+It depends on scope. Each project plan gives a milestone timeline agreed in writing. A first version (MVP) is usually scoped as a series of two-week sprints.
+
+**Do I own the code?**
+Ownership and handover terms are agreed in writing for each project. Typical handover items are the code repository, deployment scripts and documentation.
+
+**Who will I talk to?**
+Your project has a named lead engineer for the duration of the project. You can speak with that lead on calls and in the project tools.
+
+**Can I try the tools before I contact you?**
+Yes. The tools above are free to use, and none needs a login.
+
+## 10. Final call to action
+
+**Heading:** Ready to build your next software or AI system?
+**Text:** Tell us what you want to build, and we will reply with the questions we need for a written scope.
+**Buttons:** Discuss Your Project → /contact · Explore Our Services → #services
+
+---
+
+## 11. Fact-check: remove or verify before publishing
+
+These statements appear on the current homepage. None could be verified from the sources available here, so they should be removed or confirmed with evidence first.
+
+| Current claim | Action |
+|---|---|
+| 410+ projects delivered, 98% client retention | Remove, unless you can show a client count and retention calculation |
+| 4.9 / 5 across 48 reviews on Google, Clutch and GoodFirms | Remove, unless the review count and rating are checked on each platform |
+| Named client reviews with job titles | Remove, unless each reviewer has given written consent and the review is public |
+| "Verified on Clutch, GoodFirms and Google Business Profile" | Confirm each profile is live before stating it |
+| SOC 2 Type II, HIPAA, GDPR and Saudi PDPL "ready" | Remove. A certification is held by an organisation, not claimed by a practice. Say "we follow" only if your process supports it |
+| Ranked in 20+ countries in 10 days; 2,500+ followers in 90 days; bounce rate fell 35% | Remove, unless each number is shown with a dated report |
+| "400+ active students" and "20+ countries" for TajweedPage | Confirm with the live platform data before keeping |
+| Over 80% of clients in US, UK, Canada and Australia | Remove, unless the figure is calculated from your client list |
+| Custom software costs $5,000–$25,000 in Pakistan, 60–75% cheaper than US or UK | Remove. A cost comparison needs a source for each market |
+| Web packages with dollar ranges and WhatsApp links for South Asian clients | Move to the web development page. Keep the homepage free of price blocks |
+| "Free 30-minute call" and "free technical and SEO audit" | Keep only if confirmed in writing as the current offer |
+| Owner bio: led builds "across the US, UK, Saudi Arabia, UAE and Pakistan" | Confirm each market with a named project, or reduce to what is verified |
+| "Last fact-checked November 10, 2026" | Update when the page is re-checked |
+| Design link goes to /graphic-design | Confirm the live path. The content writing brief used /graphics-design |
+
+The disclaimer text should stay. It is correct for a site that shows estimates and results.
+
+## 12. Keyword notes (honest)
+
+No keyword volume tool was connected. Search Console shows what the site already gets impressions for:
+
+- **Brand terms** (abuqitmirlabs, abuqit, www.abuqitmirlabs.tech) carry most homepage impressions. Keep the brand in the title and H1 so these queries land correctly.
+- **Non-brand terms with some impressions** are mostly on other pages, for example "seo checklist generator" (about 82 impressions, position about 8), "website audit services" (about 18, position about 25), "software development companies in kuwait" (about 23, position about 45), and "scalable web development for pakistan's smes" (about 6 across two pages, position 70 or lower).
+- **Homepage target for generic terms:** "custom software development" and "web development Pakistan" are competitive. The homepage should target the brand and the three-part offer (software, web, AI) rather than a single generic phrase. Other pages should carry the service keywords.
+
+Keyword volumes and competition for "custom software development Pakistan" and "AI agent development company" are unverified. Check them in Google Keyword Planner before choosing any new keyword for this page.
+
+## 13. Internal links used in this copy
+
+/contact, /custom-software, /web-development, /mobile-app-development, /ai-agent-development, /seo-mastery, /growth-engineering, /brand-building, /solutions/healthcare, /solutions/e-commerce, /solutions/fintech, /solutions/edtech, /us-market, /uk-market, /saudi-arabia-market, /uae-market, /canada-market, /australia-market, /poland-market, /kuwait-market, /qatar-market, /pakistan-market, /case-studies/tajweedpage, /about/our-process, /tools, /tools/project-cost-estimator, /tools/website-audit, /tools/seo-checklist, /tools/ai-readiness-score, /tools/tech-stack-recommender, /tools/website-authority-analyzer
+
+Confirm each link returns a page before publishing.
+
+**Final reminder:** Jo sections is copy mein nahi likhe gaye, unhe edit, hide ya reorder na karein. Skill identifiers (for example `/content-engine`) are internal tools, not site pages, so they are not used.
+
+
+---
+
+# Part B: Service pages and case study (six pages)
+
+*Source file: services-and-case-study-for-developer.md*
+
+## Service Pages and Case Study: Developer Copy (six pages, one intent each)
+
+**Developer ko yeh line zaroor dikhayein:** Is copy mein sirf in six service pages ke nau sections (H1 se Contact CTA tak) ka text badla jayega. Har service page ke baqi sections, jo is copy mein nahi likhe gaye, waise hi rahenge, bina kisi tabdeeli ke. Kisi bhi page ke navigation, header, footer, related links ya design ko na chhedein.
+
+**Developer note:** the horror community case study is included as a DRAFT inside the SEO service page
+(section 7) and linked from the web development page. It contains [CONFIRM] placeholders. Do not publish
+its follower, reach or ad-spend claims until each item in `case-study-horror-community.md` is verified.
+
+Scope: text for six service pages. Each page follows the same nine sections, but the content is
+written for that page's search intent only. Do not copy a paragraph from one page to another.
+
+**Proof rule used on every page:** only one real project is named (TajweedPage, which appears on
+the homepage case study block). Everything else is marked "Illustrative example" and must not be
+presented as a client result. Confirm TajweedPage details on the case study page before publishing.
+
+**Pricing:** the nine sections do not include pricing. Pricing blocks are removed from these
+pages. Keep them on a single pricing page if you want them public.
+
+**Facts removed from the current copy:** sub-second load times, "under 1.2 seconds globally",
+"3 to 5 weeks" and "6 to 12 weeks" timelines, "HIPAA compliance", "98% performance" demo
+scores, "Free 30-minute call" and "Free domain guidance". These are not confirmed here.
+
+---
+
+## Page 1: Custom Web Development Services
+
+**Intent:** custom web development services (Pakistan and international clients)
+**URL:** /web-development
+
+### 1. H1
+Custom Web Development Services for Growing Businesses
+
+### 2. Problem
+Many businesses run a website that was built for a brochure. When the business adds products,
+campaigns, bookings or customer accounts, the site becomes hard to change. Each new feature costs
+more, and the site may slow down when traffic rises.
+
+### 3. Solution and deliverables
+We design and build websites and web applications around your workflow, not around a template.
+Deliverables are agreed in the scope document. Typical items:
+- Responsive pages for home, services, product or project listings, and contact
+- Content management so your team can edit pages without a developer
+- Forms, bookings or customer accounts where the business needs them
+- Analytics and search basics set up at launch
+- Source code repository and deployment documentation at handover
+
+### 4. How the service works
+1. **Brief.** You describe the goals, the users and the pages you need.
+2. **Scope.** We write the scope, the exclusions and the milestones.
+3. **Prototype.** Key pages are shown before the full build.
+4. **Build.** Work is delivered in short sprints with a test link each week.
+5. **Test and launch.** Mobile layout, forms, links and speed are checked before launch.
+6. **Handover.** You receive the code, the documentation and the access list.
+
+### 5. Technology and methodology
+We build with React and Next.js for pages that need fast loading and search visibility, with a
+headless or built-in content system for editing. Hosting is chosen per project (for example Vercel
+or AWS). We test on real phones and check Core Web Vitals with PageSpeed Insights before launch.
+
+### 6. Use cases
+- **Illustrative example:** a clinic that needs appointment requests and a page for each service.
+- **Illustrative example:** a manufacturer that needs a product catalogue with a quote form.
+- **Illustrative example:** a school that needs admissions pages and a staff contact directory.
+
+### 7. Proof
+**Case study:** TajweedPage, an online Quran learning platform built with Next.js.
+Link: [TajweedPage case study](https://www.abuqitmirlabs.tech/case-studies/tajweedpage)
+(Confirm the case study details before publishing.)
+
+**DRAFT, DO NOT PUBLISH UNTIL CONFIRMED.** Case Study Draft: Horror Stories Community (Own Project).
+
+- **Project:** a horror fiction story community with a story submission website, reader pages and a Facebook page (own project, not a client project).
+- **Built with:** a fast, lightweight reader page for each story, a reader submission flow, unique titles and headings per story, and structured data for articles and FAQs.
+- **SEO, AEO and GEO approach:** each story page targets one reader query; category pages answer common questions in short sections; pages state what the community is and how submissions are reviewed.
+- **Result (to confirm):** 2.7K Facebook followers on [CONFIRM date of screenshot], about three months after launch, with no paid advertising [CONFIRM ad account statement]. Starting followers: [CONFIRM].
+- **Stories published:** [CONFIRM count].
+
+Full draft: see `case-study-horror-community.md`. Publish only after every [CONFIRM] item is verified.
+
+### 8. FAQs
+**What is custom web development?**
+Building a website or web application for one business, based on its own pages, users and rules,
+instead of a pre-made theme.
+
+**How is a custom website different from a template?**
+A template is a fixed design with plugins. A custom site is built around your workflow, so new
+features do not depend on a theme's limits. Templates can still be the right choice for a simple brochure.
+
+**Can my team edit the site after launch?**
+Yes, when the content system is part of the scope. We agree which pages your team edits directly.
+
+**Who owns the code?**
+Ownership and handover terms are agreed in writing for each project.
+
+### 9. Contact CTA
+**Heading:** Tell us which pages and features your website needs.
+**Button:** Discuss your web project → /contact
+
+---
+
+## Page 2: Business-Specific Software Development
+
+**Intent:** business-specific software development (internal tools, operations systems, client platforms)
+**URL:** /custom-software
+
+### 1. H1
+Custom Software Development for Your Business Processes
+
+### 2. Problem
+Spreadsheets, shared inboxes and off-the-shelf tools handle some of the work but not all of it.
+Orders are copied from one system to another, approvals are done by message, and managers cannot
+see the current state of the business in one place.
+
+### 3. Solution and deliverables
+We build software that matches how your business works: roles, approvals, records and reports.
+Typical deliverables:
+- A written process map and data model agreed before build
+- Role-based access (for example owner, manager, staff)
+- Dashboards and exports for the reports your team needs
+- Integrations with the systems you already use, scoped per connection
+- Documentation and an admin guide for your team
+
+### 4. How the service works
+1. **Process mapping.** We map the current workflow, including the exceptions.
+2. **Data model.** We agree what each record holds, who owns it and how it changes.
+3. **Build.** Modules are built and tested in order of business value.
+4. **Pilot.** One team or branch uses the system first.
+5. **Rollout.** The remaining teams move over in stages.
+6. **Support and handover.** Fixes, training and the code handover are agreed in writing.
+
+### 5. Technology and methodology
+Common choices are Node.js or Next.js for the application, PostgreSQL or Firebase for data, and
+cloud hosting. The choice depends on the data, the users and the integrations. Access rules and
+audit logs are designed in from the start, not added later.
+
+### 6. Use cases
+- **Illustrative example:** a distributor that tracks orders from quote to delivery in one system.
+- **Illustrative example:** a multi-branch shop that needs stock and sales records per branch.
+- **Illustrative example:** a professional firm that needs client intake, document approval and reporting.
+
+### 7. Proof
+No client software case study is published on this page yet. Add one only after written permission
+and verified results.
+
+### 8. FAQs
+**When is custom software better than an off-the-shelf tool?**
+When your process has rules or steps that the tool cannot model, or when you pay for many
+features you do not use. A short trial of the tool on your real process helps decide.
+
+**How do you avoid building the wrong thing?**
+We map the process and agree the data model before any build. A pilot with one team shows problems
+early.
+
+**Can it connect to our accounting or stock system?**
+Often yes. Each connection is scoped separately, because it depends on the other system's access rules.
+
+**Who owns the software?**
+Ownership and handover terms are agreed in writing for each project.
+
+### 9. Contact CTA
+**Heading:** Describe the process you want to improve.
+**Button:** Start a software scoping discussion → /contact
+
+---
+
+## Page 3: Mobile App Development
+
+**Intent:** mobile app development (iOS and Android apps for customers or staff)
+**URL:** /mobile-app-development
+
+### 1. H1
+Mobile App Development for iOS and Android
+
+### 2. Problem
+A mobile website can be slow to use for repeat tasks such as ordering, booking or checking account
+status. Some customers and staff need features that work offline or send notifications, which a
+browser page cannot do well.
+
+### 3. Solution and deliverables
+We build native or cross-platform mobile apps that connect to your backend. Typical deliverables:
+- App screens for the core tasks, designed with your team
+- Sign-in, roles and account recovery
+- Push notifications and in-app messages where they fit the use case
+- Offline support for the tasks that need it
+- App store submission support, with the submission account owned by you
+
+### 4. How the service works
+1. **Use case.** We agree the one or two tasks the first version must do well.
+2. **Prototype.** A clickable prototype is tested with a few real users.
+3. **Build.** The backend and the app are built in parallel, in sprints.
+4. **Device testing.** The app is tested on a range of phones and operating system versions.
+5. **Store release.** Submission is prepared with your developer account.
+6. **Updates.** Post-launch updates are scoped separately.
+
+### 5. Technology and methodology
+We use React Native or Flutter for cross-platform apps, depending on the features needed, and a
+native build where device features require it. The backend is usually a Node.js API with a managed
+database. Crash reporting and analytics are set up before release.
+
+### 6. Use cases
+- **Illustrative example:** a delivery business with a driver app for route updates and proof of delivery.
+- **Illustrative example:** a clinic with an app for appointment requests and reminders (no medical records in the app).
+- **Illustrative example:** a membership group with an app for events and member content.
+
+### 7. Proof
+No mobile app case study is published yet on this page. Add one only after written permission and
+verified results.
+
+### 8. FAQs
+**Do I need an app, or is a mobile website enough?**
+A mobile website is enough for browsing and simple forms. An app makes sense for repeated use,
+offline work or push notifications.
+
+**Will the app work on both iPhone and Android?**
+Yes, using a cross-platform approach or separate native builds, depending on the features.
+
+**Who publishes the app to the app stores?**
+The app is published under your developer accounts. Account ownership is agreed before launch.
+
+**How long does an app take?**
+It depends on the features. The scope document gives the milestones, and the pilot date is agreed in writing.
+
+### 9. Contact CTA
+**Heading:** Tell us the one task your app must do well.
+**Button:** Discuss your app idea → /contact
+
+---
+
+## Page 4: AI Agent Development and Automation
+
+**Intent:** AI agent development and automation for businesses
+**URL:** /ai-agent-development
+
+### 1. H1
+AI Agent Development for Business Automation
+
+### 2. Problem
+Staff spend time on repeated tasks: answering the same questions, finding policy answers in old
+documents, sorting incoming requests and copying data between systems. A general chatbot does not
+know your data, and an unchecked agent can take actions you did not approve.
+
+### 3. Solution and deliverables
+We build AI agents for a defined task, with clear limits. Typical deliverables:
+- A written task list: what the agent may read, what it may do and what needs approval
+- Retrieval over your own documents (private search with source citations)
+- Tool connections (for example a ticket system or CRM), each with limited permissions
+- Human approval for actions that change records, send money or send official messages
+- Logs of every question, answer and tool action, with a review routine
+
+### 4. How the service works
+1. **Task selection.** We pick one workflow with clear inputs and a measurable outcome.
+2. **Data review.** We check which documents are current and who may see them.
+3. **Build.** The retrieval layer, tools and approval steps are built and tested.
+4. **Evaluation.** The agent is tested on real past questions, including tricky ones.
+5. **Pilot.** A small group uses it with a human reviewer.
+6. **Expansion.** New tools or tasks are added only after the pilot is reviewed.
+
+### 5. Technology and methodology
+Agents are built with a large language model, a retrieval layer over your documents, and a policy
+layer that limits tool use. Permissions are scoped per user and per session. Each release is tested
+against a fixed set of questions before it goes live.
+
+### 6. Use cases
+- **Illustrative example:** an internal policy assistant that answers staff questions and cites the policy document.
+- **Illustrative example:** a support triage agent that tags incoming tickets and drafts replies for review.
+- **Illustrative example:** a document checker that flags missing fields for a human to approve.
+
+### 7. Proof
+**Example in production:** TajweedPage uses a retrieval-based AI feature (confirm details on the
+case study before publishing): [TajweedPage case study](https://www.abuqitmirlabs.tech/case-studies/tajweedpage)
+
+### 8. FAQs
+**What is an AI agent?**
+A program that uses an AI model to choose steps toward a goal, using tools you have approved.
+
+**Will the agent make mistakes?**
+Yes, which is why we use citations, evaluation tests and human approval for high-impact actions.
+
+**Is my data used to train the model?**
+This depends on the model provider and its terms. We confirm the data terms before any build.
+
+**Can it replace my staff?**
+It is designed to remove repeated work. Decisions that affect people or money stay with your team.
+
+### 9. Contact CTA
+**Heading:** Name the task you would like an agent to handle.
+**Button:** Discuss an AI agent for your workflow → /contact
+
+---
+
+## Page 5: Technical SEO Services
+
+**Intent:** technical SEO services (site health, indexing, speed and structured data)
+**URL:** /seo-mastery
+
+### 1. H1
+Technical SEO Services: Make Your Site Easy for Search Engines to Read
+
+### 2. Problem
+A website can have good content and still be hard for search engines to crawl or understand. Common
+causes are broken links, duplicate pages, slow mobile pages, missing structured data and pages
+blocked by mistake.
+
+### 3. Solution and deliverables
+We audit the technical health of your site and fix the issues that matter most. Typical deliverables:
+- A written audit with each issue, the evidence and the page it affects
+- A prioritised fix list for your developer or ours
+- Checks for indexing, canonical tags, redirects and the sitemap
+- Structured data (schema) for the page types you use
+- A monitoring routine using Search Console
+
+### 4. How the service works
+1. **Access.** You give read access to Search Console and analytics.
+2. **Crawl and review.** We crawl the site and review the pages that bring visits.
+3. **Audit report.** Issues are ranked by impact and effort.
+4. **Fix support.** We implement fixes on request, or hand them to your developer.
+5. **Measure.** We compare Search Console data before and after each change, and record the date.
+
+### 5. Technology and methodology
+We use Google Search Console, PageSpeed Insights and Lighthouse as reference tools, and a site crawler
+for broken links and duplicates. Each recommendation names the test that found it.
+
+### 6. Use cases
+- **Illustrative example:** a site where new pages were not indexed because of a blocked directory.
+- **Illustrative example:** an online shop with duplicate product URLs caused by filters.
+- **Illustrative example:** a service site with missing structured data on its FAQ pages.
+
+### 7. Proof
+
+**DRAFT, DO NOT PUBLISH UNTIL CONFIRMED.** Own-project case study (placeholders must be replaced with verified data):
+
+- **Project:** horror fiction story community (own project, not a client project).
+- **Result (to confirm):** 2.7K Facebook followers on [CONFIRM date], no paid advertising [CONFIRM ad statement].
+- **Method:** unique titles and descriptions per story page, internal links between stories, structured data, and a fixed publishing schedule.
+- **Starting followers and story count:** [CONFIRM].
+
+Full draft: see `case-study-horror-community.md`. Publish only after every [CONFIRM] item is verified.
+
+### 8. FAQs
+**What is technical SEO?**
+The work that makes a site easy to crawl, index and understand: site structure, speed, links,
+redirects and structured data.
+
+**How long before I see results?**
+Search engines take time to re-crawl and re-index changes. Track the change dates in Search Console.
+
+**Do you guarantee a ranking position?**
+No. We improve the technical basis. Rankings depend on many factors, including content and competition.
+
+**Do I need an SEO audit before a redesign?**
+Yes. A redesign that ignores the current URLs can lose traffic that the site already earns.
+
+### 9. Contact CTA
+**Heading:** Send us your Search Console access request.
+**Button:** Request a technical SEO audit → /contact
+
+---
+
+## Page 6: Brand Strategy and Identity
+
+**Intent:** brand strategy and identity (positioning, logo, colours and guidelines)
+**URL:** /brand-building
+
+### 1. H1
+Brand Strategy and Identity for Businesses That Need to Be Remembered
+
+### 2. Problem
+A business can have a good product and still look like several different companies. The logo,
+website, packaging and social profiles each use different colours and words, so customers cannot
+connect them. Before buying a logo, a business also needs to check that its name can be used.
+
+### 3. Solution and deliverables
+We define who you serve, what you promise and how the brand should look and sound. Typical deliverables:
+- A positioning statement and the messages for each audience
+- Logo design and variations for small sizes and one-colour use
+- Colour palette, typography and layout rules
+- A one-page brand guideline for your team and suppliers
+- A name check before final design, pointing to trademark search where needed
+
+### 4. How the service works
+1. **Brand brief.** We interview the owners and review current materials.
+2. **Strategy.** We agree the positioning and the messages.
+3. **Concepts.** Two or three visual directions are shown.
+4. **Refinement.** One direction is developed and tested at real sizes.
+5. **Guidelines and files.** Final files and the guideline are handed over.
+
+### 5. Technology and methodology
+Design is done in standard tools, with source files delivered in editable formats. Colour and
+typography choices are checked for legibility on screens, print and packaging before approval.
+
+### 6. Use cases
+- **Illustrative example:** a restaurant whose menu, packaging and social posts need one visual system.
+- **Illustrative example:** a clinic whose signs, forms and website need the same tone of voice.
+- **Illustrative example:** a clothing label that needs a logo and labels that work on a small tag.
+
+### 7. Proof
+No brand client result is published on this page yet. Add examples only with written permission.
+
+### 8. FAQs
+**What is brand strategy?**
+A clear answer to who the business is for, what it offers, and why a customer should choose it.
+
+**Is a logo enough to have a brand?**
+No. A logo is one part. The brand also needs messages, colours, typography and rules for how they are used.
+
+**Should I check the name before designing a logo?**
+Yes. A name can already be registered in your field, which makes the logo expensive to reuse. Check
+the name first.
+
+**Do you deliver source files?**
+Yes, in editable formats, as agreed in the scope.
+
+### 9. Contact CTA
+**Heading:** Tell us what you do and who you serve.
+**Button:** Start a brand brief → /contact
+
+---
+
+## Internal links to use (verify live before publishing)
+
+| Page | Link to | Anchor text |
+|---|---|---|
+| Web development | /custom-software | business software development |
+| Web development | /mobile-app-development | mobile apps |
+| Custom software | /web-development | web development |
+| Custom software | /ai-agent-development | AI agents |
+| Mobile apps | /web-development | website |
+| AI agents | /custom-software | custom software |
+| Technical SEO | /web-development | website development |
+| Brand building | /graphics-design | graphic design |
+| Brand building | /content-writing | content writing |
+
+Also link the trademark article from Brand building (name check) and the scalable web development
+article from Web development, once both are live.
+
+## Check before publishing (for the developer)
+
+1. Replace every "Illustrative example" with a real case only after written permission.
+2. Confirm TajweedPage details on its case study page (the homepage states 20+ countries and 400+
+   students; these were not verified here).
+3. Confirm /case-studies/tajweedpage, /contact and /graphics-design return pages.
+4. Remove any remaining claims of HIPAA compliance, sub-second load or fixed timelines.
+
+**Final reminder:** Jo sections is copy mein nahi likhe gaye, unhe edit, hide ya reorder na karein.
+
+
+---
+
+# Part C: Case study draft: Horror Stories Community (own project)
+
+*Source file: case-study-horror-community.md*
+
+## Case Study Draft: Horror Stories Community (Own Project)
+
+**Status: DRAFT. Do not publish until every item in the "Verify before publishing" list is confirmed.**
+
+Source of the follower figure: the public Facebook page profile (screenshot shows 2.7K followers and
+0 following). The figure is a point-in-time value. Record the date it was checked.
+
+---
+
+## 1. H1
+How a Horror Stories Community Reached 2.7K Followers Without Paid Ads
+
+## 2. Summary (direct answer)
+A horror fiction community launched in 2026 used a fast, structured website, search-focused content
+and consistent social posting to build a Facebook following of 2.7K in about three months. No paid
+advertising was used during this period. [CONFIRM: ad account spend for the period was zero.]
+
+## 3. Project at a glance
+| Field | Detail |
+|---|---|
+| Type | Own project (not a client project) |
+| Format | Story submission website, reader pages, Facebook page |
+| Built by | [CONFIRM: AbuQitmirLabs team, or a named part of the work] |
+| Period | [CONFIRM start date] to [CONFIRM end date], about three months |
+| Paid advertising | [CONFIRM: none] |
+| Follower count | 2.7K on [CONFIRM date of screenshot] |
+
+## 4. The problem
+A new horror community has no audience and no reason for search engines to find it. Each story page
+needs to load fast on phones, rank for the stories readers search for, and give readers a clear way
+to submit their own work. Without that, the Facebook page has to carry all growth alone.
+
+## 5. What we built
+- A website with a fast, lightweight reader page for each story
+- A submission flow for readers to send their own stories
+- Clear page titles, descriptions and headings for every story and category
+- Structured data (schema) for articles and FAQs
+- A Facebook page linked to the website, with consistent cover, tone and posting
+
+## 6. Approach: SEO, GEO and AEO
+- **SEO:** each story page targets one clear reader query, with a unique title, meta description
+  and internal links to related stories.
+- **AEO (answer engines):** category pages answer common reader questions directly, in short
+  sections with headings.
+- **GEO (generative engines):** pages state what the community is, who writes for it and how
+  submissions are reviewed, so AI tools can describe it accurately.
+- **Content:** a fixed publishing rhythm, with new stories added on a schedule.
+
+## 7. Results (verify each one)
+| Metric | Value | Source and date |
+|---|---|---|
+| Facebook followers | 2.7K | [CONFIRM: screenshot date and export] |
+| Starting followers | [CONFIRM] | [CONFIRM: first recorded count] |
+| Stories published | [CONFIRM count] | [CONFIRM: site or CMS count] |
+| Paid spend | [CONFIRM: zero] | [CONFIRM: ad account statement] |
+
+## 8. What we did not do
+- No paid advertising during the period [CONFIRM].
+- No purchased followers or engagement [CONFIRM].
+- No claims of rankings or results beyond the dated data above.
+
+## 9. Lessons
+- A fast, simple reader page keeps visitors on the site long enough to read.
+- Clear structure (titles, headings, short intros) helps both search engines and AI tools.
+- Consistent posting matters more than a single viral post.
+
+## 10. Next step
+Track follower growth monthly and publish the follow-up at six months, if the data is available.
+
+---
+
+## 11. Where this case study fits
+
+| Service page | Why it fits | Role |
+|---|---|---|
+| /seo-mastery (Technical SEO) | The results depend on search structure: unique titles, descriptions, internal links and structured data | Primary |
+| /web-development (Custom web development) | The website and reader pages were built for speed and submissions | Secondary |
+| /content-writing (Technical content writing) | The growth came from a publishing rhythm and structured story pages | Optional, if that page is live and offers content writing |
+
+Recommended placement: publish it on /seo-mastery first, and link it from /web-development.
+
+---
+
+## Verify before publishing
+
+1. **Ownership and team:** confirm who runs the page and who built the website. If AbuQitmirLabs did
+   only part of the work (for example the website but not the content), say so.
+2. **Follower history:** export or record the follower count at the start and at the end. The current
+   figure alone does not show growth.
+3. **Paid spend:** a dated ad account statement showing zero spend for the period.
+4. **Website URL and analytics:** the live site address and a GA4 or Search Console export for the same dates.
+5. **Post and reach data:** Meta insights export for the period.
+6. **Story count:** the number of published stories at the end date.
+7. **Facebook page ID:** the page link in the source is a profile link (profile.php?id=61592127200984).
+   Confirm this is the correct page, because your company page uses a different ID (61583768706452).
+8. **Content licensing:** confirm you have the rights to every story published, and that submitted
+   stories have the authors' permission.
+9. **Content safety:** horror fiction is fine, but confirm the site's content rules, age rating and
+   moderation process before publishing a case study about it.
+
+## Not ready to publish yet
+
+The current brief says "2.7K in 3 months, no paid ads, built with website, SEO, GEO and AEO". Those
+points are plausible, but this draft only publishes them after the items above are confirmed. A case
+study that cannot show dated data will weaken trust more than it helps.
+
+
+---
+
+# Part D: Search Console CTR, internal linking and cannibalisation playbook
+
+*Source file: gsc-ctr-internal-linking-playbook.md*
+
+## Google Search Console: CTR, Internal Linking and Cannibalisation Playbook
+
+## 0. Baseline: check the numbers first
+
+The audit reports these figures for 27 November to 24 December 2026:
+
+| Metric | Audit figure | Re-checked figure (Windsor.ai, same dates) |
+|---|---|---|
+| Impressions | 4,622 | 4,597 |
+| Clicks | 14 | 12 |
+| CTR | 0.30% | 0.26% |
+| Average position | 32.09 | 36.62 |
+
+The direction is the same: impressions are high and clicks are very low. The exact numbers differ
+slightly, so before you set targets, export the same date range from Search Console itself
+(Performance > Search results > Dates > Custom) and use that export as the baseline. Record the
+export date with it.
+
+Why these numbers matter: CTR is clicks divided by impressions. Low CTR with high impressions means
+the page appears in results but the title and description do not earn the click. Average position
+of about 32 to 37 means most pages are on page 3 or 4, where small CTR gains are hard to see. Fix
+the snippets, and also improve the pages that rank in the top 10 for the same queries.
+
+---
+
+## Step 9. Find low-CTR pages and improve titles and descriptions
+
+### 9.1 Build the shortlist (Search Console)
+
+1. Performance > Search results. Turn on Date and set 28 days (or the custom range from section 0).
+2. Open the **Pages** tab. Sort by **Impressions**, high to low.
+3. Add a filter: CTR is less than 1 percent, and impressions are at least 40 (a minimum that makes
+   the CTR meaningful). Export the list.
+4. For each page in the list, open the **Queries** tab filtered to that page. Note the top three
+   queries by impressions.
+5. Shortlist pages where impressions are high, CTR is low, and the average position is 20 or better.
+   Pages ranking below position 30 need content and links first; a new title will not fix them.
+
+### 9.2 Diagnose each shortlisted page
+
+| Symptom | Likely cause | Action |
+|---|---|---|
+| Good position (1 to 10), CTR under 2% | Title does not match the query, or looks generic | Rewrite the title to match the top query |
+| Position 11 to 20, CTR under 1% | Snippet is weak, or competitors show more useful info | Rewrite title and description; improve the first 100 words |
+| Many queries, none matches the title | Page covers too many topics | Split the page or pick one primary query |
+| Brand name in title, query is generic | Title is brand-first | Put the service or topic first, brand last |
+| Title and H1 are identical word for word | Missed chance to add a benefit or a qualifier | Keep title for search; use H1 for reader |
+
+### 9.3 Writing rules
+
+- The title must describe what is on the page. If a visitor clicks and finds something different,
+  the bounce rate rises and the page loses trust with Google.
+- Put the main query near the start of the title.
+- Add one qualifier that a buyer would search for: a location, an industry, a deliverable, or a year.
+- Title length: about 50 to 60 characters. Description: about 140 to 155 characters, with one
+  benefit and one next step.
+- Do not repeat the same keyword stuffed into every title. One clear query per page.
+- Do not make titles that promise results the page cannot show.
+
+### 9.4 Examples (based on the pages in the earlier audit)
+
+| Page | Current title (generic) | Improved title | Improved description |
+|---|---|---|---|
+| /web-development | Web Development \| AbuQitmirLabs | Custom Web Development Services \| AbuQitmirLabs | Build scalable business websites and web applications with custom development, practical integrations and SEO-ready architecture. |
+| /seo-mastery | Technical SEO \| AbuQitmirLabs | Technical SEO Services for Business Websites \| AbuQitmirLabs | Find and fix crawl, indexing and speed issues with a written audit and a prioritised fix list. |
+| /custom-software | Custom Software \| AbuQitmirLabs | Custom Software Development for Business Processes \| AbuQitmirLabs | Replace spreadsheets and manual approvals with software built around your roles, records and reports. |
+| /ai-agent-development | AI Agents \| AbuQitmirLabs | AI Agent Development for Business Workflows \| AbuQitmirLabs | Build AI agents that answer from your documents and act only within approved limits, with logs and human review. |
+
+Check each one against the page's actual content before you publish. The title must describe what
+the page does. If the page does not yet offer what the title promises, change the page or the title.
+
+### 9.5 Measure after the change
+
+- Record the date of each title change.
+- Wait 14 to 28 days, then compare the same pages in Search Console (before and after, same length).
+- Look at CTR and average position separately. A title change should move CTR first.
+- If CTR improves and position stays the same, keep the change. If position drops, check the page's
+  content and internal links before changing the title again.
+
+---
+
+## Step 10. Connect pages in clear topical clusters
+
+### 10.1 Website structure (the map to follow)
+
+```
+Homepage
+├── Service pages
+│   ├── Web development (/web-development)
+│   ├── Custom software (/custom-software)
+│   ├── Mobile apps (/mobile-app-development)
+│   ├── AI agents (/ai-agent-development)
+│   ├── Technical SEO (/seo-mastery)
+│   └── Brand building (/brand-building)
+├── Market pages
+│   ├── Pakistan (/pakistan-market)
+│   ├── UAE (/uae-market)
+│   ├── Qatar (/qatar-market)
+│   ├── Kuwait (/kuwait-market)
+│   └── Saudi Arabia (/saudi-arabia-market)
+├── Solutions
+│   ├── Healthcare (/solutions/healthcare)
+│   ├── E-commerce (/solutions/e-commerce)
+│   └── AI automation (/solutions/ai-automation)
+└── Blog and tools
+    ├── Guides (blog articles by topic)
+    └── Free tools (/tools, /tools/project-cost-estimator, /tools/website-audit, and others)
+```
+
+### 10.2 Link rules for every article
+
+Each article gets contextual links only, placed where the sentence needs them:
+
+- **1 to 2 service pages** that solve the problem in the article.
+- **1 market page** if the article has a regional angle. Skip it if the article is not regional.
+- **1 solution page** if an industry solution applies.
+- **1 free tool** if a tool helps the reader act on the article.
+- **2 to 3 related blog articles** on the same cluster.
+
+Do not add every market page or every service to every article. A link must help the reader.
+
+### 10.3 Worked examples
+
+- **Pakistan SME ERP article:** link custom software (service), Pakistan market page (market),
+  the relevant ERP or e-commerce solution page (solution), the project cost estimator (tool),
+  and two blog articles on POS and ERP integration and digital invoicing.
+- **UAE real estate CRM article:** link AI automation (service), UAE market page (market),
+  custom software (service), the WhatsApp CRM article (blog), and one blog article on enquiry follow-up.
+- **Technical SEO article:** link Technical SEO service (service), the website audit tool (tool),
+  web development (service), and two blog articles on Core Web Vitals or site structure.
+
+### 10.4 Anchor text
+
+- Use descriptive anchors of 2 to 5 words that match the target page's topic.
+- Do not use "click here", "read more" or the same exact anchor for every link to one page.
+- Vary the anchor for the same target across articles.
+
+### 10.5 Check the links
+
+Once a month, crawl the site (or use Search Console's Pages report) and list:
+
+- pages with no internal links pointing to them (orphans);
+- pages with more than 10 links on one article (too many);
+- links that return an error.
+
+Fix orphans first. Each service page should have links from at least five articles.
+
+---
+
+## Step 11. Check keyword cannibalisation and content overlap
+
+### 11.1 Find overlaps (Search Console)
+
+1. Performance > Search results > Queries. Filter to one query at a time for the queries that matter.
+2. Open the Pages tab for that query (Search Console shows which URLs appeared for it).
+3. If two or more URLs share the same top query, you have a potential overlap.
+4. Repeat for the top 20 queries by impressions.
+
+### 11.2 Decide what to do
+
+| Situation | Decision |
+|---|---|
+| Two pages have different intents (for example "web development cost" vs "web development services") | Keep both. Differentiate each page's title, H1 and content. Link them to each other. |
+| Two pages are near-duplicates (same intent, same content) | Merge the weaker page into the stronger one. Redirect the old URL to the merged page. |
+| One page is primary, the other supports it (a guide and a service page) | Keep both. Link from the supporting page to the primary page with a clear anchor. Make the primary page the target for the commercial query. |
+| An old page is replaced by a new one with the same purpose | Redirect the old URL to the new page (301). Do this only when the replacement really serves the same reader. |
+| An old page has no traffic and no relevant replacement | Improve it or leave it. Do not redirect it to an unrelated page. |
+
+### 11.3 The rule
+
+Every article must have one clear search intent. If an article cannot be described in one sentence
+with one reader question, split it or rewrite it before you publish more.
+
+Your goal is not more articles. It is one strong page for each search intent, linked properly
+within its cluster.
+
+### 11.4 Monthly routine
+
+- Re-run the query and page check (section 11.1).
+- Log every decision and the date.
+- Recheck any merged or redirected page after 28 days in Search Console.
+
+---
+
+## Checklist (for the developer and the content owner)
+
+- [ ] Export the baseline for the same date range and record the date.
+- [ ] Build the low-CTR shortlist (impressions 40 or more, CTR under 1 percent, position 20 or better).
+- [ ] Rewrite titles and descriptions to match each page's content.
+- [ ] Record the change date for each page; measure after 14 to 28 days.
+- [ ] Map each article to its cluster and add contextual links using the rules in 10.2.
+- [ ] Use varied, descriptive anchor text.
+- [ ] Fix orphan pages, broken links and over-linked articles.
+- [ ] Check query overlaps for the top 20 queries; decide keep, differentiate, merge or redirect.
+- [ ] Repeat the check monthly.
+
+
+---
+
+# Part E: Pre-publish checklist and open items
+
+## E.1 Before any change goes live
+
+- [ ] Take a full backup of the current site, including the homepage and all six service pages.
+- [ ] Confirm the live URLs used in this file return a page: /contact, /case-studies/tajweedpage,
+      /graphics-design, /about/our-process, /tools, /tools/project-cost-estimator, /tools/website-audit,
+      /tools/seo-checklist, /tools/ai-readiness-score, /tools/tech-stack-recommender,
+      /tools/website-authority-analyzer, /growth-engineering, /seo-mastery, /custom-software,
+      /mobile-app-development, /ai-agent-development, /web-development, /brand-building.
+- [ ] Apply Part A (homepage) and confirm every other homepage section is unchanged.
+- [ ] Apply Part B (service pages) and confirm each page's other sections are unchanged.
+- [ ] Remove or verify every claim listed in Part A section 11 (fact-check table).
+
+## E.2 Open items that need the owner's evidence
+
+| Item | Where it appears | What is needed |
+|---|---|---|
+| TajweedPage details (20+ countries, 400+ students) | Part A case study; Part B pages 1 and 4 | Live case study page and platform data |
+| Horror Stories Community: 2.7K followers and date | Parts B and C | Dated screenshot and export; starting follower count |
+| Horror Stories Community: zero paid ads | Parts B and C | Ad account statement for the period |
+| Horror Stories Community: story count, website URL, team | Part C | CMS count, live URL, names of who built what |
+| Horror Stories Community: Facebook page ID | Part C | Confirm profile ID 61592127200984 is the correct page |
+| Search Console baseline (audit vs re-check) | Part D section 0 | Export for 27 Nov to 24 Dec 2026 from Search Console |
+| Free offers (free call, free audit, free domain guidance) | Parts A and B | Written confirmation of each offer |
+| Certifications (SOC 2, HIPAA, GDPR, PDPL) | Part A section 11 | Remove unless the organisation holds them |
+| Reviews and rating (4.9/5, 48 reviews) | Part A section 11 | Remove unless each platform profile is live and checked |
+| Title and description rewrites | Part D section 9 | Compare each title with the page's actual content |
+
+## E.3 After publishing
+
+- [ ] Record the date of every change.
+- [ ] Re-check the Search Console pages report at 14 and 28 days.
+- [ ] Run the monthly internal link check (Part D section 10.5).
+- [ ] Run the monthly query overlap check (Part D section 11.4).
+
+---
+
+**Contact for questions about this file:** the content owner, who holds the evidence for each open item.

@@ -38,8 +38,8 @@ const OurCompanyPage = () => {
       a: "Our central engineering studio is located at R-10, Block 16, F.B. Area, Karachi, Pakistan (75950). From this hub, we manage full-cycle digital delivery for clients across the US, UK, Canada, Australia, Poland, and Europe."
     },
     {
-      q: "How many projects has AbuQitmirLabs completed?",
-      a: "Since founding in 2021, we have successfully delivered 410+ custom software, web app, and growth engineering projects for over 350 satisfied enterprise and mid-market clients worldwide, maintaining a 98% client retention rate."
+      q: "How does AbuQitmirLabs structure client projects?",
+      a: "Since founding in 2021 in Karachi, every engagement begins with a written scope, agreed milestones, and repository handover terms specified in the project agreement."
     },
     {
       q: "What industries do you specialize in?",
@@ -131,12 +131,12 @@ const OurCompanyPage = () => {
     <div className="min-h-screen bg-[#050505] text-white selection:bg-[#ccff00] selection:text-black font-sans">
       <Helmet>
         <title>We Were Engineers First. Now We Engineer Growth</title>
-        <meta name="description" content="AbuQitmirLabs: We aren't marketers who learned tech. We're engineers who learned marketing. Discover our 98% client retention and The Revenue Velocity Engine." />
+        <meta name="description" content="AbuQitmirLabs: Karachi software studio founded in 2021. We build custom software, web apps, mobile apps, AI agents, and technical SEO systems." />
         <link rel="canonical" href="https://www.abuqitmirlabs.tech/about/our-company" />
         
         {/* Open Graph */}
         <meta property="og:title" content="We Were Engineers First. Now We Engineer Growth" />
-        <meta property="og:description" content="Most agencies deliver reports. We deliver systems. Discover AbuQitmirLabs, our 98% client retention, and The Revenue Velocity Engine." />
+        <meta property="og:description" content="Karachi software studio founded in 2021 building custom software, web apps, AI agents, and technical SEO systems with written scope and source code handover." />
         <meta property="og:url" content="https://www.abuqitmirlabs.tech/about/our-company" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="https://www.abuqitmirlabs.tech/logo.png" />
@@ -144,7 +144,7 @@ const OurCompanyPage = () => {
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="We Were Engineers First. Now We Engineer Growth" />
-        <meta name="twitter:description" content="Most agencies deliver reports. We deliver systems. Discover AbuQitmirLabs, our 98% client retention, and The Revenue Velocity Engine." />
+        <meta name="twitter:description" content="Karachi software studio founded in 2021 building custom software, web apps, AI agents, and technical SEO systems with written scope and source code handover." />
         <meta name="twitter:image" content="https://www.abuqitmirlabs.tech/logo.png" />
 
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
@@ -180,20 +180,20 @@ const OurCompanyPage = () => {
             {/* Direct Answer Block */}
             <div className="bg-zinc-900/90 border-l-4 border-[#ccff00] p-6 rounded-r-2xl max-w-4xl mb-12 shadow-2xl backdrop-blur-md animate-enter-delay-2">
               <p className="text-sm md:text-base text-gray-200 leading-relaxed font-mono">
-                <strong className="text-[#ccff00]">Direct Answer:</strong> AbuQitmirLabs .TECH is a growth engineering firm and software studio founded in Karachi, Pakistan in 2021 by Abu Qitmir Mohammad Shiraz Al-Madani (M.B.A. Commerce, 2010). Having completed 410+ custom software, web app, and AI projects for 350+ global clients across the US, UK, Canada, Australia, and Europe, AbuQitmirLabs delivers 3x faster ROI with zero proprietary lock-in. Most agencies deliver reports. We deliver systems.
+                <strong className="text-[#ccff00]">Direct Answer:</strong> AbuQitmirLabs .TECH is a growth engineering firm and software studio founded in Karachi, Pakistan in 2021 by Abu Qitmir Mohammad Shiraz Al-Madani (M.B.A. Commerce, 2010). We build custom web, mobile, AI agent, and SEO systems for businesses in Pakistan, the US, UK, Gulf, and Europe with written scopes and repository handover terms.
               </p>
             </div>
 
             <p className="text-xl md:text-2xl text-gray-400 max-w-3xl leading-relaxed mb-10 font-light">
-              We aren't marketers who learned tech. We're engineers who learned marketing. Using our proprietary methodology, <strong className="text-white font-medium">The Revenue Velocity Engine</strong>, we architect high-converting digital platforms that turn traffic into measurable enterprise value.
+              We aren't marketers who learned tech. We're engineers who learned marketing. Using our proprietary methodology, <strong className="text-white font-medium">The Revenue Velocity Engine</strong>, we architect digital platforms that connect traffic, product workflows, and measurement cleanly.
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 my-12 border-y border-white/10 py-8">
               {[
-                { label: "Projects Completed", value: "410+" },
-                { label: "Client Retention Rate", value: "98%" },
-                { label: "Average Client ROI", value: "3x Faster" },
-                { label: "In-House Talent", value: "100%" }
+                { label: "Studio Founded · Karachi", value: "2021" },
+                { label: "Every Project Engagement", value: "Written Scope" },
+                { label: "Handed Over at Milestones", value: "Source Code" },
+                { label: "US, UK, Gulf & Pakistan", value: "Remote" }
               ].map((stat, idx) => (
                 <div key={idx} className="text-center md:text-left">
                   <span className="text-3xl md:text-5xl font-extrabold text-[#ccff00] block mb-1 font-mono">{stat.value}</span>
@@ -294,7 +294,7 @@ const OurCompanyPage = () => {
                   </div>
                   <h3 className="text-xl font-bold mb-2 text-white group-hover:text-[#ccff00] transition-colors">Engineering Certifications & Tech Stack</h3>
                   <p className="text-gray-300 text-sm leading-relaxed font-light">
-                    <a href="https://digiskills.pk/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] underline transition-colors inline-flex items-center gap-0.5">DigiSkills Certified <ExternalLink className="w-3 h-3" /></a> (2021–2025) & IDM Pakistan certified across full-stack TypeScript, React, Next.js, Node.js, and autonomous AI agents. Verified 98% client retention across global enterprise engagements.
+                    <a href="https://digiskills.pk/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] underline transition-colors inline-flex items-center gap-0.5">DigiSkills Certified <ExternalLink className="w-3 h-3" /></a> (2021–2025) & IDM Pakistan certified across full-stack TypeScript, React, Next.js, Node.js, and autonomous AI agents. Client references are available on request with written client consent.
                   </p>
                 </motion.div>
               </div>
@@ -356,8 +356,8 @@ const OurCompanyPage = () => {
                 icon: ShieldCheck
               },
               {
-                title: "98% Client Retention",
-                desc: "Backed by engineering certifications and full IP ownership, our long-term client retention rate reflects uncompromising delivery.",
+                title: "References on Request",
+                desc: "We share project case studies and client references on request, with each client's written consent.",
                 icon: Users
               }
             ].map((v, idx) => (

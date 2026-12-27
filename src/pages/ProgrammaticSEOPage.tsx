@@ -395,7 +395,7 @@ export default function ProgrammaticSEOPage() {
               </span>
             </h2>
             <p className="text-neutral-400 text-sm sm:text-base max-w-xl mx-auto">
-              Most agencies deliver reports. We deliver systems with 98% client retention and zero fluff.
+              Most agencies deliver reports. We deliver documented systems with written scope and milestone handover.
             </p>
             <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link

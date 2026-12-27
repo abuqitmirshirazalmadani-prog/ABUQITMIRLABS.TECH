@@ -99,9 +99,7 @@ const DigitalMarketingPage = () => {
           "https://www.facebook.com/profile.php?id=61583768706452",
           "https://www.instagram.com/abuqitmirshirazalmadani/",
           "https://x.com/AbuQitmir",
-          "https://www.youtube.com/@AbuQitmir",
-          "https://clutch.co/profile/abuqitmirlabstech",
-          "https://www.goodfirms.co/company/abuqitmirlabs-tech"
+          "https://www.youtube.com/@AbuQitmir"
         ]
       },
       {

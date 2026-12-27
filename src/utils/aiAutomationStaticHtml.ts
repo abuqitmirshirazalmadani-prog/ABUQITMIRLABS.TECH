@@ -40,9 +40,7 @@ export const aiAutomationSchema = {
         "https://www.linkedin.com/in/abu-qitmir-697423390/",
         "https://x.com/AbuQitmir",
         "https://www.pinterest.com/abuqitmir",
-        "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani",
-        "https://www.goodfirms.co/company/abuqitmirlabs-tech",
-        "https://clutch.co/profile/abuqitmirlabstech"
+        "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani"
       ],
       "contactPoint": {
         "@type": "ContactPoint",
@@ -81,9 +79,7 @@ export const aiAutomationSchema = {
         "https://www.linkedin.com/in/abu-qitmir-697423390/",
         "https://x.com/AbuQitmir",
         "https://www.pinterest.com/abuqitmir",
-        "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani",
-        "https://www.goodfirms.co/company/abuqitmirlabs-tech",
-        "https://clutch.co/profile/abuqitmirlabstech"
+        "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani"
       ]
     },
     {
@@ -1360,7 +1356,7 @@ export const aiAutomationInitialHtml = `
           <h2 id="eeat-title" class="text-2xl md:text-3xl font-extrabold text-white mb-3">Technical Authorship &amp; Engineering Standards</h2>
           <p class="text-xs font-mono text-gray-400 mb-4">Reviewed &amp; Updated: February 2026</p>
           <p class="text-sm text-gray-300 leading-relaxed mb-4">
-            Authored by <strong>Abu Qitmir</strong>, Lead Technical Architect at AbuQitmirLabs. Our engineering practice delivers production-grade AI agent systems, custom RAG architectures, and enterprise software solutions. We have successfully deployed <strong>410+ custom software and AI systems</strong> for over <strong>350+ global clients</strong> across the US, UK, Canada, Australia, Poland, and Pakistan.
+            Authored by <strong>Abu Qitmir</strong>, Lead Technical Architect at AbuQitmirLabs. Founded in Karachi in 2021, our engineering practice builds custom AI agent systems, RAG architectures, and business software with written scopes and repository handover terms agreed per project.
           </p>
           <div class="flex flex-wrap gap-4 text-xs font-mono">
             <a href="/about/our-company" class="text-[#ccff00] underline font-medium">About Our Company</a>
@@ -1412,7 +1408,7 @@ export const aiAutomationInitialHtml = `
   </div>
 
   <footer class="border-t border-white/10 py-12 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between text-xs text-gray-500">
-    <p>&copy; 2026 AbuQitmirLabs .TECH. All rights reserved. 410+ custom software and AI systems delivered globally.</p>
+    <p>&copy; 2026 AbuQitmirLabs .TECH. All rights reserved. Founded 2021 in Karachi, Pakistan.</p>
     <div class="flex items-center gap-4 mt-4 md:mt-0">
       <a href="/privacy" class="hover:text-gray-300 underline">Privacy Policy</a>
       <a href="/terms" class="hover:text-gray-300 underline">Terms of Service</a>

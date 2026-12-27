@@ -460,9 +460,7 @@ const ContactPage = () => {
                            { label: 'AbuQitmirLabs on X (Twitter)', icon: <Twitter />, color: 'hover:bg-[#1DA1F2]', href: "https://x.com/AbuQitmir" },
                            { label: 'AbuQitmirLabs on TikTok', icon: <Smartphone />, color: 'hover:bg-[#FF0050]', href: "https://www.tiktok.com/@abuqitmirmohammadshiraz" },
                            { label: 'AbuQitmirLabs on Pinterest', icon: <Pin />, color: 'hover:bg-[#E60023]', href: "https://www.pinterest.com/abuqitmir" },
-                           { label: 'AbuQitmirLabs on Quora', icon: <HelpCircle />, color: 'hover:bg-[#B92B27]', href: "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani" },
-                           { label: 'AbuQitmirLabs on GoodFirms Directory', icon: <Briefcase />, color: 'hover:bg-[#0F82C4]', href: "https://www.goodfirms.co/company/abuqitmirlabs-tech" },
-                           { label: 'AbuQitmirLabs on Clutch Directory', icon: <Award />, color: 'hover:bg-[#D41058]', href: "https://clutch.co/profile/abuqitmirlabstech" }
+                           { label: 'AbuQitmirLabs on Quora', icon: <HelpCircle />, color: 'hover:bg-[#B92B27]', href: "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani" }
                         ].map((social, i) => (
                            <a 
                               key={i} 
@@ -539,14 +537,6 @@ const ContactPage = () => {
                       <div className="pt-6 border-t border-white/5 flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-zinc-500">
                          <span className="uppercase tracking-widest text-[11px] font-bold text-zinc-400">External Technical &amp; Studio References:</span>
                          <div className="flex flex-wrap items-center gap-4">
-                            <a href="https://clutch.co/profile/abuqitmirlabstech" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
-                               Clutch Directory <ExternalLink className="w-3 h-3" />
-                            </a>
-                            <span>•</span>
-                            <a href="https://www.goodfirms.co/company/abuqitmirlabs-tech" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
-                               GoodFirms Profile <ExternalLink className="w-3 h-3" />
-                            </a>
-                            <span>•</span>
                             <a href="https://react.dev/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
                                React Framework <ExternalLink className="w-3 h-3" />
                             </a>

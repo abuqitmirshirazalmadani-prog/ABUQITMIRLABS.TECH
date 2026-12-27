@@ -121,14 +121,6 @@ const AllNewsPage = () => {
       category: "Industry Insights",
       excerpt: "A deep dive into chunking strategies and LLM prompt caching that cut enterprise AI query latency in half.",
       link: "/news/article/sub-200ms-rag-pipelines"
-    },
-    {
-      id: "milestone-410-projects-350-clients",
-      title: "AbuQitmirLabs Crosses Milestone 410+ Projects and 350+ Global Enterprise Clients",
-      date: "January 10, 2026",
-      category: "Press Release",
-      excerpt: "Celebrating 5 years of operation since founding in 2021 with over 410 successful software engineering deployments worldwide.",
-      link: "/news/article/milestone-410-projects-350-clients"
     }
   ];
 
@@ -430,14 +422,6 @@ const AllNewsPage = () => {
               <div className="flex flex-wrap items-center gap-4">
                 <a href="https://techcrunch.com/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
                   TechCrunch News <ExternalLink className="w-3 h-3" />
-                </a>
-                <span>•</span>
-                <a href="https://clutch.co/profile/abuqitmirlabstech" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
-                  Clutch Directory <ExternalLink className="w-3 h-3" />
-                </a>
-                <span>•</span>
-                <a href="https://www.goodfirms.co/company/abuqitmirlabs-tech" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
-                  GoodFirms Profile <ExternalLink className="w-3 h-3" />
                 </a>
                 <span>•</span>
                 <a href="https://react.dev/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">

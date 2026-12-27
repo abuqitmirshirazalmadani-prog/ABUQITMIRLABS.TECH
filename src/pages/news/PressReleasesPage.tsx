@@ -101,14 +101,6 @@ const PressReleasesPage = () => {
       location: "Karachi, Pakistan",
       summary: "Founder & Lead Architect Abu Qitmir announces the release of a proprietary multi-agent RAG pipeline designed to automate document parsing, fraud detection, and customer support with sub-200ms API response latency.",
       contact: "hello@abuqitmirlabs.tech"
-    },
-    {
-      id: "milestone-410-projects-350-clients",
-      title: "AbuQitmirLabs Crosses Milestone 410+ Projects and 350+ Global Enterprise Clients",
-      date: "January 10, 2026",
-      location: "Karachi, Pakistan",
-      summary: "Marking 5 years of operation since founding in 2021, AbuQitmirLabs celebrates over 410 successful software engineering deployments across the United States, United Kingdom, Australia, and European Union.",
-      contact: "hello@abuqitmirlabs.tech"
     }
   ];
 
@@ -424,14 +416,6 @@ const PressReleasesPage = () => {
               <div className="flex flex-wrap items-center gap-4">
                 <a href="https://techcrunch.com/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
                   TechCrunch News <ExternalLink className="w-3 h-3" />
-                </a>
-                <span>•</span>
-                <a href="https://clutch.co/profile/abuqitmirlabstech" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
-                  Clutch Directory <ExternalLink className="w-3 h-3" />
-                </a>
-                <span>•</span>
-                <a href="https://www.goodfirms.co/company/abuqitmirlabs-tech" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">
-                  GoodFirms Profile <ExternalLink className="w-3 h-3" />
                 </a>
                 <span>•</span>
                 <a href="https://react.dev/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] transition-colors inline-flex items-center gap-1">

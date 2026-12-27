@@ -164,38 +164,34 @@ Do not sign a website contract without these protective legal terms.
       a: "A web development company designs, builds, tests, and maintains custom websites and web applications tailored to specific business goals. This encompasses frontend user interface engineering, backend API and database architecture, e-commerce systems, headless CMS integrations, security hardening, Core Web Vitals performance optimization, and ongoing technical maintenance."
     },
     {
-      q: "How much does custom web development cost?",
-      a: "The cost of custom web development depends on project scope, functional requirements, integrations, and performance standards. At AbuQitmirLabs, we provide transparent milestone-based pricing ranging from foundational custom business websites up to complex full-stack web applications and enterprise platforms."
-    },
-    {
-      q: "How long does it take to build a website?",
-      a: "A standard custom business website typically takes 3 to 5 weeks from discovery to launch. Complex full-stack web applications, headless e-commerce builds, custom portals, or platforms requiring deep third-party API integrations generally take 6 to 12 weeks depending on technical scope."
-    },
-    {
       q: "What is custom web development?",
-      a: "Custom web development is the engineering of bespoke websites and web applications built specifically around your business logic, workflow requirements, and brand identity without relying on pre-built templates or bloated page builders. It delivers sub-second page loads, clean semantic HTML, custom security controls, and full source code ownership."
+      a: "Building a website or web application for one business, based on its own pages, users and rules, instead of a pre-made theme."
     },
     {
-      q: "What is the difference between web design and web development?",
-      a: "Web design focuses on visual aesthetics, UI layout, typography, branding, and user experience (UX) wireframes. Web development converts those visual concepts into functional, interactive, and secure software using modern frameworks like React, Next.js, TypeScript, backend APIs, and databases."
+      q: "How is a custom website different from a template?",
+      a: "A template is a fixed design with plugins. A custom site is built around your workflow, so new features do not depend on a theme's limits. Templates can still be the right choice for a simple brochure."
     },
     {
-      q: "Is Next.js good for business websites?",
-      a: "Yes, Next.js is one of the premier React frameworks for modern business websites and web applications. It delivers sub-second page loads through static site generation (SSG) and server-side rendering (SSR), superior Google SEO indexability, enhanced security, and seamless edge scalability."
+      q: "Can my team edit the site after launch?",
+      a: "Yes, when the content system is part of the scope. We agree which pages your team edits directly."
+    },
+    {
+      q: "Who owns the code?",
+      a: "Ownership and handover terms are agreed in writing for each project."
     },
     {
       q: "Can you build custom web applications?",
-      a: "Yes, AbuQitmirLabs specializes in custom web application development, including full-stack SaaS products, interactive client portals, custom booking engines, e-commerce platforms, and internal enterprise dashboards engineered specifically around your business operations."
+      a: "Yes, AbuQitmirLabs builds custom web applications, including client portals, booking flows, product catalogues, and internal dashboards scoped around your business workflow."
     },
     {
       q: "Will my website be responsive on mobile devices?",
-      a: "Yes, all web development projects at AbuQitmirLabs follow a mobile-first responsive design strategy, ensuring flawless visual layout, fast touch interactions, and optimal readability across smartphones, tablets, laptops, and desktop displays."
+      a: "Yes. We build mobile-first layouts and test pages, forms, and speed on real phones and PageSpeed Insights before launch."
     }
   ];
 
   const canonicalUrl = "https://www.abuqitmirlabs.tech/web-development";
-  const pageTitle = "Web Development Services Pakistan | AbuQitmirLabs";
-  const pageDescription = "Next.js websites that load under 1.2 seconds. Full source code ownership, no lock-in. Senior team in Karachi for US, UK & GCC startups. From $500 USD.";
+  const pageTitle = "Custom Web Development Services | AbuQitmirLabs";
+  const pageDescription = "Build scalable business websites and web applications with custom development, practical integrations and SEO-ready architecture.";
   const ogImageUrl = "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp";
 
   const webDevSchemaGraph = [
@@ -372,7 +368,7 @@ Do not sign a website contract without these protective legal terms.
         {
           "@type": "HowToStep",
           "name": "Page UX Architecture",
-          "text": "Mapping user flows for sub-second navigation."
+          "text": "Mapping user flows and prototypes before the full build."
         },
         {
           "@type": "HowToStep",
@@ -449,23 +445,23 @@ Do not sign a website contract without these protective legal terms.
         </div>
 
         <h1 className="text-4xl md:text-6xl lg:text-[5.25rem] font-medium tracking-tight text-white text-center mb-8 leading-[1.08] max-w-5xl">
-          Web Development Services in Pakistan for B2B Companies
+          Custom Web Development Services for Growing Businesses
         </h1>
 
         <p className="text-lg md:text-xl text-neutral-300 text-center max-w-4xl mb-10 leading-relaxed font-light font-sans">
-          AbuQitmirLabs delivers <strong>Next.js</strong> and React <strong>web development services in Pakistan for startups</strong>, B2B teams, and growing enterprises across the US, UK, and GCC. Operating as a senior-led <strong>web development company in Karachi</strong>, we engineer sub-second websites, custom API integrations (Stripe, JazzCash, CRM, ERP), and headless CMS platforms starting from $500 USD (with PKR local pricing). Pair your build with <Link to="/custom-software" className="text-blue-400 hover:underline font-medium">Custom Software</Link>, <Link to="/mobile-app-development" className="text-blue-400 hover:underline font-medium">Mobile App Development</Link>, autonomous <Link to="/ai-agent-development" className="text-blue-400 hover:underline font-medium">AI Agents</Link>, or <Link to="/seo-mastery" className="text-blue-400 hover:underline font-medium">Technical SEO</Link>.
+          Many businesses run a website that was built for a brochure. When you add products, campaigns, bookings, or customer accounts, the site becomes hard to change. We design and build React and Next.js websites and web applications around your workflow, with a content system your team can edit and practical integrations with <Link to="/custom-software" className="text-blue-400 hover:underline font-medium">business software development</Link>, <Link to="/mobile-app-development" className="text-blue-400 hover:underline font-medium">mobile apps</Link>, <Link to="/ai-agent-development" className="text-blue-400 hover:underline font-medium">AI agents</Link>, and <Link to="/seo-mastery" className="text-blue-400 hover:underline font-medium">technical SEO</Link>.
         </p>
 
         {/* Direct Answer GEO / AEO Block */}
         <div className="max-w-4xl w-full mx-auto mb-10 p-6 md:p-8 rounded-2xl bg-white/[0.03] border border-blue-500/20 text-left">
           <span className="text-[10px] font-mono font-bold uppercase tracking-[0.25em] text-blue-400 block mb-2">
-            Direct Answer // Web Engineering in Pakistan
+            Scope &amp; Deliverables // Custom Web Development
           </span>
           <h2 className="text-lg md:text-xl font-bold text-white mb-2">
-            How Does a Fast Website Development Company in Pakistan Deliver B2B ROI?
+            What We Deliver on Every Web Project
           </h2>
           <p className="text-sm md:text-base text-neutral-300 font-light leading-relaxed">
-            A fast website development company in Pakistan combines Next.js static generation, clean TypeScript APIs, and Core Web Vitals optimization to load under 1.2 seconds globally. AbuQitmirLabs delivers 100% source code and cloud IP ownership starting from $500 USD (PKR regional tiers available), helping B2B startups ship production web apps in 3 to 5 weeks.
+            Deliverables are agreed in the written scope document: responsive home, service, listing, and contact pages; content management so your team can edit pages without a developer; forms, bookings, or customer accounts where needed; analytics and search basics set up at launch; and source code repository and deployment documentation at handover. We test on real phones and check Core Web Vitals with PageSpeed Insights before launch.
           </p>
         </div>
 
@@ -473,11 +469,11 @@ Do not sign a website contract without these protective legal terms.
         <div className="mx-auto mb-12 max-w-4xl border-y border-white/5 py-8 px-6 bg-white/[0.01] backdrop-blur-sm rounded-lg">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4 text-left">
             {[
-              "Next.js Development Company Pakistan",
-              "React Web Development Agency Pakistan",
-              "Headless CMS Development Pakistan",
-              "E-Commerce Storefronts & API Integration",
-              "Core Web Vitals & Sub-Second Performance"
+              "Responsive Pages & Service Listings",
+              "Editable Headless or Built-In CMS",
+              "Forms, Bookings & Customer Accounts",
+              "Analytics & Search Basics at Launch",
+              "Code Repo & Deployment Handover"
             ].map((bullet, idx) => (
               <div key={idx} className="flex items-start gap-3 group">
                 <span className="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2 shrink-0 group-hover:bg-[#ccff00] transition-colors duration-300" />
@@ -563,14 +559,14 @@ Do not sign a website contract without these protective legal terms.
                   <div className="h-1.5 w-full bg-neutral-800 rounded-full overflow-hidden">
                     <motion.div 
                       initial={{ width: 0 }}
-                      animate={{ width: "98%" }}
+                      animate={{ width: "86%" }}
                       transition={{ duration: 2, repeat: Infinity, repeatType: "reverse" }}
                       className="h-full bg-blue-500" 
                     />
                   </div>
                   <div className="flex justify-between text-[10px] font-mono text-blue-400">
-                    <span>Performance</span>
-                    <span>98%</span>
+                    <span>Core Web Vitals</span>
+                    <span>Checked via PSI</span>
                   </div>
                 </div>
                 <div className="p-4 rounded-lg bg-white/5 border border-white/5 space-y-2">
@@ -621,7 +617,7 @@ Do not sign a website contract without these protective legal terms.
               <span className="text-4xl md:text-6xl font-bold tracking-tighter text-white uppercase opacity-40">Core Web Vitals Precision</span>
               <span className="text-4xl md:text-6xl font-bold tracking-tighter text-transparent uppercase" style={{ WebkitTextStroke: '1px rgba(59, 130, 246, 0.4)' }}>Scalable Full-Stack Cloud</span>
               <span className="text-4xl md:text-6xl font-bold tracking-tighter text-white uppercase opacity-40">WCAG 2.1 AA Accessibility</span>
-              <span className="text-4xl md:text-6xl font-bold tracking-tighter text-transparent uppercase" style={{ WebkitTextStroke: '1px rgba(59, 130, 246, 0.4)' }}>Sub-Second LCP Performance</span>
+              <span className="text-4xl md:text-6xl font-bold tracking-tighter text-transparent uppercase" style={{ WebkitTextStroke: '1px rgba(59, 130, 246, 0.4)' }}>PageSpeed Insights Verified</span>
             </div>
           ))}
         </div>
@@ -928,7 +924,7 @@ Do not sign a website contract without these protective legal terms.
               </h2>
 
               <p className="text-neutral-300 font-light leading-relaxed font-sans max-w-4xl text-base md:text-lg">
-                Using <strong className="text-white font-medium">Next.js</strong> and <strong className="text-white font-medium">cloud hosting</strong> (AWS, Vercel, Cloudflare), we build <strong className="text-white font-medium">highly scalable web applications in Pakistan</strong> that stay fast and stable as your traffic grows. Our architecture is designed for horizontal scaling, edge caching, and sub-second load times—so your application does not crash during peak demand.
+                Using <strong className="text-white font-medium">Next.js</strong> and <strong className="text-white font-medium">cloud hosting</strong> (such as Vercel or AWS, chosen per project), we build <strong className="text-white font-medium">scalable web applications in Pakistan</strong> designed to handle growing traffic and content cleanly. We test mobile layouts, forms, links, and Core Web Vitals with PageSpeed Insights before launch.
               </p>
             </motion.div>
           </section>
@@ -1174,7 +1170,7 @@ Do not sign a website contract without these protective legal terms.
                   Healthcare Providers
                 </h3>
                 <p className="text-sm text-neutral-400 font-light leading-relaxed font-sans">
-                  Healthcare websites must be both accessible and secure. Our custom website development for healthcare providers ensures full HIPAA compliance, seamless appointment booking, patient portal integration, and clear communication of medical services. We understand the balance between maintaining a professional, trustworthy presence and handling sensitive patient data with the highest security standards.
+                  Illustrative example: a clinic that needs appointment requests, a page for each service, and clear communication for patients. We apply practical access controls and encryption suited to project requirements, without claiming certifications we do not hold.
                 </p>
               </div>
             </motion.div>
@@ -1380,6 +1376,43 @@ Do not sign a website contract without these protective legal terms.
             </p>
           </div>
 
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-14">
+              <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-8 space-y-4">
+                <span className="text-[10px] font-mono uppercase tracking-[0.25em] text-[#ccff00] font-bold block">Proof // Live Case Study</span>
+                <h3 className="text-2xl font-bold text-white">TajweedPage.com</h3>
+                <p className="text-sm text-neutral-300 leading-relaxed font-light">
+                  An online Quran learning platform built with Next.js and RAG-based AI features. The live site displays students from more than 20 countries.
+                </p>
+                <div className="flex flex-wrap gap-4 pt-1 text-xs font-mono">
+                  <Link to="/case-studies/tajweedpage" className="text-[#ccff00] hover:underline font-bold">
+                    Read TajweedPage case study →
+                  </Link>
+                  <a href="https://www.tajweedpage.com/" target="_blank" rel="noopener noreferrer" className="text-neutral-300 hover:text-white underline">
+                    Visit live site ↗
+                  </a>
+                </div>
+              </div>
+
+              <div className="rounded-3xl border border-blue-500/20 bg-white/[0.03] p-8 space-y-4">
+                <span className="text-[10px] font-mono uppercase tracking-[0.25em] text-blue-400 font-bold block">Own Project // Web &amp; Search Structure</span>
+                <h3 className="text-2xl font-bold text-white">GhastlyPages (Ghastlypagesstories)</h3>
+                <p className="text-sm text-neutral-300 leading-relaxed font-light">
+                  An own-project horror fiction community featuring a lightweight story reader site (<span className="text-white">ghastlypages.com</span>, 79 URLs listed in <span className="text-white">sitemap.xml</span>), story submission flow, unique titles/headings per page, and structured data for articles and FAQs. Its Facebook page (<span className="text-white">Ghastlypagesstories</span>, ID 61592127200984) shows <strong className="text-white">2.7K followers • 0 following</strong> as checked on 27 December 2026.
+                </p>
+                <div className="flex flex-wrap gap-4 pt-1 text-xs font-mono">
+                  <Link to="/seo-mastery#ghastlypages-proof" className="text-blue-400 hover:underline font-bold">
+                    Read SEO breakdown →
+                  </Link>
+                  <a href="https://www.ghastlypages.com/" target="_blank" rel="noopener noreferrer" className="text-neutral-300 hover:text-white underline">
+                    ghastlypages.com ↗
+                  </a>
+                  <a href="https://www.facebook.com/profile.php?id=61592127200984" target="_blank" rel="noopener noreferrer" className="text-neutral-300 hover:text-white underline">
+                    Facebook page ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
@@ -1398,8 +1431,8 @@ Do not sign a website contract without these protective legal terms.
                 videoId: "110zeH-eEEk"
               },
               {
-                title: "Sub-Second Rendering & Performance Audits",
-                desc: "Continuous performance showcasing zero-lag interface transitions.",
+                title: "Core Web Vitals & Performance Audits",
+                desc: "Walkthrough of mobile layout, PageSpeed Insights checks, and rendering performance.",
                 videoId: "P0m__m_kOGs"
               },
               {
@@ -1460,8 +1493,8 @@ Do not sign a website contract without these protective legal terms.
               <div className="space-y-6 pt-4">
                 {[
                   {
-                    title: "100% IP & Code Sovereignty",
-                    desc: "Absolute source-code transfer with NO gatekeeping, passive claims, or recurring developer IP blocks."
+                    title: "Code Ownership Agreed in Writing",
+                    desc: "Source code and repository access are handed over at milestones under the ownership terms agreed in your written contract."
                   },
                   {
                     title: "Direct Domain & Cloud Custody",
@@ -1617,24 +1650,17 @@ Do not sign a website contract without these protective legal terms.
       <section className="py-48 relative border-t border-white/5 overflow-hidden">
         <div className="absolute inset-0 bg-blue-600/5 blur-[150px] pointer-events-none" />
         <div className="max-w-5xl mx-auto px-6 text-center relative z-10">
-          <h2 className="text-6xl md:text-[8rem] font-bold text-white tracking-tighter mb-12 uppercase leading-[0.85]">
-            Ready to <span className="text-neutral-600">Architect</span> <br />
-            Your Advantage?
+          <h2 className="text-4xl md:text-6xl font-bold text-white tracking-tight mb-8 leading-tight">
+            Tell us which pages and features your website needs.
           </h2>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-            <a 
-              href="https://wa.me/923233260859"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/contact"
               className="h-16 px-12 rounded-full text-base font-bold bg-white text-black hover:bg-neutral-200 transition-transform hover:scale-105 flex items-center justify-center uppercase tracking-tight"
               style={{ color: '#000000' }}
             >
-               <span className="text-black font-black" style={{ color: '#000000' }}>Request a Technical Audit</span>
-            </a>
-            <div className="text-neutral-500 font-mono text-[11px] uppercase tracking-[0.2em] text-left border-l border-white/10 pl-6 h-12 flex items-center">
-               Avg. Discovery Time: 14 Days <br />
-               Current Lead Time: 4 Weeks
-            </div>
+               <span className="text-black font-black" style={{ color: '#000000' }}>Discuss your web project →</span>
+            </Link>
           </div>
         </div>
       </section>

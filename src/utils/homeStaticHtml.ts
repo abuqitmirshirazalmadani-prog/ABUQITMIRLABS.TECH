@@ -231,20 +231,20 @@ export const homeInitialHtml = `
       <!-- Benefit-Led Trust Bar -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-12 border-t border-white/10">
         <div>
-          <div class="text-2xl sm:text-3xl font-mono font-bold text-[#ccff00]">410+</div>
-          <div class="text-xs text-neutral-400 font-mono uppercase tracking-wider mt-1">Projects Delivered</div>
+          <div class="text-2xl sm:text-3xl font-mono font-bold text-[#ccff00]">2021</div>
+          <div class="text-xs text-neutral-400 font-mono uppercase tracking-wider mt-1">Founded · Karachi</div>
         </div>
         <div>
-          <div class="text-2xl sm:text-3xl font-mono font-bold text-[#ccff00]">98%</div>
-          <div class="text-xs text-neutral-400 font-mono uppercase tracking-wider mt-1">Client Retention</div>
+          <div class="text-2xl sm:text-3xl font-mono font-bold text-[#ccff00]">Written</div>
+          <div class="text-xs text-neutral-400 font-mono uppercase tracking-wider mt-1">Scope For Every Project</div>
         </div>
         <div>
-          <div class="text-2xl sm:text-3xl font-mono font-bold text-[#ccff00]">100%</div>
-          <div class="text-xs text-neutral-400 font-mono uppercase tracking-wider mt-1">Code Ownership</div>
+          <div class="text-2xl sm:text-3xl font-mono font-bold text-[#ccff00]">Code</div>
+          <div class="text-xs text-neutral-400 font-mono uppercase tracking-wider mt-1">Handed Over at Milestones</div>
         </div>
         <div>
-          <div class="text-2xl sm:text-3xl font-mono font-bold text-[#ccff00]">10+</div>
-          <div class="text-xs text-neutral-400 font-mono uppercase tracking-wider mt-1">Countries Served</div>
+          <div class="text-2xl sm:text-3xl font-mono font-bold text-[#ccff00]">Remote</div>
+          <div class="text-xs text-neutral-400 font-mono uppercase tracking-wider mt-1">US, UK, Gulf &amp; Pakistan</div>
         </div>
       </div>
     </div>

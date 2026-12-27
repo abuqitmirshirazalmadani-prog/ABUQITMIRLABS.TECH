@@ -1151,8 +1151,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
           "sameAs": [
             "https://www.linkedin.com/company/abuqitmirlabs",
             "https://twitter.com/AbuQitmirLabs",
-            "https://github.com/abuqitmirlabs",
-            "https://clutch.co/profile/abuqitmirlabs"
+            "https://github.com/abuqitmirlabs"
           ]
         },
         {
@@ -1355,8 +1354,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
           "sameAs": [
             "https://www.linkedin.com/company/abuqitmirlabs",
             "https://twitter.com/AbuQitmirLabs",
-            "https://github.com/abuqitmirlabs",
-            "https://clutch.co/profile/abuqitmirlabs"
+            "https://github.com/abuqitmirlabs"
           ]
         },
         {
@@ -1685,7 +1683,6 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
             "availableLanguage": ["English", "Urdu"]
           },
           "sameAs": [
-            "https://clutch.co/profile/abuqitmirlabs",
             "https://www.sortlist.com/agency/abuqitmirlabs",
             "https://www.linkedin.com/company/abuqitmirlabs",
             "https://twitter.com/abuqitmirlabs"
@@ -1834,9 +1831,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
             "https://www.instagram.com/abuqitmirshirazalmadani/",
             "https://www.facebook.com/profile.php?id=61583768706452",
             "https://www.pinterest.com/abuqitmir",
-            "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani",
-            "https://www.goodfirms.co/company/abuqitmirlabs-tech",
-            "https://clutch.co/profile/abuqitmirlabstech"
+            "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani"
           ]
         },
         {
@@ -2303,8 +2298,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
           "sameAs": [
             "https://www.linkedin.com/company/abuqitmirlabs",
             "https://twitter.com/AbuQitmirLabs",
-            "https://github.com/abuqitmirlabs",
-            "https://clutch.co/profile/abuqitmirlabs"
+            "https://github.com/abuqitmirlabs"
           ]
         },
         {
@@ -2485,8 +2479,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
           "sameAs": [
             "https://www.linkedin.com/company/abuqitmirlabs",
             "https://twitter.com/AbuQitmirLabs",
-            "https://github.com/abuqitmirlabs",
-            "https://clutch.co/profile/abuqitmirlabs"
+            "https://github.com/abuqitmirlabs"
           ]
         },
         {
@@ -2667,8 +2660,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
           "sameAs": [
             "https://www.linkedin.com/company/abuqitmirlabs",
             "https://twitter.com/AbuQitmirLabs",
-            "https://github.com/abuqitmirlabs",
-            "https://clutch.co/profile/abuqitmirlabs"
+            "https://github.com/abuqitmirlabs"
           ]
         },
         {
@@ -2849,8 +2841,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
           "sameAs": [
             "https://www.linkedin.com/company/abuqitmirlabs",
             "https://twitter.com/AbuQitmirLabs",
-            "https://github.com/abuqitmirlabs",
-            "https://clutch.co/profile/abuqitmirlabs"
+            "https://github.com/abuqitmirlabs"
           ]
         },
         {
@@ -3844,7 +3835,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                                     </Link>
                                 </div>
                                 <p className="text-zinc-300 text-sm leading-relaxed max-w-2xl mb-4">
-                                    Founder &amp; Lead Systems Architect at AbuQitmirLabs (founded 2021 in Karachi; M.B.A. Commerce, University of Karachi). Has delivered 410+ custom web, branding, AI agent, and technical SEO systems across 350+ clients in Pakistan, the GCC, the UK, and the US—with 98% client retention.
+                                    Founder &amp; Lead Systems Architect at AbuQitmirLabs (founded 2021 in Karachi; M.B.A. Commerce, University of Karachi). Since founding AbuQitmirLabs in 2021, the team has built custom web, mobile, AI agent, and SEO systems for clients in several countries.
                                 </p>
                                 <div className="flex flex-wrap gap-4 text-xs font-mono">
                                     <Link to="/about/our-team" className="text-[#ccff00] hover:underline font-bold">Author &amp; Engineering Team Profile →</Link>

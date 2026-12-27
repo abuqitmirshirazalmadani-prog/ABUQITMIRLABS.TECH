@@ -170,7 +170,7 @@ export default function LocalSEOSmallBusinessPage() {
                 "@id": "https://www.abuqitmirlabs.tech/#website",
                 "url": "https://www.abuqitmirlabs.tech",
                 "name": "AbuQitmirLabs",
-                "description": "Custom software, AI agents, web development, and local SEO services. 410+ projects completed across Pakistan, US, UK, UAE, and Saudi Arabia.",
+                "description": "Custom software, AI agents, web development, and local SEO services delivered remotely from Karachi across Pakistan, US, UK, UAE, and Saudi Arabia.",
                 "inLanguage": "en-US",
                 "publisher": {
                     "@id": "https://www.abuqitmirlabs.tech/#organization"
@@ -1154,7 +1154,7 @@ export default function LocalSEOSmallBusinessPage() {
                                 <h3 className="text-xl font-bold text-white mb-2">Written &amp; Curated by Abu Qitmir</h3>
                                 <p className="text-xs font-mono text-[#ccff00] mb-4">Lead Systems Architect &amp; Founder, AbuQitmirLabs</p>
                                 <p className="text-sm text-zinc-300 leading-relaxed font-sans mb-4">
-                                    Overseeing enterprise software systems, search engine architecture, and regional visibility implementations across 410+ completed client deployments worldwide.
+                                    Leading custom software, search architecture, and regional visibility engagements from Karachi since 2021.
                                 </p>
                                 <div className="flex flex-wrap items-center gap-4 text-xs font-mono">
                                     <Link to="/about/our-team" className="text-[#ccff00] hover:underline flex items-center gap-1">
@@ -1207,12 +1207,12 @@ export default function LocalSEOSmallBusinessPage() {
 
                             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-2">
                                 <div className="p-4 bg-zinc-950 rounded-xl border border-white/10">
-                                    <div className="text-xl font-bold text-[#ccff00] font-mono">410+</div>
-                                    <div className="text-xs text-zinc-400 uppercase font-mono mt-1">Projects Delivered</div>
+                                    <div className="text-xl font-bold text-[#ccff00] font-mono">2021</div>
+                                    <div className="text-xs text-zinc-400 uppercase font-mono mt-1">Studio Founded</div>
                                 </div>
                                 <div className="p-4 bg-zinc-950 rounded-xl border border-white/10">
-                                    <div className="text-xl font-bold text-white font-mono">350+</div>
-                                    <div className="text-xs text-zinc-400 uppercase font-mono mt-1">Global Clients</div>
+                                    <div className="text-xl font-bold text-white font-mono">20+</div>
+                                    <div className="text-xs text-zinc-400 uppercase font-mono mt-1">Countries Reached</div>
                                 </div>
                                 <div className="p-4 bg-zinc-950 rounded-xl border border-white/10">
                                     <div className="text-xl font-bold text-[#ccff00] font-mono">99.8%</div>

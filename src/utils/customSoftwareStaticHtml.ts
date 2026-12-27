@@ -35,9 +35,7 @@ export const customSoftwareSchema = {
         "https://www.linkedin.com/in/abu-qitmir-697423390/",
         "https://x.com/AbuQitmir",
         "https://www.pinterest.com/abuqitmir",
-        "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani",
-        "https://www.goodfirms.co/company/abuqitmirlabs-tech",
-        "https://clutch.co/profile/abuqitmirlabstech"
+        "https://www.quora.com/profile/Abu-Qitmir-Mohammad-Shiraz-Al-Madani"
       ],
       "contactPoint": {
         "@type": "ContactPoint",

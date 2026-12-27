@@ -202,9 +202,9 @@ const EdTechPlatformsPage: React.FC = () => {
             <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-zinc-200 py-3 px-4 bg-zinc-900/80 border border-[#ccff00]/30 rounded-xl mb-8 max-w-3xl">
               <span className="text-[#ccff00] font-bold">Custom LMS Starting at $10,000 USD</span>
               <span className="text-zinc-600">&bull;</span>
-              <span>TajweedPage.com: 400+ Students, 20+ Countries</span>
+              <span>TajweedPage.com: Live Across 20+ Countries</span>
               <span className="text-zinc-600">&bull;</span>
-              <span>Arabic/Urdu RTL &amp; 100% IP Ownership</span>
+              <span>Arabic/Urdu RTL &amp; Written Code Ownership</span>
             </div>
 
             <p className="text-xl md:text-2xl text-gray-400 max-w-3xl leading-relaxed mb-10 font-light">

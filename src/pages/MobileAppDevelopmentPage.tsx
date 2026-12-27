@@ -105,36 +105,28 @@ const MobileAppDevelopmentPage: React.FC = () => {
 
   const faqs = [
     {
-      q: "Do you build for both iOS and Android?",
-      a: "Yes. We build for both platforms — cross-platform using Flutter or React Native, or natively in Swift (iOS) and Kotlin (Android). We'll recommend the right approach based on your requirements during scoping."
+      q: "Do I need an app, or is a mobile website enough?",
+      a: "A mobile website is enough for browsing and simple forms. An app makes sense for repeated use, offline work or push notifications."
     },
     {
-      q: "Can you add AI features to an existing mobile app?",
-      a: "Yes. We integrate LLM-based features, on-device inference, and backend AI pipelines into existing mobile apps. The scope depends on your app's current architecture."
+      q: "Will the app work on both iPhone and Android?",
+      a: "Yes, using a cross-platform approach or separate native builds, depending on the features."
     },
     {
-      q: "Do you handle App Store and Google Play submission?",
-      a: "Yes. We prepare metadata, screenshots, compliance documentation, and manage the submission process for both stores, including handling any rejection feedback from Apple or Google."
+      q: "Who publishes the app to the app stores?",
+      a: "The app is published under your developer accounts. Account ownership is agreed before launch."
     },
     {
-      q: "Can you take over a mobile app another developer built?",
-      a: "Yes. We conduct a codebase review first to assess what can be extended and what needs to be rebuilt. We won't inherit technical debt without telling you what we find."
-    },
-    {
-      q: "What happens if Apple or Google rejects the app?",
-      a: "Rejections are a predictable part of the App Store process. We manage the response and resubmission — this is included in our delivery, not treated as an extra."
-    },
-    {
-      q: "Do I need a backend for my mobile app?",
-      a: "Most apps do. User accounts, data persistence, push notifications, and third-party integrations all require server-side infrastructure. We build or connect the backend your app needs as part of the same engagement."
+      q: "How long does an app take?",
+      a: "It depends on the features. The scope document gives the milestones, and the pilot date is agreed in writing."
     }
   ];
 
   return (
     <div className="min-h-screen bg-[#050505] text-white selection:bg-[#ccff00] selection:text-black font-sans antialiased">
       <SEO
-        title="Mobile App Development Services Pakistan | AbuQitmirLabs"
-        description="Flutter and native iOS/Android app development from Karachi. One codebase, both app stores, full source code ownership. Senior-led delivery. Book a call."
+        title="Mobile App Development for iOS and Android | AbuQitmirLabs"
+        description="Native and cross-platform iOS and Android apps built with your backend, offline support where needed, and app store submission under your account."
         canonical="https://www.abuqitmirlabs.tech/mobile-app-development"
         ogImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
         twitterImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
@@ -171,36 +163,36 @@ const MobileAppDevelopmentPage: React.FC = () => {
             </div>
 
             <h1 id="mobile-hero-title" className="text-4xl md:text-7xl font-extrabold tracking-tight leading-[1.05] mb-8 max-w-5xl text-white">
-              Flutter &amp; Native Mobile App Development Services
+              Mobile App Development for iOS and Android
             </h1>
 
             {/* Direct Answer Block for AEO/GEO */}
             <div className="bg-zinc-900/90 border-l-4 border-[#ccff00] p-6 rounded-r-2xl max-w-4xl mb-8 shadow-2xl backdrop-blur-md">
               <p className="text-sm md:text-base text-gray-200 leading-relaxed font-mono">
-                <strong className="text-[#ccff00]">Direct Answer:</strong> Mobile app development is the engineering of native (Swift, Kotlin) or cross-platform (Flutter, React Native) applications for iOS and Android smartphones. From Karachi, AbuQitmirLabs operates as a mobile app development company in Pakistan handling UX/UI design, backend APIs, AI integration, and App Store/Google Play approval with 100% source code ownership.
+                <strong className="text-[#ccff00]">The Problem:</strong> A mobile <Link to="/web-development" className="text-[#ccff00] underline">website</Link> can be slow to use for repeat tasks such as ordering, booking, or checking account status. Some customers and staff need offline support or notifications. We build native or cross-platform apps in React Native or Flutter connected to your backend, with store submission under your developer account.
               </p>
             </div>
 
             {/* E-E-A-T Inline Trust Signal Bar */}
             <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-zinc-300 py-3 px-4 bg-zinc-900/80 border border-[#ccff00]/30 rounded-xl mb-8 max-w-3xl">
-              <span className="text-[#ccff00] font-bold">⭐ TajweedPage.com — Delivered</span>
+              <span className="text-[#ccff00] font-bold">Sign-In, Roles &amp; Offline Support</span>
               <span className="text-zinc-600">•</span>
-              <span>🔒 100% IP &amp; Source Code Ownership</span>
+              <span>Store Submission Under Your Account</span>
               <span className="text-zinc-600">•</span>
-              <span>⚡ Mobile MVPs from $5,000</span>
+              <span>No Unverified Client App Claims</span>
             </div>
 
             <p className="text-xl md:text-2xl text-gray-400 max-w-3xl leading-relaxed mb-10 font-light">
-              Transform your digital vision into a fast, fluid mobile product. Our Karachi engineering team builds resilient iOS and Android apps for startups and B2B companies in the US, UK, GCC, and Pakistan.
+              Illustrative examples: a delivery business driver app for route updates and proof of delivery; a clinic app for appointment requests and reminders (no medical records in the app); or a membership app for events and content.
             </p>
 
             <div className="flex flex-wrap items-center gap-6">
               <Link 
                 to="/contact" 
-                aria-label="Talk to AbuQitmirLabs about your mobile app project"
+                aria-label="Discuss your app idea"
                 className="px-8 py-4 bg-[#ccff00] text-black font-extrabold rounded-xl hover:scale-105 transition-all text-sm uppercase tracking-wider flex items-center gap-3 shadow-[0_0_30px_rgba(204,255,0,0.3)]"
               >
-                Talk to AbuQitmirLabs About Your App
+                Discuss your app idea
                 <svg className="w-5 h-5" aria-hidden="true"><use href="/sprite.svg#icon-arrow-right" /></svg>
               </Link>
               <Link 
@@ -467,10 +459,10 @@ const MobileAppDevelopmentPage: React.FC = () => {
                 How Long Does Mobile App Development Take?
               </h2>
               <p className="text-gray-300 text-lg leading-relaxed mb-6 font-light">
-                A focused single-platform MVP takes around six to twelve weeks. A dual-platform app with a custom backend and multiple integrated features typically runs three to six months. Complex apps with AI integration, real-time functionality, or enterprise-scale requirements run longer.
+                Timelines depend on the features and backend integrations. The scope document sets out the milestones, and the pilot date is agreed in writing.
               </p>
               <p className="text-gray-300 text-lg leading-relaxed font-light">
-                What we control is transparency. You'll always know where the project is and what's coming next.
+                No mobile app case study is published yet on this page. We add one only after written permission and verified results.
               </p>
             </div>
           </div>
@@ -553,21 +545,18 @@ const MobileAppDevelopmentPage: React.FC = () => {
         <section className="py-20 md:py-28 text-center bg-gradient-to-b from-zinc-900 to-black border-t border-white/10" aria-labelledby="mobile-cta-section-h2">
           <div className="max-w-4xl mx-auto px-6">
             <h2 id="mobile-cta-section-h2" className="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 text-white">
-              Start Your Mobile App Project
+              Tell us the one task your app must do well.
             </h2>
             <p className="text-gray-400 text-lg mb-6 max-w-2xl mx-auto font-light leading-relaxed">
-              If you have an app idea, a workflow to mobilise, or an existing app that needs rebuilding — start the conversation with AbuQitmirLabs.
-            </p>
-            <p className="text-gray-400 text-sm mb-10 max-w-xl mx-auto font-light">
-              We scope projects honestly, build in structured sprints, and hand over full IP ownership on completion.
+              We agree the core tasks, prototype before building, test across real devices, and prepare release under your developer accounts.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-6">
               <Link 
                 to="/contact" 
-                aria-label="Start the conversation with AbuQitmirLabs about your mobile app project"
+                aria-label="Discuss your app idea"
                 className="inline-flex items-center gap-3 px-10 py-5 bg-[#ccff00] text-black font-extrabold text-sm uppercase tracking-wider rounded-xl hover:scale-105 transition-all shadow-[0_0_40px_rgba(204,255,0,0.4)]"
               >
-                Start the Conversation with AbuQitmirLabs
+                Discuss your app idea
                 <svg className="w-5 h-5" aria-hidden="true"><use href="/sprite.svg#icon-arrow-right" /></svg>
               </Link>
               <Link 

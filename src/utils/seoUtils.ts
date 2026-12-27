@@ -335,9 +335,7 @@ export function generateBlogPostMeta(
           "https://www.facebook.com/profile.php?id=61583768706452",
           "https://www.instagram.com/abuqitmirshirazalmadani/",
           "https://x.com/AbuQitmir",
-          "https://www.youtube.com/@AbuQitmir",
-          "https://clutch.co/profile/abuqitmirlabstech",
-          "https://www.goodfirms.co/company/abuqitmirlabs-tech"
+          "https://www.youtube.com/@AbuQitmir"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
@@ -436,7 +434,7 @@ export function generateBlogPostMeta(
           "@type": "Person",
           "name": "Abu Qitmir Mohammad Shiraz Al-Madani",
           "jobTitle": "Founder & Lead Systems Architect",
-          "description": "Founder & Lead Systems Architect at AbuQitmirLabs (founded 2021; M.B.A. Commerce, University of Karachi; 410+ projects for 350+ clients) specializing in custom software, brand systems, AI agents, and technical SEO.",
+          "description": "Founder & Lead Systems Architect at AbuQitmirLabs (founded 2021 in Karachi; M.B.A. Commerce, University of Karachi) specializing in custom software, brand systems, AI agents, and technical SEO.",
           "sameAs": [
             "https://www.linkedin.com/in/abu-qitmir-697423390/",
             "https://x.com/AbuQitmir",
@@ -795,8 +793,6 @@ export function buildCanonicalGraphSchema(params: {
         'https://www.instagram.com/abuqitmirshirazalmadani/',
         'https://x.com/AbuQitmir',
         'https://www.youtube.com/@AbuQitmir',
-        'https://clutch.co/profile/abuqitmirlabstech',
-        'https://www.goodfirms.co/company/abuqitmirlabs-tech',
       ],
     },
     {

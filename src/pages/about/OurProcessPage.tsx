@@ -195,7 +195,7 @@ const OurProcessPage = () => {
               The 6-Step Engineering Method
             </h2>
             <p className="text-gray-400 text-base md:text-lg">
-              Structured discipline delivering predictable results for over 410+ projects.
+              Structured discipline from written scoping through milestone handover.
             </p>
           </div>
 
@@ -247,8 +247,8 @@ const OurProcessPage = () => {
                   {[
                     "Zero scope creep through upfront technical mapping",
                     "Weekly working staging builds you can test on live devices",
-                    "Sub-second Web Vitals performance built into early code",
-                    "98% client retention rate across 350+ worldwide accounts"
+                    "Performance checks measured via PageSpeed Insights",
+                    "Code and repository ownership agreed in writing for each project"
                   ].map((benefit, bIdx) => (
                     <div key={bIdx} className="flex items-center gap-3">
                       <div className="w-6 h-6 rounded-full bg-[#ccff00]/10 border border-[#ccff00]/30 flex items-center justify-center shrink-0">

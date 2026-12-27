@@ -36,7 +36,7 @@ const OurTeamPage = () => {
           Founded AbuQitmirLabs (2021) • M.B.A. Commerce (<a href="https://uok.edu.pk/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] underline transition-colors inline-flex items-center gap-0.5">University of Karachi <ExternalLink className="w-3 h-3" /></a>, 2010), <a href="https://digiskills.pk/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] underline transition-colors inline-flex items-center gap-0.5">DigiSkills Certified <ExternalLink className="w-3 h-3" /></a>
         </span>
       ),
-      bio: "Founder of AbuQitmirLabs (established 2021 in Karachi) with over 15 years in digital commerce, brand engineering, and systems architecture. Has led 410+ custom web, software, branding, and technical SEO engagements for 350+ clients across Pakistan, the GCC, UK, US, and Europe with a 98% client retention rate—including scaling TajweedPage.com to learners across 20+ countries.",
+      bio: "Founder of AbuQitmirLabs (established 2021 in Karachi). Since founding the studio, the team has built custom web, mobile, AI agent, and SEO systems for clients in several countries—including TajweedPage.com, serving learners across 20+ countries.",
       icon: Terminal,
       skills: ["Systems Architecture", "Brand Engineering", "AI Agent Pipelines", "Technical & Local SEO"]
     },
@@ -95,9 +95,7 @@ const OurTeamPage = () => {
           "https://www.facebook.com/profile.php?id=61583768706452",
           "https://www.instagram.com/abuqitmirshirazalmadani/",
           "https://x.com/AbuQitmir",
-          "https://www.youtube.com/@AbuQitmir",
-          "https://clutch.co/profile/abuqitmirlabstech",
-          "https://www.goodfirms.co/company/abuqitmirlabs-tech"
+          "https://www.youtube.com/@AbuQitmir"
         ]
       },
       {
@@ -156,7 +154,7 @@ const OurTeamPage = () => {
         "@id": "https://www.abuqitmirlabs.tech/about/our-team#webpage",
         "url": "https://www.abuqitmirlabs.tech/about/our-team",
         "name": "Our Team | Elite Software Architects | AbuQitmirLabs",
-        "description": "Meet the AbuQitmirLabs team: 12+ in-house architects, engineers & SEO experts in Karachi. 410+ projects delivered globally, led by Abu Qitmir.",
+        "description": "Meet the AbuQitmirLabs team: in-house architects, engineers & SEO specialists in Karachi, led by founder Abu Qitmir since 2021.",
         "isPartOf": { "@id": "https://www.abuqitmirlabs.tech/#website" },
         "mainEntity": teamMembers.map((m, i) => ({
           "@type": "Person",
@@ -205,7 +203,7 @@ const OurTeamPage = () => {
     <div className="min-h-screen bg-[#050505] text-white selection:bg-[#ccff00] selection:text-black font-sans">
       <SEO
         title="Our Team | Elite Software Architects | AbuQitmirLabs"
-        description="Meet the AbuQitmirLabs team: 12+ in-house architects, engineers & SEO experts in Karachi. 410+ projects delivered globally, led by Abu Qitmir."
+        description="Meet the AbuQitmirLabs team: in-house architects, engineers & SEO specialists in Karachi, led by founder Abu Qitmir since 2021."
         canonical="https://www.abuqitmirlabs.tech/about/our-team"
         ogType="website"
         ogImage="https://www.abuqitmirlabs.tech/logo.png"
@@ -239,7 +237,7 @@ const OurTeamPage = () => {
             {/* Direct Answer Block */}
             <div className="bg-zinc-900/90 border-l-4 border-[#ccff00] p-6 rounded-r-2xl max-w-4xl mb-12 shadow-2xl backdrop-blur-md animate-enter-delay-2">
               <p className="text-sm md:text-base text-gray-200 leading-relaxed font-mono">
-                <strong className="text-[#ccff00]">Direct Answer:</strong> AbuQitmirLabs .TECH is an elite collective of 12+ specialized software architects, systems engineers, UI/UX creators, and technical SEO experts based in Karachi, Pakistan. Led by Founder & Lead Architect Abu Qitmir Mohammad Shiraz Al-Madani (M.B.A. Commerce), our 100% in-house studio has completed 410+ digital builds for international clients.
+                <strong className="text-[#ccff00]">Direct Answer:</strong> AbuQitmirLabs .TECH is a collective of software architects, systems engineers, UI/UX creators, and technical SEO specialists based in Karachi, Pakistan. Led by Founder &amp; Lead Architect Abu Qitmir Mohammad Shiraz Al-Madani (M.B.A. Commerce), our studio builds custom web, mobile, AI agent, and SEO systems with written scopes and milestone handovers.
               </p>
             </div>
 
@@ -316,12 +314,12 @@ const OurTeamPage = () => {
               <p className="text-xs text-gray-400 uppercase tracking-wider mt-1 font-mono">Studio Founded in Karachi</p>
             </div>
             <div className="p-6 rounded-2xl bg-zinc-900/60 border border-white/10">
-              <div className="text-3xl font-black text-white font-mono">410+</div>
-              <p className="text-xs text-gray-400 uppercase tracking-wider mt-1 font-mono">Production Projects Delivered</p>
+              <div className="text-3xl font-black text-white font-mono">Scope</div>
+              <p className="text-xs text-gray-400 uppercase tracking-wider mt-1 font-mono">Written For Every Project</p>
             </div>
             <div className="p-6 rounded-2xl bg-zinc-900/60 border border-white/10">
-              <div className="text-3xl font-black text-white font-mono">350+</div>
-              <p className="text-xs text-gray-400 uppercase tracking-wider mt-1 font-mono">Global &amp; Pakistani Clients</p>
+              <div className="text-3xl font-black text-white font-mono">Code</div>
+              <p className="text-xs text-gray-400 uppercase tracking-wider mt-1 font-mono">Handed Over at Milestones</p>
             </div>
             <div className="p-6 rounded-2xl bg-zinc-900/60 border border-white/10">
               <div className="text-3xl font-black text-[#ccff00] font-mono">20+</div>
