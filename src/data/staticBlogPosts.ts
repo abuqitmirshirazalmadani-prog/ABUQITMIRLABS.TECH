@@ -343,7 +343,7 @@ export const STATIC_BLOG_POSTS: Record<string, BlogPost> = {
   },
   "ai-cpq-software-buyers-guide": {
     "slug": "ai-cpq-software-buyers-guide",
-    "title": "What Is AI CPQ Software? A Complete Buyer’s Guide (2026–2027)",
+    "title": "What Is AI CPQ Software? A Complete Buyers Guide 2026",
     "excerpt": "AI CPQ layers machine learning and generative AI on top of a traditional configure-price-quote engine to accelerate guided selling, margin analysis, and proposal drafting. Based on vendor evaluations and industry operational frameworks, this buyer's guide explains what AI CPQ assists, why rollouts encounter friction, and how to evaluate platforms before you sign.",
     "metaDescription": "Evaluating AI CPQ software? Learn how AI assists configuration and pricing, why common rollout risks happen, and how to choose the right system.",
     "category": "AI",
