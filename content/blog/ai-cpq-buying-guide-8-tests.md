@@ -4,8 +4,8 @@ slug: "ai-cpq-buying-guide-8-tests"
 category: "AI"
 publishedAt: "2026-11-20"
 author: "Abu Qitmir Mohammad Shiraz Al-Madani"
-coverImage: "https://i.postimg.cc/d3zd6LJ7/AI-CPQ-Buying-Guide-8-Practical-Tests-Before-You-Commit.jpg"
-coverImageAlt: "AI CPQ Buying Guide: 8 Practical Tests Before You Commit"
+coverImage: "/images/blog-covers/ai-cpq-buying-guide-8-tests.webp"
+coverImageAlt: "AI CPQ Software: Test the Quote, Not the Demo"
 metaDescription: "Evaluate AI CPQ software with 8 practical tests covering pricing accuracy, margins, approvals and integrations before you commit."
 tags:
   - "AI CPQ buying guide"
@@ -197,9 +197,7 @@ $4,500 × 0.85 = $3,825
 Gross margin is calculated as:
 
 
-Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ext{Gross Margin} =
-Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100rac{Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ext{Selling Price} - Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ext{Cost}}
-{Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ext{Selling Price}} Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100imes 100
+Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100
 
 
 | Scenario | Selling price | Assumed cost | Gross margin |
@@ -484,9 +482,7 @@ The financial case for CPQ should start with your current quotation workload.
 Use this simple calculation:
 
 
-Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ext{Monthly Quoting Hours} =
-Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100rac{Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ext{Quotes per Month} Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100imes
-Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ext{Minutes per Quote}}{60}
+Monthly Quoting Hours = (Quotes per Month × Minutes per Quote) ÷ 60
 
 
 Consider this illustrative scenario:
@@ -596,10 +592,7 @@ Give each category a score from 1 to 5.
 Calculate the weighted score:
 
 
-Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ext{Weighted Score} =
-Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100um Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100eft(
-Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100rac{Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ext{Score}}{5} Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100imes Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ext{Weight}
-Gross Margin = ((Selling Price − Total Cost) ÷ Selling Price) × 100ight)
+Weighted Score = Σ ((Score ÷ 5) × Weight)
 
 
 A high score is useful for comparison, but it should not override a critical failure.
