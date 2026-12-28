@@ -321,6 +321,30 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Google’s 2026 AI content and SEO guide infographic showing E-E-A-T, human-in-the-loop workflow, and AI content optimization strategies."
   },
   {
+    "slug": "ai-cpq-buying-guide-8-tests",
+    "title": "AI CPQ Buying Guide: 8 Practical Tests Before You Commit",
+    "excerpt": "AI CPQ software helps sales teams configure products, calculate prices, manage discounts, generate quotations and support approvals. However, AI recommendations should not replace deterministic pricing rules, server-side validation or accountable human approval. Before buying, test the platform with difficult real-world quotes, not only the vendor's prepared demonstration.",
+    "metaDescription": "Evaluate AI CPQ software with 8 practical tests covering pricing accuracy, margins, approvals and integrations before you commit.",
+    "category": "AI",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "AI CPQ buying guide",
+      "Configure Price Quote software",
+      "CPQ pricing rules",
+      "automated quote generation",
+      "CPQ discount approval",
+      "AI sales quoting",
+      "quote-to-cash automation",
+      "CPQ margin protection",
+      "CPQ software integration"
+    ],
+    "publishedAt": "2026-12-28",
+    "createdAt": "2026-12-28",
+    "cmsUpdatedAt": "2026-12-28T18:28:19.922Z",
+    "coverImage": "/images/blog-covers/ai-cpq-buying-guide-8-tests.webp",
+    "coverImageAlt": "AI CPQ Software: Test the Quote, Not the Demo"
+  },
+  {
     "slug": "ai-cpq-software-buyers-guide",
     "title": "What Is AI CPQ Software? A Complete Buyers Guide 2026",
     "excerpt": "AI CPQ layers machine learning and generative AI on top of a traditional configure-price-quote engine to accelerate guided selling, margin analysis, and proposal drafting. Based on vendor evaluations and industry operational frameworks, this buyer's guide explains what AI CPQ assists, why rollouts encounter friction, and how to evaluate platforms before you sign.",
