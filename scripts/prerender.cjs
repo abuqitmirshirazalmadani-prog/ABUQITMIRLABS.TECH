@@ -202,7 +202,9 @@ const TITLE_OVERRIDES = {
   '/blog': 'Software, AI & SEO Engineering Playbooks | AbuQitmirLabs',
   '/tools': '6 Interactive Founder & SEO Audit Tools | AbuQitmirLabs',
   '/case-studies/tajweedpage':
-    'TajweedPage Case Study: 20+ Countries in 10 Days | AI SEO',
+    'TajweedPage Case Study | Next.js & AI | AbuQitmirLabs',
+  '/case-studies/ghastlypages':
+    'GhastlyPages Case Study | TanStack & Edge | AbuQitmirLabs',
   '/tools/project-cost-estimator':
     'Software & AI Project Cost Calculator 2026 | AbuQitmirLabs',
   '/blog/soc-2-fintech-startups':
@@ -393,6 +395,7 @@ const routes = [
   '/blog/qatar-pdppl-compliant-crm',
   '/case-studies',
   '/case-studies/tajweedpage',
+  '/case-studies/ghastlypages',
   '/website-contract',
   '/brand-assets',
   '/brand-building',

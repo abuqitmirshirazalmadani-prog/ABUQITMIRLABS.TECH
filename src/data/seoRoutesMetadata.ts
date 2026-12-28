@@ -2580,20 +2580,28 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     ogImage: 'https://www.abuqitmirlabs.tech/images/blog-covers/measure-marketing-roi-without-tracking-2f8e9a63.webp'
   },
   '/case-studies': {
-    title: 'Case Studies | Real-World Success Stories | AbuQitmirLabs',
-    description: 'Explore verified client case studies: AI-powered platforms, fintech architectures, automated RAG pipelines, and custom enterprise web applications.',
+    title: 'Case Studies: Websites & Platforms Built | AbuQitmirLabs',
+    description: 'Explore two live platforms built by AbuQitmirLabs — TajweedPage and GhastlyPages — with real problems, technical stacks, and verified metrics.',
     canonical: 'https://www.abuqitmirlabs.tech/case-studies',
-    ogTitle: 'Case Studies | Real-World Success Stories | AbuQitmirLabs',
-    ogDescription: 'Explore verified client case studies in AI, fintech, EdTech, and enterprise software.',
-    ogImage: 'https://www.abuqitmirlabs.tech/images/blog-covers/measure-marketing-roi-without-tracking-2f8e9a63.webp'
+    ogTitle: 'Case Studies: Websites & Platforms Built | AbuQitmirLabs',
+    ogDescription: 'Explore two live platforms built by AbuQitmirLabs — TajweedPage and GhastlyPages — with real problems, technical stacks, and verified metrics.',
+    ogImage: 'https://www.abuqitmirlabs.tech/images/case-study-tajweedpage.webp'
   },
   '/case-studies/tajweedpage': {
-    title: 'TajweedPage Case Study: 20+ Countries in 10 Days | AI SEO',
-    description: 'How AbuQitmirLabs built TajweedPage.com in 10 days: Next.js SSR, RAG AI Tajweed tutor, and programmatic SEO ranking across 20+ countries. Full breakdown.',
+    title: 'TajweedPage Case Study | Next.js & AI | AbuQitmirLabs',
+    description: 'Technical case study of tajweedpage.com: Next.js 14, Firebase, Gemini RAG study assistant, and verified Search Console data (Sep–Dec 2026).',
     canonical: 'https://www.abuqitmirlabs.tech/case-studies/tajweedpage',
-    ogTitle: 'TajweedPage Case Study: 20+ Countries in 10 Days | AI SEO',
-    ogDescription: 'How AbuQitmirLabs built TajweedPage.com in 10 days: Next.js SSR, RAG AI Tajweed tutor, and programmatic SEO ranking across 20+ countries. Full breakdown.',
-    ogImage: 'https://www.abuqitmirlabs.tech/images/blog-covers/measure-marketing-roi-without-tracking-2f8e9a63.webp'
+    ogTitle: 'TajweedPage Case Study | Next.js & AI | AbuQitmirLabs',
+    ogDescription: 'Technical case study of tajweedpage.com: Next.js 14, Firebase, Gemini RAG study assistant, and verified Search Console data (Sep–Dec 2026).',
+    ogImage: 'https://www.abuqitmirlabs.tech/images/case-study-tajweedpage.webp'
+  },
+  '/case-studies/ghastlypages': {
+    title: 'GhastlyPages Case Study | TanStack & Edge | AbuQitmirLabs',
+    description: 'Technical case study of ghastlypages.com: React 19, TanStack Start, PostgreSQL, Cloudflare Workers, and verified database metrics (Dec 2026).',
+    canonical: 'https://www.abuqitmirlabs.tech/case-studies/ghastlypages',
+    ogTitle: 'GhastlyPages Case Study | TanStack & Edge | AbuQitmirLabs',
+    ogDescription: 'Technical case study of ghastlypages.com: React 19, TanStack Start, PostgreSQL, Cloudflare Workers, and verified database metrics (Dec 2026).',
+    ogImage: 'https://www.abuqitmirlabs.tech/images/case-study-ghastlypages.webp'
   },
   '/blog': {
     title: 'Software, AI & SEO Engineering Playbooks | AbuQitmirLabs',

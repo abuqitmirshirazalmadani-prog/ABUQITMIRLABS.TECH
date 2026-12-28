@@ -353,14 +353,14 @@ export const customWebDevBlogInitialHtml = `
           GhastlyPages.com: Bilingual Fiction Platform &amp; Custom Audio Engine
         </h2>
         <p class="text-neutral-300">
-          GhastlyPages is a bilingual horror fiction platform — short stories in English and Urdu, with a cassette-player-style audio reader, a community submission system, and a reader base that has grown to over 5,000 readers.
+          GhastlyPages is a bilingual horror fiction platform — short stories in English and Urdu, with an audio section, a community submission system, and 440 visits in the last 30 days (29 Nov – 28 Dec 2026).
         </p>
         <p class="text-neutral-300">The platform required:</p>
         <ul class="list-disc pl-6 space-y-2 text-neutral-300 text-sm">
           <li>A bilingual content architecture supporting right-to-left Urdu rendering alongside English</li>
           <li>A custom audio playback interface styled as a cassette player — no off-the-shelf component exists for this</li>
           <li>A moderated community submission system with editorial review workflow</li>
-          <li>A content catalogue of 100+ stories with filtering, tagging, and search</li>
+          <li>A content catalogue of 55 published stories (plus 6 blog posts) across eight categories</li>
         </ul>
         <p class="text-neutral-300">
           Every element was custom — built from database schema through frontend component library to deployment. For a deeper look at our AI-integrated web work, see the <a href="/case-studies/tajweedpage" class="text-[#ccff00] underline font-medium hover:opacity-80">TajweedPage.com case study</a> — a RAG-based AI Tajweed teacher built on a custom retrieval-augmented generation pipeline.

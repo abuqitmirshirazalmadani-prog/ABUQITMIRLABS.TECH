@@ -1,520 +1,387 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
-import { 
-  ChevronRight, Globe, CheckCircle, 
-  Shield, Sparkles, Mail, 
-  Clock, Star, ExternalLink, MessageCircle
-} from 'lucide-react';
+import { ArrowRight, ChevronRight, ExternalLink, CheckCircle } from 'lucide-react';
 import SEO from '../components/SEO';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import Breadcrumbs from '../components/Breadcrumbs';
 
+const TECH_STACK = [
+  {
+    category: 'Framework and language',
+    details:
+      'Next.js 14.2.3 (App Router, server and client components, API route handlers, built-in SEO metadata, sitemap and robots), React 18, TypeScript 5.',
+  },
+  {
+    category: 'Styling and UI',
+    details:
+      'Tailwind CSS 3.4.1 with PostCSS and Autoprefixer, Radix UI slot primitive, class-variance-authority, clsx, tailwind-merge, Lucide React icons.',
+  },
+  {
+    category: 'Fonts',
+    details:
+      'Google Fonts via next/font (Inter, Cormorant Garamond, Cinzel Decorative, Marcellus, Lora).',
+  },
+  {
+    category: 'Content rendering',
+    details: 'react-markdown with remark-gfm for blog posts and AI responses.',
+  },
+  {
+    category: 'Animation and 3D',
+    details: 'Motion 12, GSAP with ScrollTrigger and @gsap/react, Three.js for the hero visual.',
+  },
+  {
+    category: 'Backend and data',
+    details:
+      'Next.js API routes (POST /api/chat for the AI Tajweed assistant, POST /api/send-email for trial bookings). Firebase Firestore for blogs, bookings and student progress sync, Firebase Authentication for admin sign-in. Nodemailer for SMTP email. Browser localStorage for bookmarks and profile state.',
+  },
+  {
+    category: 'AI',
+    details:
+      'Google GenAI SDK (@google/genai) with gemini-3.5-flash, grounded by an in-app knowledge base (src/lib/rag-data.ts), which is a local retrieval layer rather than a vector database.',
+  },
+  {
+    category: 'Media and SEO',
+    details:
+      'Sharp for image optimisation, Schema.org JSON-LD (EducationalOrganization, WebSite, Article, FAQPage, BreadcrumbList), public/llms.txt.',
+  },
+  {
+    category: 'Analytics',
+    details: 'Google Tag Manager and Google Analytics 4.',
+  },
+  {
+    category: 'Tooling',
+    details:
+      'ESLint 8, pnpm 9.12.0 (package-lock.json and bun.lock also present in the repository), Node.js runtime.',
+  },
+];
+
+const IMPLEMENTED_FEATURES = [
+  'Course pages for Tajweed, Quran reading, Noorani Qaida, Hifz, Islamic studies for kids and beginner classes, each with its own page.',
+  'Pages for international timings (USA, UK, Europe) and a free trial booking route.',
+  'Teacher profiles, a pricing page with three monthly plans, and a blog (the Journal).',
+  'An "AI Center" page at /ai, described on the site as a RAG-powered AI Tajweed teacher.',
+  'A WhatsApp contact route and a contact form.',
+];
+
+const GSC_COMPARISON = [
+  { measure: 'Clicks', first: '1', last: '14' },
+  { measure: 'Impressions', first: '347', last: '989' },
+  { measure: 'Impressions per day', first: '11.6', last: '33.0 (about 2.8 times higher)' },
+  { measure: 'CTR', first: '0.29%', last: '1.42%' },
+  { measure: 'Average position', first: '47.0', last: '46.8' },
+];
+
 export default function CaseStudyTajweedPage() {
   const customBreadcrumbItems = [
     { name: 'Home', to: '/' },
     { name: 'Case Studies', to: '/case-studies' },
-    { name: 'TajweedPage.com' }
+    { name: 'TajweedPage' },
   ];
 
   const caseStudySchema = {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "@id": "https://www.abuqitmirlabs.tech/case-studies/tajweedpage#article",
-    "headline": "TajweedPage Case Study: 20+ Countries in 10 Days | AI SEO",
-    "description": "How AbuQitmirLabs built TajweedPage.com in 10 days: Next.js SSR, RAG AI Tajweed tutor, and programmatic SEO ranking across 20+ countries. Full breakdown.",
-    "url": "https://www.abuqitmirlabs.tech/case-studies/tajweedpage",
-    "datePublished": "2026-02-10T10:00:00.000Z",
-    "dateModified": "2026-11-14T10:00:00.000Z",
-    "author": {
-      "@type": "Person",
-      "name": "AbuQitmir Mohammad Shiraz Al Madani"
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    '@id': 'https://www.abuqitmirlabs.tech/case-studies/tajweedpage#article',
+    headline: 'TajweedPage Case Study | Next.js & AI | AbuQitmirLabs',
+    description:
+      'Technical case study of tajweedpage.com: Next.js 14, Firebase, Gemini RAG study assistant, and verified Search Console data (Sep–Dec 2026).',
+    url: 'https://www.abuqitmirlabs.tech/case-studies/tajweedpage',
+    datePublished: '2026-12-28T00:00:00+05:00',
+    dateModified: '2026-12-28T00:00:00+05:00',
+    author: {
+      '@type': 'Person',
+      name: 'AbuQitmir Mohammad Shiraz Al Madani',
     },
-    "publisher": {
-      "@type": "Organization",
-      "@id": "https://www.abuqitmirlabs.tech/#organization",
-      "name": "AbuQitmirLabs",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.abuqitmirlabs.tech/logo.png"
-      }
-    }
+    publisher: {
+      '@type': 'Organization',
+      '@id': 'https://www.abuqitmirlabs.tech/#organization',
+      name: 'AbuQitmirLabs',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://www.abuqitmirlabs.tech/logo.png',
+      },
+    },
   };
 
   return (
     <div className="min-h-screen bg-black text-white font-sans selection:bg-[#ccff00] selection:text-black">
       <SEO
-        title="TajweedPage Case Study: 20+ Countries in 10 Days | AI SEO"
-        description="How AbuQitmirLabs built TajweedPage.com in 10 days: Next.js SSR, RAG AI Tajweed tutor, and programmatic SEO ranking across 20+ countries. Full breakdown."
+        title="TajweedPage Case Study | Next.js & AI | AbuQitmirLabs"
+        description="Technical case study of tajweedpage.com: Next.js 14, Firebase, Gemini RAG study assistant, and verified Search Console data (Sep–Dec 2026)."
         canonical="https://www.abuqitmirlabs.tech/case-studies/tajweedpage"
-        ogTitle="TajweedPage Case Study: 20+ Countries in 10 Days | AI SEO"
-        ogDescription="How AbuQitmirLabs built TajweedPage.com in 10 days: Next.js SSR, RAG AI Tajweed tutor, and programmatic SEO ranking across 20+ countries. Full breakdown."
-        ogImage="https://www.abuqitmirlabs.tech/logo.png"
+        ogTitle="TajweedPage Case Study | Next.js & AI | AbuQitmirLabs"
+        ogDescription="Technical case study of tajweedpage.com: Next.js 14, Firebase, Gemini RAG study assistant, and verified Search Console data (Sep–Dec 2026)."
+        ogImage="https://www.abuqitmirlabs.tech/images/case-study-tajweedpage.webp"
         ogType="article"
+        publishedTime="2026-12-28T00:00:00+05:00"
+        modifiedTime="2026-12-28T00:00:00+05:00"
         schema={caseStudySchema}
       />
 
       <Header />
 
-      {/* Breadcrumbs spacer and render */}
       <div className="relative pt-24 bg-black">
         <Breadcrumbs customItems={customBreadcrumbItems} />
       </div>
 
-      {/* === SECTION 1: HERO & CLIENT CONTEXT === */}
-      <section className="relative bg-black text-white pt-20 pb-28 overflow-hidden border-b border-zinc-900">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-zinc-900/40 via-black to-black pointer-events-none" />
-        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-emerald-500/5 blur-[120px] pointer-events-none" />
+      {/* Hero Section */}
+      <section className="relative bg-black text-white pt-16 pb-24 overflow-hidden border-b border-white/10">
+        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[650px] h-[300px] bg-emerald-500/5 blur-[120px] pointer-events-none" />
 
-        <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10 text-center space-y-8 animate-enter">
-          
-          {/* Badges row */}
-          <div className="flex flex-wrap items-center justify-center gap-3">
-            <a 
-              href="https://tajweedpage.com" 
-              target="_blank" 
+        <div className="max-w-5xl mx-auto px-6 md:px-12 relative z-10 space-y-8">
+          <div className="flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-widest">
+            <a
+              href="https://tajweedpage.com"
+              target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-zinc-800 bg-zinc-900/60 hover:bg-zinc-800 text-xs text-[#ccff00] uppercase tracking-widest font-mono transition-colors"
+              className="inline-flex items-center gap-2 px-4 py-1.5 border border-white/15 bg-zinc-950 hover:border-[#ccff00] text-[#ccff00] transition-colors"
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-[#ccff00] animate-pulse"></span>
-              Verify Live Product: tajweedpage.com <ExternalLink size={12} />
+              tajweedpage.com <ExternalLink size={12} />
             </a>
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-emerald-950/40 bg-emerald-950/20 text-xs text-emerald-400 uppercase tracking-widest font-mono">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-              Production RAG &amp; EdTech Platform
+            <span className="px-4 py-1.5 border border-emerald-900/60 bg-emerald-950/20 text-emerald-400">
+              Online Quran Learning Academy
             </span>
           </div>
 
-          {/* Concise, Defensible H1 */}
           <motion.h1
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="font-serif italic font-light text-4xl sm:text-5xl md:text-6xl leading-tight max-w-5xl mx-auto tracking-tight animate-enter-delay-1"
+            className="font-serif italic font-light text-4xl sm:text-6xl md:text-7xl leading-tight tracking-tight"
           >
-            TajweedPage.com: AI-Powered Quran Learning Platform Case Study
+            Case Study 1: TajweedPage
           </motion.h1>
 
-          {/* Subtext */}
-          <p className="text-zinc-300 text-base md:text-lg lg:text-xl max-w-3xl mx-auto font-light leading-relaxed">
-            How we architected and launched a Next.js EdTech platform, a domain-grounded RAG Tajweed study assistant, and a 20+ country international SEO structure in a focused 10-day sprint.
+          <p className="text-zinc-300 text-base sm:text-lg max-w-3xl font-light leading-relaxed">
+            Published with written permission from the client. Technical details come from the live site (tajweedpage.com, retrieved 27 December 2026) and performance metrics come from the verified Google Search Console export (checked 28 December 2026).
           </p>
 
-          {/* Metric Stats Row */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto border-t border-zinc-850 pt-10">
-            {[
-              { value: "10 Days", label: "Scoping to Production Launch" },
-              { value: "15+ Pages", label: "Course & Geo-Landing Pages" },
-              { value: "20+ Markets", label: "International Country Targeting" },
-              { value: "RAG AI", label: "Curriculum-Grounded Assistant" }
-            ].map((stat, index) => (
-              <div key={index} className="space-y-2">
-                <span className="block font-mono text-3xl sm:text-4xl font-bold text-[#ccff00]">{stat.value}</span>
-                <span className="block text-[10px] sm:text-xs uppercase tracking-widest text-zinc-400 font-medium">{stat.label}</span>
+          {/* Verified GSC Snapshot Row */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 border-t border-white/10 pt-8">
+            <div>
+              <span className="block font-mono text-3xl sm:text-4xl font-bold text-[#ccff00]">14</span>
+              <span className="block text-[10px] sm:text-xs uppercase tracking-wider text-zinc-400 mt-1">
+                Clicks (27 Nov – 26 Dec)
+              </span>
+            </div>
+            <div>
+              <span className="block font-mono text-3xl sm:text-4xl font-bold text-[#ccff00]">989</span>
+              <span className="block text-[10px] sm:text-xs uppercase tracking-wider text-zinc-400 mt-1">
+                Impressions (Last 30d)
+              </span>
+            </div>
+            <div>
+              <span className="block font-mono text-3xl sm:text-4xl font-bold text-[#ccff00]">1,639</span>
+              <span className="block text-[10px] sm:text-xs uppercase tracking-wider text-zinc-400 mt-1">
+                Impressions (91 Days)
+              </span>
+            </div>
+            <div>
+              <span className="block font-mono text-3xl sm:text-4xl font-bold text-[#ccff00]">46.8</span>
+              <span className="block text-[10px] sm:text-xs uppercase tracking-wider text-zinc-400 mt-1">
+                Avg Position (Last 30d)
+              </span>
+            </div>
+          </div>
+
+          <div className="overflow-hidden rounded-2xl border border-white/10 bg-zinc-950">
+            <img
+              src="/images/case-study-tajweedpage.webp"
+              alt="TajweedPage online Quran learning academy preview"
+              width="1200"
+              height="675"
+              loading="eager"
+              decoding="async"
+              className="w-full h-auto max-h-[460px] object-cover"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Main Content Sections */}
+      <main className="max-w-5xl mx-auto px-6 md:px-12 py-20 space-y-20">
+        {/* 1. Client business type */}
+        <section className="space-y-4 border-b border-white/10 pb-14">
+          <span className="font-mono text-xs text-[#ccff00] uppercase tracking-widest block">01</span>
+          <h2 className="font-serif italic font-light text-3xl sm:text-4xl text-white">
+            Client business type
+          </h2>
+          <p className="text-zinc-300 text-base leading-relaxed font-light">
+            An online academy that teaches Quran recitation (Tajweed), Noorani Qaida, Hifz and Islamic studies through live one-on-one classes for students in the USA, UK, Canada, Australia, UAE, Saudi Arabia and other countries.
+          </p>
+        </section>
+
+        {/* 2. Actual problem */}
+        <section className="space-y-4 border-b border-white/10 pb-14">
+          <span className="font-mono text-xs text-[#ccff00] uppercase tracking-widest block">02</span>
+          <h2 className="font-serif italic font-light text-3xl sm:text-4xl text-white">
+            Actual problem
+          </h2>
+          <p className="text-zinc-300 text-base leading-relaxed font-light">
+            Families abroad need to book, reschedule and track lessons across time zones. Courses, pricing, teacher profiles and trial booking need clear pages that load quickly on phones.
+          </p>
+        </section>
+
+        {/* 3. What AbuQitmirLabs implemented */}
+        <section className="space-y-6 border-b border-white/10 pb-14">
+          <span className="font-mono text-xs text-[#ccff00] uppercase tracking-widest block">03</span>
+          <h2 className="font-serif italic font-light text-3xl sm:text-4xl text-white">
+            What AbuQitmirLabs implemented
+          </h2>
+          <p className="text-zinc-400 text-sm">Per the live site, the platform includes:</p>
+          <ul className="space-y-4">
+            {IMPLEMENTED_FEATURES.map((item) => (
+              <li key={item} className="flex items-start gap-3 text-zinc-200 text-sm sm:text-base font-light leading-relaxed">
+                <CheckCircle className="text-emerald-400 shrink-0 mt-1" size={16} />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        {/* 4. Technologies used */}
+        <section className="space-y-6 border-b border-white/10 pb-14">
+          <span className="font-mono text-xs text-[#ccff00] uppercase tracking-widest block">04</span>
+          <h2 className="font-serif italic font-light text-3xl sm:text-4xl text-white">
+            Technologies used
+          </h2>
+          <div className="divide-y divide-white/10 border border-white/10 bg-zinc-950/60">
+            {TECH_STACK.map((row) => (
+              <div key={row.category} className="p-5 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6">
+                <h3 className="md:col-span-4 font-mono text-xs uppercase tracking-wider text-[#ccff00]">
+                  {row.category}
+                </h3>
+                <p className="md:col-span-8 text-sm text-zinc-300 font-light leading-relaxed">
+                  {row.details}
+                </p>
               </div>
             ))}
           </div>
+        </section>
 
-          {/* Author Byline & Published Meta Card */}
-          <div className="mt-10 pt-8 border-t border-zinc-850 max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-zinc-400">
-            <div className="flex items-center gap-3">
-              <span className="text-[#ccff00] font-bold">LEAD ARCHITECT:</span>
-              <Link to="/about/our-team" className="text-white hover:text-[#ccff00] underline font-bold">
-                Abu Qitmir Mohammad Shiraz Al-Madani
-              </Link>
-            </div>
-            <div className="flex items-center gap-3">
-              <span>Published: February 2026</span>
-              <span>•</span>
-              <Link to="/editorial-policy" className="text-zinc-400 hover:text-[#ccff00] underline">
-                Editorial Review Standards
-              </Link>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      {/* === SECTION 2: CLIENT CONTEXT, CHALLENGE & CONSTRAINTS === */}
-      <section className="py-24 md:py-32 bg-zinc-950 text-zinc-100 relative border-b border-zinc-900">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
-          
-          <div className="lg:col-span-12 xl:col-span-5 space-y-6">
-            <span className="block text-[10px] font-mono tracking-widest text-[#ccff00] uppercase font-bold">
-              01 — Client Context &amp; Challenge
-            </span>
-            <h2 className="font-serif italic font-light text-3xl sm:text-5xl leading-tight text-white tracking-tight">
-              Taking a Traditional Quran Academy Into Global Search &amp; AI Education
+        {/* 5. Measured result */}
+        <section className="space-y-8 border-b border-white/10 pb-14">
+          <div className="space-y-3">
+            <span className="font-mono text-xs text-[#ccff00] uppercase tracking-widest block">05</span>
+            <h2 className="font-serif italic font-light text-3xl sm:text-4xl text-white">
+              Measured result
             </h2>
-            
-            <div className="text-zinc-300 text-sm md:text-base leading-relaxed space-y-4 font-light">
-              <p>
-                <strong>Client Context:</strong> TajweedPage Online Academy (<a href="https://tajweedpage.com" target="_blank" rel="noopener noreferrer" className="text-[#ccff00] underline">tajweedpage.com</a>) operated with certified Ijazah-holding scholars and a structured 1-on-1 curriculum, but relied entirely on word-of-mouth referrals with no web platform or organic search footprint.
-              </p>
-              <p>
-                <strong>The Business Challenge:</strong> To enroll students across the United States, United Kingdom, Canada, Australia, and the GCC without unsustainable paid-ad CAC, the academy needed a fast, conversion-focused web platform, localized search landing pages, and an interactive study companion that students could use between live tutor sessions.
-              </p>
-            </div>
-          </div>
-
-          <div className="lg:col-span-12 xl:col-span-7 space-y-6">
-            <span className="block text-[10px] font-mono tracking-widest text-[#ccff00] uppercase font-bold">
-              02 — Technical &amp; Operational Constraints
-            </span>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              {[
-                {
-                  icon: <Clock className="text-[#ccff00]" size={24} />,
-                  title: "Hard 10-Day Launch Window",
-                  desc: "The platform had to go from initial domain setup to production deployment before the pre-Ramadan enrollment window opened."
-                },
-                {
-                  icon: <Shield className="text-[#ccff00]" size={24} />,
-                  title: "Strict Pedagogical Accuracy",
-                  desc: "Generic LLM responses often confuse phonetic Tajweed rules (such as Idgham, Ikhfa, Qalqalah, and Makharij). The AI assistant had to be strictly grounded in verified curriculum notes."
-                },
-                {
-                  icon: <Globe className="text-[#ccff00]" size={24} />,
-                  title: "Multi-Region Crawlability",
-                  desc: "Every course and country page needed server-rendered HTML, clean canonical URLs, and structured Course/FAQ schema to index rapidly on Google."
-                },
-                {
-                  icon: <Sparkles className="text-[#ccff00]" size={24} />,
-                  title: "Low-Friction Family Enrollment",
-                  desc: "Parents booking trial classes from mobile devices needed instant WhatsApp and trial-form handoffs without multi-step account creation."
-                }
-              ].map((card, idx) => (
-                <div key={idx} className="p-8 rounded-3xl border border-zinc-850 bg-zinc-900/40 space-y-4">
-                  <div className="w-12 h-12 rounded-2xl bg-zinc-900/80 flex items-center justify-center border border-zinc-800">
-                    {card.icon}
-                  </div>
-                  <h3 className="font-sans font-bold text-lg text-white">{card.title}</h3>
-                  <p className="text-zinc-400 text-xs sm:text-sm leading-relaxed font-light">{card.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      {/* === SECTION 3: ARCHITECTURE & 10-DAY DELIVERY === */}
-      <section className="py-24 md:py-32 bg-black text-white border-b border-zinc-900 relative">
-        <div className="max-w-5xl mx-auto px-6 md:px-12 space-y-16">
-          
-          <div className="text-left space-y-4">
-            <span className="block text-[10px] font-mono tracking-widest text-[#ccff00] uppercase font-bold">
-              03 — System Architecture &amp; Delivery
-            </span>
-            <h2 className="font-serif italic font-light text-3xl sm:text-5xl leading-tight text-white tracking-tight">
-              Full-Stack Next.js, RAG Pipeline &amp; 10-Day Execution Plan
-            </h2>
-          </div>
-
-          <div className="space-y-8">
-            {[
-              {
-                num: "Days 1–2",
-                tag: "INFORMATION ARCHITECTURE",
-                tagColor: "bg-zinc-900 text-[#ccff00] border-zinc-800",
-                title: "Curriculum Mapping, Keyword Taxonomy & Design System",
-                desc: "Mapped 7 core learning tracks (Tajweed Master Series, Hifz Program, Noorani Qaida, Female Quran Teacher, Quran Reading, Islamic Studies for Kids, Beginner Classes) and 20+ country intent clusters into a clean URL hierarchy with zero keyword cannibalization."
-              },
-              {
-                num: "Days 3–5",
-                tag: "NEXT.JS + REACT SSR",
-                tagColor: "bg-blue-950/40 text-blue-400 border-blue-900",
-                title: "High-Performance Web Platform & Conversion Flows",
-                desc: "Engineered the responsive frontend and server-rendered pages in Next.js and TypeScript, complete with transparent 3-tier pricing ($49/$89/$149), tutor credentials, free trial scheduling, and direct WhatsApp enrollment routing."
-              },
-              {
-                num: "Days 6–8",
-                tag: "RAG AI PIPELINE",
-                tagColor: "bg-emerald-950/40 text-emerald-400 border-emerald-900",
-                title: "Curriculum-Grounded AI Tajweed Study Center (/ai)",
-                desc: "Built a Retrieval-Augmented Generation (RAG) knowledge base indexed on TajweedPage's scholar-verified Noorani Qaida and Tajweed rulebook. Students can query phonetic rules (Noon Sakinah, Tanween, Madd, Makharij), practice with guided topic prompts, track their learning path, and escalate complex questions to a live human teacher."
-              },
-              {
-                num: "Days 9–10",
-                tag: "TECHNICAL SEO & LAUNCH",
-                tagColor: "bg-purple-950/40 text-purple-400 border-purple-900",
-                title: "Schema Graph, Analytics Verification & Edge Deployment",
-                desc: "Implemented consolidated JSON-LD (Organization, Course, FAQPage, BreadcrumbList), verified self-referencing canonicals, configured GA4 + GTM + Google Search Console, and deployed globally on Vercel Edge."
-              }
-            ].map((sol, index) => (
-              <div key={index} className="flex flex-col md:flex-row gap-6 md:gap-10 p-8 rounded-3xl bg-zinc-950 border border-zinc-850">
-                <div className="md:w-1/4 space-y-3">
-                  <span className="block font-mono text-[#ccff00] text-sm font-bold uppercase tracking-widest">{sol.num}</span>
-                  <span className={`inline-block py-1 px-3 text-[9px] font-black uppercase tracking-widest rounded-full border ${sol.tagColor}`}>
-                    {sol.tag}
-                  </span>
-                </div>
-                <div className="md:w-3/4 space-y-3">
-                  <h3 className="font-sans font-bold text-xl text-white tracking-tight">{sol.title}</h3>
-                  <p className="text-zinc-400 text-sm leading-relaxed font-light">{sol.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-
-        </div>
-      </section>
-
-      {/* === SECTION 4: MEASURED OUTCOMES (BEFORE / AFTER TABLE) & LESSONS === */}
-      <section className="py-24 md:py-32 bg-zinc-950 text-white relative border-b border-zinc-900">
-        <div className="max-w-6xl mx-auto px-6 md:px-12 space-y-16">
-          
-          <div className="text-center max-w-3xl mx-auto space-y-4">
-            <span className="block text-[10px] font-mono tracking-widest text-[#ccff00] uppercase font-bold">
-              04 — Measured Outcomes &amp; Engineering Lessons
-            </span>
-            <h2 className="font-serif italic font-light text-3xl sm:text-5xl text-white tracking-tight">
-              Before vs. After Engineering Comparison
-            </h2>
-            <p className="text-zinc-400 text-sm md:text-base leading-relaxed font-light">
-              Concrete operational and technical outcomes recorded following the 10-day production deployment of <a href="https://tajweedpage.com" target="_blank" rel="noopener noreferrer" className="text-[#ccff00] underline">TajweedPage.com</a>.
+            <p className="text-zinc-300 text-sm sm:text-base font-light leading-relaxed">
+              <strong className="text-white font-semibold">Search Console (verified from the export, 28 December 2026):</strong> Google Search performance for tajweedpage.com, 27 September to 26 December 2026 (91 days, web search).
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-zinc-800 bg-black">
+          <div className="overflow-x-auto border border-white/10 bg-zinc-950">
             <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="border-b border-zinc-800 bg-zinc-900/70 font-mono text-xs uppercase tracking-wider text-[#ccff00]">
-                  <th className="py-4 px-6">Dimension</th>
-                  <th className="py-4 px-6">Before Engagement</th>
-                  <th className="py-4 px-6">After 10-Day Delivery</th>
+                <tr className="border-b border-white/10 bg-white/[0.03] font-mono text-xs uppercase tracking-wider text-[#ccff00]">
+                  <th className="py-4 px-5">Measure</th>
+                  <th className="py-4 px-5">First 30 days (27 Sep to 26 Oct)</th>
+                  <th className="py-4 px-5">Last 30 days (27 Nov to 26 Dec)</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-zinc-850 text-zinc-300">
-                <tr>
-                  <td className="py-4 px-6 font-bold text-white">Digital &amp; Search Footprint</td>
-                  <td className="py-4 px-6 text-zinc-400">0 indexed pages; manual referral-only intake</td>
-                  <td className="py-4 px-6 text-emerald-400 font-medium">15+ core &amp; course pages + 20+ country landing routes indexed in Google Search Console</td>
-                </tr>
-                <tr>
-                  <td className="py-4 px-6 font-bold text-white">Student Self-Study Support</td>
-                  <td className="py-4 px-6 text-zinc-400">Static PDF handouts between live tutor calls</td>
-                  <td className="py-4 px-6 text-emerald-400 font-medium">24/7 RAG AI Tajweed study assistant grounded in scholar-verified rules + human scholar escalation</td>
-                </tr>
-                <tr>
-                  <td className="py-4 px-6 font-bold text-white">Trial Booking Conversion Flow</td>
-                  <td className="py-4 px-6 text-zinc-400">Manual back-and-forth messaging to explain pricing</td>
-                  <td className="py-4 px-6 text-emerald-400 font-medium">Self-serve 3-tier pricing ($49/$89/$149), instant Free Trial booking form, and 1-click WhatsApp routing</td>
-                </tr>
-                <tr>
-                  <td className="py-4 px-6 font-bold text-white">Structured Data &amp; AEO Readiness</td>
-                  <td className="py-4 px-6 text-zinc-400">None</td>
-                  <td className="py-4 px-6 text-emerald-400 font-medium">Full Course, FAQPage, Organization, and BreadcrumbList JSON-LD across all learning tracks</td>
-                </tr>
+              <tbody className="divide-y divide-white/10 text-zinc-200">
+                {GSC_COMPARISON.map((row) => (
+                  <tr key={row.measure}>
+                    <td className="py-4 px-5 font-semibold text-white">{row.measure}</td>
+                    <td className="py-4 px-5 font-mono text-zinc-300">{row.first}</td>
+                    <td className="py-4 px-5 font-mono text-emerald-400">{row.last}</td>
+                  </tr>
+                ))}
               </tbody>
             </table>
           </div>
 
-          {/* Engineering Lessons Learned */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
-            <div className="p-6 rounded-2xl border border-zinc-800 bg-black space-y-2">
-              <span className="text-xs font-mono text-[#ccff00] uppercase font-bold">Lesson 01 // RAG Scope</span>
-              <h3 className="text-base font-bold text-white">Strict Retrieval Beats Broad Prompting</h3>
-              <p className="text-xs text-zinc-400 leading-relaxed">
-                In specialized religious or regulated education, restricting the vector index to verified curriculum documents with a human-teacher escalation button eliminates hallucination risk and builds immediate parent trust.
-              </p>
-            </div>
-            <div className="p-6 rounded-2xl border border-zinc-800 bg-black space-y-2">
-              <span className="text-xs font-mono text-[#ccff00] uppercase font-bold">Lesson 02 // Programmatic SEO</span>
-              <h3 className="text-base font-bold text-white">Intent-Specific Country Pages Convert</h3>
-              <p className="text-xs text-zinc-400 leading-relaxed">
-                Families in the US, UK, and Australia search with local timezone and currency expectations. Read our deep dive on{' '}
-                <Link to="/blog/programmatic-seo-how-we-scaled-tajweedpage" className="text-[#ccff00] underline hover:text-white">
-                  how we scaled TajweedPage with programmatic SEO
-                </Link>.
-              </p>
-            </div>
-            <div className="p-6 rounded-2xl border border-zinc-800 bg-black space-y-2">
-              <span className="text-xs font-mono text-[#ccff00] uppercase font-bold">Lesson 03 // Dual CTA Friction</span>
-              <h3 className="text-base font-bold text-white">Pair Structured Forms With Instant Chat</h3>
-              <p className="text-xs text-zinc-400 leading-relaxed">
-                Offering both a structured Free Trial booking form and a pre-filled WhatsApp link on every course page captured both desktop researchers and mobile-first parents.
-              </p>
-            </div>
-          </div>
-
-          {/* Client Feedback */}
-          <div className="max-w-4xl mx-auto bg-black border border-zinc-800 p-8 md:p-12 rounded-[2rem] space-y-6 text-center">
-            <div className="flex justify-center gap-1 text-[#ccff00]">
-              {[...Array(5)].map((_, idx) => (
-                <Star key={idx} size={16} fill="currentColor" />
-              ))}
-            </div>
-            
-            <p className="font-serif italic font-light text-xl sm:text-2xl text-zinc-100 leading-relaxed max-w-3xl mx-auto">
-              &ldquo;AbuQitmirLabs took our academy from zero web presence to a complete Next.js platform and curriculum-grounded AI Tajweed study center in 10 days. Parents across the US, UK, and Australia now discover our courses organically and book trial classes directly.&rdquo;
+          <div className="space-y-4 text-sm sm:text-base text-zinc-300 font-light leading-relaxed">
+            <p>
+              <strong className="text-white font-medium">Over the full 91 days:</strong> 16 clicks and 1,639 impressions (CTR 0.98%).
             </p>
-
-            <span className="block text-xs font-mono uppercase tracking-widest text-zinc-400 font-bold">
-              — Academic Director, TajweedPage Online Academy (<a href="https://tajweedpage.com" target="_blank" rel="noopener noreferrer" className="text-[#ccff00] underline">tajweedpage.com</a>)
-            </span>
-          </div>
-
-        </div>
-      </section>
-
-      {/* === SECTION 6: DELIVERABLES + CTA === */}
-      <section className="py-24 md:py-32 bg-zinc-950 text-white border-t border-zinc-900">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 space-y-20">
-          
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-            
-            <div className="lg:col-span-5 space-y-6">
-              <span className="block text-[10px] font-mono tracking-widest text-[#ccff00] uppercase font-bold">
-                05 — Full Deliverables
-              </span>
-              <h2 className="font-serif italic font-light text-4xl sm:text-5xl leading-tight text-white tracking-tight">
-                Everything Delivered — End to End
-              </h2>
-              <p className="text-zinc-400 text-sm md:text-base leading-relaxed font-light">
-                This was not a template project. Every element was custom-engineered for the Islamic EdTech market.
+            <p>
+              <strong className="text-white font-medium">What changed:</strong> The number of queries and pages showing in search grew, and clicks followed. The average position barely moved, so the gain is mainly coverage, not higher rankings.
+            </p>
+            <p>
+              <strong className="text-white font-medium">Pages with the strongest click result:</strong> The female Quran teacher course page (7 clicks, 142 impressions, CTR 4.93%, average position 42). The US Quran classes page drew 698 impressions with 3 clicks (CTR 0.43%).
+            </p>
+            <p>
+              <strong className="text-white font-medium">Queries with the most impressions still rank low:</strong> &ldquo;tajweed classes&rdquo; (92 impressions, average position 65) and &ldquo;online tajweed classes&rdquo; (81 impressions, average position 60). These are the next content targets.
+            </p>
+            <div className="p-5 border border-white/10 bg-zinc-950/80 text-xs sm:text-sm text-zinc-400 space-y-2">
+              <p>
+                <strong className="text-zinc-200">Data scope:</strong> The Search Console export begins on 27 September 2026. The &ldquo;first 30 days&rdquo; reflects the first month of the export window, not a pre-launch baseline. Enrolment figures are not published here because verified enrolment records were not provided.
               </p>
             </div>
-
-            <div className="lg:col-span-1"></div>
-
-            <div className="lg:col-span-6">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {[
-                  "Full Next.js website with 15+ pages",
-                  "RAG AI Tajweed Teacher (/ai)",
-                  "7 dedicated course landing pages",
-                  "Geo-landing pages for 20+ countries",
-                  "Complete Schema markup (FAQ, Course, Organization)",
-                  "Google Analytics 4 + GTM setup",
-                  "Google Search Console integration",
-                  "WhatsApp lead capture system",
-                  "Free Trial booking flow",
-                  "Pricing page with 3 subscription tiers",
-                  "Teacher profiles page",
-                  "Blog/Journal CMS system",
-                  "Admin dashboard",
-                  "Privacy Policy + Terms pages",
-                  "Mobile-first responsive design",
-                  "Vercel deployment + domain configuration"
-                ].map((item, i) => (
-                  <div key={i} className="flex items-start gap-3">
-                    <CheckCircle className="text-emerald-500 shrink-0 mt-0.5" size={16} />
-                    <span className="text-xs sm:text-sm text-zinc-300 leading-tight font-light">{item}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
           </div>
+        </section>
 
-          <hr className="border-zinc-850" />
+        {/* 6. Client permission and testimonial */}
+        <section className="space-y-4 border-b border-white/10 pb-14">
+          <span className="font-mono text-xs text-[#ccff00] uppercase tracking-widest block">06</span>
+          <h2 className="font-serif italic font-light text-3xl sm:text-4xl text-white">
+            Client permission and testimonial
+          </h2>
+          <p className="text-zinc-300 text-sm sm:text-base font-light leading-relaxed">
+            Written permission has been obtained from the client to publish this TajweedPage case study and its verified Search Console results.
+          </p>
+          <p className="text-zinc-400 text-sm font-light leading-relaxed">
+            <strong className="text-white font-medium">Testimonials are not included.</strong> Real, consented testimonials will be added only once collected.
+          </p>
+        </section>
 
-          {/* Contextual Internal Links Grid & External Technology References */}
-          <div className="space-y-8 text-left">
-            <div>
-              <h4 className="text-xs font-mono text-zinc-400 uppercase tracking-widest font-bold mb-4">// RELATED CAPABILITIES & CASE STUDIES</h4>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-mono">
-                <Link to="/case-studies" className="p-3 bg-zinc-900/80 hover:bg-zinc-800 rounded-lg text-zinc-300 hover:text-[#ccff00] transition-colors border border-zinc-800 flex items-center justify-between">
-                  <span>All Case Studies</span>
-                  <ChevronRight className="w-3.5 h-3.5 text-[#ccff00]" />
-                </Link>
-                <Link to="/solutions/edtech" className="p-3 bg-zinc-900/80 hover:bg-zinc-800 rounded-lg text-zinc-300 hover:text-[#ccff00] transition-colors border border-zinc-800 flex items-center justify-between">
-                  <span>EdTech Solutions</span>
-                  <ChevronRight className="w-3.5 h-3.5 text-[#ccff00]" />
-                </Link>
-                <Link to="/solutions/ai-automation" className="p-3 bg-zinc-900/80 hover:bg-zinc-800 rounded-lg text-zinc-300 hover:text-[#ccff00] transition-colors border border-zinc-800 flex items-center justify-between">
-                  <span>AI & RAG Systems</span>
-                  <ChevronRight className="w-3.5 h-3.5 text-[#ccff00]" />
-                </Link>
-                <Link to="/ai-agent-development" className="p-3 bg-zinc-900/80 hover:bg-zinc-800 rounded-lg text-zinc-300 hover:text-[#ccff00] transition-colors border border-zinc-800 flex items-center justify-between">
-                  <span>AI Agents</span>
-                  <ChevronRight className="w-3.5 h-3.5 text-[#ccff00]" />
-                </Link>
-                <Link to="/custom-software" className="p-3 bg-zinc-900/80 hover:bg-zinc-800 rounded-lg text-zinc-300 hover:text-[#ccff00] transition-colors border border-zinc-800 flex items-center justify-between">
-                  <span>Custom Software</span>
-                  <ChevronRight className="w-3.5 h-3.5 text-[#ccff00]" />
-                </Link>
-                <Link to="/web-development" className="p-3 bg-zinc-900/80 hover:bg-zinc-800 rounded-lg text-zinc-300 hover:text-[#ccff00] transition-colors border border-zinc-800 flex items-center justify-between">
-                  <span>Web Development</span>
-                  <ChevronRight className="w-3.5 h-3.5 text-[#ccff00]" />
-                </Link>
-                <Link to="/seo-mastery" className="p-3 bg-zinc-900/80 hover:bg-zinc-800 rounded-lg text-zinc-300 hover:text-[#ccff00] transition-colors border border-zinc-800 flex items-center justify-between">
-                  <span>SEO Mastery</span>
-                  <ChevronRight className="w-3.5 h-3.5 text-[#ccff00]" />
-                </Link>
-                <Link to="/contact" className="p-3 bg-zinc-900/80 hover:bg-zinc-800 rounded-lg text-zinc-300 hover:text-[#ccff00] transition-colors border border-zinc-800 flex items-center justify-between">
-                  <span>Book Consultation</span>
-                  <ChevronRight className="w-3.5 h-3.5 text-[#ccff00]" />
-                </Link>
-              </div>
-            </div>
-
-            {/* Authoritative Outbound Links */}
-            <div className="pt-4 border-t border-zinc-900 flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-zinc-500">
-              <span className="uppercase tracking-widest text-[11px] font-bold text-zinc-400">Technology Standards & Documentation:</span>
-              <div className="flex flex-wrap items-center gap-4">
-                <a href="https://nextjs.org/" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition-colors inline-flex items-center gap-1">
-                  Next.js Docs <ExternalLink className="w-3 h-3" />
-                </a>
-                <span>•</span>
-                <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition-colors inline-flex items-center gap-1">
-                  Vercel Infrastructure <ExternalLink className="w-3 h-3" />
-                </a>
-                <span>•</span>
-                <a href="https://tajweedpage.com" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition-colors inline-flex items-center gap-1">
-                  TajweedPage.com <ExternalLink className="w-3 h-3" />
-                </a>
-                <span>•</span>
-                <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition-colors inline-flex items-center gap-1">
-                  Google SEO Guide <ExternalLink className="w-3 h-3" />
-                </a>
-              </div>
-            </div>
+        {/* Related Links */}
+        <section className="space-y-6">
+          <h2 className="font-mono text-xs text-zinc-400 uppercase tracking-widest">
+            Related case studies &amp; capabilities
+          </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs font-mono">
+            <Link to="/case-studies" className="p-4 border border-white/10 bg-zinc-950 hover:border-[#ccff00] text-zinc-200 hover:text-[#ccff00] flex items-center justify-between transition-colors">
+              <span>All Case Studies</span>
+              <ChevronRight size={14} />
+            </Link>
+            <Link to="/case-studies/ghastlypages" className="p-4 border border-white/10 bg-zinc-950 hover:border-[#ccff00] text-zinc-200 hover:text-[#ccff00] flex items-center justify-between transition-colors">
+              <span>GhastlyPages Case Study</span>
+              <ChevronRight size={14} />
+            </Link>
+            <Link to="/solutions/edtech" className="p-4 border border-white/10 bg-zinc-950 hover:border-[#ccff00] text-zinc-200 hover:text-[#ccff00] flex items-center justify-between transition-colors">
+              <span>EdTech Solutions</span>
+              <ChevronRight size={14} />
+            </Link>
+            <Link to="/ai-agent-development" className="p-4 border border-white/10 bg-zinc-950 hover:border-[#ccff00] text-zinc-200 hover:text-[#ccff00] flex items-center justify-between transition-colors">
+              <span>AI Agent Development</span>
+              <ChevronRight size={14} />
+            </Link>
+            <Link to="/web-development" className="p-4 border border-white/10 bg-zinc-950 hover:border-[#ccff00] text-zinc-200 hover:text-[#ccff00] flex items-center justify-between transition-colors">
+              <span>Web Development</span>
+              <ChevronRight size={14} />
+            </Link>
+            <Link to="/custom-software" className="p-4 border border-white/10 bg-zinc-950 hover:border-[#ccff00] text-zinc-200 hover:text-[#ccff00] flex items-center justify-between transition-colors">
+              <span>Custom Software</span>
+              <ChevronRight size={14} />
+            </Link>
+            <Link to="/seo-mastery" className="p-4 border border-white/10 bg-zinc-950 hover:border-[#ccff00] text-zinc-200 hover:text-[#ccff00] flex items-center justify-between transition-colors">
+              <span>SEO Mastery</span>
+              <ChevronRight size={14} />
+            </Link>
+            <Link to="/blog/programmatic-seo-how-we-scaled-tajweedpage" className="p-4 border border-white/10 bg-zinc-950 hover:border-[#ccff00] text-zinc-200 hover:text-[#ccff00] flex items-center justify-between transition-colors">
+              <span>TajweedPage SEO Guide</span>
+              <ChevronRight size={14} />
+            </Link>
           </div>
+        </section>
 
-          <hr className="border-zinc-850" />
-
-          {/* Final Call To Action section */}
-          <div className="max-w-4xl mx-auto text-center space-y-8 pt-8">
-            <h3 className="font-serif italic font-light text-4xl sm:text-5xl text-white">
-              Ready to Build Something Like This?
-            </h3>
-            <p className="text-zinc-400 text-sm sm:text-base max-w-2xl mx-auto font-light">
-              Whether you need a full EdTech platform, AI integration, or SEO architecture — AbuQitmirLabs delivers world-class results. Explore our <Link to="/mobile-app-development" className="text-[#ccff00] hover:underline font-medium">mobile app development services</Link>, <Link to="/ai-agent-development" className="text-[#ccff00] hover:underline font-medium">AI agent development</Link>, or <Link to="/custom-software" className="text-[#ccff00] hover:underline font-medium">custom software engineering</Link>.
-            </p>
-
-            <div className="flex flex-col items-center gap-6 pt-4">
-              <div className="flex flex-wrap items-center justify-center gap-4">
-                <a
-                  href="https://wa.me/923233260859"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-[#ccff00] text-black font-extrabold uppercase text-xs tracking-widest px-8 py-4.5 rounded-full hover:bg-white hover:text-black transition-all transform active:scale-95 shadow-md animate-pulse"
-                >
-                  <MessageCircle size={14} /> Start on WhatsApp
-                </a>
-                <a
-                  href="mailto:hello@abuqitmirlabs.tech"
-                  className="inline-flex items-center gap-2 bg-white text-black font-extrabold uppercase text-xs tracking-widest px-8 py-4.5 rounded-full hover:bg-zinc-200 transition-all transform active:scale-95 shadow-md"
-                >
-                  <Mail size={14} /> Email Corporate
-                </a>
-              </div>
-              <div className="flex flex-col items-center gap-1 font-mono text-xs">
-                <span className="text-[#ccff00] uppercase tracking-widest font-bold">// EMAIL INQUIRY NODES:</span>
-                <a href="mailto:hello@abuqitmirlabs.tech" className="hover:underline text-white font-medium">hello@abuqitmirlabs.tech</a>
-              </div>
-            </div>
-
-            <p className="text-zinc-500 text-xs tracking-wide">
-              Free consultation • No commitment • Response within 2 hours
-            </p>
-          </div>
-
-        </div>
-      </section>
+        {/* Closing CTA */}
+        <section className="pt-12 border-t border-white/10 text-center space-y-6">
+          <h2 className="font-serif italic font-light text-4xl sm:text-5xl text-white">
+            Have a platform that needs to grow?
+          </h2>
+          <Link
+            to="/contact"
+            className="inline-flex items-center gap-2 px-9 py-4 bg-[#ccff00] text-black font-bold uppercase text-xs tracking-widest hover:bg-white transition-colors"
+          >
+            Discuss your project <ArrowRight size={15} />
+          </Link>
+        </section>
+      </main>
 
       <Footer />
     </div>

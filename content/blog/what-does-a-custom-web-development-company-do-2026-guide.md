@@ -108,7 +108,7 @@ The client's requirements made template builders immediately unworkable:
 
 None of these features exist in a template. Even attempting to approximate them with plugins would have produced an unreliable, slow, and fragile result.
 
-AbuQitmirLabs built GhastlyPages using a modern JavaScript framework with server-side rendering, a custom CMS for editorial management, and a bespoke front-end where every animation and layout decision serves the horror atmosphere the brand requires. The platform launched with 100+ stories and has since grown to 5,000+ readers.
+AbuQitmirLabs built GhastlyPages using React 19 and TanStack Start with server-side rendering, a PostgreSQL backend for editorial management, and a bespoke front-end where every animation and layout decision serves the horror atmosphere the brand requires. Verified database counts (28 December 2026) show 55 published stories (61 with blog posts) and 440 visits in the last 30 days.
 
 The footer of GhastlyPages.com says it plainly: *Built by AbuQitmirLabs — Custom Web Development.*
 

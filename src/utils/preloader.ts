@@ -25,6 +25,7 @@ export const routeLoaders: Record<string, () => Promise<any>> = {
   // Case Studies & Portfolio
   '/case-studies': () => import('../pages/CaseStudiesPage'),
   '/case-studies/tajweedpage': () => import('../pages/CaseStudyTajweedPage'),
+  '/case-studies/ghastlypages': () => import('../pages/CaseStudyGhastlyPagesPage'),
 
   // Solutions
   '/solutions/fintech': () => import('../pages/solutions/FintechSolutionsPage'),

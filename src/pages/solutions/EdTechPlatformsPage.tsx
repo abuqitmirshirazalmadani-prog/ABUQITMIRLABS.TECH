@@ -250,7 +250,7 @@ const EdTechPlatformsPage: React.FC = () => {
                 </div>
                 <div className="p-5 rounded-xl bg-black/40 border border-white/10">
                   <span className="text-xs font-mono text-[#ccff00] uppercase block mb-2">Result</span>
-                  <p className="text-gray-200 text-sm leading-relaxed">Ranked in 20+ countries in 10 days, serving 400+ active students on <a href="https://tajweedpage.com" target="_blank" rel="noopener noreferrer" className="text-[#ccff00] underline">tajweedpage.com</a>.</p>
+                  <p className="text-gray-200 text-sm leading-relaxed">Search Console (27 Sep – 26 Dec 2026): 16 clicks and 1,639 impressions over 91 days, growing from 347 to 989 impressions per 30 days on <a href="https://tajweedpage.com" target="_blank" rel="noopener noreferrer" className="text-[#ccff00] underline">tajweedpage.com</a>.</p>
                 </div>
               </div>
               <div className="flex flex-wrap gap-6 text-xs font-mono">

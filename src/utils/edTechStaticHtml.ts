@@ -426,7 +426,7 @@ export const edTechInitialHtml = `
         </div>
         <div class="p-5 rounded-xl bg-black/40 border border-white/10">
           <span class="text-xs font-mono text-[#ccff00] uppercase block mb-2">Result</span>
-          <p class="text-gray-200 text-sm leading-relaxed">Ranked in 20+ countries in 10 days, serving 400+ active students on <a href="https://tajweedpage.com" target="_blank" rel="noopener noreferrer" class="text-[#ccff00] underline">tajweedpage.com</a>.</p>
+          <p class="text-gray-200 text-sm leading-relaxed">Search Console (27 Sep – 26 Dec 2026): 16 clicks and 1,639 impressions over 91 days, growing from 347 to 989 impressions per 30 days on <a href="https://tajweedpage.com" target="_blank" rel="noopener noreferrer" class="text-[#ccff00] underline">tajweedpage.com</a>.</p>
         </div>
       </div>
       <div class="flex flex-wrap gap-6 text-xs font-mono">

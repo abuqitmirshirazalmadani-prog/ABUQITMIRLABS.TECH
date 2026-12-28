@@ -46,6 +46,7 @@ const ContactPage = lazyWithRetry(() => import('./pages/ContactPage'));
 const BlogPage = lazyWithRetry(() => import('./pages/BlogPage'));
 const CaseStudiesPage = lazyWithRetry(() => import('./pages/CaseStudiesPage'));
 const CaseStudyTajweedPage = lazyWithRetry(() => import('./pages/CaseStudyTajweedPage'));
+const CaseStudyGhastlyPagesPage = lazyWithRetry(() => import('./pages/CaseStudyGhastlyPagesPage'));
 const LuxuryBrandExperiencePage = lazyWithRetry(() => import('./pages/LuxuryBrandExperiencePage'));
 const BrandBuildingPage = lazyWithRetry(() => import('./pages/BrandBuildingPage'));
 const BrandBuildingRestaurantsPage = lazyWithRetry(() => import('./pages/BrandBuildingRestaurantsPage'));
@@ -447,6 +448,7 @@ function AppRoutes() {
 
           <Route path="/case-studies" element={<CaseStudiesPage />} />
           <Route path="/case-studies/tajweedpage" element={<CaseStudyTajweedPage />} />
+          <Route path="/case-studies/ghastlypages" element={<CaseStudyGhastlyPagesPage />} />
           <Route path="/website-contract" element={<WebsiteContractPage />} />
           <Route path="/brand-assets" element={<BrandAssetsPage />} />
           <Route path="/brand-kit" element={<Navigate to="/brand-assets" replace />} />
