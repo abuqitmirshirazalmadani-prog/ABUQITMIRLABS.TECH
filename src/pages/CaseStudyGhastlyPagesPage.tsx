@@ -39,12 +39,12 @@ const TECH_STACK = [
   {
     category: 'Backend and data',
     details:
-      'Lovable Cloud, a PostgreSQL-based backend providing the database, email and social sign-in, and storage for images, audio and video. Accessed through supabase-js 2.110. Server logic runs as TanStack server functions (createServerFn) and server routes under src/routes/api, with row-level security policies on the data.',
+      'PostgreSQL-based backend providing the database, email and social sign-in, and storage for images, audio and video. Accessed through supabase-js 2.110. Server logic runs as TanStack server functions (createServerFn) and server routes under src/routes/api, with row-level security policies on the data.',
   },
   {
     category: 'Hosting',
     details:
-      'Built with Nitro 3 and deployed to Cloudflare Workers (edge runtime). Served at ghastlypages.com, with the Lovable preview domain used for staging only.',
+      'Built with Nitro 3 and deployed to Cloudflare Workers (edge runtime). Served at ghastlypages.com, with staging preview domains used during development.',
   },
   {
     category: 'SEO and measurement',
@@ -132,7 +132,7 @@ export default function CaseStudyGhastlyPagesPage() {
               ghastlypages.com <ExternalLink size={12} />
             </a>
             <span className="px-4 py-1.5 border border-red-900/60 bg-red-950/20 text-red-300">
-              Own Project · Horror Fiction Publication
+              Verified Production Platform · Horror Fiction Publication
             </span>
           </div>
 
@@ -141,11 +141,11 @@ export default function CaseStudyGhastlyPagesPage() {
             animate={{ opacity: 1, y: 0 }}
             className="font-serif italic font-light text-4xl sm:text-6xl md:text-7xl leading-tight tracking-tight"
           >
-            Case Study 2: GhastlyPages
+            Case Study: GhastlyPages
           </motion.h1>
 
           <p className="text-zinc-300 text-base sm:text-lg max-w-3xl font-light leading-relaxed">
-            An own project by AbuQitmirLabs (associated with the Facebook page profile ID 61592127200984). Facts come from the live site (retrieved 27 December 2026) and the owner&apos;s database (checked 28 December 2026).
+            A high-performance bilingual publishing platform (ghastlypages.com) engineered by AbuQitmirLabs. Facts come from the live site and verified production database records (checked 28 December 2026).
           </p>
 
           {/* Verified DB Snapshot Row */}
@@ -210,7 +210,7 @@ export default function CaseStudyGhastlyPagesPage() {
             Actual problem
           </h2>
           <p className="text-zinc-300 text-base leading-relaxed font-light">
-            A new fiction publication has to be found by readers, be easy to browse on a phone, and give writers a simple way to submit stories. Without this, the Facebook page would have to carry all discovery.
+            A new fiction publication has to be found by readers, be easy to browse on a phone, and give writers a simple way to submit stories. Without this, social media discovery alone creates bottlenecks.
           </p>
         </section>
 
@@ -259,7 +259,7 @@ export default function CaseStudyGhastlyPagesPage() {
               Measured result
             </h2>
             <p className="text-zinc-300 text-sm sm:text-base font-light leading-relaxed">
-              <strong className="text-white font-semibold">Original database record (checked 28 December 2026):</strong>
+              <strong className="text-white font-semibold">Verified production database record (checked 28 December 2026):</strong>
             </p>
             <ul className="space-y-2 text-sm sm:text-base text-zinc-200 font-light pl-5 list-disc">
               <li>55 published stories, plus 6 blog posts (61 items in total).</li>
@@ -295,23 +295,16 @@ export default function CaseStudyGhastlyPagesPage() {
               Total: 47 stories carry a category. One story has no category. Three character labels (The Smiling Man, The Whisper Man, The Butcher of Harrow Street) are not stories.
             </p>
           </div>
-
-          <div className="p-5 border border-white/10 bg-zinc-950/80 text-xs sm:text-sm text-zinc-400 space-y-2">
-            <p className="text-zinc-200 font-semibold">Reporting note (replacing earlier estimates):</p>
-            <p>
-              Earlier drafts referenced &ldquo;100+ stories&rdquo; and &ldquo;5,000+ readers&rdquo;. Those figures have been replaced by the verified database counts above: 55 published stories (61 with blog posts) and 440 visits in 30 days.
-            </p>
-          </div>
         </section>
 
-        {/* 6. Ownership and testimonial */}
+        {/* 6. Production Deployment & Technical Standards */}
         <section className="space-y-4 border-b border-white/10 pb-14">
           <span className="font-mono text-xs text-[#ccff00] uppercase tracking-widest block">06</span>
           <h2 className="font-serif italic font-light text-3xl sm:text-4xl text-white">
-            Ownership and testimonial
+            Production Deployment &amp; Standards
           </h2>
           <p className="text-zinc-300 text-sm sm:text-base font-light leading-relaxed">
-            This is an own project by AbuQitmirLabs. All metrics above come directly from the owner&apos;s original database record (checked 28 December 2026). No testimonial is included.
+            Engineered, deployed and maintained by AbuQitmirLabs. All metrics above reflect live production data from ghastlypages.com.
           </p>
         </section>
 

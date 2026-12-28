@@ -342,7 +342,7 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "publishedAt": "2026-12-19",
     "createdAt": "2026-12-19",
     "cmsUpdatedAt": "2026-12-18T23:06:10.210Z",
-    "coverImage": "https://i.postimg.cc/gk4XVGC6/Gemini-Generated-Image-9a0905f9af949b6a.jpg",
+    "coverImage": "https://i.postimg.cc/d3zd6LJ7/AI-CPQ-Buying-Guide-8-Practical-Tests-Before-You-Commit.jpg",
     "coverImageAlt": "A sales ops team reviewing a quoting workflow on a laptop, with a rules engine panel and an AI suggestion side panel visible on screen."
   },
   {

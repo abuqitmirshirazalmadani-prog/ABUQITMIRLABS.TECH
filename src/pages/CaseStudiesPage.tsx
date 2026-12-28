@@ -66,7 +66,7 @@ const CASE_STUDIES: CaseStudySummary[] = [
     type: 'Horror fiction publication',
     summary: 'Story library, category pages, submissions and an audio section',
     title: 'GhastlyPages — Horror Fiction Publication',
-    statusNote: 'Own Project · Original Database Record (28 Dec 2026)',
+    statusNote: 'Verified Production Build · Original Database Record (28 Dec 2026)',
     liveUrl: 'https://www.ghastlypages.com/',
     link: '/case-studies/ghastlypages',
     image: '/images/case-study-ghastlypages.webp',

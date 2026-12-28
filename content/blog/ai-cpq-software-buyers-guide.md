@@ -5,7 +5,7 @@
   "slug": "ai-cpq-software-buyers-guide",
   "metaDescription": "Evaluating AI CPQ software? Learn how AI assists configuration and pricing, why common rollout risks happen, and how to choose the right system.",
   "excerpt": "AI CPQ layers machine learning and generative AI on top of a traditional configure-price-quote engine to accelerate guided selling, margin analysis, and proposal drafting. Based on vendor evaluations and industry operational frameworks, this buyer's guide explains what AI CPQ assists, why rollouts encounter friction, and how to evaluate platforms before you sign.",
-  "coverImage": "https://i.postimg.cc/gk4XVGC6/Gemini-Generated-Image-9a0905f9af949b6a.jpg",
+  "coverImage": "https://i.postimg.cc/d3zd6LJ7/AI-CPQ-Buying-Guide-8-Practical-Tests-Before-You-Commit.jpg",
   "coverImageAlt": "A sales ops team reviewing a quoting workflow on a laptop, with a rules engine panel and an AI suggestion side panel visible on screen.",
   "category": "AI",
   "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
