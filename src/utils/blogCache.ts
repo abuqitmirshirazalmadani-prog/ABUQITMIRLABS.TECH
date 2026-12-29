@@ -35,47 +35,47 @@ export const normalizeSlug = (slug: string): string => {
 export const getCachedPost = (slug: string): CachedPost | null => {
   if (!slug) return null;
   const clean = normalizeSlug(slug);
+  let result: CachedPost | null = null;
   if (memoryCache.has(clean)) {
-    return memoryCache.get(clean)!;
-  }
-  if (typeof window !== 'undefined') {
+    result = memoryCache.get(clean)!;
+  } else if (typeof window !== 'undefined') {
     try {
       const sessionStored = sessionStorage.getItem(`${CACHE_STORAGE_KEY}_${clean}`);
       if (sessionStored) {
-        const parsed = JSON.parse(sessionStored);
-        memoryCache.set(clean, parsed);
-        return parsed;
+        result = JSON.parse(sessionStored);
       }
-    } catch {
-      // ignore sessionStorage error
+    } catch {}
+    if (!result) {
+      try {
+        const localStored = localStorage.getItem(`${CACHE_STORAGE_KEY}_${clean}`);
+        if (localStored) {
+          result = JSON.parse(localStored);
+        }
+      } catch {}
     }
-    try {
-      const localStored = localStorage.getItem(`${CACHE_STORAGE_KEY}_${clean}`);
-      if (localStored) {
-        const parsed = JSON.parse(localStored);
-        memoryCache.set(clean, parsed);
-        return parsed;
-      }
-    } catch {
-      // ignore localStorage error
-    }
-    try {
-      const registryRaw = localStorage.getItem(CUSTOM_POSTS_REGISTRY_KEY);
-      if (registryRaw) {
-        const list = JSON.parse(registryRaw);
-        if (Array.isArray(list)) {
-          const found = list.find(
-            (item: CachedPost) => item && normalizeSlug(item.slug) === clean
-          );
-          if (found) {
-            memoryCache.set(clean, found);
-            return found;
+    if (!result) {
+      try {
+        const registryRaw = localStorage.getItem(CUSTOM_POSTS_REGISTRY_KEY);
+        if (registryRaw) {
+          const list = JSON.parse(registryRaw);
+          if (Array.isArray(list)) {
+            const found = list.find(
+              (item: CachedPost) => item && normalizeSlug(item.slug) === clean
+            );
+            if (found) {
+              result = found;
+            }
           }
         }
-      }
-    } catch {
-      // ignore registry read error
+      } catch {}
     }
+  }
+  if (result) {
+    if (clean === 'ecommerce-brand-identity-checklist-pakistan') {
+      result.coverImage = '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp';
+    }
+    memoryCache.set(clean, result);
+    return result;
   }
   return null;
 };
