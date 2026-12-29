@@ -117,7 +117,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
         if (cached.cmsUpdatedAt && cachedCmsMs > statCmsMs + 2000 && cached.content && cached.content.trim().length > 200) {
             return cached;
         }
-        return {
+        const res = {
             ...cached,
             title: stat.title || cached.title,
             heroSubtitle: stat.heroSubtitle || cached.heroSubtitle,
@@ -131,6 +131,10 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                 : cached.content,
             metaDescription: stat.metaDescription || cached.metaDescription,
         };
+        if (slug === 'ecommerce-brand-identity-checklist-pakistan') {
+            res.coverImage = '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp';
+        }
+        return res;
     };
     const initialPost = resolveBestInitial(cachedPost, staticEntryInitial, ssrInjectedInitial);
     
