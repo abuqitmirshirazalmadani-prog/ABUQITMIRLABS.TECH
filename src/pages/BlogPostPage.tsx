@@ -315,7 +315,9 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                         createdAt: staticEntry?.createdAt || foundPost.createdAt,
                         updatedAt: (isFreshCmsEdit ? foundPost.updatedAt : (staticEntry as any)?.updatedAt) || foundPost.updatedAt,
                         content: resolvedContent,
-                        coverImage: resolvedCover || foundPost.coverImage,
+                        coverImage: (canonical || slug) === 'ecommerce-brand-identity-checklist-pakistan'
+                            ? '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp'
+                            : (resolvedCover || foundPost.coverImage),
                         coverImageAlt: (isFreshCmsEdit ? (foundPost as any).coverImageAlt : (staticEntry as any)?.coverImageAlt) || (foundPost as any).coverImageAlt,
                         helperImages: cleanHelperList,
                         metaDescription: cleanQuoteStr(
