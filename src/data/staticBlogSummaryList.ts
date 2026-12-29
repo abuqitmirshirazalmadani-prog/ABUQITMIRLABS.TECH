@@ -338,8 +338,8 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
       "CPQ margin protection",
       "CPQ software integration"
     ],
-    "publishedAt": "2026-12-28",
-    "createdAt": "2026-12-28",
+    "publishedAt": "2026-11-20",
+    "createdAt": "2026-11-20",
     "cmsUpdatedAt": "2026-12-28T18:28:19.922Z",
     "coverImage": "/images/blog-covers/ai-cpq-buying-guide-8-tests.webp",
     "coverImageAlt": "AI CPQ Software: Test the Quote, Not the Demo"
@@ -2334,6 +2334,33 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "cmsUpdatedAt": "2026-08-03",
     "coverImage": "/images/blog-covers/how-to-choose-a-mobile-app-development-company-2026-34e2b42a.webp",
     "coverImageAlt": "mobile app development company"
+  },
+  {
+    "slug": "how-to-choose-brand-name-pakistan",
+    "title": "How to Choose a Brand Name in Pakistan: 20-Point Checklist",
+    "excerpt": "You brainstorm for weeks, settle on a name you love, then discover the .pk domain is parked and asking for PKR 500,000, or a competitor already trademarked something similar. These problems are common, and most are preventable. This guide gives you a 20-point checklist to test any name across sound, meaning, digital availability, trademark clearance, and future flexibility before you commit.",
+    "metaDescription": "Learn how to check a Pakistani brand name across meaning, domains, social handles, SECP, IPO-Pakistan and future expansion before you launch.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "how to choose a brand name Pakistan",
+      "brand naming checklist Pakistan",
+      "business name ideas checklist",
+      "choose a company name",
+      "trademark search Pakistan",
+      "SECP name reservation",
+      ".pk domain availability",
+      "Urdu brand names",
+      "social media handle check",
+      "brand naming mistakes",
+      "AbuQitmirLabs",
+      "Karachi branding agency"
+    ],
+    "publishedAt": "2026-10-30",
+    "createdAt": "2026-10-30",
+    "cmsUpdatedAt": "2026-10-30",
+    "coverImage": "https://i.postimg.cc/wB2TsQSZ/Pakistan-Brand-Naming-Checklist.png",
+    "coverImageAlt": "Founder reviewing a brand name checklist with laptop screens showing IPO trademark search, SECP company name database and .pk domain lookup side by side."
   },
   {
     "slug": "inventory-management-software-kuwait",

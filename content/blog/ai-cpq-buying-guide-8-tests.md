@@ -1,22 +1,25 @@
 ---
-title: "AI CPQ Buying Guide: 8 Practical Tests Before You Commit"
-slug: "ai-cpq-buying-guide-8-tests"
-category: "AI"
-publishedAt: "2026-11-20"
-author: "Abu Qitmir Mohammad Shiraz Al-Madani"
-coverImage: "/images/blog-covers/ai-cpq-buying-guide-8-tests.webp"
-coverImageAlt: "AI CPQ Software: Test the Quote, Not the Demo"
-metaDescription: "Evaluate AI CPQ software with 8 practical tests covering pricing accuracy, margins, approvals and integrations before you commit."
-tags:
-  - "AI CPQ buying guide"
-  - "Configure Price Quote software"
-  - "CPQ pricing rules"
-  - "automated quote generation"
-  - "CPQ discount approval"
-  - "AI sales quoting"
-  - "quote-to-cash automation"
-  - "CPQ margin protection"
-  - "CPQ software integration"
+{
+  "title": "AI CPQ Buying Guide: 8 Practical Tests Before You Commit",
+  "slug": "ai-cpq-buying-guide-8-tests",
+  "category": "AI",
+  "publishedAt": "2026-11-20",
+  "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+  "coverImage": "/images/blog-covers/ai-cpq-buying-guide-8-tests.webp",
+  "coverImageAlt": "AI CPQ Software: Test the Quote, Not the Demo",
+  "metaDescription": "Evaluate AI CPQ software with 8 practical tests covering pricing accuracy, margins, approvals and integrations before you commit.",
+  "tags": [
+    "AI CPQ buying guide",
+    "Configure Price Quote software",
+    "CPQ pricing rules",
+    "automated quote generation",
+    "CPQ discount approval",
+    "AI sales quoting",
+    "quote-to-cash automation",
+    "CPQ margin protection",
+    "CPQ software integration"
+  ]
+}
 ---
 
 ## Table of Contents
