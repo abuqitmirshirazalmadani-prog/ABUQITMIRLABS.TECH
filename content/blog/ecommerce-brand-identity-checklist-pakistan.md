@@ -2,9 +2,9 @@
 {
   "title": "Ecommerce Brand Identity Checklist Pakistan for COD 2027",
   "slug": "ecommerce-brand-identity-checklist-pakistan",
-  "metaDescription": "A practical checklist for COD brands and delivery businesses in Pakistan that want a clearer customer journey, fewer avoidable handoff problems and better post-purchase communication.",
+  "metaDescription": "A practical checklist for COD brands and delivery businesses in Pakistan that want a clearer customer journey and fewer avoidable handoff problems.",
   "excerpt": "With cash on delivery (COD), the buyer can order today and still say no when the rider arrives. At that moment your logo matters less than a simple question: is this the parcel, from the seller, at the price I expected?",
-  "coverImage": "https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png",
+  "coverImage": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
   "coverImageAlt": "Pakistani COD parcel on a doorstep showing store label, packing slip, cash-due amount, and a six-point brand match checklist",
   "category": "E-Commerce",
   "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
@@ -208,28 +208,28 @@ Further reading: [clothing brand identity in Pakistan](https://www.abuqitmirlabs
 
 ## Frequently Asked Questions
 
-**Does branding reduce COD returns?**\
+### Does branding reduce COD returns?
 It may reduce refusals caused by confusion or mismatch. Test it on your own orders, because other causes can be larger.
 
-**Does a small store need custom boxes?**\
+### Does a small store need custom boxes?
 Not at first. A consistent name, accurate slip and simple sticker are cheaper to test.
 
-**Should I offer a prepaid discount?**\
+### Should I offer a prepaid discount?
 It can be tested. Compare the discount cost with the returns and cash delays it actually changes.
 
-**What should I fix first?**\
+### What should I fix first?
 Fix anything that makes the amount, product or seller unclear, then act on the largest reason in your refusal log.
 
-**What should a COD packing slip include?**\
+### What should a COD packing slip include?
 Store name, order number, item details, cash due, help contact and return or exchange steps, with no unnecessary personal data.
 
-**How can I reduce fake COD orders?**\
+### How can I reduce fake COD orders?
 Confirm orders before dispatch, check incomplete addresses, review repeat refusals and consider a small advance for high-risk orders, with clear refund terms.
 
-**Is a logo enough to build a trusted online store?**\
+### Is a logo enough to build a trusted online store?
 No. Buyers also judge the product details, price, messages, parcel and complaint handling.
 
-**How often should I review the checklist?**\
+### How often should I review the checklist?
 Score it monthly and again after changing couriers, packaging, checkout or product category.
 
 ## Your Next Step
