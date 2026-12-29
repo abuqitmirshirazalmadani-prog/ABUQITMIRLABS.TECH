@@ -5,8 +5,8 @@
  */
 
 export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
-  "https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.png",
-  "https://i.postimg.cc/9QyvBxvg/We-re.png": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.png",
+  "https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
+  "https://i.postimg.cc/9QyvBxvg/We-re.png": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
   "https://i.postimg.cc/tRnYhyKf/Smart-Packaging-Stronger-Brands-in-Pakistan.png": "/images/blog-covers/packaging-branding-pakistan.webp",
   "https://i.postimg.cc/hjLDPvFX/Clinic-Appointment-Automation-UAE-Cut-No-Shows-Safely.jpg": "/images/blog-covers/clinic-appointment-automation-uae.webp",
   "https://i.postimg.cc/3RKGfbPq/Repeat-Purchase-Strategy-Pakistan.jpg": "/images/blog-covers/repeat-purchase-strategy-pakistan-ecommerce.webp",
@@ -324,7 +324,7 @@ export function resolveOptimizedCoverImage(url?: string, slug?: string): string 
   if (slug) {
     const cleanSlug = slug.replace(/^\/+/, '').replace(/^blog\//, '').replace(/\/+$/, '').trim();
     if (cleanSlug === 'ecommerce-brand-identity-checklist-pakistan') {
-      return 'https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png';
+      return '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp';
     }
     if (SLUG_TO_LOCAL_COVER_MAP[cleanSlug]) {
       return SLUG_TO_LOCAL_COVER_MAP[cleanSlug];
@@ -333,7 +333,7 @@ export function resolveOptimizedCoverImage(url?: string, slug?: string): string 
   if (url && typeof url === 'string') {
     const clean = url.trim();
     if (clean.includes('We-re.png') || clean.includes('postimg.cc/9QyvBxvg') || clean.includes('Z5tN9h1B')) {
-      return 'https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png';
+      return '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp';
     }
     if (REMOTE_TO_LOCAL_COVER_MAP[clean]) {
       return REMOTE_TO_LOCAL_COVER_MAP[clean];
