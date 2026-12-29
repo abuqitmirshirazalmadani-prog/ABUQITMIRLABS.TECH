@@ -730,5 +730,5 @@ The following sources support the technical and governance concepts discussed in
 
 ---
 ### About the Author
-**Abu Qitmir Mohammad Shiraz Al-Madani** is the Founder & Lead Systems Architect at AbuQitmirLabs (founded 2021; M.B.A. Commerce, University of Karachi; 410+ projects for 350+ clients) specializing in custom software, brand systems, AI agents, and technical SEO.
+**Abu Qitmir Mohammad Shiraz Al-Madani** is the Founder & Lead Systems Architect at AbuQitmirLabs (founded 2021; M.B.A. Commerce, University of Karachi) specializing in custom software, brand systems, AI agents, and technical SEO.
 
