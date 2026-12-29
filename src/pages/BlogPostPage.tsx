@@ -216,6 +216,10 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                             const docData = snapshot.docs[0].data() as Post;
                             if ((docData as any).published !== false) {
                                 foundPost = docData;
+                                const checkSlug = String((foundPost as any).slug || s).trim().replace(/^\/+/, '').replace(/^blog\//, '').replace(/\/+$/, '');
+                                if (checkSlug === 'ecommerce-brand-identity-checklist-pakistan') {
+                                    foundPost.coverImage = '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp';
+                                }
                                 break;
                             }
                         }
@@ -299,14 +303,16 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                                 ? cleanTitleStr(staticEntry.title)
                                 : `${rawCandidateTitle} | AbuQitmirLabs`)
                             : rawCandidateTitle;
-                    const resolvedCover = resolveOptimizedCoverImage(
-                        isFreshCmsEdit
-                            ? (foundPost.coverImage || staticEntry?.coverImage)
-                            : ((staticEntry?.coverImage && !staticEntry.coverImage.includes('logo.png'))
-                                ? staticEntry.coverImage
-                                : foundPost.coverImage),
-                        canonical || slug
-                    );
+                    const resolvedCover = (canonical || slug) === 'ecommerce-brand-identity-checklist-pakistan'
+                        ? '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp'
+                        : resolveOptimizedCoverImage(
+                            isFreshCmsEdit
+                                ? (foundPost.coverImage || staticEntry?.coverImage)
+                                : ((staticEntry?.coverImage && !staticEntry.coverImage.includes('logo.png'))
+                                    ? staticEntry.coverImage
+                                    : foundPost.coverImage),
+                            canonical || slug
+                        );
                     const sanitizedPost: Post = {
                         ...foundPost,
                         title: resolvedFullTitle,
