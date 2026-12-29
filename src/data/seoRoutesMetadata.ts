@@ -23867,4 +23867,90 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
       ]
     }
   },
+  "/blog/ecommerce-brand-identity-checklist-pakistan": {
+    "title": "Ecommerce Brand Identity Checklist Pakistan for COD 2027 | AbuQitmirLabs",
+    "description": "A doorstep-first brand checklist for Pakistani COD stores, with a refusal log, packaging break-even maths and a test plan.",
+    "canonical": "https://www.abuqitmirlabs.tech/blog/ecommerce-brand-identity-checklist-pakistan",
+    "keywords": "ecommerce brand identity checklist, COD returns Pakistan, ecommerce branding Pakistan, packaging break-even, refusal log, cash on delivery brand trust, ecommerce checklist, Abuqitmirlabs",
+    "ogTitle": "Ecommerce Brand Identity Checklist Pakistan for COD 2027 | AbuQitmirLabs",
+    "ogDescription": "A doorstep-first brand checklist for Pakistani COD stores, with a refusal log, packaging break-even maths and a test plan.",
+    "ogImage": "https://www.abuqitmirlabs.tech/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
+    "ogImageAlt": "Pakistani COD parcel on a doorstep showing store label, packing slip, cash-due amount, and a six-point brand match checklist",
+    "ogType": "article",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Ecommerce Brand Identity Checklist Pakistan for COD 2027 | AbuQitmirLabs",
+    "twitterDescription": "A doorstep-first brand checklist for Pakistani COD stores, with a refusal log, packaging break-even maths and a test plan.",
+    "twitterImage": "https://www.abuqitmirlabs.tech/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
+    "h1": "Ecommerce Brand Identity Checklist Pakistan for COD 2027",
+    "schemaJsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.abuqitmirlabs.tech/blog/ecommerce-brand-identity-checklist-pakistan#webpage",
+          "url": "https://www.abuqitmirlabs.tech/blog/ecommerce-brand-identity-checklist-pakistan",
+          "name": "Ecommerce Brand Identity Checklist Pakistan for COD 2027 | AbuQitmirLabs",
+          "description": "A doorstep-first brand checklist for Pakistani COD stores, with a refusal log, packaging break-even maths and a test plan.",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/ecommerce-brand-identity-checklist-pakistan#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.abuqitmirlabs.tech/blog/ecommerce-brand-identity-checklist-pakistan#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.abuqitmirlabs.tech/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.abuqitmirlabs.tech/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Ecommerce Brand Identity Checklist Pakistan for COD 2027",
+              "item": "https://www.abuqitmirlabs.tech/blog/ecommerce-brand-identity-checklist-pakistan"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "@id": "https://www.abuqitmirlabs.tech/blog/ecommerce-brand-identity-checklist-pakistan#article",
+          "isPartOf": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/ecommerce-brand-identity-checklist-pakistan#webpage"
+          },
+          "headline": "Ecommerce Brand Identity Checklist Pakistan for COD 2027",
+          "description": "A doorstep-first brand checklist for Pakistani COD stores, with a refusal log, packaging break-even maths and a test plan.",
+          "image": "https://www.abuqitmirlabs.tech/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
+          "author": {
+            "@type": "Person",
+            "name": "Abu Qitmir Mohammad Shiraz Al-Madani",
+            "jobTitle": "Founder & Lead Systems Architect",
+            "url": "https://www.abuqitmirlabs.tech/about/our-team",
+            "sameAs": [
+              "https://www.linkedin.com/in/abu-qitmir-697423390/",
+              "https://x.com/AbuQitmir"
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.abuqitmirlabs.tech/#organization"
+          },
+          "mainEntityOfPage": {
+            "@id": "https://www.abuqitmirlabs.tech/blog/ecommerce-brand-identity-checklist-pakistan#webpage"
+          },
+          "datePublished": "2026-12-29T00:00:00+05:00",
+          "dateModified": "2026-12-29T00:00:00+05:00"
+        }
+      ]
+    }
+  },
 };

@@ -1584,6 +1584,29 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "E-commerce App Features Guide 2026 for Startups & Businesses by AbuQitmirLabs"
   },
   {
+    "slug": "ecommerce-brand-identity-checklist-pakistan",
+    "title": "Ecommerce Brand Identity Checklist Pakistan for COD 2027",
+    "excerpt": "A doorstep-first brand checklist for Pakistani COD stores: six-point match, 20-point scorecard, refusal log codes, packaging break-even math, and a controlled test plan.",
+    "metaDescription": "A doorstep-first brand checklist for Pakistani COD stores, with a refusal log, packaging break-even maths and a test plan.",
+    "category": "Business",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "ecommerce brand identity checklist",
+      "COD returns Pakistan",
+      "ecommerce branding Pakistan",
+      "packaging break-even",
+      "refusal log",
+      "cash on delivery brand trust",
+      "ecommerce checklist",
+      "Abuqitmirlabs"
+    ],
+    "publishedAt": "2026-12-29",
+    "createdAt": "2026-12-29",
+    "cmsUpdatedAt": "2026-12-29T18:21:25.370Z",
+    "coverImage": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
+    "coverImageAlt": "Pakistani COD parcel on a doorstep showing store label, packing slip, cash-due amount, and a six-point brand match checklist"
+  },
+  {
     "slug": "ecommerce-platform-development",
     "title": "E-Commerce Platform: Build vs Shopify Plus",
     "excerpt": "Choosing between a custom ecommerce build and Shopify Plus is the most important infrastructure decision you will make. This guide breaks down the real total cost of ownership over 3 years, the hidden fees, and the exact revenue threshold where a custom build becomes cheaper.",
