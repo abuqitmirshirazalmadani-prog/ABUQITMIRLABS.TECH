@@ -5,6 +5,7 @@
  */
 
 export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
   "https://i.postimg.cc/9QyvBxvg/We-re.png": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
   "https://i.postimg.cc/tRnYhyKf/Smart-Packaging-Stronger-Brands-in-Pakistan.png": "/images/blog-covers/packaging-branding-pakistan.webp",
   "https://i.postimg.cc/hjLDPvFX/Clinic-Appointment-Automation-UAE-Cut-No-Shows-Safely.jpg": "/images/blog-covers/clinic-appointment-automation-uae.webp",
@@ -331,7 +332,7 @@ export function resolveOptimizedCoverImage(url?: string, slug?: string): string 
   }
   if (url && typeof url === 'string') {
     const clean = url.trim();
-    if (clean.includes('We-re.png') || clean.includes('postimg.cc/9QyvBxvg')) {
+    if (clean.includes('We-re.png') || clean.includes('postimg.cc/9QyvBxvg') || clean.includes('Z5tN9h1B')) {
       return '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp';
     }
     if (REMOTE_TO_LOCAL_COVER_MAP[clean]) {
