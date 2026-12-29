@@ -132,7 +132,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
             metaDescription: stat.metaDescription || cached.metaDescription,
         };
         if (slug === 'ecommerce-brand-identity-checklist-pakistan') {
-            res.coverImage = '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.png';
+            res.coverImage = 'https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png';
         }
         return res;
     };
@@ -218,7 +218,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                                 foundPost = docData;
                                 const checkSlug = String((foundPost as any).slug || s).trim().replace(/^\/+/, '').replace(/^blog\//, '').replace(/\/+$/, '');
                                 if (checkSlug === 'ecommerce-brand-identity-checklist-pakistan') {
-                                    foundPost.coverImage = '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.png';
+                                    foundPost.coverImage = 'https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png';
                                 }
                                 break;
                             }
@@ -304,7 +304,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                                 : `${rawCandidateTitle} | AbuQitmirLabs`)
                             : rawCandidateTitle;
                     const resolvedCover = (canonical || slug) === 'ecommerce-brand-identity-checklist-pakistan'
-                        ? '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.png'
+                        ? 'https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png'
                         : resolveOptimizedCoverImage(
                             isFreshCmsEdit
                                 ? (foundPost.coverImage || staticEntry?.coverImage)
@@ -322,7 +322,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ overrideSlug }) => {
                         updatedAt: (isFreshCmsEdit ? foundPost.updatedAt : (staticEntry as any)?.updatedAt) || foundPost.updatedAt,
                         content: resolvedContent,
                         coverImage: (canonical || slug) === 'ecommerce-brand-identity-checklist-pakistan'
-                            ? '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.png'
+                            ? 'https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png'
                             : (resolvedCover || foundPost.coverImage),
                         coverImageAlt: (isFreshCmsEdit ? (foundPost as any).coverImageAlt : (staticEntry as any)?.coverImageAlt) || (foundPost as any).coverImageAlt,
                         helperImages: cleanHelperList,

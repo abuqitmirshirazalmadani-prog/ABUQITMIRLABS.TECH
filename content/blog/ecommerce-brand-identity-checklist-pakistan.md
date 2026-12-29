@@ -4,7 +4,7 @@
   "slug": "ecommerce-brand-identity-checklist-pakistan",
   "metaDescription": "A practical checklist for COD brands and delivery businesses in Pakistan that want a clearer customer journey, fewer avoidable handoff problems and better post-purchase communication.",
   "excerpt": "With cash on delivery (COD), the buyer can order today and still say no when the rider arrives. At that moment your logo matters less than a simple question: is this the parcel, from the seller, at the price I expected?",
-  "coverImage": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.png",
+  "coverImage": "https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png",
   "coverImageAlt": "Pakistani COD parcel on a doorstep showing store label, packing slip, cash-due amount, and a six-point brand match checklist",
   "category": "E-Commerce",
   "author": "Abu Qitmir Mohammad Shiraz Al-Madani",

@@ -72,7 +72,7 @@ export const getCachedPost = (slug: string): CachedPost | null => {
   }
   if (result) {
     if (clean === 'ecommerce-brand-identity-checklist-pakistan') {
-      result.coverImage = '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.png';
+      result.coverImage = 'https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png';
     }
     memoryCache.set(clean, result);
     return result;

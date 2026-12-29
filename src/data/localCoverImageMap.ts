@@ -324,7 +324,7 @@ export function resolveOptimizedCoverImage(url?: string, slug?: string): string 
   if (slug) {
     const cleanSlug = slug.replace(/^\/+/, '').replace(/^blog\//, '').replace(/\/+$/, '').trim();
     if (cleanSlug === 'ecommerce-brand-identity-checklist-pakistan') {
-      return '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.png';
+      return 'https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png';
     }
     if (SLUG_TO_LOCAL_COVER_MAP[cleanSlug]) {
       return SLUG_TO_LOCAL_COVER_MAP[cleanSlug];
@@ -333,7 +333,7 @@ export function resolveOptimizedCoverImage(url?: string, slug?: string): string 
   if (url && typeof url === 'string') {
     const clean = url.trim();
     if (clean.includes('We-re.png') || clean.includes('postimg.cc/9QyvBxvg') || clean.includes('Z5tN9h1B')) {
-      return '/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.png';
+      return 'https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png';
     }
     if (REMOTE_TO_LOCAL_COVER_MAP[clean]) {
       return REMOTE_TO_LOCAL_COVER_MAP[clean];
