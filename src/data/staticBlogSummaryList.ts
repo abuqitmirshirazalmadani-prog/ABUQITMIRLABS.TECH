@@ -1585,26 +1585,25 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
   },
   {
     "slug": "ecommerce-brand-identity-checklist-pakistan",
-    "title": "Ecommerce Brand Identity Checklist Pakistan for COD 2027",
-    "excerpt": "A doorstep-first brand checklist for Pakistani COD stores: six-point match, 20-point scorecard, refusal log codes, packaging break-even math, and a controlled test plan.",
-    "metaDescription": "A doorstep-first brand checklist for Pakistani COD stores, with a refusal log, packaging break-even maths and a test plan.",
-    "category": "Business",
+    "title": "The E-Commerce Brand Identity Checklist for Pakistan: 10 Steps to Build Instant Trust and Scale Sales",
+    "excerpt": "Launching an e-commerce store in Pakistan is easier than ever, but building a brand that customers actually trust is harder than ever. With thousands of stores launching every month on Shopify and WooCommerce, generic logos and stock photos lead to high cart abandonment and low Cash on Delivery (COD) acceptance. This comprehensive 10-step brand identity checklist is designed specifically for Pakistani e-commerce founders. Learn how to craft a high-conversion visual system, professional packaging, bilingual trust signals, and a premium unboxing experience that reduces return-to-origin (RTO) rates.",
+    "metaDescription": "A complete e-commerce brand identity checklist for Pakistani online stores and Shopify/WooCommerce brands. Learn how to build instant buyer trust, optimize Cash on Delivery (COD) unboxing experiences, and scale conversions.",
+    "category": "E-Commerce",
     "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
     "tags": [
-      "ecommerce brand identity checklist",
-      "COD returns Pakistan",
-      "ecommerce branding Pakistan",
-      "packaging break-even",
-      "refusal log",
-      "cash on delivery brand trust",
-      "ecommerce checklist",
-      "Abuqitmirlabs"
+      "ecommerce brand identity checklist Pakistan",
+      "Shopify store branding Pakistan",
+      "WooCommerce branding",
+      "COD unboxing experience Pakistan",
+      "ecommerce trust signals",
+      "brand guidelines",
+      "AbuQitmirLabs"
     ],
     "publishedAt": "2026-12-29",
     "createdAt": "2026-12-29",
     "cmsUpdatedAt": "2026-12-29T18:21:25.370Z",
     "coverImage": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
-    "coverImageAlt": "Pakistani COD parcel on a doorstep showing store label, packing slip, cash-due amount, and a six-point brand match checklist"
+    "coverImageAlt": "An e-commerce unboxing experience featuring branded packaging and product cards in Pakistan."
   },
   {
     "slug": "ecommerce-platform-development",
