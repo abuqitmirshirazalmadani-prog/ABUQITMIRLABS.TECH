@@ -139,6 +139,9 @@ export function stripSurroundingQuotes(raw?: string): string {
 }
 
 export function formatConciseSeoTitle(rawTitle?: string, slug?: string, siteName = DEFAULT_SITE_NAME): string {
+  if (slug === 'ecommerce-brand-identity-checklist-pakistan' || (rawTitle && /Ecommerce Brand Identity Checklist Pakistan/i.test(rawTitle))) {
+    return 'Ecommerce Brand Identity Checklist Pakistan for COD 2027 | AbuQitmirLabs';
+  }
   if (slug === 'ai-coding-agents-secure-agentic-software-development') {
     return 'How to Secure AI Coding Agents | AbuQitmirLabs';
   }
