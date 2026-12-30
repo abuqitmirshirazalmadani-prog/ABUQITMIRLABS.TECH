@@ -2584,6 +2584,26 @@ export const STATIC_BLOG_SUMMARY_LIST: BlogPostSummaryItem[] = [
     "coverImageAlt": "Local SEO Services 2026 | How to Rank in Your City"
   },
   {
+    "slug": "mada-payment-reconciliation-saudi-ecommerce",
+    "title": "Mada Payment Reconciliation Saudi Arabia: Integration Guide",
+    "excerpt": "A practical integration guide for Saudi ecommerce teams: Mada payment vs settlement, matching hierarchy, idempotency, refunds, ZATCA linkage, security controls, and a 6-step roadmap.",
+    "metaDescription": "Learn how Saudi ecommerce businesses can reconcile Mada payments with orders, inventory and accounting through automated matching and exception handling.",
+    "category": "Software",
+    "author": "Abu Qitmir Mohammad Shiraz Al-Madani",
+    "tags": [
+      "Mada integration ecommerce",
+      "Saudi payment gateway reconciliation",
+      "Mada settlement matching",
+      "payment reconciliation software",
+      "offshore software partner Saudi Arabia"
+    ],
+    "publishedAt": "2026-12-30",
+    "createdAt": "2026-12-30",
+    "cmsUpdatedAt": "2026-12-30T18:00:04.345Z",
+    "coverImage": "/images/blog-covers/mada-payment-reconciliation-saudi-ecommerce.webp",
+    "coverImageAlt": "Mada payment reconciliation workflow for Saudi ecommerce showing order, gateway transaction, settlement, and accounting matched into one traceable record"
+  },
+  {
     "slug": "measure-marketing-roi-without-tracking",
     "title": "Measure Marketing ROI Without Tracking | AbuQitmirLabs",
     "excerpt": "A guide to measuring marketing ROI when attribution is impossible. Learn incrementality testing, MMM, and practical frameworks for startups.",

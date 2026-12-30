@@ -5,6 +5,7 @@
  */
 
 export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "https://i.postimg.cc/jdTNJSYh/Mada-Payment-Reconciliation-Saudi-Arabia-Integration-Guide.webp": "/images/blog-covers/mada-payment-reconciliation-saudi-ecommerce.webp",
   "https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
   "https://i.postimg.cc/9QyvBxvg/We-re.png": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
   "https://i.postimg.cc/tRnYhyKf/Smart-Packaging-Stronger-Brands-in-Pakistan.png": "/images/blog-covers/packaging-branding-pakistan.webp",
@@ -52,6 +53,7 @@ export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
 };
 
 export const SLUG_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "mada-payment-reconciliation-saudi-ecommerce": "/images/blog-covers/mada-payment-reconciliation-saudi-ecommerce.webp",
   "ecommerce-brand-identity-checklist-pakistan": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
   "ai-cpq-buying-guide-8-tests": "/images/blog-covers/ai-cpq-buying-guide-8-tests.webp",
   "ai-software-rfp-rfq-responses": "https://i.postimg.cc/gJbbcgvR/AI-Powered-RFP-Response-Strategy.png",
