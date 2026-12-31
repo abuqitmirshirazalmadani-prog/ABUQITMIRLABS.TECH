@@ -221,6 +221,13 @@ const CustomSoftwarePage: React.FC = () => {
               <p className="text-gray-300 text-lg leading-relaxed mb-6 font-light">
                 High-volume stores lose margin fast when warehouse counts, offline POS sales, and payment reconciliations live in separate systems that drift out of sync. When standard storefront templates hit their limit, <Link to="/solutions/e-commerce/custom-software" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">custom e-commerce software</Link> unifies your inventory, checkout, and fulfillment into one reliable record.
               </p>
+              <p className="text-gray-300 text-base leading-relaxed mt-4 font-light">
+                Academies and training providers pairing portals with custom backends can also review our{' '}
+                <Link className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300" to="/solutions/edtech/web-development">
+                  EdTech web development
+                </Link>{' '}
+                architecture for course delivery and ownership.
+              </p>
             </div>
           </div>
         </section>
