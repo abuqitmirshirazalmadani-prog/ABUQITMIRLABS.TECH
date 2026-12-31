@@ -145,8 +145,11 @@ const ECommerceDevelopmentPage = () => {
               <span>100% IP Ownership</span>
             </div>
 
-            <p className="text-xl md:text-2xl text-gray-400 max-w-3xl leading-relaxed mb-10 font-light">
+            <p className="text-xl md:text-2xl text-gray-400 max-w-3xl leading-relaxed mb-6 font-light">
               Generic templates slow down mobile checkouts and trap growing stores in compounding app fees. From our Karachi studio, we engineer custom storefronts, B2B wholesale portals, and e-commerce marketplace development projects for Pakistan, GCC, UK, and US brands.
+            </p>
+            <p className="text-base text-gray-300 max-w-3xl leading-relaxed mb-10 font-light">
+              When your catalog scale requires custom backend synchronization and headless flexibility beyond standard platform limits, explore our <Link to="/solutions/e-commerce/custom-software" className="text-[#ccff00] underline font-medium">custom e-commerce software</Link> solutions.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

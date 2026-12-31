@@ -198,6 +198,10 @@ const EdTechPlatformsPage: React.FC = () => {
               </p>
             </div>
 
+            <p className="text-lg md:text-xl text-gray-300 max-w-3xl leading-relaxed mb-10 font-light">
+              When educational institutions require specialized web platform architectures and scalable streaming infrastructure, explore our <Link to="/solutions/edtech/web-development" className="text-[#ccff00] underline font-medium">EdTech web development</Link> solutions.
+            </p>
+
             {/* E-E-A-T & Pricing Anchor Trust Signal Bar */}
             <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-zinc-200 py-3 px-4 bg-zinc-900/80 border border-[#ccff00]/30 rounded-xl mb-8 max-w-3xl">
               <span className="text-[#ccff00] font-bold">Custom LMS Starting at $10,000 USD</span>

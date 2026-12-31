@@ -463,6 +463,9 @@ Do not sign a website contract without these protective legal terms.
           <p className="text-sm md:text-base text-neutral-300 font-light leading-relaxed">
             Deliverables are agreed in the written scope document: responsive home, service, listing, and contact pages; content management so your team can edit pages without a developer; forms, bookings, or customer accounts where needed; analytics and search basics set up at launch; and source code repository and deployment documentation at handover. We test on real phones and check Core Web Vitals with PageSpeed Insights before launch.
           </p>
+          <p className="text-sm md:text-base text-neutral-300 font-light leading-relaxed mt-4">
+            Modern learning platforms lose students to slow pages, clunky course navigation, and rigid off-the-shelf LMS layouts that limit how you teach. Whether you are launching a cohort portal or integrating a custom AI tutor, our <Link to="/solutions/edtech/web-development" className="text-blue-400 hover:underline font-medium">EdTech web development</Link> approach focuses on fast load speeds, structured content, and full ownership of your platform.
+          </p>
         </div>
 
         {/* Core Capabilities Specifications */}

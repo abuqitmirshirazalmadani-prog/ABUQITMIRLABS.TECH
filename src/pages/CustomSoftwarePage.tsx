@@ -215,6 +215,12 @@ const CustomSoftwarePage: React.FC = () => {
               <p className="text-gray-300 text-lg leading-relaxed mb-6 font-light">
                 At AbuQitmirLabs, every build starts with your workflows, not a template. You get full source code ownership, full IP ownership, and a system built to scale with your business — not against it.
               </p>
+              <p className="text-gray-300 text-lg leading-relaxed mb-6 font-light">
+                Off-the-shelf automation tools usually break down once workflows involve multi-step approvals, strict permissions, or disconnected internal databases. Instead of patching another plugin onto a fragile chain, see how <Link to="/solutions/ai-automation/custom-software" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">custom AI automation software</Link> connects your tools under a single controlled architecture.
+              </p>
+              <p className="text-gray-300 text-lg leading-relaxed mb-6 font-light">
+                High-volume stores lose margin fast when warehouse counts, offline POS sales, and payment reconciliations live in separate systems that drift out of sync. When standard storefront templates hit their limit, <Link to="/solutions/e-commerce/custom-software" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">custom e-commerce software</Link> unifies your inventory, checkout, and fulfillment into one reliable record.
+              </p>
             </div>
           </div>
         </section>

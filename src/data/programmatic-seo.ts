@@ -11,6 +11,8 @@ export interface ProgrammaticSEOPageData {
   title: string;
   description: string;
   directAnswer: string;
+  h1?: string;
+  schemaTitle?: string;
   compliance: string;
   techStack: string[];
   faq: ProgrammaticSEOFaq[];
@@ -74,18 +76,20 @@ export const programmaticSEOPages: ProgrammaticSEOPageData[] = [
     ]
   },
   {
-    slug: 'ecommerce/custom-software',
+    slug: 'e-commerce/custom-software',
     service: 'Custom Software',
     industry: 'E-commerce',
-    location: 'London, UK',
-    title: 'E-commerce Custom Software London | AbuQitmirLabs',
-    description: 'Custom e-commerce software engineering in London. Headless high-volume commerce, ERP inventory sync, and multi-currency checkout systems.',
-    directAnswer: 'AbuQitmirLabs engineers bespoke enterprise e-commerce platforms in London for direct-to-consumer and B2B brands outgrowing Shopify. We deliver headless microservices architectures, millisecond inventory reconciliation, and intelligent dynamic pricing algorithms compliant with UK GDPR and Strong Customer Authentication mandates.',
+    location: 'Global Delivery',
+    title: 'Custom E-Commerce Software Development | AbuQitmirLabs',
+    description: 'Scale past Shopify limits with custom e-commerce software. Unify inventory, POS, and fulfillment into one resilient platform with AbuQitmirLabs.',
+    h1: 'Custom E-Commerce Software Development',
+    schemaTitle: 'Custom E-Commerce Software Development | AbuQitmirLabs',
+    directAnswer: 'High-volume stores lose margin fast when warehouse counts, offline POS sales, and payment reconciliations live in separate systems that drift out of sync. When standard storefront templates hit their limit, custom e-commerce software unifies your inventory, checkout, and fulfillment into one reliable record.',
     compliance: 'UK GDPR, Data Protection Act 2018, PCI-DSS Level 1, and FCA-mandated Strong Customer Authentication (SCA).',
     techStack: [
       'Next.js Commerce',
       'Node.js & Go Microservices',
-      'AWS London (eu-west-2)',
+      'AWS Cloud / Multi-Region',
       'Algolia AI Search',
       'Kafka Event Streaming',
       'GraphQL Federated APIs'
@@ -96,8 +100,68 @@ export const programmaticSEOPages: ProgrammaticSEOPageData[] = [
         a: 'Custom software eliminates monthly transaction rake fees, lifts rigid checkout limits, reduces catalog latency to under 50ms, and provides full ownership over proprietary customer data and supply-chain logistics.'
       },
       {
-        q: 'How do you handle peak holiday flash sales and traffic spikes in the UK?',
-        a: 'Our systems use auto-scaling containerized microservices on AWS London, combined with edge caching and asynchronous order queues, battle-tested to sustain over 100,000 concurrent checkout requests without downtime.'
+        q: 'How do you handle peak holiday flash sales and traffic spikes?',
+        a: 'Our systems use auto-scaling containerized microservices combined with edge caching and asynchronous order queues, battle-tested to sustain over 100,000 concurrent checkout requests without downtime.'
+      }
+    ]
+  },
+  {
+    slug: 'ai-automation/custom-software',
+    service: 'Custom Software',
+    industry: 'AI Automation',
+    location: 'Global Delivery',
+    title: 'Custom AI Automation Software | AbuQitmirLabs',
+    description: 'Build custom AI automation software for your workflows. Talk with AbuQitmirLabs to scope your project, timelines, and integrations.',
+    h1: 'Custom AI Automation Software',
+    schemaTitle: 'Custom AI Automation Software | AbuQitmirLabs',
+    directAnswer: 'Connect your existing tools, automate repetitive operations, and build software around how your team actually works. Share your current bottleneck and we will map out a practical scope before you commit.',
+    compliance: 'SOC 2 Type II readiness, GDPR, secure VPC boundaries, and encrypted token storage.',
+    techStack: [
+      'Python & FastAPI',
+      'Next.js & React 19',
+      'LangChain & OpenAI / Anthropic APIs',
+      'PostgreSQL',
+      'Redis',
+      'Docker / AWS'
+    ],
+    faq: [
+      {
+        q: 'What is custom AI automation software?',
+        a: 'Custom AI automation software is purpose-built engineering that connects your existing tools, legacy databases, and multi-step workflows under a single controlled architecture, replacing fragile third-party automation scripts with reliable, production-grade applications.'
+      },
+      {
+        q: 'How do we start a project with AbuQitmirLabs?',
+        a: 'Share your current bottleneck and workflow requirements. We review your technical stack, outline the integration points, and map out a practical scope and timeline before any engineering commitment is made.'
+      }
+    ]
+  },
+  {
+    slug: 'edtech/web-development',
+    service: 'Web Development',
+    industry: 'EdTech',
+    location: 'Global & Regional',
+    title: 'Custom EdTech Web Development | AbuQitmirLabs',
+    description: 'Build high-performance EdTech web platforms and LMS systems with AbuQitmirLabs. Fast video streaming, AI tutors, and robust student portals.',
+    h1: 'EdTech Web Development & Learning Platforms',
+    schemaTitle: 'Custom EdTech Web Development | AbuQitmirLabs',
+    directAnswer: 'Modern learning platforms lose students to slow pages, clunky course navigation, and rigid off-the-shelf LMS layouts that limit how you teach. Whether you are launching a cohort portal or integrating a custom AI tutor, our EdTech web development approach focuses on fast load speeds, structured content, and full ownership of your platform.',
+    compliance: 'FERPA compliance readiness, secure student data encryption, and robust access control.',
+    techStack: [
+      'Next.js 15',
+      'React 19',
+      'PostgreSQL',
+      'AWS CloudFront Video Streaming',
+      'Node.js',
+      'Tailwind CSS'
+    ],
+    faq: [
+      {
+        q: 'Why build a custom learning management platform instead of using standard LMS tools?',
+        a: 'Custom EdTech platforms give you full control over course workflows, student data, custom AI tutor integrations, and zero recurring per-user licensing fees.'
+      },
+      {
+        q: 'Can you integrate video streaming and interactive assessments?',
+        a: 'Yes. We integrate secure adaptive video streaming, live webinar links, progress tracking, quiz grading, and certificate generation directly into your custom learning web platform.'
       }
     ]
   },

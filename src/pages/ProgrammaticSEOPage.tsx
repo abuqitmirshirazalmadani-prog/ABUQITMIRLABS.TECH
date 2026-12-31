@@ -69,9 +69,11 @@ export default function ProgrammaticSEOPage() {
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    'name': `${pageData.service} for ${pageData.industry} in ${pageData.location}`,
+    '@id': `${canonicalUrl}#service`,
+    'name': pageData.schemaTitle || pageData.h1 || `${pageData.service} for ${pageData.industry} in ${pageData.location}`,
     'serviceType': pageData.service,
     'description': pageData.description,
+    'url': canonicalUrl,
     'provider': {
       '@type': 'Organization',
       'name': 'AbuQitmirLabs',
@@ -180,10 +182,18 @@ export default function ProgrammaticSEOPage() {
 
             {/* H1 Main Title */}
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-extrabold tracking-tight leading-[1.08] text-white animate-enter-delay-1">
-              {pageData.service} for <br className="hidden sm:inline" />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ccff00] via-white to-neutral-400">
-                {pageData.industry} in {pageData.location}
-              </span>
+              {pageData.h1 ? (
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ccff00] via-white to-neutral-400">
+                  {pageData.h1}
+                </span>
+              ) : (
+                <>
+                  {pageData.service} for <br className="hidden sm:inline" />
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ccff00] via-white to-neutral-400">
+                    {pageData.industry} in {pageData.location}
+                  </span>
+                </>
+              )}
             </h1>
 
             {/* Direct Answer Box (GEO / AI Overviews Grounding) */}
