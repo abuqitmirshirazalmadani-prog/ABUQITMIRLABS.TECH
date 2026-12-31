@@ -182,10 +182,7 @@ const TITLE_OVERRIDES = {
   '/solutions/ai-automation': 'AI Workflow Automation for Business Operations | AbuQitmirLabs',
   '/solutions/e-commerce': 'Custom E-Commerce Development Pakistan | AbuQitmirLabs',
   '/solutions/edtech': 'LMS Development Company Pakistan | AbuQitmirLabs',
-  '/solutions/e-commerce/custom-software': 'Custom E-Commerce Software Development | AbuQitmirLabs',
-  
-  '/solutions/edtech/web-development': 'Custom EdTech Web Development | AbuQitmirLabs',
-  '/solutions/ai-automation/enterprise-engineering': 'Enterprise AI Automation & Engineering Services | AbuQitmirLabs',
+
   '/blog/what-are-healthcare-ai-agents-complete-guide-2026': 'Healthcare AI Agents: Uses, RAG, EHRs & Costs | AbuQitmirLabs',
   '/blog/best-ai-tools-for-software-development-in-2026':
     '23 AI Tools Developers Actually Ship Code With (2026)',
@@ -352,12 +349,6 @@ const routes = [
   '/solutions/ai-automation',
   '/solutions/e-commerce',
   '/solutions/edtech',
-  '/solutions/fintech/web-development',
-  '/solutions/healthcare/mobile-app-development',
-  
-  '/solutions/e-commerce/custom-software',
-  '/solutions/edtech/web-development',
-  '/solutions/ai-automation/enterprise-engineering',
   '/news/all',
   '/news/latest',
   '/news/press-releases',
@@ -539,7 +530,7 @@ try {
     for (const m of locMatches) {
       const p = (m[1] || '/').trim();
       const normP = p.endsWith('/') && p !== '/' ? p.slice(0, -1) : p;
-      if (normP && normP !== '/local-seo/small-business' && normP !== '/local-seo-small-business' && normP !== '/local-seo-services') {
+      if (normP && normP !== '/local-seo/small-business' && normP !== '/local-seo-small-business' && normP !== '/local-seo-services' && normP !== '/solutions/ai-automation/custom-software') {
         sitemapRoutes.push(normP);
       }
     }

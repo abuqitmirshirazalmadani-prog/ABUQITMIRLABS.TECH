@@ -46,7 +46,7 @@ if (fs.existsSync(seoRoutesPath)) {
   seoRoutesContent = fs.readFileSync(seoRoutesPath, 'utf8');
 }
 
-const disallowedPaths = new Set(['/admin', '/google87984536fe5662da', '/404', '/spa-shell', '/login']);
+const disallowedPaths = new Set(['/admin', '/google87984536fe5662da', '/404', '/spa-shell', '/login', '/solutions/ai-automation/custom-software']);
 
 sitemapPaths.forEach(sitemapPath => {
   if (!fs.existsSync(sitemapPath)) return;
