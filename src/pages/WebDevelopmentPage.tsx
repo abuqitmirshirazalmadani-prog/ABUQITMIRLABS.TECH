@@ -190,7 +190,7 @@ Do not sign a website contract without these protective legal terms.
   ];
 
   const canonicalUrl = "https://www.abuqitmirlabs.tech/web-development";
-  const pageTitle = "Custom Web Development Services | AbuQitmirLabs";
+  const pageTitle = "Web Development Services Pakistan | AbuQitmirLabs";
   const pageDescription = "Build scalable business websites and web applications with custom development, practical integrations and SEO-ready architecture.";
   const ogImageUrl = "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp";
 
@@ -911,8 +911,8 @@ Do not sign a website contract without these protective legal terms.
 
                 <p>
                   When your web application workflows require multi-system automation beyond simple API calls, explore our{' '}
-                  <Link to="/solutions/ai-automation/custom-software" className="text-blue-400 hover:underline font-medium">
-                    custom AI automation software
+                  <Link to="/solutions/ai-automation" className="text-blue-400 hover:underline font-medium">
+                    AI Workflow Automation
                   </Link>{' '}
                   architecture.
                 </p>

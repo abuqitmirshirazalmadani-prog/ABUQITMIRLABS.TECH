@@ -796,8 +796,8 @@ export default function AIAgentDevelopmentPage() {
                   </p>
                   <p className="text-sm text-slate-300 font-light leading-relaxed mt-3">
                     When off-the-shelf automation tools hit limits around multi-step approvals, strict permissions, or legacy databases, explore our{' '}
-                    <Link className="text-[#ccff00] underline font-medium hover:text-white" to="/solutions/ai-automation/custom-software">
-                      custom AI automation software
+                    <Link className="text-[#ccff00] underline font-medium hover:text-white" to="/solutions/ai-automation">
+                      AI Workflow Automation
                     </Link>{' '}
                     architecture built around your internal workflows.
                   </p>

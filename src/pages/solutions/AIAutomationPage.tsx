@@ -139,7 +139,7 @@ const AIAutomationPage = () => {
               While our standalone <Link to="/ai-agent-development" className="text-[#ccff00] underline font-medium">AI agent development service</Link> focuses on building new autonomous AI agent products from scratch, this practice delivers <strong>business process automation with AI</strong> across your existing software stack—combining workflow automation AI integration, AI automation for operations teams, and enterprise AI automation Pakistan delivery from Karachi.
             </p>
             <p className="text-base text-gray-300 max-w-3xl leading-relaxed mb-10 font-light">
-              If your internal architecture requires custom system design around specific operational bottlenecks, explore our <Link to="/solutions/ai-automation/custom-software" className="text-[#ccff00] underline font-medium">custom AI automation software</Link> solutions.
+              If your internal architecture requires custom system design around specific operational bottlenecks, explore our <Link to="/custom-software" className="text-[#ccff00] underline font-medium">custom software development</Link> solutions.
             </p>
 
             <div className="flex flex-wrap gap-4 items-center">

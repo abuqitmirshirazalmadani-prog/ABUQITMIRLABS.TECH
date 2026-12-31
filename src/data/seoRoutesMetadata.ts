@@ -804,16 +804,16 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
   },
   "/brand-building": {
     title: "Brand Identity Design for Startups Pakistan | AbuQitmirLabs",
-    description: "Brand strategy agency in Pakistan offering startup brand identity design, brand voice development, brand guidelines, Next.js web builds, and SEO from $1,200.",
+    description: "Brand strategy agency in Pakistan offering startup brand identity, brand voice, brand guidelines, Next.js web builds, and SEO. Book a call.",
     canonical: "https://www.abuqitmirlabs.tech/brand-building",
     keywords: "startup brand identity design Pakistan, brand strategy agency in Pakistan, brand building services for small businesses, visual identity design, custom nextjs website",
     ogTitle: "Brand Identity Design for Startups Pakistan | AbuQitmirLabs",
-    ogDescription: "Brand strategy agency in Pakistan offering startup brand identity design, brand voice development, brand guidelines, Next.js web builds, and SEO from $1,200.",
+    ogDescription: "Brand strategy agency in Pakistan offering startup brand identity, brand voice, brand guidelines, Next.js web builds, and SEO. Book a call.",
     ogImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
     ogType: "website",
     twitterCard: "summary_large_image",
     twitterTitle: "Brand Identity Design for Startups Pakistan | AbuQitmirLabs",
-    twitterDescription: "Brand strategy agency in Pakistan offering startup brand identity design, brand voice development, brand guidelines, Next.js web builds, and SEO from $1,200.",
+    twitterDescription: "Brand strategy agency in Pakistan offering startup brand identity, brand voice, brand guidelines, Next.js web builds, and SEO. Book a call.",
     twitterImage: "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
   },
   "/brand-building/restaurants": {
@@ -1166,20 +1166,6 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     twitterCard: "summary_large_image",
     twitterTitle: "E-Commerce Custom Software in London | AbuQitmirLabs",
     twitterDescription: "Custom e-commerce software development in London. High-volume order routing, multi-currency checkout, and headless architectures engineered for UK brands.",
-    twitterImage: "https://www.abuqitmirlabs.tech/images/blog-covers/content-brief-template-fcc385c7.webp"
-  },
-  "/solutions/ai-automation/custom-software": {
-    title: "AI Automation Software in NYC | AbuQitmirLabs",
-    description: "Custom AI agent and workflow automation software for New York businesses. Engineered with strict access rules, encrypted data flows, and clear audit logs.",
-    canonical: "https://www.abuqitmirlabs.tech/solutions/ai-automation/custom-software",
-    keywords: "ai automation software nyc, new york ai agents, enterprise ai workflow automation, secure ai development, custom autonomous agents nyc",
-    ogTitle: "AI Automation Software in NYC | AbuQitmirLabs",
-    ogDescription: "Custom AI agent and workflow automation software for New York businesses with strict access controls and encrypted data flows.",
-    ogImage: "https://www.abuqitmirlabs.tech/images/blog-covers/content-brief-template-fcc385c7.webp",
-    ogType: "website",
-    twitterCard: "summary_large_image",
-    twitterTitle: "AI Automation Software in NYC | AbuQitmirLabs",
-    twitterDescription: "Custom AI agent and workflow automation software for New York businesses with strict access controls and encrypted data flows.",
     twitterImage: "https://www.abuqitmirlabs.tech/images/blog-covers/content-brief-template-fcc385c7.webp"
   },
   "/solutions/edtech/web-development": {
@@ -1943,6 +1929,7 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
           '@type': 'Service',
           '@id': 'https://www.abuqitmirlabs.tech/ai-agent-development#service',
           name: 'AI Agent Development & RAG Integration',
+          url: 'https://www.abuqitmirlabs.tech/ai-agent-development',
           provider: { '@id': 'https://www.abuqitmirlabs.tech/#organization' },
           description: 'Custom autonomous AI agents, retrieval-augmented generation pipelines, and secure enterprise workflows.',
           areaServed: ['PK', 'US', 'GB', 'AE', 'SA', 'QA', 'KW']

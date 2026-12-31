@@ -183,7 +183,7 @@ const TITLE_OVERRIDES = {
   '/solutions/e-commerce': 'Custom E-Commerce Development Pakistan | AbuQitmirLabs',
   '/solutions/edtech': 'LMS Development Company Pakistan | AbuQitmirLabs',
   '/solutions/e-commerce/custom-software': 'Custom E-Commerce Software Development | AbuQitmirLabs',
-  '/solutions/ai-automation/custom-software': 'Custom AI Automation Software | AbuQitmirLabs',
+  
   '/solutions/edtech/web-development': 'Custom EdTech Web Development | AbuQitmirLabs',
   '/solutions/ai-automation/enterprise-engineering': 'Enterprise AI Automation & Engineering Services | AbuQitmirLabs',
   '/blog/what-are-healthcare-ai-agents-complete-guide-2026': 'Healthcare AI Agents: Uses, RAG, EHRs & Costs | AbuQitmirLabs',
@@ -354,7 +354,7 @@ const routes = [
   '/solutions/edtech',
   '/solutions/fintech/web-development',
   '/solutions/healthcare/mobile-app-development',
-  '/solutions/ai-automation/custom-software',
+  
   '/solutions/e-commerce/custom-software',
   '/solutions/edtech/web-development',
   '/solutions/ai-automation/enterprise-engineering',

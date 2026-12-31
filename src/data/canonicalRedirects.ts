@@ -132,5 +132,8 @@ export function getCanonicalPath(pathname: string): string {
   if (clean === '/graphics-design') {
     return '/graphic-design';
   }
+  if (clean === '/solutions/ai-automation/custom-software') {
+    return '/solutions/ai-automation';
+  }
   return clean;
 }
