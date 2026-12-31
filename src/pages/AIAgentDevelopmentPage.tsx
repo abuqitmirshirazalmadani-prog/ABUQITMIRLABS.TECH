@@ -790,8 +790,29 @@ export default function AIAgentDevelopmentPage() {
               <div className="p-7 rounded-2xl bg-white/[0.02] border border-white/10 md:col-span-2 lg:col-span-3 flex flex-col md:flex-row md:items-center justify-between gap-6">
                 <div>
                   <h2 className="text-xl font-bold text-white uppercase tracking-tight mb-2">AI Workflow Automation Development vs. Custom Agent Product Build</h2>
-                  <p className="text-sm text-slate-300 font-light leading-relaxed max-w-3xl">
+                  <p className="text-sm text-slate-300 font-light leading-relaxed max-w-3xl mb-3">
                     Need to build a new AI agent capability inside your SaaS platform or customer experience? This page covers custom agent architecture. Need to automate existing CRM, retail, logistics, or finance workflows across current tools? Visit <Link to="/solutions/ai-automation" className="text-[#ccff00] hover:underline font-medium">AI Workflow Automation</Link>.
+                  </p>
+                  <p className="text-sm text-slate-300 font-light leading-relaxed mt-3">
+                    When off-the-shelf automation tools hit limits around multi-step approvals, strict permissions, or legacy databases, explore our{' '}
+                    <Link className="text-[#ccff00] underline font-medium hover:text-white" to="/solutions/ai-automation/custom-software">
+                      custom AI automation software
+                    </Link>{' '}
+                    architecture built around your internal workflows.
+                  </p>
+                  <p className="text-sm text-neutral-300 font-light leading-relaxed mt-3">
+                    For high-volume stores losing margin to out-of-sync inventory, POS, and checkout workflows, we engineer standalone{' '}
+                    <Link className="text-[#ccff00] underline font-medium hover:text-white" to="/solutions/e-commerce/custom-software">
+                      custom e-commerce software
+                    </Link>{' '}
+                    that unifies orders and fulfillment under one record.
+                  </p>
+                  <p className="text-sm text-gray-300 font-light leading-relaxed mt-3">
+                    Building an academy or student portal alongside your mobile app? Pair it with our{' '}
+                    <Link className="text-[#ccff00] underline font-medium hover:text-white" to="/solutions/edtech/web-development">
+                      EdTech web development
+                    </Link>{' '}
+                    approach for fast load speeds, structured courses, and full platform ownership.
                   </p>
                 </div>
                 <Link to="/contact" className="shrink-0 px-6 py-3 rounded-xl bg-[#ccff00] text-black text-xs font-bold uppercase tracking-wider hover:bg-white transition-colors">
