@@ -377,6 +377,12 @@ const GrowthEngineeringPage: React.FC = () => {
                     — CRM, operations &amp; pipeline automation
                   </li>
                   <li>
+                    <Link to="/solutions/ai-automation/custom-software" className="text-[#ccff00] font-semibold hover:underline">
+                      Custom AI Automation Software
+                    </Link>{' '}
+                    — Purpose-built engineering for internal workflows
+                  </li>
+                  <li>
                     <Link to="/ai-video-creation" className="text-[#ccff00] font-semibold hover:underline">
                       AI Video Creation
                     </Link>{' '}

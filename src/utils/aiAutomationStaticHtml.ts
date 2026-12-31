@@ -106,7 +106,7 @@ export const aiAutomationSchema = {
       "description": "AI workflow automation for business operations across retail, logistics, and finance. Integrate CRMs, ERPs, and RAG pipelines from $5,000 USD. Built in Karachi.",
       "inLanguage": "en-US",
       "datePublished": "2024-01-15T08:00:00+00:00",
-      "dateModified": "2026-11-26T00:00:00+00:00",
+      "dateModified": "2026-12-31T00:00:00+00:00",
       "isPartOf": {
         "@id": "https://www.abuqitmirlabs.tech/#website"
       },

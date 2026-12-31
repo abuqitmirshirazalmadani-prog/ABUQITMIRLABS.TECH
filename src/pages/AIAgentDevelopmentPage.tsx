@@ -569,6 +569,7 @@ export default function AIAgentDevelopmentPage() {
         "@id": "https://www.abuqitmirlabs.tech/ai-agent-development#service",
         "name": "AI Agent Development Services for Business Workflow Automation",
         "serviceType": "Custom AI Agent Development, RAG Pipelines & LLM Integration",
+        "url": "https://www.abuqitmirlabs.tech/ai-agent-development",
         "provider": {
           "@id": "https://www.abuqitmirlabs.tech/#organization"
         },

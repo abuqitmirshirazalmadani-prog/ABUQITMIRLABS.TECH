@@ -908,6 +908,14 @@ Do not sign a website contract without these protective legal terms.
                   third-party developers, our team delivers secure, maintainable connections
                   that keep your business tools in sync.
                 </p>
+
+                <p>
+                  When your web application workflows require multi-system automation beyond simple API calls, explore our{' '}
+                  <Link to="/solutions/ai-automation/custom-software" className="text-blue-400 hover:underline font-medium">
+                    custom AI automation software
+                  </Link>{' '}
+                  architecture.
+                </p>
               </div>
             </motion.div>
           </section>
