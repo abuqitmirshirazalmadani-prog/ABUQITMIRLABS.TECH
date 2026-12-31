@@ -259,7 +259,7 @@ const DESCRIPTION_OVERRIDES: Record<string, string> = {
   '/graphic-design':
     'UI/UX design, brand identity, Figma design systems, logo design, and pitch deck design services from Karachi for tech startups in Pakistan and globally.',
   '/brand-building':
-    'Brand strategy agency in Pakistan offering startup brand identity design, brand voice development, brand guidelines, Next.js web builds, and SEO from $1,200.',
+    'Brand strategy agency in Pakistan offering startup brand identity, brand voice, brand guidelines, Next.js web builds, and SEO. Book a call.',
   '/content-writing':
     'Technical content writing services for software and SaaS companies. SEO blogs, engineering guides, and thought leadership starting from $40 per article.',
   '/local-seo-for-small-business':
