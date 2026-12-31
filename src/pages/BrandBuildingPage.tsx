@@ -441,7 +441,7 @@ const BrandBuildingPage: React.FC = () => {
         "@type": "LocalBusiness",
         "@id": "https://www.abuqitmirlabs.tech/#localbusiness",
         "name": "AbuQitmirLabs",
-        "url": "https://www.abuqitmirlabs.tech/brand-building",
+        "url": "https://www.abuqitmirlabs.tech",
         "image": "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
         "telephone": "+923233260859",
         "email": "hello@abuqitmirlabs.tech",
@@ -465,7 +465,7 @@ const BrandBuildingPage: React.FC = () => {
         "@id": "https://www.abuqitmirlabs.tech/brand-building#service",
         "name": "Brand Identity and Brand Strategy Services for Tech Startups",
         "serviceType": "Brand Strategy, Startup Brand Identity Design, Brand Voice & Next.js Launch",
-        "description": "Brand strategy agency in Pakistan delivering startup brand identity design, brand voice development, brand guidelines creation, and B2B brand positioning.",
+        "description": "Brand strategy agency in Pakistan offering startup brand identity, brand voice, brand guidelines, Next.js web builds, and SEO. Book a call.",
         "provider": {
           "@id": "https://www.abuqitmirlabs.tech/#organization"
         },
@@ -536,14 +536,14 @@ const BrandBuildingPage: React.FC = () => {
     <div className="bg-[#050505] text-neutral-300 font-sans antialiased overflow-x-hidden min-h-screen relative selection:bg-[#ccff00] selection:text-black">
       <SEO
         title="Brand Strategy & Identity Services | AbuQitmirLabs"
-        description="Brand strategy, visual identity, brand guidelines, and messaging for businesses that need a clear, memorable presence across web and content."
+        description="Brand strategy agency in Pakistan offering startup brand identity, brand voice, brand guidelines, Next.js web builds, and SEO. Book a call."
         canonical="https://www.abuqitmirlabs.tech/brand-building"
         keywords="brand strategy agency Pakistan, startup brand identity design, brand voice development service, brand guidelines creation for startups, B2B brand positioning agency"
         ogTitle="Brand Strategy & Identity Services | AbuQitmirLabs"
-        ogDescription="Brand strategy, visual identity, brand guidelines, and messaging for businesses that need a clear, memorable presence across web and content."
+        ogDescription="Brand strategy agency in Pakistan offering startup brand identity, brand voice, brand guidelines, Next.js web builds, and SEO. Book a call."
         ogImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
         twitterTitle="Brand Strategy & Identity Services | AbuQitmirLabs"
-        twitterDescription="Brand strategy, visual identity, brand guidelines, and messaging for businesses that need a clear, memorable presence across web and content."
+        twitterDescription="Brand strategy agency in Pakistan offering startup brand identity, brand voice, brand guidelines, Next.js web builds, and SEO. Book a call."
         twitterImage="https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
         schema={brandBuildingSchema}
       />

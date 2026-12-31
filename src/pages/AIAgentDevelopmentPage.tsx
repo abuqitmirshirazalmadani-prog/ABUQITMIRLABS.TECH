@@ -498,7 +498,7 @@ export default function AIAgentDevelopmentPage() {
         "@type": "LocalBusiness",
         "@id": "https://www.abuqitmirlabs.tech/#localbusiness",
         "name": "AbuQitmirLabs",
-        "url": "https://www.abuqitmirlabs.tech/ai-agent-development",
+        "url": "https://www.abuqitmirlabs.tech",
         "image": "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
         "telephone": "+923233260859",
         "email": "hello@abuqitmirlabs.tech",

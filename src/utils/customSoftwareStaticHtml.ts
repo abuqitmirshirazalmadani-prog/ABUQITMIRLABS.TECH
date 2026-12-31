@@ -49,7 +49,7 @@ export const customSoftwareSchema = {
       "@type": "LocalBusiness",
       "@id": "https://www.abuqitmirlabs.tech/#localbusiness",
       "name": "AbuQitmirLabs",
-      "url": "https://www.abuqitmirlabs.tech/",
+      "url": "https://www.abuqitmirlabs.tech",
       "image": "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp",
       "telephone": "+923233260859",
       "email": "hello@abuqitmirlabs.tech",
@@ -95,6 +95,7 @@ export const customSoftwareSchema = {
       "@id": "https://www.abuqitmirlabs.tech/custom-software#service",
       "name": "Custom Software Development for Startups & SaaS Companies",
       "description": "Bespoke software engineered around your exact workflows, data requirements, and integrations. Full source code and IP ownership transferred at project completion.",
+      "url": "https://www.abuqitmirlabs.tech/custom-software",
       "provider": { "@id": "https://www.abuqitmirlabs.tech/#organization" },
       "serviceType": "Custom Software Development",
       "areaServed": [

@@ -16,7 +16,7 @@ const marketCountries = [
 
 const CountryMarquee: React.FC = () => {
   return (
-    <section className="border-y overflow-hidden bg-[#09090b] border-white/10 py-6 relative" id="global-presence" aria-label="Global Markets Marquee">
+    <section className="border-y overflow-hidden bg-[#09090b] border-white/10 py-6 relative" id="global-markets-marquee" aria-label="Global Markets Marquee">
       <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-[#000000] to-transparent z-10 pointer-events-none"></div>
       <div className="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-[#000000] to-transparent z-10 pointer-events-none"></div>
 
