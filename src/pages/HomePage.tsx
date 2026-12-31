@@ -475,7 +475,7 @@ export default function HomePage() {
   };
 
   return (
-    <main id="main-content" className="min-h-screen bg-[#0a0a0a] text-white font-sans selection:bg-white/20 selection:text-white">
+    <div className="min-h-screen bg-[#0a0a0a] text-white font-sans selection:bg-white/20 selection:text-white">
       <SEO
         title="Custom Software, Web & AI Development | AbuQitmirLabs"
         description="Karachi software studio building custom software, web apps, mobile apps and AI agents for B2B businesses. Discuss your project with our senior team."
@@ -493,6 +493,7 @@ export default function HomePage() {
       />
 
       <Header />
+      <main id="main-content" >
 
       <HeroSection />
 
@@ -880,7 +881,8 @@ export default function HomePage() {
         </motion.div>
       </section>
 
+      </main>
       <Footer />
-    </main>
+    </div>
   );
 }
