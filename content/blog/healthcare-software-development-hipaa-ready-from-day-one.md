@@ -125,7 +125,7 @@ No — it's typically 2–3x more expensive to retrofit compliance into a system
 
 ---
 
-HIPAA-ready architecture isn't a constraint on shipping healthcare software fast — it's what prevents a fast build from becoming an expensive, high-risk rebuild after launch. If you're scoping a healthcare product and want compliance built in from the first sprint, [AbuQitmirLabs' healthcare solutions team](https://www.abuqitmirlabs.tech/solutions/healthcare) can help map the compliance requirements before a single line of code is written.
+HIPAA-ready architecture isn't a constraint on shipping healthcare software fast — it's what prevents a fast build from becoming an expensive, high-risk rebuild after launch. For how we structure access rules, audit logs, and clinic workflows in practice, see [AbuQitmirLabs healthcare solutions](/solutions/healthcare).
 
 **Ready to scope your healthcare build?** [Get in touch with AbuQitmirLabs](https://www.abuqitmirlabs.tech/contact) to start the conversation.
 

@@ -325,6 +325,8 @@ RAG is not a guarantee that an AI system will never hallucinate. It is one compo
 
 **Yes, healthcare AI agents can be designed to integrate with EHR and other healthcare systems through approved APIs and interoperability standards such as HL7 FHIR and SMART on FHIR.** The exact integration approach depends on the target platform, available interfaces, authentication requirements, data permissions, and the workflow being implemented.
 
+Agents work best when the underlying system is clear; if you are still planning the portal or EHR layer, start with our [healthcare software guide](/solutions/healthcare).
+
 A typical integration architecture can include:
 
 **Authentication → Authorization → Tool Execution → Validation → Audit Logging → Human Review**

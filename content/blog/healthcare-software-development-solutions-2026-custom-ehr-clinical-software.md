@@ -313,9 +313,11 @@ Healthcare software is not simply software with stricter rules. It is a category
 
 The organizations that recognize this early, and build their healthcare software with compliance, interoperability, and clinical workflow realism as foundational requirements rather than features added later, build systems that clinicians actually trust and patients actually benefit from. The ones that treat healthcare software like any other business application discover the gap — in a missed alert, a failed integration, or a compliance review — at the moment it is most costly to discover it.
 
-That is the standard [AbuQitmirLabs](/solutions/healthcare) builds toward — not healthcare software that looks complete in a demo, but software that holds up on a busy Tuesday afternoon in a real clinic, under real clinical pressure, for years after the initial build is complete.
+That is the standard AbuQitmirLabs builds toward — not healthcare software that looks complete in a demo, but software that holds up on a busy Tuesday afternoon in a real clinic, under real clinical pressure, for years after the initial build is complete.
+
+Compare the core modules—intake, scheduling, telehealth, and interoperability—on our [healthcare software page](/solutions/healthcare).
 
 ---
 
 **Built for Clinicians:**
-Whether the need is a clinical ERP built around your specific specialty, a telemedicine platform with compliant e-prescribing, a patient portal that competes on real user experience, or a mobile app built for clinicians on the move — [visit AbuQitmirLabs](/solutions/healthcare) to start the discovery conversation before the wrong architecture becomes the foundation you have to work around.
+Whether the need is a clinical ERP built around your specific specialty, a telemedicine platform with compliant e-prescribing, a patient portal that competes on real user experience, or a mobile app built for clinicians on the move — get in touch with AbuQitmirLabs to start the discovery conversation before the wrong architecture becomes the foundation you have to work around.

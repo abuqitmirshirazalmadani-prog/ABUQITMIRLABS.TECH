@@ -229,10 +229,11 @@ const CustomSoftwarePage: React.FC = () => {
                 architecture for course delivery and ownership.
               </p>
               <p className="text-gray-300 text-base leading-relaxed mt-4 font-light">
-                Medical practices, clinics, and healthtech platforms needing bespoke clinic software, patient portals, or EHR/FHIR data bridges can also explore our{' '}
-                <Link className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300" to="/solutions/healthcare">
-                  healthcare software solutions
-                </Link>.
+                If your workflows involve patient intake, scheduling, or EHR data handoffs, see our{' '}
+                <Link to="/solutions/healthcare" className="text-[#ccff00] underline underline-offset-4 hover:text-lime-300">
+                  healthcare software and clinic portals
+                </Link>{' '}
+                for how we scope those builds.
               </p>
             </div>
           </div>
