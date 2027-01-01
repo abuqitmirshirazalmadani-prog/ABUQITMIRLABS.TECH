@@ -2188,11 +2188,13 @@ export const SEO_ROUTES_METADATA: Record<string, RouteSeoMetadata> = {
     twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp'
   },
   '/solutions/healthcare': {
-    title: 'Healthcare Software Development Pakistan | AbuQitmirLabs',
-    description: 'Healthcare software development in Karachi building clinic management systems, patient portals, and telemedicine apps with encrypted data flows and strict access controls.',
+    title: 'Healthcare & Clinic Software | AbuQitmirLabs',
+    description: 'Custom clinic software, EHR integrations, patient portals, and telehealth builds. Written scope, clear milestones, and code handover. Book a call.',
     canonical: 'https://www.abuqitmirlabs.tech/solutions/healthcare',
-    ogTitle: 'Healthcare Software Development Pakistan | AbuQitmirLabs',
-    ogDescription: 'Healthcare software development in Karachi building clinic management systems, patient portals, and telemedicine apps with encrypted data flows and strict access controls.',
+    ogTitle: 'Healthcare & Clinic Software | AbuQitmirLabs',
+    ogDescription: 'Custom clinic software, EHR integrations, patient portals, and telehealth builds. Written scope, clear milestones, and code handover. Book a call.',
+    twitterTitle: 'Healthcare & Clinic Software | AbuQitmirLabs',
+    twitterDescription: 'Custom clinic software, EHR integrations, patient portals, and telehealth builds. Written scope, clear milestones, and code handover. Book a call.',
     ogImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp',
     twitterImage: 'https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp'
   },

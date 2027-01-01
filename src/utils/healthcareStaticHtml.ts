@@ -90,8 +90,8 @@ export const healthcareSchema = {
       "@type": "WebPage",
       "@id": "https://www.abuqitmirlabs.tech/solutions/healthcare#webpage",
       "url": "https://www.abuqitmirlabs.tech/solutions/healthcare",
-      "name": "Healthcare Software Development Pakistan | AbuQitmirLabs",
-      "description": "Healthcare software development company Pakistan building HIPAA-ready EHR, clinic management software, patient portals, and telemedicine apps from Karachi.",
+      "name": "Healthcare & Clinic Software | AbuQitmirLabs",
+      "description": "Custom clinic software, EHR integrations, patient portals, and telehealth builds with security-conscious architecture designed to support healthcare privacy requirements.",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://www.abuqitmirlabs.tech/images/hero-abuqitmirlabs.webp"
@@ -140,12 +140,12 @@ export const healthcareSchema = {
     {
       "@type": "Service",
       "@id": "https://www.abuqitmirlabs.tech/solutions/healthcare#service",
-      "name": "Healthcare Software Development for Clinics and Health Platforms",
+      "name": "Custom Healthcare Software, Patient Portals & Telehealth",
       "provider": {
         "@id": "https://www.abuqitmirlabs.tech/#organization"
       },
       "url": "https://www.abuqitmirlabs.tech/solutions/healthcare",
-      "description": "Healthcare software development company Pakistan building HIPAA-ready Electronic Health Records (EHR/EMR), clinic management software, telemedicine platforms, and patient portals for global health tech teams.",
+      "description": "Custom clinic software, EHR integrations, patient portals, and telehealth builds with security-conscious architecture designed to support healthcare privacy requirements.",
       "serviceType": "Healthcare Software Development",
       "areaServed": [
         { "@type": "Country", "name": "Pakistan" },
@@ -375,11 +375,11 @@ export const healthcareInitialHtml = `
     <section class="py-12 md:py-20 border-b border-white/10 relative overflow-hidden" aria-labelledby="hero-heading">
       <div class="max-w-7xl mx-auto px-6 relative z-10">
         <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-950/60 border border-emerald-500/30 text-emerald-400 text-xs font-mono uppercase tracking-widest mb-8">
-          Healthcare Software Development Company Pakistan &bull; From $15,000 USD
+          Clinical Workflows &bull; Patient Portals &bull; Telehealth
         </div>
 
         <h1 id="hero-heading" class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.08] mb-8 max-w-5xl">
-          Healthcare Software Development for Clinics and Health Platforms
+          Custom Healthcare Software, Patient Portals &amp; Telehealth
         </h1>
 
         <!-- Direct Answer Definition Block for AEO/GEO -->
@@ -413,11 +413,7 @@ export const healthcareInitialHtml = `
             What Are Healthcare Software Solutions?
           </h2>
 
-          <div class="bg-zinc-900/90 border-l-4 border-emerald-400 p-6 md:p-8 rounded-r-2xl mb-8 shadow-xl">
-            <p class="text-sm md:text-base text-gray-200 leading-relaxed font-mono">
-              <strong class="text-emerald-400">Direct Answer:</strong> Healthcare software solutions are specialized digital platforms and integrated software applications that medical providers, clinics, hospitals, and healthtech organizations use to manage clinical workflows, maintain electronic patient records, facilitate virtual consultations, automate administrative billing, and enable secure communication between medical practitioners and patients.
-            </p>
-          </div>
+          
 
           <p class="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
             In modern medical practice, healthcare software solutions serve as the operational backbone for outpatient practices, multi-specialty medical centers, ambulatory clinics, and digital health startups. Rather than relying on generic business applications or fragmented spreadsheets, healthcare organizations deploy purpose-built healthcare IT solutions designed to navigate complex medical terminology, multi-tier user permissions, and strict data security protocols.
@@ -533,11 +529,7 @@ export const healthcareInitialHtml = `
             Healthcare Web Development Services
           </h2>
 
-          <div class="bg-zinc-900/90 border-l-4 border-emerald-400 p-6 md:p-8 rounded-r-2xl mb-8 shadow-xl">
-            <p class="text-sm md:text-base text-gray-200 leading-relaxed font-mono">
-              <strong class="text-emerald-400">Direct Answer:</strong> Healthcare web development is the engineering of secure, responsive, and accessible web-based medical applications and patient-facing portals. These web platforms enable patients to schedule appointments, access diagnostic results, communicate with care teams, and complete digital intake forms across any standard web browser while adhering to strict healthcare data protection standards.
-            </p>
-          </div>
+          
 
           <p class="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
             Modern healthcare web applications must combine uncompromising security with consumer-grade usability. Our healthcare web development services focus on building fast, mobile-optimized medical websites, provider directories, patient-facing portals, and clinical management interfaces that perform seamlessly across all devices and screen sizes.
@@ -573,11 +565,7 @@ export const healthcareInitialHtml = `
           EHR &amp; EMR Software Development
         </h2>
 
-        <div class="bg-zinc-900/90 border-l-4 border-emerald-400 p-6 md:p-8 rounded-r-2xl mb-8 shadow-xl">
-          <p class="text-sm md:text-base text-gray-200 leading-relaxed font-mono">
-            <strong class="text-emerald-400">Direct Answer:</strong> EHR software development is the process of building digital Electronic Health Record systems that securely store, organize, and exchange longitudinal patient medical histories, clinical notes, lab results, and prescriptions. Custom EHR platforms enable streamlined charting, granular access controls, and standardized FHIR and HL7 interoperability with external hospital systems.
-          </p>
-        </div>
+        
 
         <p class="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
           Off-the-shelf Electronic Medical Records (EMR) and Electronic Health Records (EHR) often burden medical staff with excessive drop-down menus, rigid documentation templates, and slow search performance. Our EHR software development services focus on creating clean, intuitive medical record systems tailored specifically to your practitioners' clinical workflows.
@@ -622,11 +610,7 @@ export const healthcareInitialHtml = `
             Telemedicine Platform Development
           </h2>
 
-          <div class="bg-zinc-900/90 border-l-4 border-emerald-400 p-6 md:p-8 rounded-r-2xl mb-8 shadow-xl">
-            <p class="text-sm md:text-base text-gray-200 leading-relaxed font-mono">
-              <strong class="text-emerald-400">Direct Answer:</strong> Telemedicine platform development is the engineering of secure virtual healthcare software enabling real-time WebRTC audio-video consultations, digital waiting rooms, online appointment scheduling, e-prescriptions, and remote doctor-patient communication. These platforms provide accessible healthcare delivery across web and mobile devices while safeguarding clinical data through multi-layered encryption and access controls.
-            </p>
-          </div>
+          
 
           <p class="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
             Virtual consultations have evolved from temporary alternatives into permanent pillars of modern healthcare delivery. Our telemedicine software development services empower clinics, specialty practices, and healthtech startups to launch custom virtual care platforms that deliver crystal-clear audiovisual communication across desktop browsers, tablets, and smartphones.
@@ -658,11 +642,7 @@ export const healthcareInitialHtml = `
           Patient Portal Web Development
         </h2>
 
-        <div class="bg-zinc-900/90 border-l-4 border-emerald-400 p-6 md:p-8 rounded-r-2xl mb-8 shadow-xl">
-          <p class="text-sm md:text-base text-gray-200 leading-relaxed font-mono">
-            <strong class="text-emerald-400">Direct Answer:</strong> Patient portal web development is the creation of secure, self-service online applications that allow patients to interact with their healthcare providers. Key capabilities include viewing electronic medical records, downloading diagnostic lab reports, scheduling in-person or virtual appointments, completing digital intake questionnaires, processing payments, and exchanging encrypted messages with their clinical care teams.
-          </p>
-        </div>
+        
 
         <p class="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
           Modern patient portal web development transforms how patients interact with healthcare providers. By providing transparent, 24/7 access to medical records, scheduling, and billing, patient portals improve adherence to treatment plans and dramatically reduce administrative phone calls for front-desk staff.
@@ -702,11 +682,7 @@ export const healthcareInitialHtml = `
             Healthcare Mobile App Development
           </h2>
 
-          <div class="bg-zinc-900/90 border-l-4 border-emerald-400 p-6 md:p-8 rounded-r-2xl mb-8 shadow-xl">
-            <p class="text-sm md:text-base text-gray-200 leading-relaxed font-mono">
-              <strong class="text-emerald-400">Direct Answer:</strong> Healthcare mobile app development is the creation of specialized native or cross-platform iOS and Android applications for patients and medical providers. These mobile apps facilitate remote health tracking, appointment reminders, secure clinical messaging, telehealth video visits, medication adherence alerts, and remote vital sign telemetry with seamless synchronization to backend EHR systems.
-            </p>
-          </div>
+          
 
           <p class="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
             Mobile applications provide patients and healthcare providers with immediate access to critical health services wherever they are. Combining our <a href="/mobile-app-development" class="text-emerald-400 underline hover:text-white transition-colors">healthcare mobile app development</a> and telemedicine app development Pakistan capabilities with regional health tech startup development Pakistan programs, we build intuitive cross-platform iOS and Android apps using Flutter and React Native.
