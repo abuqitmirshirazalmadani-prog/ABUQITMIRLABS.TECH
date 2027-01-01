@@ -165,7 +165,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/local-seo-audit': 'Local SEO Audit Checklist & Service | AbuQitmirLabs',
   '/guest-post-service': 'Guest Post and Editorial Link Building | AbuQitmirLabs',
   '/solutions/fintech': 'Fintech Software Development Pakistan | AbuQitmirLabs',
-  '/solutions/healthcare': 'Healthcare Software Development Pakistan | AbuQitmirLabs',
+  '/solutions/healthcare': 'Healthcare & Clinic Software | AbuQitmirLabs',
   '/solutions/ai-automation': 'AI Workflow Automation for Business Operations | AbuQitmirLabs',
   '/solutions/e-commerce': 'Custom E-Commerce Development Pakistan | AbuQitmirLabs',
   '/solutions/edtech': 'LMS Development Company Pakistan | AbuQitmirLabs',
@@ -275,7 +275,7 @@ const DESCRIPTION_OVERRIDES: Record<string, string> = {
   '/solutions/fintech':
     'Fintech software development company in Pakistan building RAAST, JazzCash & Easypaisa payment gateways, digital banking platforms, and MVPs from $12,000.',
   '/solutions/healthcare':
-    'Healthcare software development company Pakistan building HIPAA-ready EHR, clinic management software, patient portals, and telemedicine apps from Karachi.',
+    'Custom clinic software, EHR integrations, patient portals, and telehealth builds. Written scope, clear milestones, and code handover. Book a call.',
   '/solutions/ai-automation':
     'AI workflow automation for business operations across retail, logistics, and finance. Integrate CRMs, ERPs, and RAG pipelines from $5,000 USD. Built in Karachi.',
   '/solutions/e-commerce':

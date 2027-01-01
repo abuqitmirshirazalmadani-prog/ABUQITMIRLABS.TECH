@@ -139,7 +139,7 @@ const HealthcarePlatformsPage = () => {
               From clinic management software development to full EHR software development company engagements, we build bespoke clinical systems with FHIR/HL7 interoperability and encrypted WebRTC telehealth—starting from <strong className="text-white">$15,000 USD</strong> for focused clinical MVPs with 100% IP ownership. Looking specifically for standalone autonomous clinical AI agents rather than full clinical platform software? Explore our <Link to="/ai-agent-development#what-are-healthcare-ai-agents" className="text-emerald-400 underline hover:text-white">healthcare AI agent capabilities</Link>.
             </p>
 
-            <div className="flex flex-wrap items-center gap-6">
+            <div className="flex flex-wrap items-center gap-6 mb-8">
               <Link 
                 to="/contact" 
                 className="px-8 py-4 bg-[#ccff00] text-black font-extrabold rounded-xl hover:scale-105 transition-all text-sm uppercase tracking-wider flex items-center gap-3 shadow-[0_0_30px_rgba(204,255,0,0.3)]"
@@ -153,6 +153,19 @@ const HealthcarePlatformsPage = () => {
                 Explore Custom Software Solutions
               </Link>
             </div>
+            <div className="mt-8 max-w-3xl rounded-2xl border border-emerald-500/25 bg-zinc-900/70 p-6 backdrop-blur-md">
+  <p className="text-xs font-mono uppercase tracking-widest text-emerald-400 font-bold mb-2">
+    Before You Book
+  </p>
+  <ul className="space-y-2 text-sm text-gray-200 leading-relaxed">
+    <li>
+      <strong className="text-white">First call:</strong> A 30-minute technical review of your current tools, staff/patient roles, and integrations—plus a written outline of what to build first.
+    </li>
+    <li>
+      <strong className="text-white">Helpful details:</strong> Your target country/region, whether you need an NDA before sharing workflows, and which EHR or lab systems must connect.
+    </li>
+  </ul>
+</div>
           </div>
         </section>
 

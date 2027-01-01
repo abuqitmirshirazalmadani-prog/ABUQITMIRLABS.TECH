@@ -178,7 +178,7 @@ const TITLE_OVERRIDES = {
   '/local-seo-audit': 'Local SEO Audit Checklist & Service | AbuQitmirLabs',
   '/guest-post-service': 'Guest Post and Editorial Link Building | AbuQitmirLabs',
   '/solutions/fintech': 'Fintech Software Development Pakistan | AbuQitmirLabs',
-  '/solutions/healthcare': 'Healthcare Software Development Pakistan | AbuQitmirLabs',
+  '/solutions/healthcare': 'Healthcare & Clinic Software | AbuQitmirLabs',
   '/solutions/ai-automation': 'AI Workflow Automation for Business Operations | AbuQitmirLabs',
   '/solutions/e-commerce': 'Custom E-Commerce Development Pakistan | AbuQitmirLabs',
   '/solutions/edtech': 'LMS Development Company Pakistan | AbuQitmirLabs',

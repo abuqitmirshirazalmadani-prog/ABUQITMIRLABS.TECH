@@ -393,7 +393,7 @@ export const healthcareInitialHtml = `
           From clinic management software development to full EHR software development company engagements, we build bespoke clinical systems with FHIR/HL7 interoperability and encrypted WebRTC telehealth—starting from <strong class="text-white">$15,000 USD</strong> for focused clinical MVPs with 100% IP ownership. Looking specifically for standalone autonomous clinical AI agents rather than full clinical platform software? Explore our <a href="/ai-agent-development#what-are-healthcare-ai-agents" class="text-emerald-400 underline hover:text-white">healthcare AI agent capabilities</a>.
         </p>
 
-        <div class="flex flex-wrap items-center gap-6">
+        <div class="flex flex-wrap items-center gap-6 mb-8">
           <a href="/contact" class="px-8 py-4 bg-[#ccff00] text-black font-extrabold rounded-xl hover:scale-105 transition-all text-sm uppercase tracking-wider flex items-center gap-3">
             Schedule Healthcare Technical Consultation &rarr;
           </a>
@@ -401,6 +401,19 @@ export const healthcareInitialHtml = `
             Explore Custom Software Solutions
           </a>
         </div>
+        <div class="mt-8 max-w-3xl rounded-2xl border border-emerald-500/25 bg-zinc-900/70 p-6 backdrop-blur-md">
+  <p class="text-xs font-mono uppercase tracking-widest text-emerald-400 font-bold mb-2">
+    Before You Book
+  </p>
+  <ul class="space-y-2 text-sm text-gray-200 leading-relaxed">
+    <li>
+      <strong class="text-white">First call:</strong> A 30-minute technical review of your current tools, staff/patient roles, and integrations—plus a written outline of what to build first.
+    </li>
+    <li>
+      <strong class="text-white">Helpful details:</strong> Your target country/region, whether you need an NDA before sharing workflows, and which EHR or lab systems must connect.
+    </li>
+  </ul>
+</div>
       </div>
     </section>
 
@@ -865,7 +878,7 @@ export const healthcareInitialHtml = `
           Healthcare Security &amp; Data Protection
         </h2>
         <p class="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
-          Data protection in healthcare is an essential engineering discipline. We build multi-layered security architectures designed to support regional and international healthcare privacy mandates: <strong>HIPAA</strong> technical safeguards in the United States, <strong>UAE Federal Decree-Law No. 45/2021 (PDPL)</strong> and GCC health-data residency controls, <strong>Pakistan Personal Data Protection (PDPL)</strong> principles, GDPR standards in Europe, and PIPEDA in Canada. See our technical deep-dive on <a href="/blog/healthcare-software-development-hipaa-ready-from-day-one" class="text-emerald-400 underline hover:text-white">building HIPAA-ready healthcare software from day one</a>.
+          Data protection in healthcare is an essential engineering discipline. We build multi-layered security architectures designed to support regional and international healthcare privacy mandates: <strong>HIPAA</strong> technical safeguards in the United States, <strong>UAE Federal Decree-Law No. 45/2021 (PDPL)</strong> and GCC health-data residency controls, <strong>Pakistan Personal Data Protection (PDPL)</strong> principles, GDPR standards in Europe, and PIPEDA in Canada. See our technical deep-dive on <a href="/blog/healthcare-software-development-hipaa-ready-from-day-one" class="text-emerald-400 underline hover:text-white">building security-conscious healthcare software from day one</a>.
         </p>
         <p class="text-gray-400 text-base leading-relaxed mb-8">
           We implement defense-in-depth engineering practices that safeguard sensitive protected health information (PHI) across every architectural tier:
