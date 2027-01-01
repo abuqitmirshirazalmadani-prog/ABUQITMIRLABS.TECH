@@ -5,6 +5,7 @@
  */
 
 export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "https://i.postimg.cc/TPyr4QkC/Brand-Localization-for-GCC-Success.webp": "/images/blog-covers/brand-localization-gcc-market-saas.webp",
   "https://i.postimg.cc/jdTNJSYh/Mada-Payment-Reconciliation-Saudi-Arabia-Integration-Guide.webp": "/images/blog-covers/mada-payment-reconciliation-saudi-ecommerce.webp",
   "https://i.postimg.cc/Z5tN9h1B/Ecommerce-Brand-Identity-Checklist-Pakistan.png": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
   "https://i.postimg.cc/9QyvBxvg/We-re.png": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
@@ -53,6 +54,7 @@ export const REMOTE_TO_LOCAL_COVER_MAP: Record<string, string> = {
 };
 
 export const SLUG_TO_LOCAL_COVER_MAP: Record<string, string> = {
+  "brand-localization-gcc-market-saas": "/images/blog-covers/brand-localization-gcc-market-saas.webp",
   "mada-payment-reconciliation-saudi-ecommerce": "/images/blog-covers/mada-payment-reconciliation-saudi-ecommerce.webp",
   "ecommerce-brand-identity-checklist-pakistan": "/images/blog-covers/ecommerce-brand-identity-checklist-pakistan.webp",
   "ai-cpq-buying-guide-8-tests": "/images/blog-covers/ai-cpq-buying-guide-8-tests.webp",
